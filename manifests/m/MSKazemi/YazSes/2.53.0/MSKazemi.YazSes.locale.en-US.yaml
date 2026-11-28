@@ -1,0 +1,126 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MSKazemi.YazSes
+PackageVersion: 2.53.0
+PackageLocale: en-US
+Publisher: MSKazemi
+PublisherUrl: https://github.com/MSKazemi
+PublisherSupportUrl: https://github.com/MSKazemi/yazses/issues
+Author: Mohsen Seyedkazemi Ardebili
+PackageName: YazSes
+PackageUrl: https://mskazemi.com/yazses/
+License: Apache-2.0
+LicenseUrl: https://github.com/MSKazemi/yazses/blob/main/LICENSE
+Copyright: Copyright 2026 Mohsen Seyedkazemi Ardebili
+ShortDescription: Offline voice dictation — hold a key, speak, release. No cloud, no API key, no subscription.
+Description: |-
+  YazSes is a free, open-source, offline voice dictation and speech-to-text
+  tool. Hold a key, speak, release — your words are transcribed on your own CPU
+  and typed into whatever window has focus.
+
+  Everything runs on-device with faster-whisper. There is no cloud service, no
+  API key, no account and no subscription, and no telemetry of any kind. Use it
+  when audio must not be sent to a third party — a confidential meeting, an
+  air-gapped machine, or simply a preference not to rent your own voice.
+
+  It also transcribes recordings (`yazses transcribe talk.m4a`, with optional
+  speaker labels) and can capture a whole meeting into a speaker-labelled
+  transcript with locally generated minutes.
+Moniker: yazses
+Tags:
+- accessibility
+- dictation
+- offline
+- on-device
+- open-source
+- privacy
+- productivity
+- speech-recognition
+- speech-to-text
+- transcription
+- voice
+- voice-typing
+- whisper
+ReleaseNotes: |-
+  Local, offline voice dictation. Hold a key, speak, release. No cloud, no GPU.
+  Verify your download
+  SHA256SUMS.txt below lists the hash of every artifact in this release.
+  How to check it, how release binaries are signed, and who approves a
+  signing request: Code signing policy & verification.
+
+  macOS
+  Download the .dmg for your Mac from the Assets below — …-macos-arm64.dmg
+  for Apple Silicon, …-macos-x86_64.dmg for Intel — open it, and drag
+  YazSes.app into Applications.
+  Not sure which? Run uname -m in Terminal. If no Intel .dmg is attached,
+  that build did not succeed for this release; pipx install yazses works on
+  both architectures.
+  On first launch, right-click → Open (this build is not code-signed
+  yet — verify it with the attestation linked above instead). Grant
+  Accessibility + Microphone when prompted.
+  Default hotkey: Right Option. Full guide: docs/macos-install.md.
+
+  Windows
+  Download …-windows-x64.exe from the Assets below. It is the installer for
+  an Intel or AMD PC, and it also runs on an ARM PC (Snapdragon, Surface Pro X
+  and similar) under Windows' emulation: there is no native ARM build because
+  the speech engine publishes no ARM Windows wheel yet.
+  SmartScreen may say "unrecognized app" — click More info → Run anyway
+  (this build is not code-signed yet — verify it with the attestation linked
+  above instead). Default hotkey: Right Ctrl. Full guide:
+  docs/windows-install.md.
+
+  Linux
+  One-line installer (Debian/Ubuntu):
+  bash <(curl -fsSL https://raw.githubusercontent.com/MSKazemi/yazses/main/install.sh)
+  APT repository:
+  curl -fsSL https://raw.githubusercontent.com/MSKazemi/yazses/gh-pages/apt/KEY.gpg \
+    | sudo gpg --dearmor --yes -o /usr/share/keyrings/yazses.gpg
+  echo "deb [signed-by=/usr/share/keyrings/yazses.gpg] https://raw.githubusercontent.com/MSKazemi/yazses/gh-pages/apt ./" \
+    | sudo tee /etc/apt/sources.list.d/yazses.list
+  sudo apt update && sudo apt install yazses
+  sudo usermod -aG input $USER && logout
+  systemctl --user enable --now yazses.service
+  Snap:
+  sudo snap install yazses
+  sudo snap connect yazses:audio-record   # microphone
+  sudo snap connect yazses:raw-input      # hold-to-talk key
+  yazses doctor
+  yazses start
+  On Wayland, also run sudo usermod -aG input $USER, then log out and back in.
+  pipx (any Linux):
+  sudo apt install pipx build-essential python3-dev
+  pipx install yazses && pipx ensurepath
+  yazses setup    # audio and typing packages, input group
+  # log out and back in, then:
+  yazses start
+  .deb package:
+  sudo apt install ./yazses_*.deb
+  sudo usermod -aG input $USER && logout
+  systemctl --user enable --now yazses.service
+  Default hotkey on Linux: Right Alt (configurable). Default config lives
+  at ~/.config/yazses/config.toml.
+
+  AI assistants (MCP)
+  yazses-<version>.mcpb in the Assets below connects YazSes to a desktop MCP
+  client: open the file with the client. It contains no copy of YazSes; it runs
+  the yazses mcp-server command of the YazSes you installed above, so install
+  that first. If your client does not accept the bundle, add the server by hand.
+  Guide: docs/how-to/connect-mcp-client.md.
+
+  What's Changed
+
+  📦 Packaging & distribution
+  - feat(settings): turn the settings window into a desktop app by @MSKazemi in #948
+
+  🔒 Dependencies
+  - chore(deps): bump opentelemetry-api from 1.45.1 to 1.45.2 by @dependabot[bot] in #891
+ReleaseNotesUrl: https://github.com/MSKazemi/yazses/releases/tag/v2.53.0
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://mskazemi.com/yazses/
+- DocumentLabel: Windows install guide
+  DocumentUrl: https://mskazemi.com/yazses/windows-install.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
