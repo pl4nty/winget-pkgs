@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nasji.Nasjicad
+PackageVersion: 1.0.43
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- dwg
+- dxf
+ProductCode: 6daf3977-3817-584b-9046-7a7cf85488d6
+ReleaseDate: 2026-11-21
+AppsAndFeaturesEntries:
+- Publisher: Nasjicad
+  ProductCode: 6daf3977-3817-584b-9046-7a7cf85488d6
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://nasji.com/downloads/Nasjicad-1.0.43-win-x64.exe
+  InstallerSha256: DF827BBA574A081468B87544C1BC48A0CD3F4A34B5B3D20620350D055D27E6EE
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Nasjicad'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://nasji.com/downloads/Nasjicad-1.0.43-win-x64.exe
+  InstallerSha256: DF827BBA574A081468B87544C1BC48A0CD3F4A34B5B3D20620350D055D27E6EE
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
