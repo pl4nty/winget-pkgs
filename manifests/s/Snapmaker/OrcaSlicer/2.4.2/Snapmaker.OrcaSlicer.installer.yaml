@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Snapmaker.OrcaSlicer
+PackageVersion: 2.4.2
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Snapmaker_Orca
+ReleaseDate: 2026-11-27
+AppsAndFeaturesEntries:
+- DisplayName: Snapmaker_Orca
+  ProductCode: Snapmaker_Orca
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Snapmaker_Orca'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/Snapmaker/OrcaSlicer/releases/download/v2.4.2/Snapmaker_Orca_Windows_Installer_V2.4.2.exe
+  InstallerSha256: A4F369DAD32B9F27BC586AC62A8060D63EEB855868E4A090B533537F4FE7EF9E
+ManifestType: installer
+ManifestVersion: 1.28.0
