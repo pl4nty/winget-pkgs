@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PDFMarin.PDFMarin
+PackageVersion: 0.4.6
+PackageLocale: en-US
+Publisher: PDF MARIN
+PublisherUrl: https://pdf-marin.github.io/
+PublisherSupportUrl: https://pdf-marin.github.io/#report
+PrivacyUrl: https://pdf-marin.github.io/terms.html
+PackageName: PDF MARIN
+PackageUrl: https://pdf-marin.github.io/
+License: Proprietary
+LicenseUrl: https://pdf-marin.github.io/terms.html
+Copyright: PDF MARIN
+ShortDescription: A free PDF editor for Windows with true redaction that removes the pixels, plus page editing, drawing measurement, watermarks, page numbers, passwords and compression.
+Description: |-
+  PDF MARIN is a free desktop PDF editor for Windows. It redacts text and images by
+  removing the underlying content rather than drawing a black box over it, and it can
+  extract, reorder, rotate and merge pages, measure dimensions on drawings with a
+  calibrated scale, add watermarks and page numbers, set or remove passwords, and
+  compress files. The user interface is in Japanese.
+Moniker: pdf-marin
+Tags:
+- editor
+- japanese
+- merge
+- page-numbers
+- password
+- pdf
+- pdf-editor
+- redact
+- redaction
+- split
+- viewer
+- watermark
+ReleaseNotes: |-
+  大きな変更
+  - オートメーション：［ツール］→［オートメーション］で、「PDF の決まった場所の文字やファイルの大きさを見て、当てはまったら何をするか」を手順にできます。条件は「すべて／どれか」で組め、読む場所は見本の PDF の上で囲めます。スキャンは傾きを補正して検索できる文字を付けられ、名前の先頭に文字を付けたコピーを別のフォルダへ保存できます。［下見する］で結果と保存先を確かめてから［コピーを保存］。原本は変えません。
+  - マイドック：下や右に置いたマイドックを PDF の上に重ねられ、紙面が狭くなりません（右クリック→［マイドックの設定］で［PDFに重ねる］か［専用の場所を空ける］）。札ごとに［表示名］を付けられ、右端に付けたまま上下へ動かせます。
+  - 寸法線の初期設定：これから引く寸法線の色・矢印の長さ・小数の桁数を、見本を見ながら決められます。詳細では文字の大きさ・位置・向き、寸法線の離れ、補助線、端の記号も選べます。
+  - 測る・面積：寸法の2点目を選ぶ間は数値を紙の外に出し、交点が見やすくなりました。置いた寸法線は［線の実長］で長さを、線ごとに表示の桁数を変えられます。面積は頂点を数値やドラッグで動かせ、右の［囲みを確定］で確定できます。［測定］の［部品寸法表］は外しました（寸法の道具はそのまま使えます）。
+  - タブ：タブが2枚以上の窓を閉じるとき、［タブを選んで閉じる…］で閉じるタブを選べます。未保存の書類は、まとめて決めるか、1つずつ見ながら決められます。書類タブの上でホイールを回して前後の書類へ切り替える設定も加えました。
+  - ページ一覧：左のページ一覧の絵に注釈も描くようにしました（「注」の印もそのまま）。見えているページはくっきり表示します。
+  - 設定とメニュー：設定とメニューを目的別に並べ直しました。ショートカットは変えたキーだけを絞り込めます。マイタブは見本を見ながら、ドラッグしなくても並べ替えられます。
+  - 新規：［新規］の［白紙から］で、用紙と向き、任意の大きさ（mm）を選んで作れます。
+  - 上書き保存：上書きしても、デスクトップのアイコンの並びが動かず、ファイルの作成日時も残ります。
+  分かりやすくした画面
+  フォーム編集（欄の種類を2列で選び、設定は選んだ欄の近くに）・余白を調整・表をExcelにする・フォルダをまとめて圧縮の結果・上の帯のボタンの並べ替え（見本つき）・フローチャートの次の箱と分かれ道の選び方。
+  そのほかの追加
+  OCR の結果の画面から検索できる PDF を保存／置いた画像の幅・高さ（mm）と［縦横比を固定］を右のプロパティで／四角・丸・雲形などの線を 0.1pt まで細く／印刷画面を開いたときの用紙・向き・倍率をプリセットで指定／下の帯の右に用紙の名前（A4・A3・不定形）／全画面表示の右上から［プレゼン］へ（下の帯の［プレゼン］は外しました）／プレゼン中は紙面をクリックしてもページが進まない（前後はボタンと矢印キーで）／番号マーカーの色は［丸の色］で／紙の外へはみ出した付箋の ⚠ から［ページ内に収める］／エクスプローラーで選んだ PDF を右クリックから結合の画面へ（設定の［Windowsとの連携］でオン・既定は切）／［作者に相談］に「新しい返事」の数／操作の要らない軽いエラーの表示は 8 秒で自動で閉じる／大きな画像の PDF の最初の表示・表の OCR・ぼやけ補正・長い文字の注釈で、待ち時間とメモリを減らしました。
+  主な直し
+  プリンターの［プロパティ］で白黒にしてもカラーで印刷される・注釈の文字の一部を選んで［大きさ］の＋／−を続けて押すと2回目から変わらない・紙の原点が離れた PDF で3点円の直径がずれる・紙の端や隅、特殊な単位の PDF で寸法や面積の値がはみ出す・ずれる・付箋が紙の上へ大きくはみ出すと確定できない・付箋を打つ欄が右のプロパティに隠れる・PDF をまとめて開いている間に選んだタブが、開き終えると別のタブに替わる・表の文字をなぞると隣の列へ飛ぶ・プレゼン中に Win+Shift+S で画面を切り取るとプレゼンの道具が切り替わる・要望の送信がたまに失敗する（1回だけ自動で送り直し、ほかの下書きは消しません）、など。
+  0.4.3 以前をお使いの方へ：0.4.3 以前の［終了時に更新］では今回の更新が入らないことがあります。更新のお知らせが出たら［今すぐ更新］を選んでください。
+  Major changes
+  - Automation: Tools > Automation turns "look at the text in a set area of a PDF or its file size, and do something when it matches" into a procedure. Combine conditions with All / Any, and draw the area to read on a sample PDF. Scans can be deskewed and given searchable text, and a copy can be saved to another folder with a prefix added to its name. [Preview] shows the result and destination before you [Save a copy]. The original is never changed.
+  - My Dock: My Dock at the bottom or on the right can float over the PDF, so the page area no longer shrinks (right-click > My Dock settings > Float over the PDF / Reserve its own space). Each card can have its own Display name, and the dock slides up and down while docked on the right.
+  - Dimension line defaults: choose the color, arrow length and decimal places for new dimension lines with a live sample. The details also cover text size, position and direction, offset, extension lines and end marks.
+  - Measuring and area: while you pick the second point, the value stays off the drawing so the intersection is easy to see. A placed dimension's length can be changed with Line length, and decimal places can be set per line. Area vertices can be moved by value or by dragging, and [Finish outline] in the right panel closes an area. The part dimensions table was removed from Measure (the measuring tools stay).
+  - Tabs: when you close a window with two or more tabs, [Choose tabs to close…] lets you pick which tabs to close and decide unsaved documents together or one by one. A new setting lets the mouse wheel over document tabs switch to the previous or next document.
+  - Page thumbnails: thumbnails on the left now show annotations (the ✎ mark stays), and visible pages are drawn sharper.
+  - Settings and Menu: settings and the Menu were regrouped by purpose. Shortcuts can be filtered to the keys you changed, and My tab can be rearranged with a preview and without dragging.
+  - New: New > Blank PDF lets you choose the paper, orientation and a custom size in mm.
+  - Saving: saving over a file no longer moves desktop icons, and the file keeps its creation date.
+  Clearer windows
+  Form editing (field types in two columns, settings next to the selected field), Adjust margins, Table to Excel, folder compression results, arranging the top bar buttons (with a preview), and the flowchart next-box and branch choices.
+  Also new
+  Save a searchable PDF from the OCR results window / width, height (mm) and Lock aspect ratio for a placed image in the right panel / outlines of rectangles, circles, clouds and other shapes down to 0.1 pt / a print preset for the paper, orientation and scale used when Print opens / the paper name (A4, A3, Custom) at the right of the bottom bar / [Present] at the top right of full screen (removed from the bottom bar) / clicking the page during a presentation no longer turns the page (use the buttons or arrow keys) / number markers use [Circle color] / [Move inside the page] from the ⚠ on a sticky note past the page edge / send PDFs selected in Explorer to the merge window from the right-click menu (turn it on in Settings > Windows integration; off by default) / a New replies count in Ask the developer / light error messages that need no action close after 8 seconds / less waiting and memory for the first view of large image PDFs, table OCR, deblurring and long text annotations.
+  Main fixes
+  Color printing when grayscale was set in the printer's Properties, the size +/− buttons changing selected text in an annotation only once, three-point circle diameters off on PDFs with a distant page origin, dimension and area values sticking out or shifting at page edges and corners or on PDFs with unusual page units, sticky notes far past the top of the page that could not be confirmed, the sticky note input hidden behind the right panel, the tab you picked while several PDFs were opening being replaced by another tab, text selection in tables jumping to the next column, presentation tools changing when Win+Shift+S was used to capture the screen, and feedback sometimes failing to send (it now retries once and keeps your other drafts).
+  If you are using 0.4.3 or earlier: [Update on exit] in those versions may not install this update. When the update notice appears, please choose [Update now].
+  ファイルのSHA256は添付の SHA256SUMS.txt で確認できます。
+  File hashes are provided in SHA256SUMS.txt.
+ReleaseNotesUrl: https://github.com/pdf-marin/pdf-marin.github.io/releases/tag/v0.4.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
