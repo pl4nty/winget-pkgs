@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.Thunderbird.Beta.MSIX
+PackageVersion: 162.0.3
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+FileExtensions:
+- eml
+- ics
+PackageFamilyName: MozillaThunderbird.MozillaThunderbirdBeta_jag0gd4e3s9p2
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-01
+Installers:
+- Architecture: x86
+  InstallerUrl: https://archive.mozilla.org/pub/thunderbird/releases/162.0b3/win32/multi/Thunderbird%20Setup%20162.0b3.msix
+  InstallerSha256: C67717C40E0FC3BF62D894C67D23BABAAA542C922926EF3DF40878D2ADE4B0F0
+  SignatureSha256: 7684AD42CDA309CDD713A31FB6D117D65F5E374B6E77105939C5839B25E9F4E6
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\MozillaThunderbird.MozillaThunderbirdBeta_162.0.3.0_x86__jag0gd4e3s9p2'
+- Architecture: x64
+  InstallerUrl: https://archive.mozilla.org/pub/thunderbird/releases/162.0b3/win64/multi/Thunderbird%20Setup%20162.0b3.msix
+  InstallerSha256: 86D271C1CD085AFE30710B7ECD0050B3AF63623696E0FFD46B7BE9B7BC96928E
+  SignatureSha256: E568C43B93870F578934D960F9356E1144477BA2152FA07815B66A0D679020F0
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\MozillaThunderbird.MozillaThunderbirdBeta_162.0.3.0_x64__jag0gd4e3s9p2'
+ManifestType: installer
+ManifestVersion: 1.28.0
