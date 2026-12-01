@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Elinesoft.XTester
+PackageVersion: 1.0.0-preview.2
+PackageLocale: en-US
+Publisher: Elinesoft
+PublisherUrl: https://xtester.pw/
+PublisherSupportUrl: https://github.com/79231232393/XTester-releases/issues
+PackageName: XTester Studio
+PackageUrl: https://xtester.pw/
+License: Freeware
+ShortDescription: Desktop cryptocurrency trading strategy simulator and backtester with an AI strategy builder.
+Description: |-
+  XTester Studio is a Windows desktop application for designing, backtesting and simulating
+  cryptocurrency trading strategies on historical market data from major exchanges.
+  Includes a C# strategy editor with IntelliSense, an AI-assisted strategy builder,
+  interactive charts, portfolio statistics and automatic updates.
+Moniker: xtester
+Tags:
+- backtesting
+- cryptocurrency
+- simulator
+- strategy
+- trading
+ReleaseNotes: |-
+  XTester Studio 1.0.0-preview.2
+  Choose setup or portable ZIP on Windows x64, DMG or ZIP on either Apple Silicon or Intel Mac, and DEB, RPM or tar.gz on Linux x64. ONNX Runtime is unavailable in this release on Intel Mac. This build cannot run or import ONNX models. ONNX support remains available on the other platforms.
+  Preview 2 installers do not carry a publisher signature. The Mac archives use ad-hoc signing required for the binaries to run.
+
+  Changes since Preview 1
+  - The Strategy Laboratory can start from the current strategy code as version 1. View how branches and versions are related, see why a queued idea is waiting, and open the code or compare it with the parent version.
+  - Strategy History shows the origin of a version, measured scores and the timeline of changes.
+  - The specification wizard keeps its progress while you review, edit or resume a strategy specification.
+  - The personal strategy library can receive drafts from Studio. Manage local copies and open saved runs with their recorded context.
+  - Studio includes updates to the conversion wizard and to settings for external MCP connections.
+
+  Совместимость
+  Для Windows x64 доступны установщик и portable ZIP, для обоих Mac — DMG и ZIP, для Linux x64 — DEB, RPM и tar.gz. ONNX Runtime в этой версии недоступен на Mac Intel. Импорт и запуск ONNX-моделей в этой сборке не поддерживаются. На остальных платформах поддержка ONNX сохраняется.
+  Установщики Preview 2 выпущены без подписи издателя. В архивах для macOS используется локальная подпись ad hoc, необходимая для запуска приложения.
+  Source commit: fe7d061e339ba0f1e0fba4703ad28ff32c8c1514
+ReleaseNotesUrl: https://github.com/79231232393/XTester-releases/releases/tag/v1.0.0-preview.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
