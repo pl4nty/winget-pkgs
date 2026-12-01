@@ -1,12 +1,17 @@
-# Created using wingetcreate 1.2.5.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.4.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Microsoft.BuildTools2015
 PackageVersion: 14.0.23107.10
+InstallerType: burn
+Scope: machine
+ReleaseDate: 2025-02-13
+AppsAndFeaturesEntries:
+- ProductCode: '{D21DA0DD-4BA4-4838-BA58-64CF7A77131A}'
+  UpgradeCode: '{340C8BFC-ACF4-3A19-8320-8D1A8269DE48}'
 Installers:
-- InstallerUrl: https://download.microsoft.com/download/E/E/D/EEDF18A8-4AED-4CE0-BEBE-70A83094FC5A/BuildTools_Full.exe
-  Architecture: x86
-  InstallerType: burn
+- Architecture: x86
+  InstallerUrl: https://download.microsoft.com/download/e/e/d/eedf18a8-4aed-4ce0-bebe-70a83094fc5a/BuildTools_Full.exe
   InstallerSha256: 92CFB3DE1721066FF5A93F14A224CC26F839969706248B8B52371A8C40A9445B
 ManifestType: installer
-ManifestVersion: 1.4.0
+ManifestVersion: 1.28.0
