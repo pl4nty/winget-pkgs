@@ -1,0 +1,86 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.eBPFforWindows
+PackageVersion: 1.7.0
+ReleaseDate: 2026-10-16
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/microsoft/ebpf-for-windows/releases/download/v1.7.0/ebpf-for-windows.x64.1.7.0.msi
+  InstallerSha256: 9A45D8F8D1F7D2018CF48CCA33A3C59248B3883031D4B76A5FA7824FAA9DBCCF
+  ProductCode: '{022C44B5-8969-4B75-8DB0-73F98B1BD7DC}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{022C44B5-8969-4B75-8DB0-73F98B1BD7DC}'
+    UpgradeCode: '{B6BCACB1-C872-4159-ABCB-43A50668056C}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ebpf-for-windows'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\api_test.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\bpf2c.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\bpf2c_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\bpftool.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\bpftool_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\connect_redirect_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\ebpf_performance.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\ebpf_restart_test_controller.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\ebpf_restart_test_helper.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\ebpf_stress_tests_km.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\ebpf_stress_tests_um.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\ebpfsvc.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\export_program_info.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\export_program_info_sample.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\export_program_info_test.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\port_leak.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\port_quota.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\sample_ext_app.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\socket_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\tcp_udp_listener.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease x64\unit_tests.exe
+  InstallerUrl: https://github.com/microsoft/ebpf-for-windows/releases/download/v1.7.0/Build-native-only.NativeOnlyRelease.x64.zip
+  InstallerSha256: 5515077CEA23E34CFD91407992ABB749CB90643E050563837FD98717EEE13FEF
+- Architecture: arm64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/microsoft/ebpf-for-windows/releases/download/v1.7.0/ebpf-for-windows.arm64.1.7.0.msi
+  InstallerSha256: CAB6134FC79C3B00F503CBDA144E74161F7A79055E5A9C0D43C99D5B662F3BCE
+  ProductCode: '{022C44B5-8969-4B75-8DB0-73F98B1BD7DC}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{022C44B5-8969-4B75-8DB0-73F98B1BD7DC}'
+    UpgradeCode: '{B6BCACB1-C872-4159-ABCB-43A50668056C}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ebpf-for-windows'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\api_test.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\bpf2c.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\bpf2c_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\bpftool.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\bpftool_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\connect_redirect_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\ebpf_performance.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\ebpf_restart_test_controller.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\ebpf_restart_test_helper.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\ebpf_stress_tests_km.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\ebpf_stress_tests_um.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\ebpfsvc.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\export_program_info.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\export_program_info_sample.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\export_program_info_test.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\port_leak.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\port_quota.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\sample_ext_app.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\socket_tests.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\tcp_udp_listener.exe
+  - RelativeFilePath: Build-native-only NativeOnlyRelease arm64\unit_tests.exe
+  InstallerUrl: https://github.com/microsoft/ebpf-for-windows/releases/download/v1.7.0/Build-native-only.NativeOnlyRelease.arm64.zip
+  InstallerSha256: BC59EC971399A36928E5CB5BBE3BFFECDC803D9106589AEC73A8DA4780AC38FC
+ManifestType: installer
+ManifestVersion: 1.28.0
