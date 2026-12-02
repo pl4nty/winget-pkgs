@@ -1,0 +1,57 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NightmareTv.NightmareTV
+PackageVersion: 2.3.5
+PackageLocale: en-US
+Publisher: NightmareTv
+PublisherUrl: https://nightmaretv.net/
+PublisherSupportUrl: https://nightmaretv.net/support
+PrivacyUrl: https://nightmaretv.net/privacy
+PackageName: Nightmare TV
+PackageUrl: https://nightmaretv.net/
+License: Proprietary
+Copyright: Copyright (c) 2026 Nightmare TV
+ShortDescription: Media player for your own M3U playlists and Xtream Codes logins. Ships no channels or content.
+Description: |-
+  Nightmare TV is a media player. It does not provide, host, sell, link to or
+  recommend any channels, streams, playlists or subscriptions. You bring your
+  own legally obtained M3U playlist or Xtream Codes login; the app is the
+  playback engine and nothing else.
+
+  It runs on a native libmpv engine rather than a generic framework player:
+
+  - Real BT.2390 HDR tone-mapping with per-frame peak detection
+  - Dolby Atmos, DTS-X and TrueHD passthrough over HDMI on capable devices
+  - 4K HEVC Main10, AV1 and VP9 hardware decode
+  - Recording and scheduled DVR on a single provider connection
+  - Multi-day XMLTV guide, catch-up, live rewind and multiview
+  - Automatic picture tier: measures what the device can sustain and steps
+    down by itself if it detects real stutter
+
+  Also available for macOS, Android, Android TV and Fire TV. A 7-day trial
+  needs no card and no account and starts at your first playback.
+Moniker: nightmare-tv
+Tags:
+- m3u
+- media-player
+- player
+- video
+- xtream
+ReleaseNotes: |-
+  Nightmare TV 2.3.5
+  Bring your playlists from another device, Favourites in the player guide, Sports Desk touches from your suggestions, and smoother channel starts on Windows.
+  - Playlist sync: on a new device, Bring my playlists from another device sits at the top of the first screen. A short code, checked with the same number on both screens, brings your playlists across.
+  - Playlist sync: when one of your playlists is changed or deleted on another device, a one-line notice tells you once, and the channel you are watching keeps playing.
+  - Player guide: when you have favourite live channels, a Favourites button next to Full guide opens them in the channel panel without leaving the player.
+  - Sports Desk: Pick from another account now sits right under the search box in the channel picker, no scrolling needed.
+  - Sports Desk: the save buttons now say what they keep: Save multi-view and Saved multi-views.
+  - Activation: after buying on our website, enter the email you used at checkout and the app unlocks your license on this device by itself.
+  - Sign in with your phone: the phone page shows which kind of device made the code and when, and asks you to match the last characters shown on your TV.
+  - Revolution: the Films and Series side menu stays fully bright when it is not focused.
+  - Windows: on some channels the picture opens faster and smoother, and steady on-screen text such as score boxes stays clean in smooth motion.
+  - Windows: with two monitors, the window stays on the screen it was on when you close the player or open multi-view.
+  - Privacy: device identifiers and sign-in details are now hidden in diagnostic logs.
+ReleaseNotesUrl: https://github.com/zeze89/nightmare-tv-releases/releases/tag/v2.3.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

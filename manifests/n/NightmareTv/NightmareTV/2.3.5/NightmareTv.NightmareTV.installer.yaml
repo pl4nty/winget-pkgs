@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NightmareTv.NightmareTV
+PackageVersion: 2.3.5
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{9F3C1B84-6A2E-4E77-9E4B-0C6E4F5A21D7}_is1'
+ReleaseDate: 2026-12-01
+AppsAndFeaturesEntries:
+- ProductCode: '{9F3C1B84-6A2E-4E77-9E4B-0C6E4F5A21D7}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Nightmare TV'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/zeze89/nightmare-tv-releases/releases/download/v2.3.5/Nightmare-2.3.5-Setup.exe
+  InstallerSha256: 5E748CF27FD7581BC3828AF628FBAA2DDC5B85623FD06AC40EBF8EB968158D3C
+ManifestType: installer
+ManifestVersion: 1.28.0
