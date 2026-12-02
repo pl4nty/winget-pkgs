@@ -1,23 +1,23 @@
-# Automatically updated by the winget bot at 2026/Nov/27
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Mirasoft.AnyVizCloudAdapter
-PackageVersion: 2.2.0.0
+PackageVersion: 2.2.0.1
 MinimumOSVersion: 10.0.0.0
 InstallerType: wix
 Scope: machine
 InstallerSwitches:
   InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
-ProductCode: '{69842D16-45CD-4A65-A171-E0E579AF995E}'
-ReleaseDate: 2026-10-28
+ProductCode: '{7C7BE083-42EC-4FC3-8E92-A6E8C0E513F6}'
+ReleaseDate: 2026-12-02
 AppsAndFeaturesEntries:
-- ProductCode: '{69842D16-45CD-4A65-A171-E0E579AF995E}'
+- ProductCode: '{7C7BE083-42EC-4FC3-8E92-A6E8C0E513F6}'
   UpgradeCode: '{718F43FF-2206-441A-964F-A0A4138CD260}'
 InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles(x86)%\Mirasoft\AnyViz Universal Cloud Adapter'
 Installers:
 - Architecture: x86
   InstallerUrl: https://download.anyviz.io/AnyVizUniversalCloudAdapter.msi
-  InstallerSha256: 23B65DE9C1ECBCACB4A991B7AE97530B178E6DADEEB54F7B3A134109D06EF5DD
+  InstallerSha256: 77BFFDAFC707C0607CDB9AEB18BA2BD7F7418D1AA168A34802678D44AA7AA11E
 ManifestType: installer
 ManifestVersion: 1.28.0
