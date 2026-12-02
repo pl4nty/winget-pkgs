@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PyPy.PyPy.2.7
+PackageVersion: 8.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pypy2.7-v8.0.1-win64\pypy.exe
+  PortableCommandAlias: pypy
+- RelativeFilePath: pypy2.7-v8.0.1-win64\pypy2.7.exe
+  PortableCommandAlias: pypy2.7
+- RelativeFilePath: pypy2.7-v8.0.1-win64\pypy2.exe
+  PortableCommandAlias: pypy2
+- RelativeFilePath: pypy2.7-v8.0.1-win64\pypyw.exe
+  PortableCommandAlias: pypyw
+ReleaseDate: 2026-10-14
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.python.org/pypy/pypy2.7-v8.0.1-win64.zip
+  InstallerSha256: D06E1002DA1C6C7BE4C69593FE359045BFFD74590B265F7442217693832ECD93
+ManifestType: installer
+ManifestVersion: 1.28.0
