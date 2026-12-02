@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Envarly.Envarly
+PackageVersion: 1.8.0
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/iray-tno/envarly/releases/download/v1.8.0/Envarly_1.8.0_x64-setup.exe
+  InstallerSha256: 3A4789249CCD8E01B6B309AF261D143CF77EEF8EE5DEC96A1E6F171841DC637B
+  ProductCode: Envarly
+  AppsAndFeaturesEntries:
+  - ProductCode: Envarly
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Envarly'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/iray-tno/envarly/releases/download/v1.8.0/Envarly_1.8.0_x64_en-US.msi
+  InstallerSha256: 104DB9B76D2A72E36E1675C4F1605DCB70F3FCA08CBAFDEE8013118695D98B44
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{1432D6A0-BC78-4E00-B738-3931FBC86BDD}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{1432D6A0-BC78-4E00-B738-3931FBC86BDD}'
+    UpgradeCode: '{FBDAEBA9-2552-5282-B903-EDC65812ADF7}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Envarly'
+ManifestType: installer
+ManifestVersion: 1.28.0
