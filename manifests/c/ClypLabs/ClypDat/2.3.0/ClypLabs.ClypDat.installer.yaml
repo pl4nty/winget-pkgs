@@ -1,21 +1,37 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: ClypLabs.ClypDat
 PackageVersion: 2.3.0
-InstallerType: nullsoft
 InstallModes:
 - interactive
 - silent
 - silentWithProgress
 UpgradeBehavior: install
+ReleaseDate: 2026-10-07
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\ClypDat'
 Installers:
 - Architecture: x64
+  InstallerType: nullsoft
   Scope: user
   InstallerUrl: https://github.com/ClypLabs/ClypDat/releases/download/v2.3.0/ClypDat-Setup.exe
-  InstallerSha256: 3805825730f3304efd959f133662a6b289bc2624ca92693538fdc1166338d194
+  InstallerSha256: 3805825730F3304EFD959F133662A6B289BC2624CA92693538FDC1166338D194
   InstallerSwitches:
     Silent: /S
     SilentWithProgress: /S
+  ProductCode: ClypDat
+  AppsAndFeaturesEntries:
+  - ProductCode: ClypDat
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/ClypLabs/ClypDat/releases/download/v2.3.0/ClypDat-v2.3.0.msi
+  InstallerSha256: 52C64EF3B295BAC0BC35AA998AB558F5F9B86E8ED3689950216C01EE721CC4CA
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{D5B551BB-9DA5-4CCA-A8FF-973DE10C4142}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{D5B551BB-9DA5-4CCA-A8FF-973DE10C4142}'
+    UpgradeCode: '{6F6E2261-C978-4F49-AF7A-ACD933CF33FD}'
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
