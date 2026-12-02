@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Copilot.Prerelease
+PackageVersion: 1.0.119-3
+PackageLocale: en-US
+Publisher: GitHub, Inc.
+PublisherUrl: https://github.com/home/
+PublisherSupportUrl: https://support.github.com/
+PrivacyUrl: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+PackageName: Copilot CLI (Preview)
+PackageUrl: https://github.com/github/copilot-cli
+License: Proprietary
+LicenseUrl: https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms
+Copyright: Copyright (c) GitHub 2025. All rights reserved.
+CopyrightUrl: https://github.com/github/copilot-cli?tab=License-1-ov-file
+ShortDescription: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
+Description: GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow.
+Moniker: copilot-prerelease
+Tags:
+- cli
+- copilot
+- github
+ReleaseNotes: |-
+  Fixed
+  - Shell commands that start with cd into the working directory and then read ~-, $_ or the previous directory now see the values that cd sets, instead of the terminal's previous directory.
+  - Recover an unsent prompt instead of silently losing it when /clear or /reset closes the session while a prompt hook is running.
+  - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript.
+  - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook.
+  - In offline mode, --model, /clear and /new work with a model that a custom provider lists itself instead of failing to start a session.
+  - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd.
+  - Signing in to an MCP server in another Microsoft Entra tenant asks which account to use when your default work account belongs to a different tenant, instead of reporting success with a token the server then rejects.
+ReleaseNotesUrl: https://github.com/github/copilot-cli/releases/tag/v1.0.119-3
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/github/copilot-cli/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
