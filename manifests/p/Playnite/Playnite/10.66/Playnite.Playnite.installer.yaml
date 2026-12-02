@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Playnite.Playnite
+PackageVersion: '10.66'
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Upgrade: /NORESTART
+  Custom: /NORESTART
+UpgradeBehavior: install
+ProductCode: Playnite_is1
+ReleaseDate: 2026-11-29
+AppsAndFeaturesEntries:
+- ProductCode: Playnite_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Playnite'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/JosefNemec/Playnite/releases/download/10.66/Playnite1066.exe
+  InstallerSha256: 3AF3EB1E85496B0FFDA54B4286DF7318F02A6957C23E02C8B2CB0EBB5A9B3310
+ManifestType: installer
+ManifestVersion: 1.28.0
