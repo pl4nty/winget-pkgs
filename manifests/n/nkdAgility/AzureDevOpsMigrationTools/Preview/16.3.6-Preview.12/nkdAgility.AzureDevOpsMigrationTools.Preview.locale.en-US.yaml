@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nkdAgility.AzureDevOpsMigrationTools.Preview
+PackageVersion: 16.3.6-Preview.12
+PackageLocale: en-US
+Publisher: naked Agility with Martin Hinshelwood & Co.
+PublisherUrl: https://github.com/nkdAgility
+PublisherSupportUrl: https://github.com/nkdAgility/azure-devops-migration-tools/issues
+PackageName: Azure DevOps Migration Tools (Preview)
+PackageUrl: https://github.com/nkdAgility/azure-devops-migration-tools
+License: MIT License
+LicenseUrl: https://github.com/nkdAgility/azure-devops-migration-tools/blob/HEAD/LICENSE
+ShortDescription: Azure DevOps Migration Tools allow you to migrate Teams, Backlogs, Tasks, Test Cases, and Plans & Suits from one Project to another in Azure DevOps / TFS both within the same Organization, and between Organizations.
+Tags:
+- azure-devops
+- azure-devops-extension
+- azure-devops-migrtation
+- azure-devops-services
+- bulk-editing
+- chocolatey
+- microsoft
+- migration
+- tfs
+- vsts
+ReleaseNotes: |-
+  Azure DevOps Migration Tools v16.3.6-Preview.12
+  Version: 16.3.6-Preview.12
+  Ring: (Preview)
+  Funding for us doing work on this tool is generally through 1) customer funding, or 2) donated free time.
+
+  Sponcer a Feature | Hire us directly
+  Certainly! Please provide the JSON output of the git log or git diff command, and I will create a structured summary based on the specified instructions.
+
+  Get the tools
+  - Download the MigrationTools-16.3.6-Preview.12.zip file below
+  - Install with Winget with winget install nkdAgility.AzureDevOpsMigrationTools.Preview --version 16.3.6-Preview.12 . There is a delay for aprovals on the winget store, so you may need to wait a few days before this is available.
+  - Install with Chocolatey with choco install vsts-sync-migrator --version 16.3.6-preview0012. There is a delay for aprovals on the chocolatey store, so you may need to wait a few hours before this is available.
+
+  What's Changed
+
+  🏕 Features
+  - Sync nkda-speckit a8cfdc3 by @MrHinsh in #3375
+  - docs - Docs build fails on Hugo 0.171: .Site.Data removed by @MrHinsh in #3384
+  - Sync nkda-speckit b0a7b42 by @MrHinsh in #3383
+  - Remove leftover Jekyll/Ruby files by @MrHinsh in #3387
+  - #3371 TfsWorkItemLinkTool docs: remove options that don't exist by @Robotcell in #3374
+  - Sync nkda-speckit c8f9f1a by @MrHinsh in #3390
+  - chore(platform): sync nkda-speckit 69cf893 by @MrHinsh in #3392
+  - chore(platform): sync nkda-speckit 2cc68d0 by @MrHinsh in #3395
+  - e2e-harness + tfs-object-model - Lease teams churn project metadata; WorkItemStore setup downloads it endlessly and fills the disk by @MrHinsh in #3397
+  - e2e-harness + tfs-object-model - Lease teams churn project metadata; WorkItemStore setup downloads it endlessly and fills the disk by @MrHinsh in #3396
+
+  New Contributors
+  - @Robotcell made their first contribution in #3374
+ReleaseNotesUrl: https://github.com/nkdAgility/azure-devops-migration-tools/releases/tag/v16.3.6-Preview.12
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
