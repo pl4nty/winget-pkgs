@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SFLinux.Jami.Beta
+PackageVersion: 1.0.9832.40669
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: APPLICATIONFOLDER="<INSTALLPATH>"
+ProductCode: '{6A61F43A-30E7-4F30-AF30-4B019EFA09E4}'
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: '{6A61F43A-30E7-4F30-AF30-4B019EFA09E4}'
+  UpgradeCode: '{7C45B52B-0390-4FE8-947A-3F13E82DD346}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Jami'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.jami.net/windows/beta/archive/jami_x86_64_beta-202612021703.msi
+  InstallerSha256: DDF599682F3804EA0B5A8B5704258A7E630DE8FE53B5BD59B91A643F31CF21CC
+ManifestType: installer
+ManifestVersion: 1.28.0
