@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dbtLabs.dbtFusion
+PackageVersion: 2.0.14
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: dbt.exe
+  PortableCommandAlias: dbt
+Commands:
+- dbt
+- dbtf
+ReleaseDate: 2026-11-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://public.cdn.getdbt.com/fs/cli/fs-v2.0.14-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 2F96A0B6A36781649C1A052261F64D66773A1997096D79AF20B13980F0F2E90A
+ManifestType: installer
+ManifestVersion: 1.28.0
