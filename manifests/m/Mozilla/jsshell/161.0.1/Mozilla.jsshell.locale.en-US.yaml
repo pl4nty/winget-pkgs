@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.jsshell
+PackageVersion: 161.0.1
+PackageLocale: en-US
+Publisher: Mozilla
+PackageName: jsshell
+License: MPLv2
+ShortDescription: The SpiderMonkey shell provides a command line interface to the JavaScript engine.
+Tags:
+- ionmonkey
+- javascript
+- js-shell
+- requirescmd
+- spidermonkey
+ReleaseNotes: |-
+  Fixed
+  - Fixed an issue where some updates on macOS that need an administrator password could fail and leave Firefox closed. (Bug 2095678)
+  - Fixed WebGL not working on some older Macs, such as the Mac mini (Late 2014) and the 2015 MacBook Pro and MacBook Air, which caused some games and sites to fail to load. (Bug 2092661)
+  - Fixed images with a CSS filter not printing, even though they appeared in Print Preview. (Bug 2093782)
+  - Fixed insecure requests not being upgraded to HTTPS on some sites that send the upgrade-insecure-requests directive in a separate Content Security Policy. (Bug 2094645)
+  - Fixed distorted popup menus and a severe system memory leak on some Linux systems using KDE Plasma on Wayland, particularly with AMD graphics. (Bug 2087615)
+  - Fixed the PDF icon being hard to read on some screens. (Bug 2067370)
+  - Reference link to 161.0 release notes.
+ReleaseNotesUrl: https://www.firefox.com/en-US/firefox/161.0.1/releasenotes/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
