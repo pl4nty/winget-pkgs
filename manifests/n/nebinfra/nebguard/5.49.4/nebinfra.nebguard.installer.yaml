@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebguard
+PackageVersion: 5.49.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: nebguard.exe
+  PortableCommandAlias: nebguard
+Commands:
+- nebguard
+ReleaseDate: 2026-12-03
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nebinfra/nebguard-dist/releases/download/v5.49.4/nebguard_5.49.4_windows_amd64.zip
+  InstallerSha256: 5A718DC56D0ED1270DE18515FD91C72C37061D699F13FCC0F178C6403FA1C2A9
+- Architecture: arm64
+  InstallerUrl: https://github.com/nebinfra/nebguard-dist/releases/download/v5.49.4/nebguard_5.49.4_windows_arm64.zip
+  InstallerSha256: 49961D9433FA190C38770EDC1FCD5024D088EA1C30BD594C317B93AE3C222C38
+ManifestType: installer
+ManifestVersion: 1.28.0
