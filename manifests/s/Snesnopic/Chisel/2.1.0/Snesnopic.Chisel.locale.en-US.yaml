@@ -1,0 +1,111 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Snesnopic.Chisel
+PackageVersion: 2.1.0
+PackageLocale: en-US
+Publisher: Snesnopic
+PublisherUrl: https://github.com/Snesnopic
+PublisherSupportUrl: https://github.com/Snesnopic/chisel/issues
+PackageName: Chisel
+PackageUrl: https://github.com/Snesnopic/chisel
+License: MIT
+LicenseUrl: https://github.com/Snesnopic/chisel/blob/HEAD/LICENSE
+ShortDescription: Lossless file optimizer and re-compressor
+Tags:
+- cli
+- compression
+- cpp
+- linux
+- macos
+- recompression
+- windows
+ReleaseNotes: |-
+  What's new
+  chisel now has a Windows desktop app and installer, it recompresses the disc images and archives emulators use (CHD, CSO, ZSO, WUA), and zopfli, which compresses PDF streams, PNGs and the entries of zip-based files, is much faster: on a sample of 132 files from our test corpus, a run takes 22 minutes instead of 38.
+
+  Windows app and installer
+  - Chisel.exe, a desktop app for Windows 10 (1903 and later) and 11, light and dark: add files and folders by drag and drop, choose where results go (replace the original, keep the original next to it, save side by side, or an output folder), follow each file with its log, and see how much space chisel saved by day, month and format.
+  - Installer for x64, x86 and arm64 (chisel-setup-windows-<arch>.exe): installs for the current user without administrator rights, adds Chisel to the Start menu and puts chisel and chsl on the PATH. winget install Snesnopic.Chisel installs it too.
+  - Chisel.exe is also in the chsl-windows-<arch>.zip packages, next to chsl.exe.
+
+  New formats
+  - MAME CHD (v5) disc images (.chd): recompressed with the codecs each file already uses, and still read by chdman and libchdr. PS1 and PS2 discs came out 0.3% to 2.5% smaller.
+  - CSO and ZSO disc images (.cso, .zso, CSO v1 and v2): every block is recompressed in the codec the format uses, and maxcso still reads the same ISO. PSP games came out 0.2% to 1.3% smaller; files made by maxcso barely change.
+  - ZArchive (.wua from Cemu, .zar from Xenia): blocks recompressed with zstd at higher levels, still read by ZArchive. A Wii U game came out 0.7% smaller.
+
+  Improvements
+  - Smaller PDFs: streams that are byte for byte the same, like the fonts and images repeated in documents put together from several files, are stored once. On our sample PDFs chisel's output is a third smaller than without this, lecture slides up to 80%.
+  - Faster zopfli, per file compared with 2.0.1 on the same sample:
+    ────┬────┬───────────────────────────┬────┬────
+        │PDF │zip-based (jar, epub, pptx)│TIFF│PNG
+    ────┼────┼───────────────────────────┼────┼────
+    time│−48%│−42% to −70%               │−39%│−22%
+    ────┴────┴───────────────────────────┴────┴────
+    A scanned page saved as a 3 MB PNG takes 45 s instead of 76 s, and the largest streams of a PDF now use every thread too.
+  - New options:
+    - --only-improved: with --output-dir, only the files that got smaller are written there. By default the others are copied as they are, as before.
+    - --no-progressive: each JPEG keeps its scan type, baseline or progressive. By default chisel keeps whichever is smaller.
+    - --flac-exhaustive: FLAC tries every block size and predictor instead of working from estimates, for slightly smaller files.
+  - MP3s come out slightly smaller.
+  - GIFs come out slightly smaller (0.14% on a sample of 133 GIFs), in less time.
+  - gzip files are also tried with zopfli: text and source tarballs come out 0.2% to 1.4% smaller.
+  - chsl with no arguments prints its help.
+  - Manual page: man chsl describes every option, what replacing a file in place keeps and what --no-meta removes. Homebrew installs it.
+
+  Behavior changes
+  - Unreadable archives are left as they are with a warning, like other damaged files. [ERROR] is kept for archives chisel fails to write.
+  - Damaged gzip, zstd, bzip2, xz, lzma, lz4 and brotli files, and other files with their extensions, are left as they are with a warning too.
+  - Files with more than one hard link, and symlinks, are written over in place, so every name gets the smaller file.
+
+  Bug fixes
+  Data loss
+  - Truncated lz4 and zstd files were rewritten with only the part that could still be decoded.
+  - Symlinks given as input were replaced by a file with the result, and their target was left as it was.
+  Metadata changed
+  - Replacing a file in place reset its creation date on macOS. It's now kept.
+  - --no-meta changed how some images look: it dropped the EXIF orientation of JPEG, PNG and WebP images, so photos could show up rotated, and the color profile of BMP, lossless WebP and GIF images. It now keeps them, together with the Adobe RGB marking cameras write in EXIF and the shape of PNG pixels that aren't square; the rest of EXIF still goes.
+  Errors and crashes
+  - Matroska on Windows: every MKV and MKA failed. On macOS, files whose name has characters outside ASCII failed.
+  - Cemu's WUA archives failed with an error, since they were taken for zstd files.
+  - Truncated bzip2 files made chisel hang.
+  - bzip2 files over 4 GiB uncompressed failed with an error.
+  - Lossless WebP files whose header announces a color profile that isn't there failed with an error.
+  Other
+  - Windows x86: chsl-windows-x86.zip held the 64-bit chsl.exe since 1.8.0. It's now really 32-bit.
+
+  Library
+  - New ProcessingOptions fields copy_unchanged, jpeg_progressive and flac_exhaustive, also set through Chisel::copyUnchanged(), Chisel::progressiveJpeg() and Chisel::exhaustiveFlac(). The defaults keep 2.0.1's behavior.
+
+  Dependencies
+  - Updated the zopfli fork: much faster.
+  - Updated the mp3packercpp fork: smaller MP3s.
+  - Updated the qpdf fork: its zopfli streams run on chisel's thread pool.
+  - Updated the libmkclean fork: UTF-8 file names on Windows and macOS.
+  - Updated optigif: keeps the color profile and the ANIMEXTS1.0 loop block when stripping metadata, smaller and faster.
+
+  Development
+  - The Windows jobs build and test the installer (silent install, Start menu, PATH, chisel and chsl in cmd and PowerShell, uninstall), and check that chsl.exe and Chisel.exe are built for the job's architecture.
+  - The winget manifest is written in full from the installers.
+  - The Homebrew formula takes the man page from the release's tag, and CI checks that it lists every option of chsl --help.
+  - The Homebrew formula's caveats show how to install the macOS app, brew install --cask snesnopic/tools/chisel, which installs chsl too.
+  - mozjpeg's headers come from its install folder, so builds for two platforms from one checkout no longer break each other.
+
+  macOS: removing the Gatekeeper quarantine
+  When downloading binaries from the internet, macOS automatically marks them as “quarantined”.
+  If you try to run chsl and macOS shows a warning like:
+  > “chsl cannot be opened because it is from an unidentified developer”
+  …you need to remove the quarantine attribute manually.
+  How to remove the quarantine flag
+  Open Terminal in the folder where you downloaded chsl and run:
+  xattr -d com.apple.quarantine ./chsl
+  To verify that the quarantine flag is gone:
+  xattr ./chsl
+  If com.apple.quarantine no longer appears, you're good to go.
+  Now you can run:
+  ./chsl ...
+  > Note
+  > This issue does not occur if you compile chsl yourself.
+ReleaseNotesUrl: https://github.com/Snesnopic/chisel/releases/tag/v2.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

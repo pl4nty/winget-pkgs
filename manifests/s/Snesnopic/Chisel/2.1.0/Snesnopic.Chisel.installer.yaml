@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Snesnopic.Chisel
+PackageVersion: 2.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: chsl.exe
+  PortableCommandAlias: chsl
+ReleaseDate: 2026-12-04
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-windows-x86.zip
+  InstallerSha256: C392ED846561826147DDEAE8DC0F08866D603DFF5A155878F219328FF718D5E3
+- Architecture: x64
+  InstallerUrl: https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-windows-x64.zip
+  InstallerSha256: 47B167D9285BB1E68454509D259BFEC6963EBE2103E47B8BA363ADBA670D18B0
+- Architecture: arm64
+  InstallerUrl: https://github.com/Snesnopic/chisel/releases/download/v2.1.0/chsl-windows-arm64.zip
+  InstallerSha256: F75902AEBB47EAC7DA77B80E55980012B27B8A552CA1E005E563F25DA269FCA3
+ManifestType: installer
+ManifestVersion: 1.28.0
