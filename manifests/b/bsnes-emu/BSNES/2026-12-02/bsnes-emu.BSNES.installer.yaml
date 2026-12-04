@@ -1,17 +1,18 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: bsnes-emu.BSNES
-PackageVersion: 2026-01-09
-ReleaseDate: 2026-01-09
+PackageVersion: 2026-12-02
 InstallerType: zip
 NestedInstallerType: portable
 NestedInstallerFiles:
 - RelativeFilePath: bsnes-nightly\bsnes.exe
   PortableCommandAlias: bsnes
+ReleaseDate: 2026-12-02
 ArchiveBinariesDependOnPath: true
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/bsnes-emu/bsnes/releases/download/nightly/bsnes-windows.zip
-  InstallerSha256: 86FBD51A82E93D1608D71D79F7E3D320F9225B2246494C1BE4131710A6E0E8CC
+  InstallerSha256: 8D15CFDE6A3ED9BC08DCD8790FF138FF4E28F45145AA079BC3FA5A86F73F79ED
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
