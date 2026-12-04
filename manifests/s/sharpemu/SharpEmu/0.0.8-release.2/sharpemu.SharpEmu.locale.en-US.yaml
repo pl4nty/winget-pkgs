@@ -1,0 +1,81 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sharpemu.SharpEmu
+PackageVersion: 0.0.8-release.2
+PackageLocale: en-US
+Publisher: SharpEmu
+PublisherUrl: https://github.com/sharpemu
+PublisherSupportUrl: https://github.com/sharpemu/sharpemu/issues
+Author: SharpEmu
+PackageName: SharpEmu
+PackageUrl: https://github.com/sharpemu/sharpemu
+License: GPL-2.0
+LicenseUrl: https://github.com/sharpemu/sharpemu/blob/main/LICENSE.txt
+ShortDescription: An experimental PlayStation 5 emulator for Windows, Linux and macOS.
+Tags:
+- csharp
+- emulation
+- emulator
+- linux
+- macos
+- playstation5
+- ps5
+- windows
+ReleaseNotes: |-
+  Automated SharpEmu v0.0.8-release.2 build for commit e0a1096.
+  Changes since v0.0.8-ember
+  - fix(shader): emit the integer reciprocal inline with a Newton step (#1174) (5036e276)
+  - [AudioOut2] Compare the producer nap against the fixed device cushion instead of the dropout reserve (667439fa)
+  - [AudioOut2] Bound spinning producer naps to one thread at a time (111d753a)
+  - [Kernel] Spin a usleep only when it claims the producer nap slot (914a4098)
+  - [Pad] Turn vibration port audio into gamepad rumble when no controller output takes it (482b013d)
+  - [Overlay] Add a shared in-game overlay design kit and draw its layers over presented frames (c88d6b0b)
+  - [SaveData] Show the save data dialog list as an overlay with delete, localized text and controller prompts (04d773c3)
+  - [Overlay] Wrap paragraphs, draw progress bars and shadows, and load encoded images in the overlay kit (74df68c2)
+  - [Overlay] Add a notification card that celebrates in time with its sound accents (859bf587)
+  - [GUI] Draw overlay kit surfaces in Avalonia windows with the launcher theme palette (8241502a)
+  - [GUI] Report the trophy chime's sparkle note timings (68d32b80)
+  - [GUI] Draw trophy notifications with the overlay notification card (fffc487f)
+  - [Ime] Open an on-screen keyboard for sceImeDialog with PS5 IME shortcuts, typed text and localized layouts (3cc24a9a)
+  - Merge/pr 1176 1156 1161 (#1177) (7f0cae72)
+  - Added AGENTS.md file to document the agents used in the project (933e47bf)
+  - [Diagnostics] Log the host region that blocks a failed direct memory map (d364227d)
+  - fix(pkg): drop the 512 GiB NAPS mount size cap (#1181) (7c2ebae3)
+  - perf(pkg): extract PS5 packages on several threads (#1182) (1d2fa2a3)
+  - feat(pkg): run a PS5 game straight from its package, without installing (#1186) (488cbd11)
+  - [GPU] A texture in the depth tiling reads back as it uploads (#1178) (f2bd8771)
+  - [GPU/Vulkan] Faster rendering, lower RAM and VRAM use (#1184) (fcc6d3c0)
+  - APR counters, AMM family, missing HLE functions and shader opcodes (#1190) (378277e5)
+  - [Vulkan] Compile unseen compute pipelines unoptimized first and optimize them in the background (8c4d0158)
+  - [AMPR] Record write-address, counter and PRT commands compactly so fixed-size streaming buffers fit (8986ed4b)
+  - [Kernel] Add sceKernelHasTrinityMode from pro-mode branch (cc9d8418)
+  - [AGC] Implement sceAgcAcquireMemSetEngine (d296ff26)
+  - [ShaderCompiler] Bind null float image atomics as unsigned (7ce73f53)
+  - [GPU] Emulate packed UNORM storage images (40d6eee4)
+  - [Vulkan] Revert unoptimized first compute pipeline builds (534adad2)
+  - [GPU] Handle null buffers, image atomic formats, packed FP16 interpolants and mesh auxiliary outputs (8c32abf9)
+  - [HLE/GUI] Convert fake .pkg packages directly into .zar archives (with in-place consume mode) (#1193) (0571f0ec)
+  - [HLE/GPU/Shader] Black Myth: Wukong: boots through the intro to gameplay (#1185) (b1883318)
+  - Pro mode (#1179) (33df7baf)
+  - [readme] update screenshots and add new one (47d0821a)
+  - [Voice] Track voice ports and report their info and bit rate (bea59d64)
+  - [ShaderCompiler] Keep the M0 base of lane LDS slots across conditional branches (7457b7dc)
+  - [GPU] Widen restart-free mesh index lists in one vector pass (65d3322d)
+  - [Tests] Cover lane LDS slots across branches and long mesh index lists (9ac1a630)
+  - feat(sandbox): run the game in a Windows AppContainer (#1183) (0aea1ea7)
+  - Native stubs (#1196) (9e400cdf)
+  - [GUI] Turn the game sandbox off by default (6979d381)
+  - [GUI] Reset a sandbox setting saved by the old default until the user turns it on (e9f0a90c)
+  - [Tests] Skip the AMM top-of-range check when the area cannot be reserved (d82f8664)
+  - [Kernel] Run the guest time stamp counter at the console rate (1a666f11)
+  - [VideoOut] Trace the flip rate a title sets (09ed0f70)
+  - [HLE/Kernel] Add the /host mount and APR ForEach resolver (#1195) (ada7b290)
+  - [CPU] move scePthreadGetthreadid to native fast path stub instead of HLE (f8d196c9)
+  - [VideoOut] Offer 119.88 Hz output when the host display supports it (a9afbdce)
+  - Watchguard fix (#1198) (e8f959ec)
+  - [Loader] Give every guest TSC read the console rate (#1200) (51ffc0f6)
+  - chore: bump version to 0.0.8-release.2 (#1202) (e0a10965)
+ReleaseNotesUrl: https://github.com/sharpemu/sharpemu/releases/tag/v0.0.8-release.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
