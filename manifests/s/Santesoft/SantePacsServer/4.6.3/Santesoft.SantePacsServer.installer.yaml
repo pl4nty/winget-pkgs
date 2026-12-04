@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Santesoft.SantePacsServer
+PackageVersion: 4.6.3
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: sante_pacs_server.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- dcm
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2013.x64
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{F069F50A-9C54-456D-BCA6-358EF2DE0A88}_is1'
+ReleaseDate: 2026-11-28
+AppsAndFeaturesEntries:
+- ProductCode: '{F069F50A-9C54-456D-BCA6-358EF2DE0A88}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Santesoft\Sante PACS Server'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.santesoft.com/files/win/sante_pacs_server.zip
+  InstallerSha256: 531786C19414B8DC7673B5DA09E3A946BD3B801F42EAD6A75E632F144BCD4718
+ManifestType: installer
+ManifestVersion: 1.28.0
