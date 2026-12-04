@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MCreator.MCreator
+PackageVersion: 2026.3.48716
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: MCreator
+ReleaseDate: 2026-11-29
+AppsAndFeaturesEntries:
+- ProductCode: MCreator
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Pylo\MCreator'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/MCreator/MCreator/releases/download/2026.3.48716/MCreator.2026.3.Windows.64bit.exe
+  InstallerSha256: 29DC6299F06E37EE2E92F1918A6C1DCE5C0BBC2B79C9EDE1F21EB746D6E0085E
+ManifestType: installer
+ManifestVersion: 1.28.0
