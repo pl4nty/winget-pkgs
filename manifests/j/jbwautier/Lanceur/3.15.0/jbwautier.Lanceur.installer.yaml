@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jbwautier.Lanceur
+PackageVersion: 3.15.0
+InstallerType: inno
+Scope: user
+ProductCode: '{73909BA2-D53C-4C49-9C0D-4E38F25148BC}_is1'
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: '{73909BA2-D53C-4C49-9C0D-4E38F25148BC}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Lanceur'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jibedoubleve/lanceur-bis/releases/download/3.15.0/Lanceur.3.15.0.setup.exe
+  InstallerSha256: CF0157D06EF6577A592D9F82073B61945292021A1AA3274F4209298C9D52F1F3
+ManifestType: installer
+ManifestVersion: 1.28.0
