@@ -1,4 +1,6 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
 PackageIdentifier: DrygvalArtyom.DelAfterReboot
 PackageVersion: 4.0.0
 PackageLocale: en-US
@@ -10,15 +12,27 @@ PackageUrl: https://github.com/Artyomka628/DelAfterReboot
 License: Apache-2.0
 LicenseUrl: https://github.com/Artyomka628/DelAfterReboot?tab=Apache-2.0-1-ov-file
 Copyright: Copyright 2026, Drygval Artyom
-ShortDescription: A simple python script that forcibly deletes folders recursively
-  before the system boots.
+ShortDescription: A simple python script that forcibly deletes folders recursively before the system boots.
 Moniker: DelAfterReboot
 Tags:
 - del after reboot
-ReleaseNotes: Moved to c++
+ReleaseNotes: |-
+  Release 4.0
+  (Moved to c++)
+
+  New in repository
+  - Added info for moving to c++ in wiki
+  - Better view in installer folder
+  - Rewrote build.yml
+  - Rewrote readme
+
+  New features
+  - Added --help command, to view all avaliable commands
+  - Added --version command, to view version
+  - update.py now accepts version as an argument (or null)
 ReleaseNotesUrl: https://github.com/Artyomka628/DelAfterReboot/releases/tag/v4.0.0
 Documentations:
 - DocumentLabel: Wiki
   DocumentUrl: https://github.com/Artyomka628/DelAfterReboot/wiki
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
