@@ -1,4 +1,5 @@
-#yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
 
 PackageIdentifier: Microsoft.OpenCLGLVulkanCompatibilityPack
 PackageVersion: 1.2404.1.0
@@ -9,21 +10,21 @@ PackageUrl: https://github.com/microsoft/OpenCLOn12
 License: MIT
 ShortDescription: Ett kartläggningsprogram som implementerar «OpenCL 1.2»-API-et ovanpå D3D12.
 Tags:
-- openclon12
+- 9nqpsl29bfff
+- cl-on-12-compiler
+- clon12compiler
+- d3d-agility-sdk
+- d3dagilitysdk
+- dozen-mesa
+- dxil.dll
 - opencl-on-12
 - opencl-on-d3d12
+- openclon12
 - opengl-kompatibilitetspakke
+- universal-d3d-mapping-layers
 - universal_d3dmappinglayer
 - universald3dmappinglayers
-- universal-d3d-mapping-layers
-- clon12compiler
-- cl-on-12-compiler
-- vulkanon12
 - vulkan-on-12
-- dozen-mesa
-- d3dagilitysdk
-- d3d-agility-sdk
-- dxil.dll
-- 9nqpsl29bfff
+- vulkanon12
 ManifestType: locale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
