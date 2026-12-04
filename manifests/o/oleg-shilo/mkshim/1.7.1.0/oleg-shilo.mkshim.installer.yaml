@@ -1,3 +1,4 @@
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: oleg-shilo.mkshim
@@ -6,10 +7,10 @@ InstallerType: zip
 NestedInstallerType: portable
 NestedInstallerFiles:
 - RelativeFilePath: mkshim.exe
-ReleaseDate: 2026-11-26  
+ReleaseDate: 2026-11-06
 Installers:
 - Architecture: x86
   InstallerUrl: https://github.com/oleg-shilo/mkshim/releases/download/v1.7.1.0/mkshim.zip
-  InstallerSha256: 5f8ec1c43cd4225f917b143c423df1a7575097fd91b7ece8226e2974150c08f1
+  InstallerSha256: 5F8EC1C43CD4225F917B143C423DF1A7575097FD91B7ECE8226E2974150C08F1
 ManifestType: installer
 ManifestVersion: 1.28.0
