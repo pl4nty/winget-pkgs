@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TossPlace.TossPOS
+PackageVersion: 1.2611.15
+InstallerType: nullsoft
+Scope: user
+ProductCode: e27ee517-6526-54cb-8d76-f94517be9925
+ReleaseDate: 2026-11-30
+AppsAndFeaturesEntries:
+- ProductCode: e27ee517-6526-54cb-8d76-f94517be9925
+Installers:
+- Architecture: x86
+  InstallerUrl: https://electron.tossplace.com/toss-pos/windows/download.exe
+  InstallerSha256: E0B68851D9A61D82C907CF4764FEBFA4EC050859DF398C7215A461BDE73ADD49
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Toss POS
+- Architecture: x64
+  InstallerUrl: https://electron.tossplace.com/toss-pos/windows/download_x64.exe
+  InstallerSha256: 557393F9BF9106BCFB43FBED108D9D39882763B698EB18180249F984879BA886
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\toss-pos'
+ManifestType: installer
+ManifestVersion: 1.28.0
