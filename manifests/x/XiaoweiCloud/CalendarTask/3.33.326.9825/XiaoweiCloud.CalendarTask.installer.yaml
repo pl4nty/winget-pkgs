@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/29
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: XiaoweiCloud.CalendarTask
-PackageVersion: 3.33.324.9762
+PackageVersion: 3.33.326.9825
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -10,7 +10,7 @@ InstallModes:
 - silent
 UpgradeBehavior: install
 ProductCode: XDiarys
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-03
 AppsAndFeaturesEntries:
 - DisplayName: ''
   ProductCode: XDiarys
@@ -19,6 +19,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://download.xdiarys.com/windows/xdiarys-setup-v3.exe
-  InstallerSha256: 564839EF97CE0B0561F04A295BCC7CF42D7C6CBF02B5B45FAD9B60CA51B6ED7C
+  InstallerSha256: DF6508E66564B651C1E2D615FD4B4870E8C5D6D7ED1618CC8A971968E22EAFC0
 ManifestType: installer
 ManifestVersion: 1.28.0
