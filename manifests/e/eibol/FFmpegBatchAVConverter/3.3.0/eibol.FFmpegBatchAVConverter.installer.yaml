@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: eibol.FFmpegBatchAVConverter
+PackageVersion: 3.3.0
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: FFBATCH_cv_is1
+ReleaseDate: 2026-11-19
+AppsAndFeaturesEntries:
+- ProductCode: FFBATCH_cv_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EibolSoft\FFmpeg Batch AV Converter'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/eibols/ffmpeg_batch/releases/download/3.3.0/FFBatch_AV_Converter_3.3.0_64bit.exe
+  InstallerSha256: 45AED7C9AD72D2BDB6877C72C1882CEB5ED0C29283623A87935762526020608F
+ManifestType: installer
+ManifestVersion: 1.28.0
