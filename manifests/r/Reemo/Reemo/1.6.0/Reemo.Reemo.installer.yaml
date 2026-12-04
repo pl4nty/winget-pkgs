@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Reemo.Reemo
+PackageVersion: 1.6.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: 40c516e9-8797-5b97-b442-7375810561dc
+ReleaseDate: 2026-12-03
+AppsAndFeaturesEntries:
+- ProductCode: 40c516e9-8797-5b97-b442-7375810561dc
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.reemo.io/reemo.setup.x64.exe
+  InstallerSha256: 649317129FED4D93A0CA797D3FDF693306C7F8A8D9E90C7AD9BC12A26E7B06CC
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Reemo'
+- Architecture: arm64
+  InstallerUrl: https://download.reemo.io/reemo.setup.arm64.exe
+  InstallerSha256: 6BF86519823ACAF82B61D436454FF09CA706E7F9443410EB88415B19F65AE8BB
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Reemo'
+ManifestType: installer
+ManifestVersion: 1.28.0
