@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: payhereinc.PayhereSeller
+PackageVersion: 3.7.2
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 2778135c-49fa-5035-8784-a1c823cb0e8d
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- DisplayVersion: 3.7.1
+  ProductCode: 2778135c-49fa-5035-8784-a1c823cb0e8d
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Payhere Seller'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://desktop.payhere.in/windows/Payhere-Seller.exe
+  InstallerSha256: 45CC30B0413D38E34889641789682ECC23290153A42088B87380070E7413B913
+ManifestType: installer
+ManifestVersion: 1.28.0
