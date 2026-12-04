@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ovito.ovito-basic
+PackageVersion: 3.17.2
+InstallerType: nullsoft
+Scope: machine
+ProductCode: OVITO Basic
+ReleaseDate: 2026-11-02
+AppsAndFeaturesEntries:
+- ProductCode: OVITO Basic
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OVITO Basic'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.ovito.org/download/master/ovito-basic-3.17.2-win64.exe
+  InstallerSha256: 3CE6B3B4BE7FC4C3377907CF01F0FCD1516D0AE02C69AA8140799C2B0820E4FC
+ManifestType: installer
+ManifestVersion: 1.28.0
