@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SecureByDesignInc.NiniteUpdater
+PackageVersion: 0.1.1.1542
+InstallerType: portable
+Commands:
+- niniteupdater
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ninite.com/updater/download
+  InstallerSha256: D0BF1532295794907FBD84EC2A91A46161DDB97DBA6A153A7CE162F6A8A3459B
+- Architecture: neutral
+  InstallerUrl: https://ninite.com/updater/download
+  InstallerSha256: 7388F7E3F2580346ACFAC197CBBE17A7D7B86508BB82A571BF00E7DBADFC922C
+ManifestType: installer
+ManifestVersion: 1.28.0
