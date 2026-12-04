@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Unixwin.Niubash
+PackageVersion: 1.5.3
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Silent: /VERYSILENT /NORESTART
+  SilentWithProgress: /SILENT /NORESTART
+ProductCode: '{7D8B7341-8F4D-4C56-91F0-4AD220D41DB1}_is1'
+ReleaseDate: 2026-12-03
+AppsAndFeaturesEntries:
+- ProductCode: '{7D8B7341-8F4D-4C56-91F0-4AD220D41DB1}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Niubash'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/unixwin/niubash/releases/download/v1.5.3/niubash-v1.5.3-win-x64-setup.exe
+  InstallerSha256: E48DD45178A4457B0897841F52548FCCF9590F2A5B0C66A62790A9F68EBD63DE
+- Architecture: arm64
+  InstallerUrl: https://github.com/unixwin/niubash/releases/download/v1.5.3/niubash-v1.5.3-win-arm64-setup.exe
+  InstallerSha256: D18CF7FF48B582AFD17EDF7B16F03C73A0EF42AF4EC217854944C281109A14B6
+ManifestType: installer
+ManifestVersion: 1.28.0
