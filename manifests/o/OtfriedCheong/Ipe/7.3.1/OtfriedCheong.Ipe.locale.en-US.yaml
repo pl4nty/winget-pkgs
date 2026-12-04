@@ -1,0 +1,77 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OtfriedCheong.Ipe
+PackageVersion: 7.3.1
+PackageLocale: en-US
+Publisher: Otfried Cheong
+PublisherUrl: https://otfried.org/
+PublisherSupportUrl: https://github.com/otfried/ipe/issues
+Author: Otfried Cheong
+PackageName: Ipe extensible drawing editor
+PackageUrl: https://ipe.otfried.org/
+License: GPL
+LicenseUrl: https://github.com/otfried/ipe/blob/HEAD/LICENSE.txt
+Copyright: Copyright © 1993–2023 Otfried Cheong
+ShortDescription: A drawing editor for creating figures in PDF format
+Moniker: ipe
+ReleaseNotes: |-
+  Ipe 7.3.1
+  - Ipe Web Edition.
+  - Save Ipe presentations as HTML presentations based on reveal.js and
+    GSAP, supporting animation of geometric objects.
+  - Laser pointer in IpePresenter (#584).
+  - Export to PPTX in Ipe Web and from ipe-cli.
+  - Support for variants of Ipe documents: keep German and English
+    versions of your slides in the same document, or make both a
+    short conference and a long seminar talk.
+  - Gradients can now also be used for stroking, and can modulate
+    transparency.
+  - Pages can now have an individual style, so you can switch color
+    schemes and backgrounds between pages of a presentation.
+  - Visual style sheet editor contributed by Dmitriy Morozov. Thanks!
+  - Visual symbol picker.
+  - Easily add a style sheet by selecting it by name.
+  - You can now add images to your document by simply dragging them
+    into the canvas.
+  - Ipelets can be organized in categories, users can determine the
+    layout of the ipelet menu.
+  - The ordering of attributes in selectors and context-menus can now
+    be set in the preferences (#520).
+  - Implement the XDG Base Directory Specification on Linux, so your
+    local files are no longer in ~/.ipe. Check "Show configuration"
+    in the Help menu if you are unsure where they should go (#513).
+  - After 15 years, finally fix the memory leaks in Freetype/Cairo font
+    allocation and in image rendering.
+  - Path editor can now cut cubic B-splines at an arbitrary position
+    (#374).
+  - Refactor UI code to make use of Lua coroutines. It's now possible
+    to use asynchronous services (like online Latex) without a blocking
+    wait on a second thread. All calls into Lua are now protected, so
+    a bug in the Lua code will not cause Ipe to crash.
+  - Apply text padding also when displaying text XForm objects inside
+    Ipe (bug #531).
+  - Fix graph node moving tool leaving edges in a weird state (bug #512).
+  - Fix crash when editing XML of an image object (bug #532).
+  - Improvements to graph node moving tool (!555), picking and applying
+    of the mark shape property (!558), selecting reference objects
+    (!559). Thanks Alexander Firbas!
+  - The midpoint of an arc is now also a control point you can snap to
+    (!557). Thanks Alexander Firbas!
+  - Fix crash when setting custom attribute to empty string (#569).
+  - Much faster rendering of tiling patterns and images (!581).
+    Thanks Alexander Firbas!
+  - Fix Ok and Cancel button on Cocoa pagesorter doing nothing (#614).
+  - Use Shift+F10 to make the properties menu pop up (#575).
+  - Allow loading documents created by newer versions of Ipe (#422).
+  - Middle arrows now work on arcs and splines (#536).
+  - Saving in XML is now stable with respect to
+    adding/removing/duplicating bitmaps, and keeps style sheet
+    definitions in alphabetic order. This will greatly improve keeping
+    Ipe files (in .ipe format) in git.
+  - Fix export to PNG not using nocrop option from stylesheet (#631).
+  - You can now continue to draw paths using "Continue drawing" from
+    the context menu.
+ReleaseNotesUrl: https://github.com/otfried/ipe/releases/tag/7.3.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
