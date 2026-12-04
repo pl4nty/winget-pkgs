@@ -1,11 +1,11 @@
-# Automatically updated by the winget bot at 2026/May/05
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Taozuhong.KangarooSQLite
 PackageVersion: 9.9.1.1008
 PackageLocale: en-US
 Publisher: Taozuhong
-PublisherUrl: https://www.datatable.online
+PublisherUrl: https://www.datatable.online/
 PublisherSupportUrl: https://github.com/dbkangaroo/kangaroo/issues
 PrivacyUrl: https://www.datatable.online/en/license/privacy-policy.html
 Author: Taozuhong
@@ -21,8 +21,8 @@ Tags:
 - ADBC
 - Cloud database
 - Database
-- Import
 - Export
+- Import
 - MariaDB
 - MongoDB
 - MySQL
@@ -31,9 +31,11 @@ Tags:
 - PostgreSQL
 - Redis
 - SQL
-- SQLite
 - SQLServer
+- SQLite
 ReleaseNotes: |-
+  Subscribe Kangaroo's WeChat channel
+
   New features & bug-fixes
   - Refactor cloud database menus
   - Add more cloud databases support(MariaDB/MySQL/MongoDB/Oracle/PostgreSQL/Redis/SQLServer)
@@ -53,6 +55,6 @@ ReleaseNotes: |-
   - Fixed: markdown render issue
   - Fixed: libpanel L10N issue
   - Fixed: close all page issue
-ReleaseNotesUrl: https://www.datatable.online/zh/download/v9.9.1.1008.html
+ReleaseNotesUrl: https://github.com/dbkangaroo/kangaroo/releases/tag/v9.9.1.1008
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0

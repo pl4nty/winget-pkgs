@@ -1,11 +1,11 @@
-# Automatically updated by the winget bot at 2026/May/05
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
 
 PackageIdentifier: Taozuhong.KangarooSQLite
 PackageVersion: 9.9.1.1008
 PackageLocale: zh-CN
 Publisher: 陶祖洪
-PublisherUrl: https://www.datatable.online
+PublisherUrl: https://www.datatable.online/
 PublisherSupportUrl: https://github.com/dbkangaroo/kangaroo/issues
 PrivacyUrl: https://www.datatable.online/en/license/privacy-policy.html
 Author: 陶祖洪
@@ -18,9 +18,6 @@ CopyrightUrl: https://www.datatable.online/en/license/service-agreement.html
 ShortDescription: 袋鼠是一款为热门数据库系统打造的管理客户端。
 Description: 袋鼠 是一款 AI 驱动的热门数据库系统客户端(MariaDB / MongoDB / MySQL / Oracle / PostgreSQL / SQLite / SQLServer / ...) ，支持建表、查询、模型、同步、导入导出等功能，支持 Windows / Mac / Linux 等操作系统，致力于打造一款好用、好玩、开发友好的SQL工具。
 Tags:
-- 数据库
-- 导入
-- 导出
 - ADBC
 - Cloud database
 - MariaDB
@@ -31,8 +28,11 @@ Tags:
 - PostgreSQL
 - Redis
 - SQL
-- SQLite
 - SQLServer
+- SQLite
+- 导入
+- 导出
+- 数据库
 ReleaseNotes: |-
   新特性或修复的缺陷列表
   - 重组云数据库菜单
@@ -54,6 +54,5 @@ ReleaseNotes: |-
   - 修复: markdown 渲染错误的问题
   - 修复: libpanel 本地化问题
   - 修复: 关闭所有页面时关闭了资源页的问题
-ReleaseNotesUrl: https://www.datatable.online/zh/download/v9.9.1.1008.html
 ManifestType: locale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0

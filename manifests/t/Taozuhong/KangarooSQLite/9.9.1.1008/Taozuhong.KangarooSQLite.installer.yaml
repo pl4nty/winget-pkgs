@@ -1,20 +1,23 @@
-# Automatically updated by the winget bot at 2026/May/05
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Taozuhong.KangarooSQLite
 PackageVersion: 9.9.1.1008
-Platform:
-- Windows.Desktop
 MinimumOSVersion: 10.0.19041.0
 InstallerType: nullsoft
-Scope: machine
+Scope: user
 InstallModes:
 - interactive
 - silent
+ProductCode: KangarooSQLite
 ReleaseDate: 2026-10-06
+AppsAndFeaturesEntries:
+- ProductCode: KangarooSQLite
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Taozuhong\KangarooSQLite'
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/dbkangaroo/kangaroo/releases/download/v9.9.1.1008/Kangaroo-SQLite-9.9.1.1008-x86_64.exe
-  InstallerSha256: d12b98214d8c0c0ca6207ecac002ca2787550825520e9c61dc74bf881d48e78b
+  InstallerSha256: D12B98214D8C0C0CA6207ECAC002CA2787550825520E9C61DC74BF881D48E78B
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
