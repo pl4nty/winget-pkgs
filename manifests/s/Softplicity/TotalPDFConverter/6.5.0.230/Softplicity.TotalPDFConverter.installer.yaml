@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/29
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.TotalPDFConverter
-PackageVersion: 6.5.0.229
+PackageVersion: 6.5.0.230
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -13,13 +13,13 @@ UpgradeBehavior: install
 FileExtensions:
 - PDF
 ProductCode: Total PDF Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-01
 AppsAndFeaturesEntries:
 - ProductCode: Total PDF Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/TotalPDFConverter.exe
-  InstallerSha256: 792CA5804B8F3720F92B9DCC31949D5F8495FDB9F1AA0ADDCC23630251A509D0
+  InstallerSha256: 9C93A1D31131151507DD483FFC72126059B2430212934D8236E8BBBB80B85162
 ManifestType: installer
 ManifestVersion: 1.28.0
