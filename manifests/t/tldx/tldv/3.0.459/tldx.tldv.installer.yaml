@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tldx.tldv
+PackageVersion: 3.0.459
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: d4ef7abc-e624-5946-b915-b84166f8a4bf
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- Publisher: tldx Solutions UG
+  ProductCode: d4ef7abc-e624-5946-b915-b84166f8a4bf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\tldv'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://releases.tldv.io/tldv-3.0.459.exe
+  InstallerSha256: 961C02770137D38C616CF8C8EDE561E6F963668413693E6B9171309419A17128
+ManifestType: installer
+ManifestVersion: 1.28.0
