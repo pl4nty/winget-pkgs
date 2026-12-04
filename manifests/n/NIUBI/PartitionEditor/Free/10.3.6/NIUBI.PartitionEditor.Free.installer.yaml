@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NIUBI.PartitionEditor.Free
+PackageVersion: 10.3.6
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: NIUBISoft-NPE
+ReleaseDate: 2026-11-03
+AppsAndFeaturesEntries:
+- ProductCode: NIUBISoft-NPE
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\NIUBISoft\NIUBI Partition Editor Free Edition'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.hdd-tool.com/download/NPE_free.exe
+  InstallerSha256: 636FC80BECE852E4232AE198A0E093B6C66B8133BE3D8029AA39688BFDCED6B0
+ManifestType: installer
+ManifestVersion: 1.28.0
