@@ -1,6 +1,8 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.6.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
 PackageIdentifier: Microsoft.SQLServerManagementStudio
-PackageVersion: '20.2.1'
+PackageVersion: 20.2.1
 PackageLocale: ja-JP
 Publisher: Microsoft Corporation
 PublisherUrl: https://www.microsoft.com/
@@ -12,14 +14,7 @@ PackageUrl: https://learn.microsoft.com/ja-JP/sql/ssms/download-sql-server-manag
 License: Proprietary
 LicenseUrl: https://learn.microsoft.com/ja-JP/Legal/sql/sql-server-management-studio-license-terms
 Copyright: Copyright (c) Microsoft Corporation
-# CopyrightUrl: 
 ShortDescription: SQL Server Management Studio (SSMS) は、SQL Server から Azure SQL Database まで、SQL インフラストラクチャを管理するための統合環境です
 Description: SQL Server Management Studio (SSMS) は、SQL Server から Azure SQL Database まで、SQL インフラストラクチャを管理するための統合環境です。 SSMS には、SQL Server とデータベースのインスタンスを構成、監視、および管理するためのツールが備わっています。 SSMS を使用して、ご利用のアプリケーションで使われるデータ層コンポーネントを配置、監視、アップグレードしたり、クエリとスクリプトを作成したりすることができます。
-# Agreements: 
-# ReleaseNotes: 
-ReleaseNotesUrl: https://learn.microsoft.com/ja-JP/sql/ssms/release-notes-ssms#2021
-# PurchaseUrl: 
-# InstallationNotes: 
-# Documentations: 
 ManifestType: locale
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
