@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/28
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Reemo.Reemo
-PackageVersion: 1.5.0
+PackageVersion: 1.6.0
 PackageLocale: en-US
 Publisher: Reemo SAS
 PublisherUrl: https://reemo.io/
@@ -18,9 +18,9 @@ Tags:
 - remote
 - remote-access
 - remote-desktop
+PurchaseUrl: https://reemo.io/pricing/
 Documentations:
 - DocumentLabel: Docs
   DocumentUrl: https://doc.reemo.io/
-PurchaseUrl: https://reemo.io/pricing/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
