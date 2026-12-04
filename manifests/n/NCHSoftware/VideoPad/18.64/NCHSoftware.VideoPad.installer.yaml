@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NCHSoftware.VideoPad
+PackageVersion: '18.64'
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Custom: -LQUIET
+UpgradeBehavior: install
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.nchsoftware.com/videopad/vppsetup.exe
+  InstallerSha256: 6AA45146FD63FFEBBAEA6603072022B363BE541CC64233EB2CBEDCE50F54411C
+  ReleaseDate: 2026-12-02
+- Architecture: x64
+  InstallerUrl: https://www.nchsoftware.com/download/videopadsetup64.exe
+  InstallerSha256: 6AA45146FD63FFEBBAEA6603072022B363BE541CC64233EB2CBEDCE50F54411C
+  ReleaseDate: 2026-11-25
+ManifestType: installer
+ManifestVersion: 1.28.0
