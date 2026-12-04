@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuotationFactory.QFC
+PackageVersion: 0.7.0-beta
+PackageLocale: en-US
+Publisher: Quotation Factory
+PublisherUrl: https://github.com/quotationfactory/qf_cli
+PublisherSupportUrl: https://github.com/quotationfactory/qf_cli/issues
+PackageName: Quotation Factory CLI
+PackageUrl: https://github.com/quotationfactory/qf_cli
+License: Proprietary
+LicenseUrl: https://github.com/quotationfactory/qf_cli
+Copyright: Copyright (c) Quotation Factory
+ShortDescription: CLI for the Quotation Factory / Rhodium24 manufacturing API.
+Description: A self-contained command-line tool for discovering, describing, and calling Quotation Factory / Rhodium24 API endpoints with structured JSON output.
+Moniker: qfc
+Tags:
+- api
+- cli
+- manufacturing
+- qfc
+- quotation-factory
+- rhodium24
+ReleaseNotes: |-
+  0.7.0-beta - 2026-11-28
+
+  Added
+  - The qfc mcp server now implements four more MCP protocol capabilities (stdio and HTTP; each degrades gracefully on clients that don't support it). See docs/MCP_PROTOCOL_FEATURES.md.
+    - Tool annotations. Every tool advertises the standard behavioral hints (readOnlyHint, destructiveHint, idempotentHint, openWorldHint) and a human title, so a client can auto-approve read-only tools (discover/describe/get_schema/list_surfaces/whoami and the cs_* reads) and warn before a destructive call_api.
+    - Structured tool output. Tools return structuredContent with an advertised outputSchema (via UseStructuredContent), so a client consumes the parsed object instead of re-parsing the text block. The schema is "a JSON object" because the payloads are dynamic (any of 600+ endpoints). New Mcp/ToolResults.cs.
+    - Elicitation — per-call write confirmation. A mutating call_api (and the cs_* writes) asks the user to confirm mid-call via elicitation/create when the client supports it, instead of relying only on the blunt global --allow-writes. The read-only bar is lifted only by --allow-writes or a human confirmation — the agent-supplied confirm:true can no longer write on a read-only server. Clients without elicitation fall back to the previous static gate (nothing regresses). New --no-elicit flag and Mcp/ConfirmationGate.cs.
+    - Progress notifications. call_api reports notifications/progress for the Manufacturing Toolkit queued engine calls (Drawing to 3D build/finish/steps/brep …) — one round per poll — when the client passes a progressToken, so long calls show progress and don't time out.
+ReleaseNotesUrl: https://github.com/QuotationFactory/QF_CLI/releases/tag/v0.7.0-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
