@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SquadraTechnologies.secRMM
+PackageVersion: 9.11.57.0
+PackageLocale: en-US
+Publisher: SquadraTechnologies
+PublisherUrl: https://www.squadratechnologies.com/
+PublisherSupportUrl: https://www.squadratechnologies.com/Contact.aspx
+PrivacyUrl: https://www.squadratechnologies.com/PrivacyPolicy.aspx
+Author: Squadra Technologies, LLC
+PackageName: secRMM
+PackageUrl: https://www.squadratechnologies.com/Products/secRMM/secRMMDownloads2.aspx
+License: Proprietary
+Copyright: Copyright 2026 Squadra Technologies
+ShortDescription: Security Removable Media Manager.
+Description: In a perfect world, you would want the computers in your environment to be protected from malicious Removable Media incidents while still allowing proper use of them as productivity aids. This is where secRMM comes in. secRMM protects your data from unauthorized use by employees and hackers alike.
+Tags:
+- access-control
+- auditing
+- dlp
+- removable-media
+- security
+- usb
+ReleaseNotesUrl: https://www.squadratechnologies.com/Products/secRMM/secRMMReleaseNotes.aspx
+PurchaseUrl: https://www.squadratechnologies.com/Products/secRMM/secRMMPricing.aspx
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://www.squadratechnologies.com/Products/secRMM/secRMMDocumentation.aspx
+- DocumentLabel: FAQ
+  DocumentUrl: https://www.squadratechnologies.com/Products/secRMM/secRMMFAQ.aspx
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
