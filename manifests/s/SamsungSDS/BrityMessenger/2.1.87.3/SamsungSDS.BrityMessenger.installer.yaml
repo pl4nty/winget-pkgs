@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SamsungSDS.BrityMessenger
+PackageVersion: 2.1.87.3
+InstallerType: nullsoft
+Scope: machine
+ProductCode: BrityMessenger
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- ProductCode: BrityMessenger
+InstallationMetadata:
+  DefaultInstallLocation: \BrityWorks\BrityMessenger
+Installers:
+- Architecture: x64
+  InstallerUrl: https://pcdownload.britymessenger.com/pcclient/BrityMessenger_Setup.exe
+  InstallerSha256: 92FED87FA831AF2230232B973A41F6D95112F68FA7257415CE17E20E8441A0F0
+ManifestType: installer
+ManifestVersion: 1.28.0
