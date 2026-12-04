@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Overcaption.Overcaption
+PackageVersion: 0.5.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 9a0ade18-b1be-5b75-8b1b-6b22e50c2e02
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- ProductCode: 9a0ade18-b1be-5b75-8b1b-6b22e50c2e02
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/overcaption/overcaption/releases/download/v0.5.2/Overcaption-0.5.2-win-x64.exe
+  InstallerSha256: 71372D877B683CD6429606F00D36C0ADAC64CF2C465DC9D41824B7F7FF9B0E68
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Overcaption'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/overcaption/overcaption/releases/download/v0.5.2/Overcaption-0.5.2-win-x64.exe
+  InstallerSha256: 71372D877B683CD6429606F00D36C0ADAC64CF2C465DC9D41824B7F7FF9B0E68
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
