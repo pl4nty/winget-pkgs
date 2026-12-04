@@ -1,24 +1,27 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: WildfireGames.0AD
 PackageVersion: 0.28.0
-InstallerLocale: en-US
 InstallerType: nullsoft
+Scope: user
 InstallModes:
 - interactive
 - silent
 - silentWithProgress
 UpgradeBehavior: install
-ReleaseDate: 2026-02-23
-ProductCode: '0 A.D.'
+ProductCode: 0 A.D.
+ReleaseDate: 2026-02-18
+AppsAndFeaturesEntries:
+- ProductCode: 0 A.D.
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\0 A.D. Empires Ascendant'
 Installers:
-- Architecture: x64
-  Scope: user
-  InstallerUrl: https://releases.wildfiregames.com/0ad-0.28.0-win64.exe
-  InstallerSha256: 9b5e1a16d4e0df9c84e052f56fb75da69518d5634c88d2b38db69baee63c16a1
 - Architecture: x86
-  Scope: user
   InstallerUrl: https://releases.wildfiregames.com/0ad-0.28.0-win32.exe
-  InstallerSha256: e2b30d28a80ea5cd9c07dce025b5c17a96f02dd1443f6802966876b2aa56642f
+  InstallerSha256: E2B30D28A80EA5CD9C07DCE025B5C17A96F02DD1443F6802966876B2AA56642F
+- Architecture: x64
+  InstallerUrl: https://releases.wildfiregames.com/0ad-0.28.0-win64.exe
+  InstallerSha256: 9B5E1A16D4E0DF9C84E052F56FB75DA69518D5634C88D2B38DB69BAEE63C16A1
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0

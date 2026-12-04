@@ -1,8 +1,8 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: WildfireGames.0AD
 PackageVersion: 0.28.0
-ReleaseNotesUrl: https://play0ad.com/new-release-0-a-d-release-28-boiorix/
 PackageLocale: en-US
 Publisher: Wildfire Games
 PackageName: 0 A.D.
@@ -20,5 +20,6 @@ Tags:
 - rts
 - strategy
 - video-game
+ReleaseNotesUrl: https://play0ad.com/news/
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
