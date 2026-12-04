@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tenequm.pond
+PackageVersion: 0.21.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pond.exe
+  PortableCommandAlias: pond
+- RelativeFilePath: pondw.exe
+ReleaseDate: 2026-11-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/tenequm/pond/releases/download/v0.21.1/pond-x86_64-pc-windows-msvc.zip
+  InstallerSha256: EF461AF85E0F6A5E8DF0683817E4B3C1C361A757D797163929449E57272FE9D1
+ManifestType: installer
+ManifestVersion: 1.28.0
