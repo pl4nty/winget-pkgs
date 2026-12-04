@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 6.62.0
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebcli-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebCLI
+PackageUrl: https://docs.nebcore.ai/nebcli
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+ShortDescription: Command-line tool for the NebCore platform that brokers short-lived cloud, cluster, and code-host credentials.
+Description: NebCLI is the single command-line tool for working with the NebCore platform from your terminal. You sign in once, and NebCLI then hands short-lived credentials to the standard tools you already use, including aws, kubectl, helm, and git. It never creates or stores a long-lived secret. When a task needs cloud, cluster, registry, or code-host access, NebCLI requests a short-lived credential, writes it where the matching standard tool already looks, and steps aside. NebCLI also validates Helm charts against platform rules before they merge, sets up and inspects clusters from a written description, and runs a self-check that diagnoses sign-in and connectivity problems.
+Moniker: nebcli
+Tags:
+- aws
+- cli
+- credentials
+- developer-tools
+- devops
+- helm
+- kubernetes
+- nebcore
+ReleaseNotes: |-
+  Breaking changes
+  - Cancelling a moving batch in an application's batched merge queue now cancels only the batch you name; without a name, or naming a batch that is not moving, nebcli cancels nothing, lists the batches moving now and exits non-zero.
+
+  Features
+  - nebcli app prepare prepares the next prod release of an application as the console does, and nebcli app prepare end ends a standing preparation for a reason.
+  - The runs board shows each run's data class, who can read it and where it came from.
+
+  Bug Fixes
+  - nebcli app secret get is removed: it never returned a value, and a person reads a dev value from the application's dev environment collection in their own vault client.
+  - Host connect now refuses before asking for consent when nebcli is installed where its unprivileged network worker cannot run, and says how to install it system wide.
+  - A coding assistant session with platform memory is now asked to store what it learned at most once until its context is compacted or cleared, hears the folder setup question once instead of on every prompt, and gets no second memory restore when its conversation is resumed.
+  - A memory tool call with a wrong argument now tells the AI client which argument to fix and what the tool takes, where it said only "Invalid memory request".
+  - Imported memories keep their sharing setting.
+  - Memory tools wait until the memory session is ready before they run.
+  - A session whose platform memory starts a few seconds late now lists the memory tools from its start.
+  - When the platform refuses the root instructions read at session start, such as while it is briefly unavailable, the session note now names that refusal instead of saying no root instructions are served.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebcli-dist/releases/tag/v6.62.0
+Documentations:
+- DocumentLabel: Authentication
+  DocumentUrl: https://docs.nebcore.ai/nebcli/authentication
+- DocumentLabel: Commands
+  DocumentUrl: https://docs.nebcore.ai/nebcli/commands
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebcli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
