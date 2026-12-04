@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Wildfoundry.DataplicityCLI
+PackageVersion: 0.2.1
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+Commands:
+- dataplicity
+ProductCode: '{63346496-E626-41DF-8E70-A178E2C7604F}'
+ReleaseDate: 2026-11-18
+AppsAndFeaturesEntries:
+- ProductCode: '{63346496-E626-41DF-8E70-A178E2C7604F}'
+  UpgradeCode: '{B3C5A6C2-3D42-4E6B-9E2E-4F7B3D3C2A10}'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Dataplicity\Dataplicity CLI'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/wildfoundry/dataplicity-cli/releases/download/v0.2.1/dataplicity-cli-0.2.1-windows-x64.msi
+  InstallerSha256: B75AAAD539D93A99A41DA1285870C0520243F3691B0C9C407350CDBC8D361351
+ManifestType: installer
+ManifestVersion: 1.28.0
