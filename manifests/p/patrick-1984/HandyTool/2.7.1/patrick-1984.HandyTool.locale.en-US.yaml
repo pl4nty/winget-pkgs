@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: patrick-1984.HandyTool
+PackageVersion: 2.7.1
+PackageLocale: en-US
+Publisher: Patrick R
+PublisherUrl: https://github.com/patrick-1984
+PublisherSupportUrl: https://github.com/patrick-1984/handy-tool/issues
+Author: Patrick R
+PackageName: Handy Tool
+PackageUrl: https://github.com/patrick-1984/handy-tool
+License: MIT
+LicenseUrl: https://github.com/patrick-1984/handy-tool/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Patrick R
+ShortDescription: Local speech-to-text dictation for Windows. Press a key, speak, and the words land in the field you were typing in.
+Description: |-
+  Handy Tool is a local-first dictation tool for Windows. Press a key, speak, and the text is
+  delivered into whatever field you were working in.
+
+  Transcription runs on your machine using local Whisper, Parakeet, Moonshine or SenseVoice
+  models, with GPU acceleration through Vulkan. No account is required and no audio or
+  transcript leaves the machine unless you configure a remote provider.
+
+  It also includes push-to-talk, a transcribe-and-submit mode, a keyboard typer for contexts
+  where pasting is blocked, and a window-anchoring system for delivering dictation into a
+  specific window across multiple screens or remote desktop sessions.
+
+  Handy Tool is a fork of Handy by CJ Pais, developed independently.
+Moniker: handy-tool
+Tags:
+- dictation
+- speech-recognition
+- speech-to-text
+- transcription
+- voice
+- whisper
+ReleaseNotes: |-
+  Fixed
+  - Auto language came back translated into English with an online API server. With the
+    language on Auto, the API engine (your own OpenAI-compatible server) sent language=en, and
+    Whisper takes a named language as an instruction: Polish or Russian speech came back as an
+    English translation even with "Translate to English" off. Auto now sends no language, so the
+    server detects it. The same fallback is gone from FLM (checked live: FLM detects the language
+    itself). The Custom STT server engine was not affected (it already sent no language on Auto).
+  - "Translate to English" on a server that cannot translate failed silently. When the server
+    has no /audio/translations endpoint (404), Handy used to fall back to a plain transcription
+    without saying so, on every recording. It now remembers that server for the session and shows
+    a notice once: the text stays in the language you spoke.
+ReleaseNotesUrl: https://github.com/patrick-1984/handy-tool/releases/tag/v2.7.1
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://github.com/patrick-1984/handy-tool/blob/main/docs/README.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
