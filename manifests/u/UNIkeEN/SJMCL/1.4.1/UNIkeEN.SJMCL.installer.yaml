@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: UNIkeEN.SJMCL
+PackageVersion: 1.4.1
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Protocols:
+- sjmcl
+ProductCode: SJMCL
+ReleaseDate: 2026-11-07
+AppsAndFeaturesEntries:
+- ProductCode: SJMCL
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\SJMCL'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://mc.sjtu.cn/sjmcl/releases/SJMCL_1.4.1_windows_i686_setup.exe
+  InstallerSha256: F07792FE66573F5CD7762CBE0988AC893E180B4CA534B394F3B1A4D683EA2311
+- Architecture: x64
+  InstallerUrl: https://mc.sjtu.cn/sjmcl/releases/SJMCL_1.4.1_windows_x86_64_setup.exe
+  InstallerSha256: AE6A60EB38F1ABC6358080D0C23294B9DA8CB134690FF4D17680BCEBC03C1970
+- Architecture: arm64
+  InstallerUrl: https://mc.sjtu.cn/sjmcl/releases/SJMCL_1.4.1_windows_aarch64_setup.exe
+  InstallerSha256: 173E64C931FDC08E60B5BF50EE292770468C6C23333B1C116AFF60F5C55447BD
+ManifestType: installer
+ManifestVersion: 1.28.0

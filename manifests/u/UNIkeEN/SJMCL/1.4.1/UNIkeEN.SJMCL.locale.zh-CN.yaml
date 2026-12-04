@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: UNIkeEN.SJMCL
+PackageVersion: 1.4.1
+PackageLocale: zh-CN
+Publisher: SJMCL
+PublisherUrl: https://mc.sjtu.cn/
+PublisherSupportUrl: https://github.com/UNIkeEN/SJMCL/issues
+Author: 上海交通大学 Minecraft 社
+PackageName: SJMCL
+PackageUrl: https://mc.sjtu.cn/sjmcl
+License: GPL-3.0
+LicenseUrl: https://github.com/UNIkeEN/SJMCL/blob/HEAD/LICENSE
+Copyright: 2026 © SJMCL Team
+ShortDescription: 新一代开源跨平台 Minecraft 启动器
+Description: SJMC Launcher 是一款基于 Tauri 框架打造的现代化、跨平台 Minecraft 启动器，由上海交通大学 Minecraft 社的成员自主开发。
+Tags:
+- mc
+- minecraft
+- 我的世界
+ReleaseNotes: |-
+  - 🐛 Fix an issue where game files were missing when importing certain MultiMC modpacks. #2116 @NopeCharon @UNIkeEN
+  - 🐛 Fix an issue where the Quilt loader could not be detected when importing MultiMC modpacks. #2117 @NopeCharon
+  - 🐛 Fix an issue where server-side files were incorrectly installed when importing Modrinth modpacks. #2118 @NopeCharon @zaixiZaixiSJTU
+  - 🐛 Fix an issue where the LWJGL Unsafe Agent was applied too broadly. #2123 @xunying123 @UNIkeEN
+  - ⚡️ Improve the loading speed of CurseForge resource version lists. #2103 @xunying123
+  - 📦 Update multiple dependencies to patch versions. #2125 #2126 #2128 @dependabot[bot]
+  - 🐛 修复导入部分 MultiMC 格式整合包时，游戏文件遗漏的问题。#2116 @NopeCharon @UNIkeEN
+  - 🐛 修复导入 MultiMC 格式整合包时无法识别 Quilt 加载器的问题。#2117 @NopeCharon
+  - 🐛 修复导入 Modrinth 整合包时错误安装服务端文件的问题。#2118 @NopeCharon @zaixiZaixiSJTU
+  - 🐛 修复 LWJGL Unsafe Agent 应用范围过广的问题。#2123 @xunying123 @UNIkeEN
+  - ⚡️ 提升 CurseForge 资源版本列表的加载速度。#2103 @xunying123
+  - 📦 更新多项依赖至补丁版本。#2125 #2126 #2128 @dependabot[bot]
+ReleaseNotesUrl: https://github.com/UNIkeEN/SJMCL/releases/tag/v1.4.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
