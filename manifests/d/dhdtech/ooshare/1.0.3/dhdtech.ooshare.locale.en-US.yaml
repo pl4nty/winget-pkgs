@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dhdtech.ooshare
+PackageVersion: 1.0.3
+PackageLocale: en-US
+Publisher: dhdtech
+PublisherUrl: https://ooshare.io/
+PublisherSupportUrl: https://github.com/dhdtech/ooshare.io/issues
+PackageName: ooshare
+PackageUrl: https://ooshare.io/
+License: MIT
+LicenseUrl: https://github.com/dhdtech/ooshare.io/blob/HEAD/LICENSE
+ShortDescription: Only Once Share CLI — one-time secret sharing from the terminal
+Moniker: ooshare
+Tags:
+- cli
+- encryption
+- onetime
+- secrets
+- security
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
