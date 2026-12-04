@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: CirclebackAI.Circleback
-PackageVersion: 3.0.16
+PackageVersion: 3.0.17
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -19,6 +19,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://download.circleback.ai/windows/nsis/x64
-  InstallerSha256: 48545DBF63859E8A31FDC4D336FA4E76F72788CF30DFB56ECC4B175DC4EB6FCC
+  InstallerSha256: C51E61A1F52DF9F2B1A74657541599FF453D19448402429E33064847C7A6EC44
 ManifestType: installer
 ManifestVersion: 1.28.0
