@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WinStep.Xtreme
+PackageVersion: '26.11'
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: XtremeSetup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Winstep Xtreme_is1
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- ProductCode: Winstep Xtreme_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Winstep'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://winstep.net/versions/v26.11/xtreme.zip
+  InstallerSha256: 76AA16D375297031D804165FDDC87B681B4CE83ECB7202E7AD1A40948EBAC862
+ManifestType: installer
+ManifestVersion: 1.28.0
