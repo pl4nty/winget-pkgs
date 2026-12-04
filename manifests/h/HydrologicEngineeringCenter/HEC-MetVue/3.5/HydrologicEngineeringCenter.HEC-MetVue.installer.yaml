@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HydrologicEngineeringCenter.HEC-MetVue
+PackageVersion: '3.5'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: HEC-MetVue_v350_Portable\bin\metvue.exe
+ReleaseDate: 2026-09-03
+UnsupportedOSArchitectures:
+- x86
+- arm
+- arm64
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://www.hec.usace.army.mil/software/hec-metvue/downloads/HEC-MetVue_35_Portable.zip
+  InstallerSha256: 4B97D364E7926FCF98C55DFBA8A432EDFCCC8EE8D70B795DB07610318BE76A35
+ManifestType: installer
+ManifestVersion: 1.28.0
