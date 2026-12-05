@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Muddyblack.Tidesi
+PackageVersion: 4.1.3
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Custom: /TASKS=""
+UpgradeBehavior: install
+ProductCode: '{DA55F997-6C64-4B6F-92EB-D3BEB6885B68}_is1'
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: '{DA55F997-6C64-4B6F-92EB-D3BEB6885B68}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\tideSI'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Muddyblack/tidesi/releases/download/v4.1.3/tideSI-Setup-4.1.3.exe
+  InstallerSha256: 4E3D1935AF93EAA36582C9D766ED8D2AA38471A58DCB95DDED68E16555E8FCBE
+ManifestType: installer
+ManifestVersion: 1.28.0
