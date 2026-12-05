@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NightmareTv.NightmareTV
+PackageVersion: 2.3.6
+PackageLocale: en-US
+Publisher: NightmareTv
+PublisherUrl: https://nightmaretv.net/
+PublisherSupportUrl: https://nightmaretv.net/support
+PrivacyUrl: https://nightmaretv.net/privacy
+PackageName: Nightmare TV
+PackageUrl: https://nightmaretv.net/
+License: Proprietary
+Copyright: Copyright (c) 2026 Nightmare TV
+ShortDescription: Media player for your own M3U playlists and Xtream Codes logins. Ships no channels or content.
+Description: |-
+  Nightmare TV is a media player. It does not provide, host, sell, link to or
+  recommend any channels, streams, playlists or subscriptions. You bring your
+  own legally obtained M3U playlist or Xtream Codes login; the app is the
+  playback engine and nothing else.
+
+  It runs on a native libmpv engine rather than a generic framework player:
+
+  - Real BT.2390 HDR tone-mapping with per-frame peak detection
+  - Dolby Atmos, DTS-X and TrueHD passthrough over HDMI on capable devices
+  - 4K HEVC Main10, AV1 and VP9 hardware decode
+  - Recording and scheduled DVR on a single provider connection
+  - Multi-day XMLTV guide, catch-up, live rewind and multiview
+  - Automatic picture tier: measures what the device can sustain and steps
+    down by itself if it detects real stutter
+
+  Also available for macOS, Android, Android TV and Fire TV. A 7-day trial
+  needs no card and no account and starts at your first playback.
+Moniker: nightmare-tv
+Tags:
+- m3u
+- media-player
+- player
+- video
+- xtream
+ReleaseNotes: |-
+  Nightmare TV 2.3.6
+  Channels open without a pause, Sports Desk sound works like the player, names for your devices and a clearer channel guide.
+  - Channels: the short freeze that could happen while a channel started is gone; the picture and the menus stay responsive while it opens.
+  - Sports Desk and multi-view: sound keeps the level you had in the player instead of jumping to full volume.
+  - Sports Desk: click the speaker on a window to mute or unmute, turn the mouse wheel over the window strip to change the level, and the level shows next to the speaker. The hold OK menu has Mute.
+  - Sports Desk: the title is no longer cut off, and the top bar no longer shifts when you move between its buttons.
+  - Sports Desk: after Move, the window in the big slot plays live, and Change channel on a window from another account opens that account's channels.
+  - My devices: give each device on your license a short name, such as Living room TV. The name shows on all your devices.
+  - Player channel guide: programmes from other days are marked Yesterday, Tomorrow or the date, and the list opens at what is on now.
+  - Feedback: a short How do you like Nightmare TV? question replaces the survey, and it no longer appears on top of multi-view.
+  - Audio: night mode now really evens out loud and quiet parts, and dialogue mode and volume boost no longer distort.
+  - Windows: with audio passthrough on, channels without Dolby or DTS sound keep equal loudness, boost and night mode.
+  - Android: the audio passthrough setting is hidden, because Android playback cannot pass Dolby or DTS sound through.
+  - M3U playlists: older timeshift tags and catchup-correction are understood, and catch-up follows the archive length of the channel.
+  - Windows: the refresh rate no longer switches back and forth when the graphics driver changes it, and laptops on battery recover faster from an uneven refresh.
+  - Providers that briefly refuse a stream format are tried with it again later instead of being switched for good.
+ReleaseNotesUrl: https://github.com/zeze89/nightmare-tv-releases/releases/tag/v2.3.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
