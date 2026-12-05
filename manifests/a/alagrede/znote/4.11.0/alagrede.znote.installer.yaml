@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: alagrede.znote
+PackageVersion: 4.11.0
+InstallerType: nullsoft
+ProductCode: d78f7af5-e430-5336-833a-b60cdee6f0ec
+ReleaseDate: 2026-11-29
+AppsAndFeaturesEntries:
+- ProductCode: d78f7af5-e430-5336-833a-b60cdee6f0ec
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/alagrede/znote-app/releases/download/v4.11.0/znote-Setup-4.11.0.exe
+  InstallerSha256: E99ADE6B1B46A8A1D21C224FAAE33A6A2783E4F2B1DBCE12DCD7B3B6E271178A
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\znote'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/alagrede/znote-app/releases/download/v4.11.0/znote-Setup-4.11.0.exe
+  InstallerSha256: E99ADE6B1B46A8A1D21C224FAAE33A6A2783E4F2B1DBCE12DCD7B3B6E271178A
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
