@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pbek.QOwnNotes
+PackageVersion: 26.12.2
+ReleaseDate: 2026-12-04
+Installers:
+- Architecture: neutral
+  InstallerType: wix
+  InstallerUrl: https://github.com/pbek/QOwnNotes/releases/download/v26.12.2/QOwnNotes.msi
+  InstallerSha256: 3E43C7DE6EC954E1C7800B00068D68CFA7208BBC1D44B75734252C119AEBF2A4
+  ProductCode: '{3A7C5DC9-B58C-44DF-A5A6-B8E16D52A16C}'
+  AppsAndFeaturesEntries:
+  - Publisher: Patrizio Bekerle
+    ProductCode: '{3A7C5DC9-B58C-44DF-A5A6-B8E16D52A16C}'
+    UpgradeCode: '{B54EFB98-5068-4979-BC71-57C1E0318C24}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\QOwnNotes'
+- Architecture: neutral
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: QOwnNotes.exe
+    PortableCommandAlias: qownnotes.exe
+  InstallerUrl: https://github.com/pbek/QOwnNotes/releases/download/v26.12.2/QOwnNotes.zip
+  InstallerSha256: 3D5EE0E9D3232950ED8DC7C7DA6FE209BBFAB348B0A2BE5FE099520BAFDC80F4
+ManifestType: installer
+ManifestVersion: 1.28.0
