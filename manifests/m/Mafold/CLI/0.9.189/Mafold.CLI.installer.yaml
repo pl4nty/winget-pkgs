@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mafold.CLI
+PackageVersion: 0.9.189
+InstallerType: portable
+Commands:
+- mafold
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mafold-lab/mafold-cli/releases/download/v0.9.189/mafold-x86_64-pc-windows-msvc.exe
+  InstallerSha256: 94ED4E82A1B664425F27E47FA5BF855D2940B6A636F53CAC01EE883EC5456F5D
+ManifestType: installer
+ManifestVersion: 1.28.0
