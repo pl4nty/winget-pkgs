@@ -1,0 +1,66 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.9.3
+PackageLocale: en-US
+Publisher: Wasabules
+PublisherUrl: https://snmplens.com/
+PublisherSupportUrl: https://github.com/Wasabules/SnmpLens/issues
+Author: Geoffrey Lecoq
+PackageName: SnmpLens
+PackageUrl: https://snmplens.com/
+License: MIT
+LicenseUrl: https://github.com/Wasabules/SnmpLens/blob/main/LICENSE
+ShortDescription: Free SNMP MIB browser, trap receiver and alert router. Walk devices over v1, v2c and v3, edit MIBs with diagnostics, chart OIDs and route alerts to syslog, a webhook or email.
+Description: SnmpLens is an open-source SNMP MIB browser for Windows, macOS and Linux, in a single native binary with no runtime and no agent. It walks and sets OIDs over SNMPv1, v2c and v3, renders conceptual tables as tables by splitting the INDEX per RFC 2578, receives traps and INFORMs, charts polled OIDs over time, and routes alerts to syslog over UDP, TCP or TLS, to a webhook, or to email.
+Moniker: snmplens
+Tags:
+- mib
+- mib-browser
+- network-monitoring
+- snmp
+- snmpv3
+- trap-receiver
+ReleaseNotes: |-
+  What's new in v1.9.3
+  Two fixes for vendor MIBs, found by loading a corpus of 196 MIBs from Nokia, Alcatel-Lucent,
+  Edgecore, Siemens, Cisco, Juniper, Huawei, the IEEE and the IETF.
+
+  Fixes
+  - One MIB could stop every MIB from loading. An enumeration restricted by a value, such
+    as SYNTAX InetAddressType(1) in an Alcatel-Lucent MIB, crashed the MIB engine while it
+    read the enumeration's labels. The whole load failed, whatever else was in the MIB folder.
+    Such a MIB now loads with the others.
+  - Columns of vendor tables were taken for scalars. Vendor MIBs often define a textual
+    convention from another one, which the SMI standard forbids, or name a type no loaded MIB
+    defines. The MIB engine stopped reading a module's types at the first such one. Every
+    type after it was lost, including the definitions of its tables' rows. On a corpus of
+    196 MIBs, 12 567 columns were affected. For their tables, SnmpLens:
+    - asked for column.0, which does not exist;
+    - offered no "Walk as table" or row creation;
+    - showed objects without their type or labels;
+    - had no type to send a SET with.
+    Such a type is now skipped on its own. A textual convention built on another one takes
+    its base type, and its labels and ranges.
+
+  Under the hood
+  - Both are fixes to the copy of gosmi in third_party/gosmi, listed in
+    third_party/README.md. Each has a test that fails against the original.
+  - The MIB tests now cover every kind of SMI definition SnmpLens shows: BITS, Opaque,
+    AGENT-CAPABILITIES, tables keyed by an OBJECT IDENTIFIER or an enumeration, and the names
+    of SMIv1 and SMIv2 notifications. They also cover every shape of index, decoded and
+    encoded back.
+  - What the MIB engine tells the rest of SnmpLens is recorded in
+    pkg/mib/testdata/reference.jsonl, and a frontend test holds the MIB panel's actions to
+    it. SET must be offered exactly on what a MIB declares writable, read-create included.
+    These are the safeguards for replacing the MIB engine with
+    gomib, which is under way.
+  Binaries ship with an Ed25519-signed SnmpLens-checksums.txt, verified by the
+  in-app auto-updater before anything is applied. The manifest names the tag it
+  belongs to, so an older signed manifest cannot be replayed in place of this one.
+  Every asset carries attested build provenance:
+  gh attestation verify SnmpLens-windows-amd64.exe --repo SnmpLens/SnmpLens
+ReleaseNotesUrl: https://github.com/SnmpLens/SnmpLens/releases/tag/v1.9.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
