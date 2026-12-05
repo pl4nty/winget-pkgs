@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ZUBOLAND.UNICREW
+PackageVersion: 0.8.1
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-04
+Installers:
+- InstallerLocale: en-US
+  Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/takayukiyukii-commits/unicrew/releases/download/v0.8.1/UNICREW_0.8.1_x64-setup.exe
+  InstallerSha256: 926B6CDE2D2C86AC7BB68709C886491AA11F10BD54D044BC9318763F58C10D48
+  ProductCode: UNICREW
+  AppsAndFeaturesEntries:
+  - Publisher: ZUBOLAND株式会社
+    ProductCode: UNICREW
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\UNICREW'
+- InstallerLocale: ja-JP
+  Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/takayukiyukii-commits/unicrew/releases/download/v0.8.1/UNICREW_0.8.1_x64_ja-JP.msi
+  InstallerSha256: 987CCF4A6E677C8F17700ED00985DBEAC1920598789A58A3940681B68C20E82B
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{CBDA1B97-D06A-44C6-8C40-A9533A4F8693}'
+  AppsAndFeaturesEntries:
+  - Publisher: ZUBOLAND株式会社
+    ProductCode: '{CBDA1B97-D06A-44C6-8C40-A9533A4F8693}'
+    UpgradeCode: '{EEB621BC-BBEF-5022-B6C2-F552B515589C}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\UNICREW'
+ManifestType: installer
+ManifestVersion: 1.28.0
