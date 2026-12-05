@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: mcp-tool-shop.CommandUI
+PackageVersion: 1.0.3
+PackageLocale: en-US
+Publisher: mcp-tool-shop
+PublisherUrl: https://github.com/mcp-tool-shop-org
+PublisherSupportUrl: https://github.com/mcp-tool-shop-org/commandui/issues
+PackageName: CommandUI
+PackageUrl: https://github.com/mcp-tool-shop-org/commandui
+License: MIT
+LicenseUrl: https://github.com/mcp-tool-shop-org/commandui/blob/main/LICENSE
+ShortDescription: AI-native shell environment with semantic command review
+Description: CommandUI is a desktop shell that combines a real terminal with AI-powered semantic input. Describe intent in natural language, review generated commands before execution, and build reusable workflows. Built with Tauri v2, React 19, and Ollama for local-first AI planning.
+Tags:
+- ai
+- developer-tools
+- shell
+- tauri
+- terminal
+ReleaseNotes: |-
+  What's Changed
+  - Release notes for v1.0.2: CHANGELOG, README install and status (#14) by @mcp-tool-shop in #15
+  - chore(deps): bump url 2.5.9 and cookie 0.18.3 (RUSTSEC-2026-0592, RUSTSEC-2026-0594) by @mcp-tool-shop in #16
+  - fix(deps): bump @babel/core to 7.29.16 via pnpm-workspace override (GHSA-4x5r-pxfx-6jf8) by @mcp-tool-shop in #17
+  - chore(release): v1.0.3 by @mcp-tool-shop in #18
+ReleaseNotesUrl: https://github.com/mcp-tool-shop-org/commandui/releases/tag/v1.0.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
