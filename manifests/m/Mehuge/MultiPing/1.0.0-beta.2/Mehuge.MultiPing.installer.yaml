@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mehuge.MultiPing
+PackageVersion: 1.0.0-beta.2
+InstallerType: portable
+Commands:
+- MultiPing
+ReleaseDate: 2026-09-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Mehuge/MultiPing/releases/download/1.0.0-beta.2/MultiPing.exe
+  InstallerSha256: DCE3AC1C804CAA5FB6C7996932CEE90D6268AAFD20199C9E9F4C5319E96710AA
+ManifestType: installer
+ManifestVersion: 1.28.0
