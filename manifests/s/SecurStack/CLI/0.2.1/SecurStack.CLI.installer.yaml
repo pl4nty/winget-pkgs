@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SecurStack.CLI
+PackageVersion: 0.2.1
+InstallerType: portable
+Commands:
+- securstack
+ReleaseDate: 2026-11-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.securstack.io/cli/v0.2.1/securstack-windows-x64.exe
+  InstallerSha256: AA0ACDC5E641177ED3CFA756C9D2C1910C2E8D9121D99F26E04A38C9764E9D65
+ManifestType: installer
+ManifestVersion: 1.28.0
