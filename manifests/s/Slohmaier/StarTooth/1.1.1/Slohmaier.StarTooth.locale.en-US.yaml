@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Slohmaier.StarTooth
+PackageVersion: 1.1.1
+PackageLocale: en-US
+Publisher: Stefan Lohmaier
+PublisherUrl: https://github.com/slohmaier
+PublisherSupportUrl: https://github.com/slohmaier/StarTooth/issues
+Author: Stefan Lohmaier
+PackageName: StarTooth
+PackageUrl: https://github.com/slohmaier/StarTooth
+License: MIT
+LicenseUrl: https://github.com/slohmaier/StarTooth/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Stefan Lohmaier
+ShortDescription: System tray Bluetooth device list and manager with starred favourites.
+Description: StarTooth is a Windows system tray tool that lists every paired Bluetooth device and connects or disconnects it with a click. The device list shows connected and available devices; starred favourites sit at the top, with everything else grouped below under "Other devices". Settings cover language, colour mode and autostart.
+Moniker: startooth
+Tags:
+- bluetooth
+- bluetooth-devices
+- connect
+- device-list
+- devices
+- disconnect
+- favorites
+- favourite
+- pair
+- system-tray
+- tray
+- wireless
+ReleaseNotes: |-
+  Fixes the installer scope: version 1.1.0 installed per user, which could leave a second copy next to an existing machine-wide installation. This release installs for all users again and removes such a leftover copy during the upgrade.
+  Fixed
+  - The installer installs for all users again, like the releases before 1.1.0 and the package
+    manager entry expect, so it replaces an existing copy instead of adding a second one beside it.
+  - A copy left behind by 1.1.0 (current user only) is detected and removed before installing. If it
+    cannot be removed, the installer stops and says so instead of leaving two copies behind.
+  - A running StarTooth is detected, closed normally if it reacts and force-closed if not, and the
+    installer waits until the process is actually gone before touching its files.
+ReleaseNotesUrl: https://github.com/slohmaier/StarTooth/releases/tag/1.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

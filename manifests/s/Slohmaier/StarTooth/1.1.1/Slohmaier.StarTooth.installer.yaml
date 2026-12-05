@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Slohmaier.StarTooth
+PackageVersion: 1.1.1
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: '{9C3D7E21-4B8A-4E2F-A1D6-2F7B9E5C4A30}_is1'
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- ProductCode: '{9C3D7E21-4B8A-4E2F-A1D6-2F7B9E5C4A30}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\StarTooth'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/slohmaier/StarTooth/releases/download/1.1.1/StarTooth-Setup-1.1.1.exe
+  InstallerSha256: BBFFC3709E7E97B73E655E33748655DF5E1B408266374D5858C9C8014601B145
+ManifestType: installer
+ManifestVersion: 1.28.0
