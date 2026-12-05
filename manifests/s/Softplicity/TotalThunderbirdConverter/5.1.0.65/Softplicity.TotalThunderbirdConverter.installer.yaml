@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/29
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.TotalThunderbirdConverter
-PackageVersion: 5.1.0.64
+PackageVersion: 5.1.0.65
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,13 +11,13 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: Total Thunderbird Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-01
 AppsAndFeaturesEntries:
 - ProductCode: Total Thunderbird Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/TotalThunderbirdConverter.exe
-  InstallerSha256: 2E3CD10158F99793142E9F8352D91E47AAB985C28FD145A8F8D976212A6287FA
+  InstallerSha256: D03BEA338D677A8EC934C52C5D54C6F25662E7DD0FAF03F20049CCB6738FA0AB
 ManifestType: installer
 ManifestVersion: 1.28.0
