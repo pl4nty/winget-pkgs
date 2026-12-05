@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: heymaikol.NetworkDoctor
+PackageVersion: 2.4.0
+PackageLocale: en-US
+Publisher: Michael Placzek
+PublisherUrl: https://github.com/heymaikol
+PublisherSupportUrl: https://github.com/heymaikol/network-doctor/issues
+PackageName: Network Doctor
+PackageUrl: https://heymaikol.github.io/network-doctor/
+License: Apache-2.0
+LicenseUrl: https://github.com/heymaikol/network-doctor/blob/HEAD/LICENSE
+ShortDescription: Terminal UI that diagnoses network connectivity and explains where the connection breaks
+Moniker: network-doctor
+Tags:
+- cli
+- diagnostics
+- network
+ReleaseNotes: |-
+  What's Changed
+  - Add pause and resume to the TUI Watch mode by @heymaikol in #519
+  - Show what changed after a manual TUI retest by @heymaikol in #520
+  If Network Doctor saves you time, you can support its development on GitHub Sponsors.
+ReleaseNotesUrl: https://github.com/heymaikol/network-doctor/releases/tag/v2.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
