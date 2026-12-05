@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: yt-dlp.yt-dlp.nightly
+PackageVersion: 2026.12.04.232701
+InstallerType: portable
+Commands:
+- yt-dlp
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: DenoLand.Deno
+  - PackageIdentifier: yt-dlp.FFmpeg
+ReleaseDate: 2026-12-04
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/download/2026.12.04.232701/yt-dlp_x86.exe
+  InstallerSha256: E94B291459F810DFD2DB944C888ADE2D70FD74C4DAC7D4906D6921964FCD9D7B
+- Architecture: x64
+  InstallerUrl: https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/download/2026.12.04.232701/yt-dlp.exe
+  InstallerSha256: 6EDBDB4B3AA4A98361D6023E911A391AE5C10E1A3188EDE9889F62B966BDB647
+- Architecture: arm64
+  InstallerUrl: https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/download/2026.12.04.232701/yt-dlp_arm64.exe
+  InstallerSha256: CBB824DD8A21FC7FE4CB3E029EDC347A66C41F1564F4724B224092D0633B08B7
+ManifestType: installer
+ManifestVersion: 1.28.0
