@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rizukirr.Muslimtify
+PackageVersion: 0.5.0
+PackageLocale: en-US
+Publisher: rizukirr
+PublisherUrl: https://github.com/rizukirr
+PublisherSupportUrl: https://github.com/rizukirr/muslimtify/issues
+PackageName: Muslimtify
+PackageUrl: https://github.com/rizukirr/muslimtify
+License: MIT
+LicenseUrl: https://github.com/muslimtify-org/muslimtify/blob/HEAD/LICENSE
+ShortDescription: An Islamic prayer time notification daemon for Windows.
+Tags:
+- c-language
+- cross-platform
+- daemon
+- islam
+- muslim-prayer-times
+- muslims-prayer
+- notification
+- religion
+- windows
+- windows-app
+- windows-desktop
+ReleaseNotes: |-
+  Prebuilt binaries for v0.5.0.
+  Linux (dynamically linked: install libnotify and
+  libcurl from your distro first, plus OpenGL, GLU and the X11
+  libraries for the muslimtify-gui desktop app):
+  - x86_64: muslimtify-*-linux-x86_64.tar.gz
+  - aarch64: muslimtify-*-linux-aarch64.tar.gz
+  Windows, run the installer for your architecture:
+  - x64: muslimtify-*-setup-x64.exe
+  - arm64: muslimtify-*-setup-arm64.exe
+  Verify downloads with sha256sum -c SHA256SUMS.
+  For distro-native installs (Fedora COPR, Debian .deb, winget) see the README.
+  What's Changed
+  - chore: update AUR checksum for v0.4.5 by @rizukirr in #111
+  - feat: desktop app (muslimtify-gui) and v0.5.0 by @rizukirr in #113
+  - docs: point the README at muslimtify.org for the full documentation by @rizukirr in #114
+ReleaseNotesUrl: https://github.com/muslimtify-org/muslimtify/releases/tag/v0.5.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/rizukirr/muslimtify/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
