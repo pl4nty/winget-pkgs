@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: anandprtp.Antra
+PackageVersion: 2.0.0
+InstallerType: portable
+Commands:
+- antra
+ReleaseDate: 2026-11-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/anandprtp/Antra/releases/download/v2.0.0/Antra.exe
+  InstallerSha256: B5121F59C8C97BC190CB14A390D31CA1FF3CC97E7ED96B229819197D72C673DD
+ManifestType: installer
+ManifestVersion: 1.28.0
