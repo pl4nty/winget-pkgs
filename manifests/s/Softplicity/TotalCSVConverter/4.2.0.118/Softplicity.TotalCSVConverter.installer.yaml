@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/29
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.TotalCSVConverter
-PackageVersion: 4.2.0.117
+PackageVersion: 4.2.0.118
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -13,13 +13,13 @@ UpgradeBehavior: install
 FileExtensions:
 - CSV
 ProductCode: Total CSV Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-01
 AppsAndFeaturesEntries:
 - ProductCode: Total CSV Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/TotalCSVConverter.exe
-  InstallerSha256: 9B70DFC150408275C49B5F4F26531C5EA3C6612BE2EED40E0328A9043E2CF648
+  InstallerSha256: 3AC32D096AEC46F3BDF4687901ABB0101521AC635F74127AFBD0968C47D1D68F
 ManifestType: installer
 ManifestVersion: 1.28.0
