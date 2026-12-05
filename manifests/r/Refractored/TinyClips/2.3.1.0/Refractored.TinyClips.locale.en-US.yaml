@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Refractored.TinyClips
+PackageVersion: 2.3.1.0
+PackageLocale: en-US
+Publisher: Refractored LLC
+PublisherUrl: https://github.com/jamesmontemagno
+PublisherSupportUrl: https://github.com/jamesmontemagno/tiny-clips/issues
+PrivacyUrl: https://tinyclips.app/privacy.html
+Author: James Montemagno
+PackageName: Tiny Clips
+PackageUrl: https://github.com/jamesmontemagno/tiny-clips
+License: MIT
+LicenseUrl: https://github.com/jamesmontemagno/tiny-clips/blob/main/LICENSE
+ShortDescription: Capture screenshots, video, and GIFs of any screen region from the system tray.
+Description: |-
+  Tiny Clips is a lightweight system-tray app for quickly capturing screenshots,
+  screen recordings (MP4), and animated GIFs. Pick a region or the full screen,
+  use global hotkeys, and save straight to your Pictures/Videos folders.
+Tags:
+- capture
+- gif
+- productivity
+- screen-recorder
+- screenshot
+ReleaseNotes: |-
+  Added
+  - The Microsoft Store build now shows a one-time Enjoying Tiny Clips? prompt after 30 combined completed screenshots, videos, GIFs, and Studio recordings and an editor closes. It offers Leave a review, Send feedback through the existing feedback form, or Not now; picker reopening waits until the chosen follow-up closes. Eligibility is never checked during capture or editing, and state remains independent of analytics/settings resets. Direct and winget builds do not count or show it.
+
+  Install
+  For direct installation with automatic updates, download the .appinstaller for your architecture below. It always resolves through the stable update channel, so opening one from an older release installs the current Windows version. Windows checks periodically in the background and on launch when about 24 hours have passed.
+  The MSIX bundles the .NET runtime and Windows App SDK runtime, so direct installation has no separate runtime prerequisite.
+  Tiny Clips is also published in the winget community repository. Install it from any Windows 11 terminal:
+  winget install Refractored.TinyClips
+  winget installs the same direct MSIX, but winget installs do not receive App Installer updates. Update them with winget upgrade Refractored.TinyClips or the in-app update check.
+
+  Release validation
+  - Direct packages are self-contained for both .NET 10 and Windows App SDK and run on CoreCLR.
+  - Package inspection confirmed architecture, bundled .NET and WinUI/Windows App SDK runtime files, no WindowsAppRuntime framework dependency, and no embedded App Installer configuration.
+  - Azure Artifact Signing completed for x64 and ARM64 MSIX packages.
+  - SignTool verification passed for x64 and ARM64 MSIX packages.
+  - WACK overall result passed for x64 and ARM64 MSIX packages.
+
+  winget hashes
+  PackageVersion: 2.3.1.0
+  PackageFamilyName: Refractored.TinyClips_vmshqmcyy894t
+  x64 InstallerSha256: 6104e1a96668f70752a35a3a0fbfb00b5611a9528c2cdad70a96e6cfba17e87e
+  x64 SignatureSha256: f9e96ead2db3ef0b450f21f3b2bb010926f826c89a22fba34f9978e22320f410
+  arm64 InstallerSha256: 00a695f5c67ca803b9bd03aff8805bca6efb345b029447b23cdf74985100d068
+  arm64 SignatureSha256: 7595b689adfc9d427cb5c739e9406fa1d444584dd2f9df0b7cf1eabf209eb6b7
+ReleaseNotesUrl: https://github.com/jamesmontemagno/tiny-clips/releases/tag/v2.3.1-windows
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
