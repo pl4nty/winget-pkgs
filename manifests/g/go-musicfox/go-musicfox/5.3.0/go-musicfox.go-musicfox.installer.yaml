@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: go-musicfox.go-musicfox
+PackageVersion: 5.3.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: go-musicfox_5.3.0_windows_amd64\musicfox.exe
+    PortableCommandAlias: musicfox
+  InstallerUrl: https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.0/go-musicfox_5.3.0_windows_amd64.zip
+  InstallerSha256: BAE7401E537035AE512B0ED04F6376F2105641172DEE9764CFCA52D06ED67DA8
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: go-musicfox_5.3.0_windows_arm64\musicfox.exe
+    PortableCommandAlias: musicfox
+  InstallerUrl: https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.0/go-musicfox_5.3.0_windows_arm64.zip
+  InstallerSha256: 530B5D2108CFF9F1015C23743D643533DA7A7BA2ED79A52C9D6C52343BAFCC7E
+ManifestType: installer
+ManifestVersion: 1.28.0
