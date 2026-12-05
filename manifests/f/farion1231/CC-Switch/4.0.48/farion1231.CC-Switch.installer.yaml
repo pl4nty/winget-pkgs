@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: farion1231.CC-Switch
+PackageVersion: 4.0.48
+InstallerType: wix
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-04
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\CC Switch'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/farion1231/cc-switch/releases/download/v4.0.48/CC-Switch-v4.0.48-Windows.msi
+  InstallerSha256: EF7508376CA02B6BB0E36A3AAAF0A7B852B0C822F5ECD18EAE9C2108A70D8BE0
+  ProductCode: '{858BE6E8-D62B-4538-B992-92F9161E798A}'
+  AppsAndFeaturesEntries:
+  - Publisher: ccswitch
+    ProductCode: '{858BE6E8-D62B-4538-B992-92F9161E798A}'
+    UpgradeCode: '{55F90CA4-617A-5350-A7CF-F6F24252866B}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/farion1231/cc-switch/releases/download/v4.0.48/CC-Switch-v4.0.48-Windows-arm64.msi
+  InstallerSha256: BA3A64901747F34D88C2C94BF2FD01D81F41A9DBF4B5C402FAA432ED081104CB
+  ProductCode: '{7FEEE547-2C2D-429D-8C7A-698B17C3BD10}'
+  AppsAndFeaturesEntries:
+  - Publisher: ccswitch
+    ProductCode: '{7FEEE547-2C2D-429D-8C7A-698B17C3BD10}'
+    UpgradeCode: '{55F90CA4-617A-5350-A7CF-F6F24252866B}'
+ManifestType: installer
+ManifestVersion: 1.28.0
