@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Segger.EmbeddedStudioARM
+PackageVersion: 8.30c
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  Custom: --accept-license
+UpgradeBehavior: install
+FileExtensions:
+- emarchive
+- empackage
+- emproject
+ReleaseDate: 2026-11-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.segger.com/fd/embedded-studio/Setup_EmbeddedStudio_v830c_Windows_x86_64.exe
+  InstallerSha256: A206A9BA698FDBD5EABCA218BFEDD4A837E5B01109175FED4E19AD61C72B3235
+- Architecture: arm64
+  InstallerUrl: https://www.segger.com/fd/embedded-studio/Setup_EmbeddedStudio_v830c_Windows_arm64.exe
+  InstallerSha256: CEEA72C994EA56D8457827D1D372E74310E74785B850608400E7A61C007CBD0C
+ManifestType: installer
+ManifestVersion: 1.28.0
