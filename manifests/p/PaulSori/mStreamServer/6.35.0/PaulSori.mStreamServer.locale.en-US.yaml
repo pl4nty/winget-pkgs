@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PaulSori.mStreamServer
+PackageVersion: 6.35.0
+PackageLocale: en-US
+Publisher: Paul Sori
+PublisherUrl: https://github.com/IrosTheBeggar
+PublisherSupportUrl: https://github.com/IrosTheBeggar/mStream/issues
+Author: Paul Sori
+PackageName: mStream Server
+PackageUrl: https://github.com/IrosTheBeggar/mStream
+License: GPL-3.0
+LicenseUrl: https://github.com/IrosTheBeggar/mStream/blob/HEAD/LICENSE
+Copyright: Copyright (c) Paul Sori
+CopyrightUrl: https://raw.githubusercontent.com/IrosTheBeggar/mStream/master/LICENSE
+ShortDescription: The easiest music streaming server available.
+Description: |-
+  mStream is a personal music streaming server.
+  You can use mStream to stream your music from your home computer to any device, anywhere.
+Tags:
+- javascript
+- lokijs
+- mstream
+- music
+- music-streaming
+- music-streaming-server
+ReleaseNotes: |-
+  Highlights
+  - New Peer Recommendationsa new page where you can see recommendations from peer collections
+ReleaseNotesUrl: https://github.com/IrosTheBeggar/mStream/releases/tag/v6.35.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
