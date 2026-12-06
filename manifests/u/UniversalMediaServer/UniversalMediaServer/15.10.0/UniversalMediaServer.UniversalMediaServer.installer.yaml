@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: UniversalMediaServer.UniversalMediaServer
+PackageVersion: 15.10.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Universal Media Server
+ReleaseDate: 2026-12-06
+AppsAndFeaturesEntries:
+- Publisher: Universal Media Server
+  ProductCode: Universal Media Server
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.10.0/UMS-Windows-15.10.0-x86.exe
+  InstallerSha256: 9F9202368E1480C0FBBDC18CB89FC3A1CF48473B4F24F4730EFE08E8CA2A2F6C
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Universal Media Server'
+- Architecture: x64
+  InstallerUrl: https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.10.0/UMS-Windows-15.10.0-x86_64.exe
+  InstallerSha256: 0B4EE9AB9558C0732477378ED6F09C05E69B83CEB57816F005C619558D7A9CFA
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Universal Media Server'
+ManifestType: installer
+ManifestVersion: 1.28.0
