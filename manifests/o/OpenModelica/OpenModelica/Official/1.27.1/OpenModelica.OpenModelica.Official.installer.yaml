@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenModelica.OpenModelica.Official
+PackageVersion: 1.27.1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: OpenModelica
+ReleaseDate: 2026-09-10
+AppsAndFeaturesEntries:
+- DisplayVersion: 1.27.1-64bit
+  ProductCode: OpenModelica
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OpenModelica1.27.1-64bit'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://build.openmodelica.org/omc/builds/windows/releases/1.27/1/64bit/OpenModelica-v1.27.1-64bit.exe
+  InstallerSha256: B7479C752E11648E7859341F986AA981A400EF3071E8E718101A8375037EAA8D
+ManifestType: installer
+ManifestVersion: 1.28.0
