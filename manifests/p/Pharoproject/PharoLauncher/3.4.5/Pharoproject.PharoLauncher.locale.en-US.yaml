@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Pharoproject.PharoLauncher
+PackageVersion: 3.4.5
+PackageLocale: en-US
+Publisher: Pharo project
+PackageName: PharoLauncher
+License: MIT License
+ShortDescription: Pharo is a pure object-oriented programming language and a powerful environment, focused on simplicity and immediate feedback
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
