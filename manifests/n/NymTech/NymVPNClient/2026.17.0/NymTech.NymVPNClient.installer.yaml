@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NymTech.NymVPNClient
+PackageVersion: 2026.17.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: NymVPN
+ReleaseDate: 2026-12-03
+AppsAndFeaturesEntries:
+- Publisher: nymtech
+  ProductCode: NymVPN
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\NymVPN'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nymtech/nym-vpn-client/releases/download/nym-vpn-v2026.17.0/NymVPN_2026.17.0_x64-setup.exe
+  InstallerSha256: FA027B1093730683A8BDA5B0E89BE00CD0E45F79D96E0D2CE10BB49CF0D7B049
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/nymtech/nym-vpn-client/releases/download/nym-vpn-v2026.17.0/NymVPN_2026.17.0_arm64-setup.exe
+  InstallerSha256: 2CF70937D9C4524505A0027A225085B24A6FEBB978C133E4EA5D6C50C01FC9C9
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
