@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SilvioLindstedt.WhisPaste
+PackageVersion: 1.5.5
+PackageLocale: en-US
+Publisher: Silvio Lindstedt
+PublisherUrl: https://whispaste.de/
+PublisherSupportUrl: https://github.com/whispaste/whispaste/issues
+PackageName: WhisPaste
+PackageUrl: https://whispaste.de/
+License: MIT
+LicenseUrl: https://github.com/whispaste/whispaste/blob/main/LICENSE
+ShortDescription: 'Cross-platform voice input: hotkey, speak, paste anywhere.'
+Moniker: whispaste
+Tags:
+- dictation
+- productivity
+- speech-to-text
+- transcription
+- voice
+ReleaseNotes: |-
+  What's new in v1.5.5
+  - Names from your contacts in the Dictionary allows you to add full names and companies from your address book for accurate recognition.
+  - WhisPaste now removes blanks at the start of each inserted line, improving the appearance of your text.
+  - The Support page now shows how many words you have dictated and the typing time saved based on your usage statistics.
+  - Store tips now display only the amounts and currency your App Store or Microsoft Store account shows.
+
+  1.5.x Highlights
+  - Names from your contacts in the Dictionary allow you to add full names and companies from your address book for accurate recognition.
+  - No blank at the start of each inserted line improves the appearance of your text.
+  - Support page shows how many words you have dictated and the typing time saved based on your usage statistics.
+  - Store tips display only the amounts and currency your App Store or Microsoft Store account shows.
+  - Settings for each text model allow you to customize the rewriting options for each model.
+ReleaseNotesUrl: https://github.com/whispaste/whispaste/releases/tag/v1.5.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
