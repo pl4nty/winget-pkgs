@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Refractored.TinyClips
+PackageVersion: 2.3.1.0
+Platform:
+- Windows.Desktop
+- Windows.Universal
+MinimumOSVersion: 10.0.22000.0
+InstallerType: msix
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- jpeg
+- jpg
+- mov
+- mp4
+- png
+- tinyclips
+- webp
+PackageFamilyName: Refractored.TinyClips_vmshqmcyy894t
+Capabilities:
+- microphone
+- webcam
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-11-24
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jamesmontemagno/tiny-clips/releases/download/v2.3.1-windows/TinyClips-2.3.1-x64.msix
+  InstallerSha256: 6104E1A96668F70752A35A3A0FBFB00B5611A9528C2CDAD70A96E6CFBA17E87E
+  SignatureSha256: F9E96EAD2DB3EF0B450F21F3B2BB010926F826C89A22FBA34F9978E22320F410
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Refractored.TinyClips_2.3.1.0_x64__vmshqmcyy894t'
+- Architecture: arm64
+  InstallerUrl: https://github.com/jamesmontemagno/tiny-clips/releases/download/v2.3.1-windows/TinyClips-2.3.1-arm64.msix
+  InstallerSha256: 00A695F5C67CA803B9BD03AFF8805BCA6EFB345B029447B23CDF74985100D068
+  SignatureSha256: 7595B689ADFC9D427CB5C739E9406FA1D444584DD2F9DF0B7CF1EABF209EB6B7
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Refractored.TinyClips_2.3.1.0_arm64__vmshqmcyy894t'
+ManifestType: installer
+ManifestVersion: 1.28.0
