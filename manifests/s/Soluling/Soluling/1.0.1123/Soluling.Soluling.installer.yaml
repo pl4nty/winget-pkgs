@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Soluling.Soluling
+PackageVersion: 1.0.1123
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -silent
+UpgradeBehavior: install
+FileExtensions:
+- dll
+- exe
+- po
+- resx
+- xlf
+- xml
+ReleaseDate: 2026-11-21
+Installers:
+- Architecture: x86
+  InstallerUrl: https://solulingfiles.blob.core.windows.net/setups/SoluSetup_1_0_1123.exe
+  InstallerSha256: 9A64CD471E4242DDA2F0180374310617A106A187E14F433D2B5E2FA88F4BAF18
+ManifestType: installer
+ManifestVersion: 1.28.0
