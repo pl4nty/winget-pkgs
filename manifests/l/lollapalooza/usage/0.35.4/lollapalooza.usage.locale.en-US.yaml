@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.35.4
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Added
+  - usage is now Codex's status line on Windows too. The status line switch and the "Set Up Status Line" button set up Codex 0.172 or later the same way as on macOS, running the provider with the Python that usage already uses for the other status lines. If that Python moves, for example after you upgrade it, the next setup points Codex at the new one.
+
+  Fixed
+  - Skyline's status pill no longer jumps to a second line when the panel opens. In Chinese, "↻ Refreshing…" was a few pixels too wide to sit beside the rate, so the status dropped below it for about a second and came back once the refresh finished. The pills are slightly tighter now so both fit on one line.
+  - The "What's New" notice after an update no longer freezes usage. It used to be a dialog that held the whole app until someone clicked it. After an unattended update, or when it opened on another display or Space, usage looked alive but stopped responding and ignored Quit, and killing it brought the same dialog back on every launch. It is now a small floating window that shows on every Space, does not take keystrokes from the app you are typing in, and closes with Return, Escape or its close button. It does not come back after a relaunch. (#457)
+  - A background refresh that fails now leaves a record in the app log. Such errors used to be discarded, so a refresh that kept failing left no trace. They are now written to ~/Library/Logs/usage/usage-app.log.
+
+  繁體中文
+
+  新增
+  - Windows 上 usage 也能當 Codex 的狀態列。 狀態列開關和「設定狀態列」按鈕會像 macOS 一樣幫 Codex 0.172 以上設定好，用的是 usage 其他狀態列已經在用的那個 Python。之後 Python 換了位置（例如升級），下次設定會自動改指向新的 Python。
+
+  修正
+  - 天際線打開時，「狀態」標籤不會再跳到下一行。 中文介面更新時顯示「↻ 更新中…」，比旁邊的空間寬幾 px，狀態標籤會掉到「速率」下面約一秒，更新完才回來。現在標籤稍微縮窄，兩顆排得進同一行。
+  - 更新後的「更新內容」視窗不會再讓 usage 卡住。 以前它是一個不按掉、整個 app 就停著等的對話框。無人看管的自動更新，或視窗跳在另一個螢幕、另一個桌面時，usage 看起來還開著，其實已經不會動，也不理「結束」；強制關掉再開，同一個視窗又會跳出來。現在改成一個小浮動視窗：每個桌面都看得到，不會搶走你正在打字的 app 的按鍵，按 Return、Escape 或關閉鈕都能關掉，重開後也不會再跳。(#457)
+  - 背景更新失敗時，app 的紀錄檔會留下原因。 以前這類錯誤直接被丟掉，一直失敗也查不到。現在會寫進 ~/Library/Logs/usage/usage-app.log。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.35.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
