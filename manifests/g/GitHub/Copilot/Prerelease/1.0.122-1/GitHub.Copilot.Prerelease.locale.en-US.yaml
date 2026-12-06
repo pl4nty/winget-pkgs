@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Copilot.Prerelease
+PackageVersion: 1.0.122-1
+PackageLocale: en-US
+Publisher: GitHub, Inc.
+PublisherUrl: https://github.com/home/
+PublisherSupportUrl: https://support.github.com/
+PrivacyUrl: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+PackageName: Copilot CLI (Preview)
+PackageUrl: https://github.com/github/copilot-cli
+License: Proprietary
+LicenseUrl: https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms
+Copyright: Copyright (c) GitHub 2025. All rights reserved.
+CopyrightUrl: https://github.com/github/copilot-cli?tab=License-1-ov-file
+ShortDescription: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
+Description: GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow.
+Moniker: copilot-prerelease
+Tags:
+- cli
+- copilot
+- github
+ReleaseNotes: |-
+  Added
+  - Allow organizations to permit allow-all mode only with mandatory sandbox enforcement, while keeping external tools separately authorized
+  Improved
+  - Update Browser Use to 0.3.0 with browser profile names in prompts, more reliable iframe and screenshot handling, and fixed back/forward navigation
+  - On Windows, Microsoft Entra sign-in windows show which MCP server is requesting sign-in.
+  Fixed
+  - Local sessions keep the Copilot Fusion tier pinned by your organization when you attach from the Sessions tab.
+  - When you stop a foreground subagent from /tasks, the transcript shows its active tool calls as interrupted rather than still running, even after resuming the session.
+  - /lsp list shows the project-configured language server when it overrides a user-configured server with the same name.
+  - /restart preserves AI credit limits set or removed with /limits before the session's first prompt, even when session sync is off.
+  - When Copilot starts in plan mode, it warns if it can't use your configured plan model and keeps using the session model.
+  - Keep terminal status from showing Autopilot as running or completed after you cancel it between turns.
+ReleaseNotesUrl: https://github.com/github/copilot-cli/releases/tag/v1.0.122-1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/github/copilot-cli/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
