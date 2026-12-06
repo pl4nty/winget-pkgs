@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Stage5Tools.Translator
+PackageVersion: 1.36.0
+PackageLocale: en-US
+Publisher: Stage5 Tools LLC
+PublisherUrl: https://stage5.tools/
+PublisherSupportUrl: https://github.com/mikey1384/translator/issues
+PrivacyUrl: https://translator.tools/privacy
+Author: Mikey Lee
+PackageName: Translator
+PackageUrl: https://translator.tools/
+License: MIT
+LicenseUrl: https://github.com/mikey1384/translator/blob/v1.21.0/LICENSE
+Copyright: Copyright (c) 2025 Mikey Lee
+ShortDescription: Open-source desktop workstation for finding videos, translating and editing subtitles, dubbing, and export.
+Description: Translator keeps video discovery, downloads, transcription, subtitle translation and review, styling, dubbing, and export together in a multi-tab desktop workspace.
+Moniker: translator
+Tags:
+- captions
+- dubbing
+- subtitles
+- transcription
+- translation
+- video
+ReleaseNotes: |-
+  - 1-click setup to connect Translator to Gemini CLI and Antigravity via MCP.
+  - Bring Your Own Gemini 4 API key support across Flash-Lite, Hydrogen, Neon, and Carbon tiers.
+  - 1-click browser bookmarklet support (stage5-translator://open?url=...) to send any video URL straight into Translator without interrupting open work.
+  - Fixed pack-count mismatch when reopening checkout.
+  - Improved MCP v2 and long-video transcription reliability, faster 1080p YouTube exports, and cleaner job cancellation.
+ReleaseNotesUrl: https://github.com/mikey1384/translator/releases/tag/v1.36.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
