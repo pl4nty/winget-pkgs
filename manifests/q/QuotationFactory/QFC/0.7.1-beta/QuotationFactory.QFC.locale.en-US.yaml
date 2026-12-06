@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuotationFactory.QFC
+PackageVersion: 0.7.1-beta
+PackageLocale: en-US
+Publisher: Quotation Factory
+PublisherUrl: https://github.com/quotationfactory/qf_cli
+PublisherSupportUrl: https://github.com/quotationfactory/qf_cli/issues
+PackageName: Quotation Factory CLI
+PackageUrl: https://github.com/quotationfactory/qf_cli
+License: Proprietary
+LicenseUrl: https://github.com/quotationfactory/qf_cli
+Copyright: Copyright (c) Quotation Factory
+ShortDescription: CLI for the Quotation Factory / Rhodium24 manufacturing API.
+Description: A self-contained command-line tool for discovering, describing, and calling Quotation Factory / Rhodium24 API endpoints with structured JSON output.
+Moniker: qfc
+Tags:
+- api
+- cli
+- manufacturing
+- qfc
+- quotation-factory
+- rhodium24
+ReleaseNotes: |-
+  0.7.1-beta - 2026-12-05
+
+  Changed
+  - Synced the MCP surface map and skills to the current QF backend and Manufacturing Toolkit (MTK) APIs (reviewed against the live UAT/dev specs and the MetalHeaven / ManufacturingToolkit repos at their latest remote HEADs).
+    - Surface map: mapped two newly-emitted OpenAPI tags — RfqCodeLists (UBL/SCSN code lists at /api/ubl/code-lists/qf-services) to the shared base surface, and ScsnValidationFindings (cross-party admin SCSN validation findings on the Document Exchange API) to the system surface. SurfaceMap.KnownTags is now 144.
+    - MTK party-spec fixture refreshed to MTK master (HEAD 9369d2c84): welding approve/accept, estimate export and all weld-profile writes became employee-only and were dropped from the party-scoped doc; the new party routes GET …/welds/review and DELETE …/machining-workbooks/{templateId} were added (211 → 204 operations).
+
+  Skills
+  - qf-welding-estimation — documented the employee-only split (item accept, estimate/export, weld-sequence ?approve=true, and every weld-profile write), pointed party users at welds/qf-export, and added the new welds/review read.
+  - qf-cnc-cases — added the recognizedProcessType case-list field; qf-cnc-machining-estimation — added the estimator-version delete route.
+  - qf-materials — JSON article import (POST …/settings/article/import, full sync); qf-suppliers — address-book bulk upsert (POST …/settings/addressbook/upsert); qf-users — the system user-directory console and GetParties account-type/paging filters; qf-supply-chain — the qf-services UBL code list for mapping steps to SCSN services.
+ReleaseNotesUrl: https://github.com/QuotationFactory/QF_CLI/releases/tag/v0.7.1-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
