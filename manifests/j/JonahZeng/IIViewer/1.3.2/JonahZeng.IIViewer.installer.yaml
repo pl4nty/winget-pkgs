@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JonahZeng.IIViewer
+PackageVersion: 1.3.2
+Scope: machine
+ReleaseDate: 2026-11-28
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\IIViewer'
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  InstallerUrl: https://github.com/JonahZeng/IIViewer/releases/download/v1.3.2/IIViewer-1.3.2-win-amd64.exe
+  InstallerSha256: 2231AF831B7C02EBC2D64833A439E6839D7CA41E954F2B4343E210B54246F462
+  ProductCode: IIViewer
+  AppsAndFeaturesEntries:
+  - ProductCode: IIViewer
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/JonahZeng/IIViewer/releases/download/v1.3.2/IIViewer-1.3.2-win-amd64.msi
+  InstallerSha256: E455B82C983DA7CFDF3D6DF0B9626476641D7E025EFB907ACF49E46F70BF080E
+  InstallerSwitches:
+    InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+  ProductCode: '{F2978F85-A0B0-4B74-934A-B1E0925B641D}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{F2978F85-A0B0-4B74-934A-B1E0925B641D}'
+    UpgradeCode: '{974511F3-FE4B-401B-97A5-E66390E16772}'
+ManifestType: installer
+ManifestVersion: 1.28.0
