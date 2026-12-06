@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JetBrains.PyCharm.Community
+PackageVersion: 2025.2.6.4
+PackageLocale: en-US
+Publisher: JetBrains s.r.o.
+PublisherUrl: https://www.jetbrains.com/
+PublisherSupportUrl: https://www.jetbrains.com/support/
+PrivacyUrl: https://www.jetbrains.com/legal/docs/privacy/privacy/
+Author: JetBrains s.r.o.
+PackageName: PyCharm Community Edition
+PackageUrl: https://www.jetbrains.com/pycharm/
+License: Apache-2.0
+LicenseUrl: https://github.com/JetBrains/intellij-community/blob/master/LICENSE.txt
+Copyright: Copyright © 2000-2026 JetBrains s.r.o.
+ShortDescription: The Python IDE for Professional Developers
+Description: The Python & Django IDE with intelligent code completion, on-the-fly error checking, quick-fixes, and much more...
+Moniker: pycharm-community
+Tags:
+- code
+- coding
+- develop
+- development
+- django
+- programming
+- python
+ReleaseNotes: |-
+  A mitigation for Java4Shell (CVE-2026-114938) was added in this release.
+  SubsystemTypeLinkSummary
+  Build. MavenPerformanceIDEA-383229Memory leak at MavenProjectsTree
+  BugIDEA-383647High memory usage and freezing opening large Maven projects in 2025.2.6+ (at MavenProjectsManager#initProjectsTree)
+ReleaseNotesUrl: https://youtrack.jetbrains.com/articles/PY-A-233538656
+Documentations:
+- DocumentLabel: Learn PyCharm
+  DocumentUrl: https://www.jetbrains.com/pycharm/learn/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
