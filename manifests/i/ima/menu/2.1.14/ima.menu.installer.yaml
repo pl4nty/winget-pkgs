@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ima.menu
+PackageVersion: 2.1.14
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{C6E2E1A4-F2D7-4B5C-9E4B-8E2E8C2B3F6D}_is1'
+ReleaseDate: 2026-11-24
+AppsAndFeaturesEntries:
+- DisplayVersion: 2.0.0.3
+  ProductCode: '{C6E2E1A4-F2D7-4B5C-9E4B-8E2E8C2B3F6D}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\iMA Menu'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/iMAboud/iMA-Menu/releases/download/2.1.14/iMA.Menu.exe
+  InstallerSha256: 93CFF3F04CF463636E379F5D12E37C68B04BD6055279CEBE8AE1F41A2A4446EF
+ManifestType: installer
+ManifestVersion: 1.28.0
