@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TONresistor.TONBrowser
+PackageVersion: 2.9.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 5001dc94-7d21-5a3a-99c9-fb6969fe3c27
+ReleaseDate: 2026-12-01
+AppsAndFeaturesEntries:
+- Publisher: Digital Resistance
+  ProductCode: 5001dc94-7d21-5a3a-99c9-fb6969fe3c27
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\ton-browser'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TONresistor/Tonnet-Browser/releases/download/v2.9.0/TON-Browser-Setup-2.9.0.exe
+  InstallerSha256: 572F4C81DA5B1E44F6378FE74FD846E855F0B0D9B2ABF18E14C3F47BF8663E61
+ManifestType: installer
+ManifestVersion: 1.28.0
