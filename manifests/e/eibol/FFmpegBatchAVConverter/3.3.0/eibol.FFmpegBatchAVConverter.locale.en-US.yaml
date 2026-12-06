@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: eibol.FFmpegBatchAVConverter
+PackageVersion: 3.3.0
+PackageLocale: en-US
+Publisher: Eibolsoft
+PublisherUrl: https://github.com/eibols/ffmpeg_batch
+PublisherSupportUrl: https://github.com/eibols/ffmpeg_batch
+PackageName: FFmpeg Batch AV Converter
+PackageUrl: https://github.com/eibols/ffmpeg_batch
+License: LGPL-2.1
+LicenseUrl: https://github.com/eibols/ffmpeg_batch/blob/master/LICENSE.md
+ShortDescription: FFmpeg Batch AV Converter is a free universal audio and video encoder.
+Description: FFmpeg Batch AV Converter is a free universal audio and video encoder, that allows to use the full potential of ffmpeg command line with a few mouse clicks in a convenient GUI with drag and drop, progress information.
+Tags:
+- aac
+- ac3
+- audio
+- batch
+- converter
+- eac3
+- encode
+- encoder
+- ffmpeg
+- flac
+- h264
+- h265
+- mp4
+- nvenc
+- opus
+- video
+ReleaseNotes: |-
+  • Tested with ffmpeg.exe 9.0.2
+  • Fixed several yt-dlp issue parsing and downloading YouTube playlists.
+  • Fixed a few erratic settings not preserved after installer updates. (From this version on. Current settings are at %localappdata%\Eibolsoft\user.config).
+  • GPU decoders list pupulated on click.
+  • Fixed wrong message displayed during video preset wizard.
+ReleaseNotesUrl: https://github.com/eibols/ffmpeg_batch/releases/tag/3.3.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/eibols/ffmpeg_batch
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
