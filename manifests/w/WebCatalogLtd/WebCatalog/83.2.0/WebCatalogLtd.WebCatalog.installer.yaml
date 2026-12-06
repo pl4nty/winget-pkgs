@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WebCatalogLtd.WebCatalog
+PackageVersion: 83.2.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: b01e1943-3cfe-5544-b2f5-e3a47fbf35a6
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- DisplayName: WebCatalog 83.2.0
+  ProductCode: b01e1943-3cfe-5544-b2f5-e3a47fbf35a6
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\WebCatalog'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn-2.webcatalog.io/webcatalog/WebCatalog%20Setup%2083.2.0.exe
+  InstallerSha256: 02A570F79C50F779B5D967D5B98AD4AB749FBD9155BE9F3590B7A847CE68D26E
+ManifestType: installer
+ManifestVersion: 1.28.0
