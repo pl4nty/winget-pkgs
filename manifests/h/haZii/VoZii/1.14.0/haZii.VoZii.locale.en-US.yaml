@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: haZii.VoZii
+PackageVersion: 1.14.0
+PackageLocale: en-US
+Publisher: haZii.org
+PublisherUrl: https://hazii.org/
+PublisherSupportUrl: https://github.com/haZiinstinct/VoZii/issues
+PackageName: VoZii
+PackageUrl: https://github.com/haZiinstinct/VoZii
+License: Proprietary
+LicenseUrl: https://github.com/haZiinstinct/VoZii/blob/master/LICENSE
+Copyright: (c) 2026 haZii.org
+ShortDescription: Local voice-to-text for Windows — hold a hotkey, speak, done.
+Description: |-
+  VoZii turns speech into text anywhere on Windows. Hold a hotkey (or toggle
+  with auto-stop on silence), speak, and the transcribed text is inserted into
+  the active application. Transcription runs entirely on your machine via
+  whisper.cpp (CUDA, Vulkan or CPU) — no audio ever leaves your PC. Features
+  include 9 UI languages, custom vocabulary, dictation history, an optional
+  local AI post-processing step via Ollama, and automatic model download on
+  first run.
+Moniker: vozii
+Tags:
+- dictation
+- offline
+- speech-recognition
+- speech-to-text
+- transcription
+- voice
+- whisper
+ReleaseNotes: |-
+  Highlights
+  - ~4,5× schnellerer Fensterstart (~2,1 s gespart): Ollama-Check läuft jetzt asynchron über 127.0.0.1 statt den Start synchron zu blockieren.
+  - ~150–200 ms weniger Latenz pro Diktat: Sofortige Zwischenablage-Prüfung ohne pauschales 150-ms-Sleep + In-Memory-Audio-Pipeline (kein WAV-Umweg über die Festplatte für whisper-server und Parakeet).
+  - ~10 MB schlankere VoZii.exe (~40 MB statt 50 MB, 71 % weniger entpackte Dateien): Ungenutzte PIL-Codecs (_avif, _webp, _imagingcms), 28 ungenutzte onnx_asr-Präprozessoren, pyperclip, 32-Bit-PortAudio und Tcl-Ballast entfernt.
+  - Bluetooth-Modus („Mikrofon im Leerlauf freigeben“): Gibt den Audio-Stream nach 30 s Inaktivität frei, sodass Bluetooth-Headsets im Stereo-Modus (A2DP) bleiben und das Windows-11-Mikrofonsymbol im Leerlauf verschwindet.
+  - Schöneres Overlay & Tray: 1-px-Kontur, Live-Timer (REC 0:04) + 4-Balken-Pegelanzeige, dynamische Vorschau-Breite, Per-Monitor-DPI; 2× supersampled Tray-Icon, Linksklick öffnet Einstellungen, Anzeige der aktiven Engine inkl. Sparmodus-Status.
+  - Aufgeräumte Oberfläche & Arabisch-Fix: Leere Fortschrittsbalken erst bei Aktivität sichtbar, bündige Dropdowns, Auto-Stop nur im Umschalt-Modus; Arabisch nutzt jetzt Segoe UI für native Rechts-nach-Links-Wortreihenfolge.
+
+  Behoben
+  - Ctrl+<Buchstabe>-Hotkeys unter Windows: Ctrl+R, Ctrl+K usw. (sowie Shift+<Ziffer>) funktionieren jetzt sauber über den Virtual-Key-Code; Escape bricht die Hotkey-Aufnahme ab.
+  - Windows-11-Zwischenablage-Privatsphäre: Temporäre Diktate setzen ExcludeClipboardContentFromMonitorProcessing, CanIncludeInClipboardHistory = 0 und CanUploadToCloudClipboard = 0 (kein Win+V-Verlauf, kein Cloud-Sync). Restore nutzt GetClipboardSequenceNumber() und schützt den Originalinhalt auch bei schnellen Doppel-Diktaten.
+  - Download-Resume & Proxy-Härtung: HTTP-416-Recovery, garantiertes Socket-Close, Streaming-SHA256 ohne zweites Einlesen bei 100 %, Proxy-Bypass für lokale whisper-server- & Ollama-Calls.
+  - Stabilität & Ressourcen: Thread-Lock im HotkeyManager inkl. Toggle-Stuck-Recovery, CloseHandle für das Windows-Job-Object, gc.collect() beim Parakeet-Shutdown, sofortiges Abbrechen laufender Downloads/Mikrofontests beim Fensterschließen, 10-min-Aufnahme-Schutzgrenze, vulkan-1.dll-Check für AMD, sofortige Fehlermeldung beim ersten Fehler, verbesserter mehrsprachiger Halluzinationsfilter + Tot-Stille-Abkürzung, Ollama-Kürzungsschutz & sicherer Temp-Ordner.
+ReleaseNotesUrl: https://github.com/haZiinstinct/VoZii/releases/tag/v1.14.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
