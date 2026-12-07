@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WinStep.Nexus
+PackageVersion: '26.11'
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: NexusSetup.exe
+Scope: machine
+ProductCode: Winstep Xtreme_is1
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- ProductCode: Winstep Xtreme_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Winstep'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://winstep.net/versions/v26.11/nexus.zip
+  InstallerSha256: AE0C73C069D65B33CA173CB3F27DF0E7F7922E145D8554E6B90C73B7D899E9C6
+ManifestType: installer
+ManifestVersion: 1.28.0
