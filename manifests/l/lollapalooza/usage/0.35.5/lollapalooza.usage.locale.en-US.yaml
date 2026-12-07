@@ -1,0 +1,57 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.35.5
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Added
+  - You can now pick usage's interface language. A new "Language" submenu in the menu bar (and the Windows panel and taskbar menus) switches between the supported languages right away. On macOS, System Settings can also set a language for usage alone. The order is: the USAGE_LANG environment variable, then your menu choice, then the system language. LANG=C and LANG=POSIX are ignored, so they no longer override your choice or the system language.
+  - The Windows taskbar label can show up to four services at once. Taskbar Services in the tray menu and the panel menu lists Claude, Codex, Antigravity, Grok and Muse as checkboxes; pick one to four. Two stack in one column and three or four sit in two columns of two rows, each in its own warning color. With nothing picked the label still follows Tray Display Source. With two or more services the text shrinks from 10 pt to 8 pt so two rows fit the taskbar; a single service keeps 10 pt.
+  - The Windows tray can count quota used instead of quota left. The tray icon and the taskbar quota label always showed the percentage left, which reads backwards next to the status line, the panel and Claude Code itself, which all count up. Tray Number → Quota Left / Quota Used in the tray menu and the panel menu switches between them; Quota Left stays the default. The taskbar label now says which one it is, for example Claude: 40% left or Claude: 60% used. Only the number changes: the color still turns amber at 50% left and red at 20% left, so red means the same thing either way.
+
+  Fixed
+  - The Windows taskbar shows when Antigravity's weekly quota runs out. It counts down to the reset when the time is known. Otherwise it shows 0% left or 100% used. Hover text and the taskbar label also agree on how much quota you've used.
+  - On macOS, Follow System uses your first supported language. If usage doesn't support your first choice, it checks the rest of your language list before using English.
+  - Claude's status line now shows how much of the full context window you've used. With Claude Code's default settings, the status line showed the wrong percentage and overestimated the token count. It now uses the actual token count and marks where Claude will automatically compact the conversation on the progress bar.
+  - Antigravity CLI no longer opens a browser sign-in page when usage runs it in the background. If the network dropped right after a wake-up, agy could fail to refresh its token and open a sign-in tab on its own; the offline check could not catch this because the network was still up when the check ran. usage now puts do-nothing open and xdg-open stand-ins first on agy's PATH, so it only prints the URL and exits with an error, which usage already reads as "signed out". Signing in from your own terminal is unaffected.
+  - The "update available" and "shared mode" prompts no longer freeze usage either. Like the "What's New" notice fixed in 0.35.4, they were dialogs that held the whole app until someone clicked them; the shared-mode prompt even kept the menu bar icon from appearing at launch, and came back on every launch if usage was quit before it was answered. Both now use the same floating window: it shows on every Space, does not take keystrokes from the app you are typing in, and Escape or the close button counts as "Later" for the update prompt. (#457)
+  - A hidden Muse card no longer leaves an old Muse reading in front of Claude. Hiding the card used to stop every Muse check, so the last reading never updated, and the status line hint and usage status --json kept showing it as current; after a Muse plan ended, Claude was told Muse still had quota until the old reset time passed. Hiding the card now only hides it: usage keeps running the free muse usage check, the same way Codex, Antigravity and Grok keep updating while hidden, and still never runs the muse exec probe that spends quota. Once Muse answers that the plan has ended, usage stops asking until Muse is used again or usage restarts, instead of checking every 5 minutes for good.
+  - Hiding a card now also silences its quota notifications. Hiding Claude, Codex, Antigravity or Muse used to hide only the card; its "almost used up", "used up" and "quota is back" notifications still arrived. They now stop while the card is hidden. usage keeps tracking the quota in the background, so showing the card again does not replay notifications from while it was hidden.
+
+  繁體中文
+
+  新增
+  - 現在可以自己選 usage 的介面語言。 選單列（以及 Windows 面板和工作列選單）多了「語言」子選單，選了立即切換。macOS 也可以在系統設定裡單獨指定 usage 的語言。判斷順序是：環境變數 USAGE_LANG、選單選擇、系統語言。LANG=C、LANG=POSIX 會被忽略，不會再蓋掉你的選擇或系統語言。
+  - Windows 工作列額度可以同時顯示最多四個服務。 系統匣選單和面板選單的 工作列顯示的服務 會列出 Claude、Codex、Antigravity、Grok 和 Muse，可勾選一到四個。兩個時上下排成一欄，三或四個時排成兩欄兩列，各自用自己的警示顏色。沒有勾選時，工作列額度仍跟著「系統匣顯示來源」。顯示兩個以上服務時，字體從 10 pt 縮為 8 pt，讓兩列放得進工作列；只顯示一個時維持 10 pt。
+  - Windows 系統匣可以改顯示「已用」而不是「剩餘」額度。 系統匣圖示和工作列額度一直顯示剩下多少百分比，跟狀態列、面板和 Claude Code 本身都是往上數的顯示方式相反。現在系統匣選單和面板選單的 系統匣數字 → 剩餘額度／已用額度 可以切換，預設仍是剩餘額度。工作列額度也會標明是哪一種，例如 Claude: 剩 40% 或 Claude: 已用 60%。只有數字會變：顏色還是剩 50% 變黃、剩 20% 變紅，所以兩種模式下紅色的意思都一樣。
+
+  修正
+  - Antigravity 的每週額度用完時，Windows 工作列會顯示正確的額度。 知道重設時間就顯示倒數，否則顯示剩 0% 或已用 100%。滑鼠提示與工作列標籤也會顯示相同的已用百分比。
+  - macOS 的「跟隨系統」會選用你偏好清單裡第一個支援的語言。 如果 usage 不支援首選語言，會接著查看清單上的其他語言，都不支援才用英文。
+  - Claude 狀態列現在顯示整個對話窗用了多少。 使用 Claude Code 預設設定時，狀態列原本會顯示錯誤的百分比，也高估了 token 數。現在改用實際用量計算，並在進度條上標出 Claude 會自動壓縮對話的位置。
+  - usage 在背景執行 Antigravity CLI 時，不會再自己開瀏覽器登入頁。 喚醒後網路不穩時，agy 更新 token 失敗會自己開出登入分頁；離線偵測擋不住這種情況，因為偵測當下網路還通。現在 usage 在 agy 的 PATH 最前面放不做事的 open 和 xdg-open，讓它只印出網址並以錯誤結束，usage 本來就會把這種結果判成「已登出」。你自己在終端機登入不受影響。
+  - 「發現新版」和「啟用共存模式」提示也不會再讓 usage 卡住。 它們跟 0.35.4 修好的「更新內容」視窗一樣，是不按掉、整個 app 就停著等的對話框；共存模式提示甚至會讓選單列圖示在啟動時出不來，沒回答就關掉 usage 的話，每次啟動都會再跳。現在兩個都改用同一種浮動視窗：每個桌面都看得到，不會搶走你正在打字的 app 的按鍵；「發現新版」按 Escape 或關閉鈕等於「稍後再說」。(#457)
+  - 隱藏 Muse 卡片後，Claude 不會再看到過期的 Muse 額度。 以前隱藏卡片會讓 usage 完全不查 Muse，最後一次的讀數就停在原地，每則訊息前的額度提示和 usage status --json 卻把它當成現況；Muse 包月結束後，Claude 會以為 Muse 還有額度，直到舊的重置時間過了才消失。現在隱藏只是不顯示：usage 照樣跑免費的 muse usage 檢查，跟 Codex、Antigravity、Grok 隱藏時照常更新一樣，而且仍然不會跑會花額度的 muse exec。Muse 回報包月已結束後，usage 就不再每 5 分鐘一直問，等你再用 Muse 或重開 usage 才會再查一次。
+  - 隱藏卡片後，那家的額度通知也不會再跳。 以前隱藏 Claude、Codex、Antigravity 或 Muse 只會藏起卡片，「快用完」「用完了」「額度回來」的通知照樣跳。現在卡片隱藏期間不送這些通知；usage 仍在背景追蹤額度，所以重新顯示卡片時，不會補跳隱藏期間的舊通知。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.35.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
