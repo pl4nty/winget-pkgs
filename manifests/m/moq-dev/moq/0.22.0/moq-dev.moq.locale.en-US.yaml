@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: moq-dev.moq
+PackageVersion: 0.22.0
+PackageLocale: en-US
+Publisher: moq-dev
+PublisherUrl: https://github.com/moq-dev
+PublisherSupportUrl: https://github.com/moq-dev/moq/issues
+PackageName: moq
+PackageUrl: https://moq.dev/
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/moq-dev/moq/blob/main/LICENSE-MIT
+ShortDescription: Command-line tool to publish and subscribe to Media over QUIC broadcasts.
+Moniker: moq
+Tags:
+- media
+- moq
+- quic
+- streaming
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
