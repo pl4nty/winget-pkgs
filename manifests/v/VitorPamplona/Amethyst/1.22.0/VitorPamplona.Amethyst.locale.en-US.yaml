@@ -1,0 +1,135 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: VitorPamplona.Amethyst
+PackageVersion: 1.22.0
+PackageLocale: en-US
+Publisher: Vitor Pamplona
+PublisherUrl: https://github.com/vitorpamplona
+PublisherSupportUrl: https://github.com/vitorpamplona/amethyst/issues
+Author: Vitor Pamplona
+PackageName: Amethyst
+PackageUrl: https://github.com/vitorpamplona/amethyst
+License: MIT
+LicenseUrl: https://github.com/vitorpamplona/amethyst/blob/main/LICENSE
+Copyright: Copyright (c) Vitor Pamplona
+CopyrightUrl: https://github.com/vitorpamplona/amethyst/blob/main/LICENSE
+ShortDescription: The all-in-one Nostr client
+Description: |-
+  A privacy-focused Nostr client. Built-in Tor support, the most configurable relay
+  system, encrypted messaging, zaps, marketplaces, live streams and complete data
+  sovereignty.
+Moniker: amethyst
+Tags:
+- decentralized
+- nostr
+- social
+- social-network
+ReleaseNotes: |-
+  What's Changed
+  - chore: sync amethyst-nostr cask to v1.21.0 by @github-actions[bot] in #4736
+  - chore: sync winget manifests to v1.21.0 by @github-actions[bot] in #4735
+  - chore: sync amy Homebrew formula to v1.21.0 by @github-actions[bot] in #4734
+  - chore: sync geode Homebrew formula to v1.21.0 by @github-actions[bot] in #4733
+  - feat(tools): Doom pad without USE in the middle, and no long-press buzz by @vitorpamplona in #4737
+  - fix(carts): play a cart whose server sent a re-compressed copy by @vitorpamplona in #4739
+  - fix(video): keep the file length when prefetching a video head by @davotoula in #4740
+  - feat: full-width layout for the notification activity cards by @vitorpamplona in #4741
+  - chore(flathub): build v1.21.0 by @vitorpamplona in #4742
+  - fix(desktop): zoom shows the full-resolution image, toward the cursor by @vitorpamplona in #4746
+  - feat(carts): play games that span several carts by @davotoula in #4743
+  - fix(commons): keep the cancelled re-encode test out of the shared temp folder by @davotoula in #4749
+  - fix(upload): say when an upload lands on another server; use a server's identical copy by @vitorpamplona in #4747
+  - feat(wallet): opt-in NWC wallet backup to relays by @dmnyc in #4745
+  - fix(ui): lighten the light-mode hover to a 2.2% wash by @vitorpamplona in #4751
+  - fix(nip46): don't lose a nostrconnect app's first request when pairing turns the signer on by @davotoula in #4750
+  - feat(highlights): name a highlight's source instead of a bare domain by @vitorpamplona in #4753
+  - fix(release): build the Flatpak bundle on branch stable by @vitorpamplona in #4754
+  - fix: keep the Notifications feed in the Indented layout by @vitorpamplona in #4755
+  - feat(carts): play game carts sent as encrypted chat attachments by @vitorpamplona in #4756
+  - Full-width notes: picture sized to its header, even spacing around media by @vitorpamplona in #4757
+  - feat(relays): relay settings save as you edit, back arrow instead of X/Save by @vitorpamplona in #4759
+  - fix: Sonar findings in the macOS JNI bridge and duplicated string literals by @davotoula in #4758
+  - feat(wallet): a batch of wallet screen improvements by @dmnyc in #4760
+  - fix(video): keep player taps and gestures working after recomposition by @vitorpamplona in #4761
+  - feat(desktop): "Draw through XWayland" setting, and Ctrl+Enter to post by @vitorpamplona in #4762
+  - Translations: fill cs, de, sv, pt-BR gaps and fix bare format placeholders by @davotoula in #4763
+  - feat(git): a code forge in the app: dashboard, review, merge, PRs, edits, private repos by @vitorpamplona in #4765
+  - feat: chat layout setting (bubbles, compact, open) and a pinned day indicator by @vitorpamplona in #4766
+  - feat: navigation layouts: stack, deck, tabs and windows by @vitorpamplona in #4764
+  - fix(napplet): bind the NAP channel to a per-document MessagePort by @dskvr in #4728
+  - fix(napplet): run the browser's shim only in the top frame by @vitorpamplona in #4767
+  - fix(ratings): render profile-mark ratings as the rated person by @davotoula in #4768
+  - fix(desktop): open modal file dialogs outside Compose's frame dispatcher by @vitorpamplona in #4771
+  - fix(desktop): don't close the window when Compose measures a closed popup by @vitorpamplona in #4770
+  - perf: compose only the drawer rows on screen, read nav labels when shown by @vitorpamplona in #4775
+  - perf(desktop): show the logged-in window sooner on a cold start by @vitorpamplona in #4774
+  - fix: startup follow-ups from the review of #4774 and #4775 by @vitorpamplona in #4776
+  - Translations: fill cs, de, sv, pt-BR gaps for git, chat layout and tabs/windows by @davotoula in #4777
+  - docs(changelog): v1.22.0 release notes by @vitorpamplona in #4778
+  - feat: show the file size on media held back by auto-download by @davotoula in #4779
+  - build: build against quartz main (JVM target 21, libschnorr256k1-kotlin) by @vitorpamplona in #4782
+  - fix(desktop): run the shutdown hooks on SIGTERM once Chromium has started by @vitorpamplona in #4783
+  - build(desktop): package the desktop app on JDK 25 by @vitorpamplona in #4780
+  - feat(desktop): ship class archives so packaged starts skip class loading by @vitorpamplona in #4781
+  - fix(cashu): redeem nutzaps in one swap per mint, only at the wallet's mints by @vitorpamplona in #4784
+  - feat(tor): auto-restart stuck Tor, Restart Tor button, opt-in progress notification by @greenart7c3 in #4772
+  - feat(desktop): in-app browser with NIP-07; web pages, napplets and nSites follow the screen layout by @vitorpamplona in #4785
+  - perf: take cache scans off the main thread while scrolling; git edits in the note header by @vitorpamplona in #4786
+  - fix(desktop): per-copy browser profile, caret and edit shortcuts in web pages by @vitorpamplona in #4787
+  - docs(desktop): Chromium sandbox spike (in-app browser phase 2) by @vitorpamplona in #4788
+  - feat(tor): "Applets and Websites" switch, off by default by @vitorpamplona in #4789
+  - fix(napplet): permission window fits its question, and Block names the app by @vitorpamplona in #4791
+  - fix(uploads): fast-start, leak-free privacy strip for video and audio via LightCompressor-enhanced 2.4.0 Mp4Sanitizer by @davotoula in #4790
+  - feat: make the compose signature per account and sync it via NIP-78 by @vitorpamplona in #4793
+  - fix(media-servers): show only missing recommended servers, name rows like their chips by @davotoula in #4792
+  - fix: open the tab context menu at the cursor by @vitorpamplona in #4794
+  - feat(desktop): open in the tabs layout, moving every install to it once by @vitorpamplona in #4795
+  - build: quartz at main (quartz#110), trust network keyed by the whole pubkey by @vitorpamplona in #4796
+  - feat: first-class NIPs - reader, official NIPs in-app, kind pages, NIPs screen, highlighted code by @vitorpamplona in #4797
+  - NIPs on the shared feed pattern, live subscriptions and audit fixes by @vitorpamplona in #4798
+  - feat: The Observer, AI agent keys (NIP-FA), scheduled tasks (NIP-FB) and Routstr by @vitorpamplona in #4799
+  - fix(drawer): wrap the follower count as a unit in a narrow drawer by @vitorpamplona in #4801
+  - feat(devtools): read-only, annotated JSON in the event inspector by @vitorpamplona in #4802
+  - feat(emoji): first-class custom emoji packs: card, browse, search, previews by @vitorpamplona in #4803
+  - fix(desktop): make the location picker, media FABs and composer checks work on desktop by @vitorpamplona in #4800
+  - refactor(cli): take read-only relayErrors/unpaged in fetch stream paths by @davotoula in #4805
+  - refactor: use check/require for the if-throw guards Sonar flagged by @davotoula in #4804
+  - fix: remove legacy MediaBrowserService action from PlaybackService by @mario7421 in #4807
+  - fix(geocache): pick a cache's location at the precision it publishes by @vitorpamplona in #4806
+  - feat(composer): share New Post's toolbar so every composer's tools sit under the text on desktop by @vitorpamplona in #4808
+  - fix(composer): consistent button labels, platform-neutral wording, capped image tiles, actions in the top bar by @vitorpamplona in #4811
+  - fix(now-playing): stop the other-apps listener pinning the process by @davotoula in #4810
+  - fix(concord): fold swept Control Planes off the main thread by @vitorpamplona in #4815
+  - Keep EOSE cursors with what holds the notes, and switch accounts at will by @vitorpamplona in #4809
+  - fix(desktop): show a placeholder for inline images of unknown size by @vitorpamplona in #4816
+  - fix(composer): keep a post the signer did not sign, and the composer open while it waits by @davotoula in #4819
+  - feat(agents): drive Claude Code and Codex from the desktop app by @vitorpamplona in #4812
+  - fix: send the app's User-Agent on requests that bypassed the HTTP factories by @vitorpamplona in #4820
+  - docs(skills): sharpen find-missing-translations and add a batch translation tool by @davotoula in #4822
+  - feat(composer): open composers as dialogs over the screen on wide windows by @vitorpamplona in #4813
+  - feat(uploads): media Studio for every composer and chat, with crop, trim and GIF editing by @vitorpamplona in #4821
+  - fix(nip46): ask before an app connects to the desktop bunker or signs by @vitorpamplona in #4824
+  - fix(studio): play the trim, trim short GIFs, label uploads, text above media by @vitorpamplona in #4825
+  - fix(claude-code): agent replies that read like Claude's own view by @vitorpamplona in #4826
+  - feat: share links point to Brainstorm and copy the note to its relay by @vitorpamplona in #4829
+  - feat(agents): keep the permission mode, selectable chat, faster Changes, AI Code naming by @vitorpamplona in #4830
+  - feat(agents): the chat's agent drafts the PR title and description by @vitorpamplona in #4831
+  - fix(studio): follow-ups to #4825: per-file trim length, cancellable Studio reads, cleanups by @davotoula in #4828
+  - test(uploads): record uploads in a thread-safe list in MediaTypeRefinementTest by @davotoula in #4835
+  - fix(composer): media cards stop blinking while typing; honest upload progress by @vitorpamplona in #4838
+  - fix(git): keep the pre-push tests and the app's git off an inherited repository by @davotoula in #4827
+  - fix(thread): plan the root query once a linked thread's root loads by @davotoula in #4836
+  - fix(tor): fetch the geohash relay directory through Tor, and only when needed by @vitorpamplona in #4840
+  - fix(search): clicking a picker suggestion picks it; End keeps the space after a chip by @vitorpamplona in #4841
+  - Load lost Blossom images from the author's other servers, and say why media failed by @vitorpamplona in #4843
+  - Desktop: NIP-46 connected-app details, Manage permissions link, nostrconnect:// links by @vitorpamplona in #4844
+  - fix(thread): drop hidden replies before the Web of Trust collapse by @davotoula in #4839
+  - Show a play button overlay on paused feed videos by @mario7421 in #4837
+  - fix(composer): the post editor, report and remaining create/edit screens open as composers by @vitorpamplona in #4845
+ReleaseNotesUrl: https://github.com/vitorpamplona/amethyst/releases/tag/v1.22.0
+Documentations:
+- DocumentLabel: Building
+  DocumentUrl: https://github.com/vitorpamplona/amethyst/blob/main/BUILDING.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
