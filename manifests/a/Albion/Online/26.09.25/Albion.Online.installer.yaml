@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Albion.Online
+PackageVersion: 26.09.25
+InstallerType: nullsoft
+Scope: machine
+InstallerSuccessCodes:
+- 1223
+UpgradeBehavior: install
+ProductCode: SandboxAlbionOnline
+ReleaseDate: 2026-09-25
+AppsAndFeaturesEntries:
+- ProductCode: SandboxAlbionOnline
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\AlbionOnline'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://live.albiononline.com/clients/albion-online-setup.exe
+  InstallerSha256: 840DA4BD4292177174E5F05E46C8425EAF21999F08A0901F6800A07D75455BD2
+ManifestType: installer
+ManifestVersion: 1.28.0
