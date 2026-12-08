@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Natthaphon-SNT.vibeKidbright
+PackageVersion: 3.7.7
+InstallerType: nullsoft
+Scope: user
+ProductCode: VibeKidbright IDE
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- Publisher: NECTEC Inc.
+  ProductCode: VibeKidbright IDE
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\VibeKidbright IDE'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Natthaphon-SNT/vibeKidbright/releases/download/v3.7.7/VibeKidbright.IDE_3.7.7_x64-setup.exe
+  InstallerSha256: 900C6E7BFCA566FD1A0C134E4917D3037FA4242611A41D43B6D62440AD17A18F
+ManifestType: installer
+ManifestVersion: 1.28.0

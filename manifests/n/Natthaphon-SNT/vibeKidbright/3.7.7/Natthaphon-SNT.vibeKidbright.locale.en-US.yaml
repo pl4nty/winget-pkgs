@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Natthaphon-SNT.vibeKidbright
+PackageVersion: 3.7.7
+PackageLocale: en-US
+Publisher: NTP
+PublisherUrl: https://github.com/Natthaphon-SNT
+PublisherSupportUrl: https://github.com/Natthaphon-SNT/vibeKidbright/issues
+PackageName: VibeKidbright IDE
+PackageUrl: https://github.com/Natthaphon-SNT/vibeKidbright
+License: MIT
+LicenseUrl: https://github.com/Natthaphon-SNT/vibeKidbright/blob/HEAD/LICENSE
+Copyright: Copyright © 2026 NECTEC Inc.
+ShortDescription: VibeKidbright IDE
+ReleaseNotes: |-
+  ดาวน์โหลดแบบโอเพนซอร์ส
+  VibeKidbright IDE ใช้ MIT License ดาวน์โหลดไฟล์ใน Assets ได้โดยไม่ต้องล็อกอิน GitHub
+  - Windows x64 เลือกไฟล์ _x64-setup.exe สำหรับติดตั้งในบัญชีปัจจุบัน มีภาษาไทยและอังกฤษ เลือกไดรฟ์ติดตั้งได้ ส่วน .msi เหมาะกับระบบติดตั้งซอฟต์แวร์ขององค์กร
+  - macOS ใช้ไฟล์ Universal .dmg สำหรับ Apple Silicon และ Intel
+  - Ubuntu 24.04 Desktop x64 ใช้ไฟล์ _amd64.deb
+  เปิด IDE และฐานความรู้ออฟไลน์ได้ก่อนติดตั้ง ESP-IDF ตั้งค่า SDK เมื่อต้องการ Build & Flash สำหรับ KidBright32
+  คู่มือการติดตั้ง · MIT License
+  ใช้ไฟล์ SHA256SUMS-*.txt ตรวจตัวติดตั้ง และดูรายละเอียดการทดสอบจากไฟล์ *-installation-check*.json ใน Assets
+  สถานะลายเซ็นของรุ่นนี้ — ตัวติดตั้ง Windows เป็น unsigned และแอป macOS ใช้ลายเซ็นแบบ ad-hoc โดยยังไม่ได้ notarize เครื่องที่จัดการโดยโรงเรียนหรือองค์กรอาจต้องให้ผู้ดูแลอนุญาตตามนโยบายของเครื่อง
+ReleaseNotesUrl: https://github.com/Natthaphon-SNT/vibeKidbright/releases/tag/v3.7.7
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/Natthaphon-SNT/vibeKidbright/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
