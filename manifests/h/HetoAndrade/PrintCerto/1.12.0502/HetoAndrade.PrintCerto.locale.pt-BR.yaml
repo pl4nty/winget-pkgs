@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HetoAndrade.PrintCerto
+PackageVersion: 1.12.0502
+PackageLocale: pt-BR
+Publisher: Hetoandrade
+PublisherUrl: https://www.hetoandrade.com.br/
+PublisherSupportUrl: https://github.com/hetoandrade/hetoandrade.github.io/issues
+PackageName: PrintCerto
+PackageUrl: https://www.hetoandrade.com.br/
+License: Proprietary
+ShortDescription: Captura de tela e anotacoes em imagens.
+ReleaseNotes: Adiciona a fila de envio no editor, com cancelamento pelo X e a opção Tentar novamente após cinco segundos. No Histórico, copia somente o link salvo.
+ReleaseNotesUrl: https://github.com/hetoandrade/hetoandrade.github.io/releases/tag/printcerto-v1.12.0502
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
