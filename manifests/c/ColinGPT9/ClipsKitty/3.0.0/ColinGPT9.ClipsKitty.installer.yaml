@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ColinGPT9.ClipsKitty
+PackageVersion: 3.0.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: ac7c952a-166a-556f-aa8b-2d34b5b618a4
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: ac7c952a-166a-556f-aa8b-2d34b5b618a4
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Clips Kitty'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ColinGPT9/clips-studio/releases/download/v3.0.0/ClipsKitty-Web-Setup-3.0.0.exe
+  InstallerSha256: 665A3D96757E01D56E7D9343055A033A3249E062F477538C084A97B597493792
+ManifestType: installer
+ManifestVersion: 1.28.0
