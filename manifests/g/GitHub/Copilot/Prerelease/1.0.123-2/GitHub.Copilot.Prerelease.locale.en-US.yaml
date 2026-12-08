@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Copilot.Prerelease
+PackageVersion: 1.0.123-2
+PackageLocale: en-US
+Publisher: GitHub, Inc.
+PublisherUrl: https://github.com/home/
+PublisherSupportUrl: https://support.github.com/
+PrivacyUrl: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+PackageName: Copilot CLI (Preview)
+PackageUrl: https://github.com/github/copilot-cli
+License: Proprietary
+LicenseUrl: https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms
+Copyright: Copyright (c) GitHub 2025. All rights reserved.
+CopyrightUrl: https://github.com/github/copilot-cli?tab=License-1-ov-file
+ShortDescription: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
+Description: GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow.
+Moniker: copilot-prerelease
+Tags:
+- cli
+- copilot
+- github
+ReleaseNotes: |-
+  Improved
+  - On supported Windows hosts, retry sandbox creation with narrower permissions when IT policy blocks it.
+  - When the sandbox blocks a command partway through, you can add the path and let Copilot continue without re-running the steps that already ran, and Copilot is told what happened
+  Fixed
+  - The footer no longer flashes the previous branch's pull request number or check counts when you switch branches or repositories.
+  - Keep valid generated session titles like "Bold Title in Android Apps", both when naming a new session and when running /rename without a name.
+  - On Linux and macOS, Copilot can find and open files with literal backslashes in their names even when glob and grep results are summarized.
+  - In sandboxed CLI sessions, grep and glob can now search extension SDK files and other session paths that were already readable with view.
+  - Steering the main conversation no longer causes sub-agents to stop waiting for their shell commands to finish, even if the main turn was waiting on an agent.
+  - Granting folder trust for the current session no longer triggers a false managed policy warning or leaves an extra session behind when resuming.
+  - Clear the Working indicator when a response finishes, even after conversation compaction.
+ReleaseNotesUrl: https://github.com/github/copilot-cli/releases/tag/v1.0.123-2
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/github/copilot-cli/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
