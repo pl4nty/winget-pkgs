@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenCLICollective.codereview-cli
+PackageVersion: 0.10.383
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: cr.exe
+  PortableCommandAlias: cr
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.383/cr_v0.10.383_windows_amd64.zip
+  InstallerSha256: D89746B425F4EF768E9E0A01EA3572CBACBD350BBFB22C14585460CF71E981FA
+- Architecture: arm64
+  InstallerUrl: https://github.com/open-cli-collective/codereview-cli/releases/download/v0.10.383/cr_v0.10.383_windows_arm64.zip
+  InstallerSha256: 0A5AF0B7E63CA8B8D5154375E3CF20C41C56BF970F0B45F844FD4FFAEB867DD7
+ManifestType: installer
+ManifestVersion: 1.28.0
