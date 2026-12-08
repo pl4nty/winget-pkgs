@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PrestoSoft.ExamDiff.Pro
+PackageVersion: 17.0.2.8
+PackageLocale: en-US
+Publisher: PrestoSoft LLC
+PublisherUrl: https://www.prestosoft.com/
+PublisherSupportUrl: https://www.prestosoft.com/ps_support.asp
+Author: PrestoSoft LLC
+PackageName: ExamDiff Pro
+PackageUrl: https://www.prestosoft.com/edp_examdiffpro.asp
+License: Proprietary
+LicenseUrl: https://www.prestosoft.com/ps_termsofservice.asp
+Copyright: Copyright © 1997-2025 PrestoSoft LLC
+CopyrightUrl: https://www.prestosoft.com/ps_termsofservice.asp
+ShortDescription: Visual File And Directory Comparison Tool
+Description: ExamDiff Pro is a powerful and easy-to-use file and directory comparison tool for Windows. It includes numerous helpful features for comparing and merging many kinds of files and folders – from source code to Office documents to Zip archives to files on remote computers. If you've been frustrated with other comparison utilities, you will find that ExamDiff Pro offers a much more user-friendly and customizable experience.
+Tags:
+- compare
+- diff
+- file
+- folder
+- merge
+- patch
+ReleaseNotes: |-
+  Build 17.0.2.8 (2026-12-06)
+  - Improvement: When a new build needs a paid upgrade, the Update Available dialog shows the upgrade price on a Purchase Upgrade button
+  - Improvement: Undo restores the selection and cursor position
+  - Improvement: The current line in text comparison/merge is outlined instead of shaded
+  - Improvement: Clearer wording of notification balloons and View Filters options
+  - Fix: Undo problems after re-comparing files or editing both of them, including a possible crash and block copies into the wrong lines
+  - Fix: Edits could be lost after changing view filters
+  - Fix: Redo of a block copy did not mark the file as modified
+  - Fix: Outside changes to compared files could be missed
+  - Fix: Delete Block after Replace Block could also delete the copied text in the other pane
+  - Fix: Multiple minor display fixes
+ReleaseNotesUrl: https://www.prestosoft.com/edp_buildhistory.asp#17.0
+PurchaseUrl: https://www.prestosoft.com/edp_purchase.asp
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
