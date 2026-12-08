@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BenModigell.Vibes
+PackageVersion: 1.4.7
+PackageLocale: en-US
+Publisher: Ben Modigell
+PublisherUrl: https://github.com/benmdg
+PublisherSupportUrl: https://github.com/benmdg/vibes-releases/issues
+PackageName: Vibes
+PackageUrl: https://github.com/benmdg/vibes-releases
+License: Proprietary
+Copyright: Copyright (c) Ben Modigell
+ShortDescription: DJ library organizer that sorts tracks by mood, energy, and technique.
+Description: |-
+  Vibes is a DJ library organizer that helps DJs sort and prepare tracks by mood,
+  energy, and technique. Native Windows app with a focused, dark UI and auto-updates.
+  Alternative to Rekordbox, Serato, Engine DJ, and Lexicon DJ for library preparation.
+Moniker: vibes
+Tags:
+- audio
+- dj
+- dj-software
+- library
+- mixing
+- music
+- playlist
+- tracks
+ReleaseNotes: |-
+  Analysis has a new engine: tracks analyse much faster in far less memory, and Auto-tag can now tag your whole library in one go.
+  New
+  - Analysis engine: tracks analyse much faster, in far less memory.
+  - Intel Macs: first Intel build, offered as a beta.
+  - Vibe model: new, faster model behind Auto-tag, Sound Match, duplicates.
+  - Batch Auto-tag: tag a selection or every untagged track.
+  - Analysis: Pause and Resume in the progress toast.
+  - Folder import: take BPM and key from file tags.
+  - Vibes search: filter vibe cards as you type.
+  - Missing files: Fix relinks files you moved.
+  - Find duplicates: a missing copy folds into the one you keep.
+  - Missing files: search a folder you pick, subfolders included.
+
+  Improved
+  - First launch: tracks re-analysed once in background, vibes retrained.
+  - Analysis accuracy: better bar starts, tempo octaves, cue points.
+  - Incomplete tracks: amber border, one automatic retry.
+  - Windows: old analysis takes over if the new engine cannot start.
+  - Tag import: genre and mood start ticked.
+  - Bulk vibes: picker stays open for several vibes.
+  - Sidebar: icons show page names on hover.
+  - Export cues: off by default, switch in Settings.
+  - Engine DJ: first export re-adds playlists, delete the old ones in Engine.
+  - macOS: now needs 13.6 or newer.
+
+  Fixed
+  - Watched folders: tracks on an unplugged drive could be deleted.
+  - Engine DJ export: replaced your own hot cues on pads.
+  - Remove missing: deleted tracks whose files had only moved.
+  - Cancelled rescan: could delete failed tracks with their vibes.
+  - Traktor export: Windows playlists imported empty, USB tracks duplicated.
+  - Undo: sets, chapters and categories reported undone but unchanged.
+  - Playback: seeking could stall playback or glitch the audio.
+ReleaseNotesUrl: https://github.com/benmdg/vibes-releases/releases/tag/v1.4.7
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
