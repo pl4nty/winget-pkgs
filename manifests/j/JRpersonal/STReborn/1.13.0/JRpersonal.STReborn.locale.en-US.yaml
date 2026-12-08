@@ -1,0 +1,160 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JRpersonal.STReborn
+PackageVersion: 1.13.0
+PackageLocale: en-US
+Publisher: JRpersonal
+PublisherUrl: https://github.com/JRpersonal
+PublisherSupportUrl: https://github.com/JRpersonal/streborn/issues
+PrivacyUrl: https://st-reborn.de/privacy/
+Author: Jens Roggenfelder
+PackageName: ST Reborn
+PackageUrl: https://st-reborn.de/
+License: Apache-2.0
+LicenseUrl: https://github.com/JRpersonal/streborn/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 Jens Roggenfelder
+ShortDescription: Cloud-free revival for Bose SoundTouch speakers. Unofficial community project, not affiliated with Bose.
+Description: |-
+  ST Reborn (STR) brings internet radio, Spotify Connect, the hardware preset keys and multiroom back to Bose SoundTouch speakers after the Bose cloud shutdown. The desktop app installs a small agent onto the speaker over your home network and then controls every speaker running STR, with no Bose cloud and no account.
+  STR is an independent open source project. It is not affiliated with, endorsed by or sponsored by Bose Corporation. Bose and SoundTouch are registered trademarks of Bose Corporation.
+Moniker: st-reborn
+Tags:
+- bose
+- internet-radio
+- multiroom
+- right-to-repair
+- soundtouch
+- speaker
+- spotify-connect
+ReleaseNotes: |-
+  STR v1.13.0
+  Built from commit: 9b4efa293a6563d6a582d1e6c0296aa4e63eff7b
+  Workflow run: https://github.com/JRpersonal/streborn/actions/runs/47716976781
+
+  What's changed in v1.13.0
+
+  New features
+  - An alarm can fade in, starting quiet and rising slowly to its volume (alarm)
+  - Pause alarms for a whole range of days in one step, for example over the holidays (alarm)
+  - "Update all speakers" shows on the Speakers page and in the sidebar whenever speakers need an update (app)
+  - A key's webhook can be set right in the key editor, next to Radio, Library and Spotify (app)
+  - A speaker that keeps losing a group's sound says so, with the usual cause (app)
+  - More hover tips in UI 2.0: full speaker names, which version an update brings, the volume and the key that plays (app)
+  - Music services shows each service on its own tab, so Deezer and the others are no longer hidden at the bottom (app)
+  - Music services shows fewer fold-out texts, the Spotify notes sit where they apply (app)
+  - Pointing at a speaker's picture shows its model (app)
+  - STR tells you when a Portable's battery no longer answers, instead of leaving you to search why it stays silent (app)
+  - Speaker settings get their own Display tab for the clock and display texts (app)
+  - The Speakers page in UI 2.0 opens on the selected speaker's settings, with tabs for groups and adding speakers (app)
+  - The radio search keeps only its search box, and the filters open from a button next to it, so the Radio page fits small laptop screens (app)
+  - The sleep timer can be set in the app, next to the alarms and in the player's More menu (app)
+  - The speaker list shows each speaker's Wi-Fi signal as a small symbol with one to three arcs (app)
+  - When Spotify refuses your account on the (STR) entry, the app says why, what still works, and how to ask Spotify support to enable it (app)
+  - When a Spotify key cannot play as asked, the app says why and what to do (app)
+
+  Fixes
+  - A speaker woken for a group comes back at the volume you set while it was off, not an older one (agent)
+  - "Show in Library" opens the folder a speaker plays from a key, not the one you browsed last (app)
+  - A key that holds a music library folder no longer plays its first song on repeat (app)
+  - A music library folder shows once in Recently played, not twice in a row (app)
+  - A music library playlist saved as a favourite plays all its tracks and shows up as Library (app)
+  - A permanent group says "Fixed group" in the speaker list right after you create it (app)
+  - A speaker that sets its own language straight back now says so, instead of reporting the new language as saved (app)
+  - Adding a Twonky media server by its address and port 9000 now finds it, also on a WD My Cloud NAS (app)
+  - Adding a media server by hand says when nothing answers at that address, instead of an error about the first path tried (app)
+  - An iHeartRadio login left over from the Bose app can be removed again, so you can sign in fresh (app)
+  - Copying keys to another speaker names the speaker they come from (app)
+  - In UI 2.0 a group that plays together no longer repeats "Playing" on every speaker, and the whole group is highlighted (app)
+  - In UI 2.0 the + of a speaker shows that it is joining the group and ignores a second click (app)
+  - In UI 2.0 the key tiles show bigger logos and names, and the Radio page scales cleanly in full screen (app)
+  - In UI 2.0 the power button sits apart from the music controls and is smaller (app)
+  - In UI 2.0 the speakers you control stand clearly apart from the others (app)
+  - In the UI 2.0 speaker list Play/Pause appears over the speaker's picture, so names keep their full width (app)
+  - Searching for speakers again sits in the speaker list, with a calmer animation (app)
+  - Short speaker names stay on one line in the UI 2.0 speaker list (app)
+  - Text on the blue update buttons is easier to read (app)
+  - The Deezer section names the speaker instead of "str-" and its address (app)
+  - The Spotify account to copy is named by the login it copies, not by the account the speaker plays right now (app)
+  - The Spotify account to copy says when an account's name is not known yet, instead of a bare "Login on" entry (app)
+  - The Wi-Fi symbol also shows on the SoundTouch 30, the Portable and the newer SoundTouch 20 (app)
+  - The details of a music library favourite no longer claim it was not reachable (app)
+  - A Spotify key restarts the engine at most once per press (spotify)
+  - A Spotify key whose account login Spotify refuses plays with the speaker's current account instead of leaving the speaker logged out (spotify)
+  - A key pressed while Spotify is still unreachable says to try again instead of asking for the Spotify app (spotify)
+  - A speaker whose Spotify engine lost its connection after a restart gets it back by itself instead of staying dead until a phone tap (spotify)
+  - When STR restarts a Spotify key that did not start, the song begins from the start instead of a minute in (spotify)
+
+  Downloads
+  ──────────────────────────────────────┬───────────────────────────
+  Platform                              │File
+  ──────────────────────────────────────┼───────────────────────────
+  Windows desktop app                   │STR-Windows.exe
+  ──────────────────────────────────────┼───────────────────────────
+  macOS desktop app                     │STR-macOS.dmg
+  ──────────────────────────────────────┼───────────────────────────
+  Linux desktop app (x86_64)            │STR-Linux-x64.tar.gz
+  ──────────────────────────────────────┼───────────────────────────
+  Linux desktop app (ARM64)             │STR-Linux-arm64.tar.gz
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .deb (Debian, Ubuntu, x86_64)   │STR-Linux-x64.deb
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .deb (Raspberry Pi OS, ARM64)   │STR-Linux-arm64.deb
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .rpm (Fedora, openSUSE, x86_64) │STR-Linux-x64.rpm
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .rpm (Fedora, openSUSE, ARM64)  │STR-Linux-arm64.rpm
+  ──────────────────────────────────────┼───────────────────────────
+  Stick agent (ARMv7l, real target)     │streborn-armv7l
+  ──────────────────────────────────────┼───────────────────────────
+  Stick agent (ARM64, reserve)          │streborn-arm64
+  ──────────────────────────────────────┼───────────────────────────
+  Stick agent (amd64, test rig)         │streborn-amd64
+  ──────────────────────────────────────┼───────────────────────────
+  Spotify sidecar (go-librespot, ARMv7l)│go-librespot-armv7l
+  ──────────────────────────────────────┼───────────────────────────
+  Checksums                             │SHA256SUMS
+  ──────────────────────────────────────┼───────────────────────────
+  Machine-readable                      │manifest.json
+  ──────────────────────────────────────┴───────────────────────────
+  The website at st-reborn.de fetches manifest.json to render the current download links. All file names are stable (no version in the name), so every file, the desktop apps included, has a permanent /releases/latest/download/<file> URL.
+
+  System requirements
+  ───────┬──────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows│Windows 10 or 11, 64-bit. The app uses Microsoft Edge WebView2; Windows 7 and 8 are not supported.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS  │macOS 12 Monterey or newer.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  Linux  │64-bit (x86_64) with WebKitGTK (webkit2gtk 4.x) on a current glibc-based distribution.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  Speaker│Bose SoundTouch 10, 20, 30 or Portable on the final Bose firmware (27.0.6).
+  ───────┴──────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Verify your download
+  Every binary in this release is attested by GitHub's build provenance system.
+  # SHA256 checksum
+  sha256sum -c SHA256SUMS
+  # Sigstore attestation (requires GitHub CLI)
+  gh attestation verify STR-Windows.exe --owner JRpersonal
+
+  Code signing
+  Windows: signed with a Certum Open Source code signing certificate. SmartScreen may still warn while the signature builds download reputation.
+  macOS: signed with a Developer ID certificate and notarized by Apple. The app and the disk image each carry a stapled ticket, so Gatekeeper opens them without a warning, offline included.
+  Any warning you do see, and the exact click path past it, is documented on the website Verify page.
+
+  VirusTotal scan
+  Each binary in this release is uploaded to VirusTotal on build, so the unsigned apps' heuristic false-positives are checkable. Live reports for this exact build:
+  ───────────┬───────────────
+  Platform   │Report
+  ───────────┼───────────────
+  Windows    │VirusTotal
+  ───────────┼───────────────
+  macOS      │VirusTotal
+  ───────────┼───────────────
+  Linux x64  │VirusTotal
+  ───────────┼───────────────
+  Linux ARM64│VirusTotal
+  ───────────┴───────────────
+ReleaseNotesUrl: https://github.com/JRpersonal/streborn/releases/tag/v1.13.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
