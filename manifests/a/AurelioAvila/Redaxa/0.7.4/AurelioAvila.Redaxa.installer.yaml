@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AurelioAvila.Redaxa
+PackageVersion: 0.7.4
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: install
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Redaxa'
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  InstallerUrl: https://dl.pctweaker.app/redaxa/v0.7.4/Redaxa_0.7.4_x64-setup.exe
+  InstallerSha256: C02B3E1F97C27016A40F63B0072D7B0A25551E92B7C04FDBCC2B26918F8B4CD2
+  ProductCode: Redaxa
+  AppsAndFeaturesEntries:
+  - ProductCode: Redaxa
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://dl.pctweaker.app/redaxa/v0.7.4/Redaxa_0.7.4_x64_en-US.msi
+  InstallerSha256: A284DBE96584B44A1DC0272EC6B1654253BAC2949C0D8173E7E5D7DF12676196
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{CF5B8065-3CB1-419B-B486-4BBF4EE1FFB4}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{CF5B8065-3CB1-419B-B486-4BBF4EE1FFB4}'
+    UpgradeCode: '{AF31813D-1A12-53E0-8D31-4FC62E80FD3B}'
+ManifestType: installer
+ManifestVersion: 1.28.0
