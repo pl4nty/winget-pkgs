@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: VitorPamplona.Amethyst
+PackageVersion: 1.22.2
+PackageLocale: en-US
+Publisher: Vitor Pamplona
+PublisherUrl: https://github.com/vitorpamplona
+PublisherSupportUrl: https://github.com/vitorpamplona/amethyst/issues
+Author: Vitor Pamplona
+PackageName: Amethyst
+PackageUrl: https://github.com/vitorpamplona/amethyst
+License: MIT
+LicenseUrl: https://github.com/vitorpamplona/amethyst/blob/main/LICENSE
+Copyright: Copyright (c) Vitor Pamplona
+CopyrightUrl: https://github.com/vitorpamplona/amethyst/blob/main/LICENSE
+ShortDescription: The all-in-one Nostr client
+Description: |-
+  A privacy-focused Nostr client. Built-in Tor support, the most configurable relay
+  system, encrypted messaging, zaps, marketplaces, live streams and complete data
+  sovereignty.
+Moniker: amethyst
+Tags:
+- decentralized
+- nostr
+- social
+- social-network
+ReleaseNotes: |-
+  What's Changed
+  - chore: sync amethyst-nostr cask to v1.22.1 by @github-actions[bot] in #5073
+  - chore: sync winget manifests to v1.22.1 by @github-actions[bot] in #5072
+  - chore: sync amy Homebrew formula to v1.22.1 by @github-actions[bot] in #5071
+  - chore: sync geode Homebrew formula to v1.22.1 by @github-actions[bot] in #5070
+  - build: move geode's image, Flathub, the agent image and iOS builds to JDK 25 by @vitorpamplona in #5074
+  - fix(note): leave hidden replies out of the reply count by @davotoula in #5065
+  - fix(tor): stop Tor and progress notification from getting stuck in background by @greenart7c3 in #5075
+  - docs(agents): build and test on all three platforms, translate every string, slim AGENTS.md by @vitorpamplona in #5077
+  - fix(ios): declare the app's encryption exempt for App Store Connect by @vitorpamplona in #5076
+  - fix(desktop): keep machine code out of the Linux portable AOT cache by @vitorpamplona in #5078
+  - fix(ios): prune the cache on memory warnings, backgrounding and near the memory limit; quartz 2.35.1 by @vitorpamplona in #5079
+  - build: dependency updates (Coil 3.7.0, nucleus 3.0.4, appfunctions 1.0.0, mls-kmp 1.6.0, marmot-kmp 3.5.0, …) by @vitorpamplona in #5082
+  - fix(dvm): listen for a DVM's reply in a subscription of its own by @davotoula in #5080
+  - feat(assistant): raw Nostr relay and Blossom tools, high and low level by @vitorpamplona in #5081
+  - chore(release): v1.22.2 by @vitorpamplona in #5083
+ReleaseNotesUrl: https://github.com/vitorpamplona/amethyst/releases/tag/v1.22.2
+Documentations:
+- DocumentLabel: Building
+  DocumentUrl: https://github.com/vitorpamplona/amethyst/blob/main/BUILDING.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

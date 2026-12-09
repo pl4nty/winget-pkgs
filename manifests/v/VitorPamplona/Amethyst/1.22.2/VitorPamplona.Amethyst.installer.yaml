@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VitorPamplona.Amethyst
+PackageVersion: 1.22.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{16D7708A-2F37-328C-ABCB-821EF40427CE}'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- Publisher: Amethyst Contributors
+  ProductCode: '{16D7708A-2F37-328C-ABCB-821EF40427CE}'
+  UpgradeCode: '{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Amethyst'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vitorpamplona/amethyst/releases/download/v1.22.2/amethyst-desktop-1.22.2-windows-x64.msi
+  InstallerSha256: 2A5DB2229492269F1B0A32AD4E9F0225C95721FA6404AC35D89776E3EAC19DC5
+ManifestType: installer
+ManifestVersion: 1.28.0
