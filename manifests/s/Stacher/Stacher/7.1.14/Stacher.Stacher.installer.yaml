@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stacher.Stacher
+PackageVersion: 7.1.14
+InstallerType: exe # Squirrel
+Scope: user
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+UpgradeBehavior: install
+ProductCode: Stacher7
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- DisplayName: Stacher7
+  ProductCode: Stacher7
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Stacher7'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://s7-releases.stacher-cloud.com/s7-releases/stacher-7.1.14-setup.exe
+  InstallerSha256: 7EC36E1F73C7CAD933D0BDFD7F37C210696287CC03FD2568083D1A3B42BCFEB9
+ManifestType: installer
+ManifestVersion: 1.28.0
