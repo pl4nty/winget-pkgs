@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VCCLive.VCCLiveDesk
+PackageVersion: 8.139.0.0
+InstallerType: wix
+Scope: machine
+ProductCode: '{7206302B-86FD-48DD-B7BE-7BF22A8833C9}'
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- ProductCode: '{7206302B-86FD-48DD-B7BE-7BF22A8833C9}'
+  UpgradeCode: '{5B75CEF4-B363-4F61-954D-4BDFB42C7BFF}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\VCC Live\VCC Live Desk'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://storage.googleapis.com/client-installing/WINNT_x86/vcc-client.msi
+  InstallerSha256: 4776B513BEF822A31F8D5D4D7CF232AE1EA6F642584EC0E0360049EF11D87AA0
+ManifestType: installer
+ManifestVersion: 1.28.0
