@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Plotly.Studio
+PackageVersion: 0.0.98
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{2698044C-4BF2-4A3F-9E0A-667032511E50}'
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: '{2698044C-4BF2-4A3F-9E0A-667032511E50}'
+  UpgradeCode: '{B039BBCD-2A20-5CA0-867E-1DA7D97413AB}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Plotly Studio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://plotly-cloud-production-desktop-installer-bucket.s3.amazonaws.com/plotly_studio_x64_no_update_v0.0.98.msi
+  InstallerSha256: 4E8867D13564DECC809E46BCB1E8DBB0B8F7C0F84A7FE46C390ECFEB90F2F4ED
+ManifestType: installer
+ManifestVersion: 1.28.0
