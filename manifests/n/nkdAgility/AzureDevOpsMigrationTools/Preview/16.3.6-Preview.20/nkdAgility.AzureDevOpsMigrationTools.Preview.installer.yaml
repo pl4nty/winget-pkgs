@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: nkdAgility.AzureDevOpsMigrationTools.Preview
+PackageVersion: 16.3.6-Preview.20
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: devopsmigration.exe
+  PortableCommandAlias: devopsmigration
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.8
+  - PackageIdentifier: Microsoft.DotNet.Framework.DeveloperPack_4
+ReleaseDate: 2026-12-09
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nkdAgility/azure-devops-migration-tools/releases/download/v16.3.6-Preview.20/MigrationTools-16.3.6-Preview.20.zip
+  InstallerSha256: 5BBC298D81B10BE18C87AA86B9F5C2F9E761AEA5491617AC45D587163BDA01C3
+ManifestType: installer
+ManifestVersion: 1.28.0
