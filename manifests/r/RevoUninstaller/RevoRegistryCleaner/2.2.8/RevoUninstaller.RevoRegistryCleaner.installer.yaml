@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RevoUninstaller.RevoRegistryCleaner
+PackageVersion: 2.2.8
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{4DC8CC27-2130-4986-95E7-0C8266F5B82B}_is1'
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- ProductCode: '{4DC8CC27-2130-4986-95E7-0C8266F5B82B}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\VS Revo Group\Revo Registry Cleaner'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://revoregcleaner.b-cdn.net/rrc228/RevoRegCleanerFreeSetup.exe
+  InstallerSha256: CA3699BE5FC08D9901CD3CF025A8EDDAD4B0458E01F8EBD897580173B06312A9
+ManifestType: installer
+ManifestVersion: 1.28.0
