@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SamsungSDS.BrityMeeting
+PackageVersion: 2.7.26.12081
+InstallerType: exe
+InstallerSwitches:
+  Silent: -s
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- ProductCode: SamsungBrityMeeting
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.britymeeting.com/statics/client/windows/meeting/BrityMeeting_Install_net4.exe
+  InstallerSha256: 9D0C78A9B2F7CB96463D8543B5A2B118058EE70E6D62E65CC995562757E1799E
+ManifestType: installer
+ManifestVersion: 1.28.0
