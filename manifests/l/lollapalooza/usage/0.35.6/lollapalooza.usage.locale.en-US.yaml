@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.35.6
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Added
+  - Two paper-cut panels: Snow Village and Firefly Forest. Each panel is one paper-cut diorama: a night sky, distant hills or trees, and trees down both sides sit behind translucent cards, with snow or a leafy vine resting on each card. Snow falls or fireflies drift and blink, and the background layers shift slightly with the mouse for depth. The cards stay still. With Reduce Motion on, the animation and the mouse effect stop.
+
+  Changed
+  - The Windows menus group the tray and taskbar settings under one submenu. Tray Display Source, Tray Number, Show Taskbar Quota and Taskbar Services now sit under Tray & Taskbar in the panel menu and the tray menu, so the top level is shorter. They are renamed to say what they do: Tray Icon Shows, Show Numbers As (it changes the taskbar label too), Show Quota on Taskbar and Taskbar Services. Taskbar Services notes that you can pick 1 to 4 and is greyed out while Show Quota on Taskbar is off. In the panel menu, labels line up whether or not they have a check mark, and each submenu has a guide line on its left. The settings themselves are unchanged.
+  - Picking several services in the Windows panel menu no longer closes the menu after each one. In Taskbar Services and Hide Sections, each click updates the check mark and leaves the menu open with the same submenus expanded, so you can tick several in a row. Other items still close the menu.
+
+  Fixed
+  - usage no longer keeps one CPU core busy when you have more than 16,384 Claude Code logs. The history cache had a fixed size. With more log files than that, every refresh pushed each file out just before reading it again, so all of them were parsed again on every refresh; one user with 18,367 logs (36 GB) had a core at 100% for 21 hours. The cache now grows with the number of files it reads and drops entries for deleted files. Codex and Antigravity history work the same way. Thanks @pierre-b for the report (#485).
+  - On Windows, reading Antigravity conversations no longer keeps their database files locked. The connection was only closed when Python freed it, so Antigravity could fail to delete a conversation that usage had just read. It is now closed as soon as it has been read.
+
+  繁體中文
+
+  新增
+  - 兩款剪紙面板：雪國小鎮、螢火森林。 每款都是一整座剪紙立體書：夜空、遠山或遠樹、兩側的樹在半透明卡片後面，每張卡片上緣壓著積雪或藤蔓。雪會飄、螢火蟲會游移閃爍，背景各層會隨滑鼠輕微移動，做出景深；卡片本身不動。開啟「減少動態效果」時，動畫和滑鼠效果都會停。
+
+  變更
+  - Windows 選單把系統匣和工作列的設定收進同一個子選單。 系統匣顯示來源、系統匣數字、顯示工作列額度、工作列顯示的服務，現在都在面板選單和系統匣選單的 系統匣與工作列 底下，第一層短了很多。名稱也改得更直白：系統匣圖示顯示、數字顯示（工作列的數字也會跟著改）、在工作列顯示額度、工作列要顯示的服務。服務清單底下註明可選 1～4 個；「在工作列顯示額度」關掉時，服務清單會變灰。面板選單裡有沒有打勾的文字都對齊了，每層子選單左邊也多了一條直線。設定本身沒變。
+  - 在 Windows 面板選單勾多個服務時，選單不會每勾一個就關掉。 在 工作列顯示的服務 和 隱藏區塊 裡，點一下就更新打勾，選單和展開的子選單都維持原樣，可以連續勾。其他選項點了照舊會關掉選單。
+
+  修正
+  - Claude Code 紀錄檔超過 16,384 個時，usage 不會再讓一個 CPU 核心一直滿載。 歷史快取原本有固定上限。紀錄檔比上限多時，每次刷新都會在讀到某個檔案之前剛好把它踢出快取，所以每次都把全部檔案重新解析一遍；有位使用者有 18,367 個紀錄檔（36 GB），一個核心滿載了 21 小時。現在快取上限會跟著讀到的檔案數變大，已刪除檔案的快取也會清掉。Codex 和 Antigravity 的歷史紀錄也一樣。謝謝 @pierre-b 回報（#485）。
+  - 在 Windows 上讀過 Antigravity 對話後，不會再鎖住它的資料庫檔案。 原本連線要等 Python 回收才關閉，Antigravity 可能刪不掉 usage 剛讀過的對話。現在讀完就關。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.35.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
