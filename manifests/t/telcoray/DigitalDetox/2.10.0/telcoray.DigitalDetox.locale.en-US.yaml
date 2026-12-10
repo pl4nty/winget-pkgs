@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: telcoray.DigitalDetox
+PackageVersion: 2.10.0
+PackageLocale: en-US
+Publisher: telcoray
+PublisherUrl: https://github.com/telcoray
+PublisherSupportUrl: https://github.com/telcoray/DigitalDetox/issues
+Author: telcoray
+PackageName: Digital Detox
+PackageUrl: https://github.com/telcoray/DigitalDetox
+License: MIT
+LicenseUrl: https://github.com/telcoray/DigitalDetox/blob/HEAD/LICENSE
+ShortDescription: Locks your screen for a set amount of time, so you actually take that break.
+Description: |-
+  Digital Detox is a small Windows app that locks the screen for a chosen duration, from 1 to 999 minutes.
+  The lock screen covers every monitor and shows a countdown; common shortcuts such as the Windows key and Alt+Tab are blocked, and the screen switches off gradually.
+  It unlocks by itself when the time is up, lives in the system tray and can start with Windows.
+Moniker: digitaldetox
+Tags:
+- break
+- digital-detox
+- focus
+- lock-screen
+- productivity
+- timer
+- wellbeing
+ReleaseNotes: |-
+  New
+  - Device icons in the Sync tab: each paired device shows whether it's a desktop, a laptop, a tablet or a phone.
+  - The daily Pomodoro started on a PC now starts on your paired devices too.
+  Fixed
+  - The daily Pomodoro starts even if a Pomodoro was left paused since an earlier day: today's replaces it.
+  Android
+  - Wait in the morning (Detox tab): the first time you unlock the phone each day, it locks for 15, 30, 45 or 60 minutes. Get up first: the phone can wait.
+  - Schedule tab, like on Windows: detoxes at set times, on the days you choose, with a notification a minute before.
+  - Pomodoro: change its times right on the page, and let it start on its own on chosen days, after a time you pick.
+  - A new lock screen with the breathing guide, the time it unlocks and a calm message.
+  - A step-by-step guide to turn on blocking when Android hides the switch ("restricted settings").
+  - Dark dialogs and a scroll wheel to pick times.
+  Update every device to 2.10.0 to see the device icons.
+ReleaseNotesUrl: https://github.com/telcoray/DigitalDetox/releases/tag/v2.10.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/telcoray/DigitalDetox/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
