@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DoltHub.Dolt
+PackageVersion: 2.8.1
+InstallerType: wix
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{D49FFB38-0DD4-4C15-A66B-02B80F832D46}'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: '{D49FFB38-0DD4-4C15-A66B-02B80F832D46}'
+  UpgradeCode: '{6BC40754-759D-4899-9FD3-E6BE1823CACD}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Dolt'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dolthub/dolt/releases/download/v2.8.1/dolt-windows-amd64.msi
+  InstallerSha256: 6B74F05160E18271E642AAD20C25BA53BCBFBA055CE88A58B9BDE24B4B8E2C0A
+ManifestType: installer
+ManifestVersion: 1.28.0

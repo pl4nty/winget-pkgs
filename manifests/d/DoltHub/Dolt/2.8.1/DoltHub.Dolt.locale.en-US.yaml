@@ -1,0 +1,132 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DoltHub.Dolt
+PackageVersion: 2.8.1
+PackageLocale: en-US
+Publisher: DoltHub
+PublisherUrl: https://github.com/dolthub/dolt
+PublisherSupportUrl: https://github.com/dolthub/dolt/issues
+Author: DoltHub
+PackageName: Dolt
+PackageUrl: https://www.dolthub.com/
+License: Apache-2.0
+LicenseUrl: https://github.com/dolthub/dolt/blob/HEAD/LICENSE
+CopyrightUrl: https://raw.githubusercontent.com/dolthub/dolt/master/LICENSE
+ShortDescription: Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.
+Description: |-
+  Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.
+  Connect to Dolt just like any MySQL database to run queries or update the data using SQL commands.
+  Use the command line interface to import CSV files, commit your changes, push them to a remote, or merge your teammate's changes.
+Moniker: dolt
+Tags:
+- cli
+- data
+- git-for-data
+- versioning
+ReleaseNotes: |-
+  Merged PRs
+
+  dolt
+  - 12870: login: stop after reporting an invalid auth endpoint or doltlab.insecure value
+    Takes over #12865 from @andretorresdg, with their commit unchanged. dolt login printed the error for an auth endpoint without a port, or for a doltlab.insecure value that is not a boolean, and then went on to create credentials and poll the auth server. It now exits with that error. Adds bats tests for both cases.
+  - 12867: Make SqlEngine.Close safe for repeated and concurrent calls
+    Takes over #12862 from @nustiueudinastea so it runs our CI. SqlEngine.Close is documented as safe to call more than once, but a second call panicked with close of closed channel in SequenceTracker.Close, and concurrent calls raced in EventScheduler.Close. Close now runs its teardown once behind a sync.Once; the call that performs the teardown returns its error.
+  - 12853: remotesrv: resolve symlinks before building store download paths
+    Since the repository path traversal fix (02e7ca4), remotesrv broke when its directory was under a symlink, such as a macOS temp dir: download paths came out as ../../private/var/..., the repo path check rejected them, and dolt push failed with HTTP 400. This has failed the nightly macOS bats run (archive: mixed compression types) since Oct 14. Symlinks are now resolved on both paths before computing the relative path.
+  - 12835: Use default branch stats for commit hash revision databases
+    Fixes #12783. Statistics are only collected for branches, so a commit hash revision database such as db/<hash> had none, and joins fell back to a full-scan MergeJoin. This defaults to using main when we can't find a better option.
+  - 12829: Docker entrypoint: run --help, --version and other commands without starting the server
+    docker run dolthub/dolt-sql-server --help, which the image README documents, was passed to the server startup loop, so dolt sql-server --help printed help, exited, and was restarted every second until the 300 second timeout. --help/-h now run dolt sql-server directly, --version runs dolt version, and a first argument that isn't a flag runs as a command instead of the server, the same convention the official mysql and postgres images use. Same problem as dolthub/doltgresql#4061.
+  - 12822: Bound reopening a cluster standby by 15s and ignore DNS service configs
+    Follow-up to #12751.
+    - Lowers the timeout for reopening a cluster standby from 1 minute to 15 seconds. The replicate thread waits on the open, and new writes do not cancel it, so a hung open delays both replication and status reporting.
+    - Disables gRPC service config lookup from DNS on remotes and on the cluster replication service. A TXT-provided service config would replace our default one, which installs the grpcreresolve load-balancing policy, and the TXT lookup runs after the address lookup on every name resolution.
+  - 12821: dprocedures, dsess: require a SQL write privilege for write-gated procedures
+    Procedures gated on branch_control write, such as dolt_reset and dolt_clean, needed only EXECUTE, so an account without DML grants could rewrite branches and discard other sessions' uncommitted work. They now also need INSERT, UPDATE or DELETE at the global, database or table level, checked through a WritePrivilegeChecker the engine installs on each session.
+    dolt_merge, dolt_commit, dolt_commit_all, transaction commits with @@dolt_transaction_commit, and dolt_conflicts_resolve need the same privilege unless the caller's branch_control access to the branch is limited to merge. Since write implies merge, this keeps merge-only accounts working without DML grants while closing the default write row's merge and commit paths to accounts without them.
+    dolt_procedures_require_write_privilege (global, default on) turns the check off.
+  - 12819: dbfactory: harden ssh remote argument handling
+    Pass -- before the ssh target and reject a user or host that starts with '-' or contains whitespace or control characters, so they can't be parsed as ssh options. Restrict the repository path to a conservative character set, since it is interpolated unquoted into the command the remote shell runs.
+  - 12815: Fix typos in comments
+    Fixes 8 typos in comments, for example proceudre → procedure, reseting → resetting, runing → running, specificed → specified, principaled → principled, priamry → primary. Text only, no code changes.
+  - 12796: Preserve schema names in RenameTable, dropIndex FK rebinding, and primary key drop FK adjustment
+    Preserves database schema names in RenameTable, index-drop foreign key rebinding, and primary-key-drop foreign key adjustment.
+    Companion PRs:
+    - dolthub/go-mysql-server#4292
+    - dolthub/doltgresql#4055
+  - 12789: Preserve schema names in referenced foreign keys and explicit-schema table resolution
+    Preserves schema names in referenced foreign keys and explicit-schema table resolution.
+    Companion PRs:
+    - dolthub/go-mysql-server#4290
+    - dolthub/doltgresql#4050
+      Fixes dolthub/doltgresql#3749
+  - 12771: Validate only newly introduced conflicts and violations on commit and deduplicate DoltCommit root walks
+    This PR makes common validation operations performed during commit time much cheaper by using the diff machinery to check only changed tables. This also changes the semantics of when conflicts and violations introduced by a merge are allowed to be committed: previously only when certain session vars were set, regardless of whether they were present before the transaction began; now session vars are only required when such violations are newly introduced.
+    Companion PR: dolthub/doltgresql#4038
+    Related to dolthub/doltgresql#3519
+  - 12751: Report cluster heartbeat failures in dolt_cluster_status
+    Adds a last_contact column and debounced heartbeat failure logging. Fixes #12747.
+  - 12732: Wake stats worker on commits to any database
+    Fixes #12729: on a multi-database sql-server, only commits to the 'first' database woke the stats worker, so other databases' stats went stale until the first one was written to. Every database at startup now gets the stats commit hook.
+    Related: #12833
+  - 12565: Support binary-coercible primary key changes in merge and share row rekeying
+    Merges now support binary-coercible primary key changes across a common ancestor and use stored column ordinals during NOT NULL validation and column type conversion.
+    -- Promoted nullable VARCHAR primary key widened with the same collation
+    CREATE TABLE t1 (a INT NOT NULL, b VARCHAR(10), v INT, PRIMARY KEY (a));
+    ALTER TABLE t1 DROP PRIMARY KEY, ADD PRIMARY KEY (b), MODIFY COLUMN b VARCHAR(20) NOT NULL;
+    -- Same-PK merge with a VIRTUAL column before a NOT NULL or type-changed column
+    CREATE TABLE t2 (a INT PRIMARY KEY, g INT AS (a + 1) VIRTUAL, x INT NOT NULL, v INT);
+    Row-level rekeying now lives in durable.RowRekeyer behind a validated schema.RekeyPlan returned by schema.NewRekeyPlan, so other callers can reuse it without duplicating merge's fail-fast loop.
+    For #12013
+  - 12143: Buffer diff partitions directly and lazily iterate to_commit and from_commit lookups
+    dolt_diff_<table> now emits a separate diff for every child-parent commit pair across full scans, to_commit lookups, and from_commit lookups, including branches that share a parent commit.
+    -- Branch feat (c2: pk=2 -> 'b2') and main~1 (c3: pk=1 -> 'a2') share parent c1 and merge into main.
+    SELECT from_commit, to_commit, to_pk, to_v
+    FROM dolt_diff_t
+    WHERE to_commit IN (hashof('feat'), hashof('main~1'))
+    ORDER BY to_pk;
+    -- <c1>, <c3>, 1, 'a2'
+    -- <c1>, <c2>, 2, 'b2'
+    SELECT from_commit, to_commit, to_pk, to_v
+    FROM dolt_diff_t
+    WHERE from_commit = hashof('main~2')
+    ORDER BY to_pk;
+    -- <c1>, <c3>, 1, 'a2'
+    -- <c1>, <c2>, 2, 'b2'
+    In a shallow clone, commits whose parents are absent are diffed once against an empty table with from_commit and from_commit_date set to NULL and diff_type = 'added', matching git log -pm on grafted commits. Commit walks skip missing-commit placeholders while traversing reachable history.
+    -- On a depth-1 shallow clone of a merge commit:
+    SELECT from_commit, to_commit, to_pk, to_v, diff_type
+    FROM dolt_diff_t
+    ORDER BY to_pk;
+    -- NULL, <merge>, 1, 'a4', 'added'
+    -- NULL, <merge>, 2, 'b2', 'added'
+    to_commit and from_commit lookups skip commits where the table is absent, while full scans stop at a table drop.
+    Fixes #12139
+
+  go-mysql-server
+  - 4308: Convert arguments in LEFT() and RIGHT() to string
+    Fixes: #12611
+  - 4304: Reject DROP COLUMN of a column read by a generated column
+    Fixes #12275
+    Previously, it was possible to drop columns that were referenced by generated columns. This would cause subsequent INSERT, UPDATE, and SHOW CREATE TABLE statements to fail with an error.
+    This adds a check that returns MySQL error 3108 (ER_DEPENDENT_BY_GENERATED_COLUMN, "Column 'b' has a generated column dependency.") when any other non-hidden generated column references the column being dropped.
+  - 4303: Make JSON_ARRAY_INSERT member path on non-object a no-op
+    Fixes #12648
+    Previously, JSON_ARRAY_INSERT would return early if it referred to a path that did not exist in the document. However, matching MySQL requires always returning an error if the last part of the part isn't an array index, even if the path doesn't exist.
+  - 4302: Fix incorrect comparison result when LHS non-JSON value is compared with RHS JSON value
+    Fixes #12647
+  - 4292: Preserve schema qualifiers in DROP TABLE IF EXISTS, RENAME TABLE, DROP INDEX, TRUNCATE, and FK column renames
+    Preserves database schema names in DROP TABLE IF EXISTS, RENAME TABLE, DROP INDEX, DROP CONSTRAINT, TRUNCATE, and foreign key column renames.
+    Companion PRs:
+    - #12796
+    - dolthub/doltgresql#4055
+  - 4290: Propagate database schema names through foreign key DDL planning and execution
+    Propagates database schema names through foreign key DDL planning and execution.
+    Companion PRs:
+    - #12789
+    - dolthub/doltgresql#4050
+      Fixes dolthub/doltgresql#3749
+ReleaseNotesUrl: https://github.com/dolthub/dolt/releases/tag/v2.8.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
