@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JimmyLv.BibiGPT
+PackageVersion: 4.869.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: BibiGPT
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- Publisher: bibigpt
+  ProductCode: BibiGPT
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\BibiGPT'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://bibigpt-apps.oss-cn-beijing.aliyuncs.com/desktop-releases/BibiGPT-4.869.0-windows-x86_64.exe
+  InstallerSha256: 05F6F7B8E7F8C5162CF1BA3607495EB330A49D9EF46A67E99106D99B99F95100
+ManifestType: installer
+ManifestVersion: 1.28.0
