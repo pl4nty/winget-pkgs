@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OtfriedCheong.Ipe
+PackageVersion: 7.3.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ipe-7.3.2\bin\ipe.exe
+  PortableCommandAlias: ipe
+- RelativeFilePath: ipe-7.3.2\bin\ipepresenter.exe
+  PortableCommandAlias: ipepresenter
+InstallModes:
+- silent
+Commands:
+- ipe
+FileExtensions:
+- ipe
+ReleaseDate: 2026-12-09
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/otfried/ipe/releases/download/7.3.2/ipe-7.3.2-win64.zip
+  InstallerSha256: 87902C712D0ADDABC74C22B9A36BE6D6EC8A6223538F12703C44A8A5282C6228
+ManifestType: installer
+ManifestVersion: 1.28.0
