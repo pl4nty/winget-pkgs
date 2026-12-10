@@ -1,9 +1,8 @@
-# Automatically updated by the winget bot at 2026/Oct/30
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: IcecreamApps.PDFCandy
-PackageVersion: "3.21"
-InstallerLocale: en-US
+PackageVersion: '3.23'
 MinimumOSVersion: 10.0.0.0
 InstallerType: inno
 Scope: machine
@@ -31,9 +30,16 @@ FileExtensions:
 - tiff
 - xls
 - xlsx
+ProductCode: '{9ECD6D57-A75A-4371-BA8D-FFE5762EF0C0}_is1'
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- ProductCode: '{9ECD6D57-A75A-4371-BA8D-FFE5762EF0C0}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PDF Candy Desktop 3'
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloadc.icecreamapps.com/pdfcandy_setup.exe
-  InstallerSha256: A857888DAF805C356E2501AAD8471A47B4A16933E4E478E63FEDEEB82637AACF
+  InstallerSha256: 7D49AA8C4B336C9E26A74C7A1A9112A5911CA8695FFA4474A37D5A83897DAA0E
 ManifestType: installer
 ManifestVersion: 1.28.0

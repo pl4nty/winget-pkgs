@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Oct/30
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: IcecreamApps.PDFCandy
-PackageVersion: "3.21"
+PackageVersion: '3.23'
 PackageLocale: en-US
 Publisher: Icecream Apps
 PublisherUrl: https://icecreamapps.com/
@@ -10,7 +10,7 @@ PublisherSupportUrl: https://icecreamapps.com/support.html
 PrivacyUrl: https://icecreamapps.com/privacypolicy.html
 Author: Icecream Apps, Ltd.
 PackageName: PDF Candy Desktop
-PackageUrl: https://pdfcandy.com
+PackageUrl: https://pdfcandy.com/
 License: Proprietary (Demoware)
 LicenseUrl: https://pdfcandy.com/terms-of-use.html
 Copyright: Copyright (c) 2016-2021 PDF Candy. All rights reserved.
