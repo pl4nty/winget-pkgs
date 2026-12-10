@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PrivacyPal.AI
+PackageVersion: 2.0.7
+InstallerType: nullsoft
+ProductCode: 5635a83f-faa4-5ada-bd4d-3f9a8d857893
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: 5635a83f-faa4-5ada-bd4d-3f9a8d857893
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://privacypal-production-desktop-596719033801.s3.us-east-1.amazonaws.com/proxy/windows/PrivacyPal-Setup-2.0.7.exe
+  InstallerSha256: 5152F751FD96399E22BF836C808B80213B00BD5469CF2E576CD2E6FCAF74698F
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PrivacyPal'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://privacypal-production-desktop-596719033801.s3.us-east-1.amazonaws.com/proxy/windows/PrivacyPal-Setup-2.0.7.exe
+  InstallerSha256: 5152F751FD96399E22BF836C808B80213B00BD5469CF2E576CD2E6FCAF74698F
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
