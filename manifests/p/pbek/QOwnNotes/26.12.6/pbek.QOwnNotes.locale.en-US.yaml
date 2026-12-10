@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pbek.QOwnNotes
+PackageVersion: 26.12.6
+PackageLocale: en-US
+Publisher: pbek
+PublisherUrl: https://github.com/pbek/QOwnNotes
+PublisherSupportUrl: https://github.com/pbek/QOwnNotes/issues
+Author: https://github.com/pbek
+PackageName: QOwnNotes
+PackageUrl: https://github.com/pbek/QOwnNotes
+License: GPL-2.0
+LicenseUrl: https://github.com/pbek/QOwnNotes/blob/HEAD/LICENSE
+ShortDescription: QOwnNotes is the open source notepad with markdown support and todo list manager
+Tags:
+- markdown
+- notes
+- notetaking
+- qownnotes
+- todo
+ReleaseNotes: |-
+  26.12.6
+  - Fenced code blocks tagged markdown or md now highlight Markdown syntax in
+    the editor and preview without rendering the example as a formatted note
+    (for #3892).
+  - Encrypting a note with YAML front matter now leaves the complete metadata block
+    and the opening Markdown heading readable while encrypting the rest of the note.
+    A blank line separates the heading from the encryption warning, and the editor
+    formats both encryption markers like the encrypted text
+    (for #3891).
+  - Fixed corrupted Markdown preview output when YAML code blocks contain quoted
+    colons, such as Docker Compose port mappings
+    (for #3890).
+  - With wiki-style links enabled, use ![[Project]] or ![[Project#Next steps]]
+    on its own line to show a note or heading section in the Markdown preview.
+    Insert → Insert note embed… lets you pick the source note and heading.
+    The preview links back to the source, where the content stays editable
+    (for #3886).
+  - The note statistics in the status bar and its tooltip now use locale-aware
+    thousands separators for character, word, and line counts
+    (for #536).
+  - Changing the Web application security token now reconnects with the new
+    token when you click OK, without restarting QOwnNotes. Saving unrelated
+    settings no longer replaces unreadable connection tokens
+    (for #3889).
+  - In Saved property views, select a property cell and press F2 or choose
+    Edit property to update text, numbers, booleans, dates, and lists without
+    opening the note. The view updates after saving; Enter and double-click
+    still open the note
+    (for #3885).
+  - Use Note → View note → Open Reference Note… to read a second note beside
+    the editor, or choose Open as Reference from the note list context menu.
+    The read-only reference highlights Markdown, scrolls independently, and stays
+    open when switching editor tabs. Use Change… or the close button without
+    switching the note you're editing (for #2795).
+  - The note editor no longer highlights URL prefixes found inside words, such as
+    tel: at the end of huissleutel:
+    (for #3884).
+
+  Released files
+  - QOwnNotes-x86_64.AppImage: Portable Linux AppImage build with Qt 6
+  - QOwnNotes-x86_64.AppImage.zsync: Metadata for AppImage delta updates
+  - QOwnNotes-x86_64.AppImage.sha256sum: SHA-256 checksum for the AppImage
+  - QOwnNotes-amd64.snap: Linux Snap build with Qt 6
+  - QOwnNotes-amd64.snap.sha256sum: SHA-256 checksum for the Qt 6 Snap package
+  - QOwnNotes.zip: Windows ZIP package built with Qt 6
+  - QOwnNotes.zip.sha256: SHA-256 checksum for the Qt 6 Windows ZIP package
+  - QOwnNotes.zip.sha256sum: Alternative SHA-256 checksum file for the Qt 6 Windows ZIP package
+  - QOwnNotes.msi: Windows installer built with Qt 6
+  - QOwnNotes.msi.sha256sum: SHA-256 checksum for the Qt 6 Windows installer
+  - QOwnNotes.dmg: macOS disk image built with Qt 6
+  - QOwnNotesQt5.dmg: macOS disk image built with Qt 5 for older systems
+ReleaseNotesUrl: https://github.com/pbek/QOwnNotes/releases/tag/v26.12.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
