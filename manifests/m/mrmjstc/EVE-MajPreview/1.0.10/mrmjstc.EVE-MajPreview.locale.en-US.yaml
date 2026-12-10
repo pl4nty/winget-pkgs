@@ -1,0 +1,87 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: mrmjstc.EVE-MajPreview
+PackageVersion: 1.0.10
+PackageLocale: en-US
+Publisher: mrmjstc
+PublisherUrl: https://github.com/mrmjstc
+PublisherSupportUrl: https://github.com/mrmjstc/eve-maj-preview/issues
+PackageName: EVE-Maj Preview
+PackageUrl: https://github.com/mrmjstc/eve-maj-preview
+License: GPL-3.0
+LicenseUrl: https://github.com/mrmjstc/eve-maj-preview/blob/HEAD/LICENSE
+ShortDescription: Lightweight live thumbnail previews of EVE Online client windows
+Tags:
+- eve
+- multiboxing
+- online
+ReleaseNotes: |-
+  Added
+  - Intel Map: region and New Eden map with live intel, characters, Sov, incursions, storms, jump ranges, routes, pinned systems and search
+  - Intel Map layers: zKillboard and Eve Stars kills, Eve Stars jumps, sov timers, Thera & Turnur, Faction Warfare and Ansiblex gates
+  - Eve Stars: set destinations from the map, and NPC delta right away with a token
+  - Chat alerts: keyword and intel alerts for any chat channel, with bundled sounds
+  - Cloaked Can't Warp and ECM Jammed game events
+  - Intel panel: range filter, jump counts, mute and show on map
+  - Panels: Always on Top, Lock Position and snapping to each other
+  - Client List: group by system, a totals line, alert chip colours and per-character Hide from Client List
+  - Mining: a cycle circle per fitted laser, rates per minute or hour, and auto-refreshed ore prices
+  - Blank thumbnails: turn off the live preview per profile or character, with a fill colour
+  - Ctrl+click check marks on thumbnails
+  - Block Focus Stealing: a client you switch to keeps focus until you click elsewhere or press Alt
+  - Hide Taskbar Over Clients: the taskbar goes behind the active client
+  - CPU Priority: raises the focused client's priority and lowers background clients', with per-character exclusions
+  - Ultra Potato Mode: dated backups of EVE settings profiles, and Lock EVE Settings to stop EVE changing them
+  - Update Now installs new versions in one click; optional Auto-Update installs them at startup, and a Dev channel offers test builds
+  - What's New: shows what changed the first time settings open after an update
+  - About: Report a bug and Request a feature links
+  - Hotkeys tab: show only the hotkeys that are set
+  - Alert Options: Test Voice reads a sample alert with the current speech settings
+  - Settings sidebar: jump to any section of the open tab
+  - Rounded text overlay backgrounds, square where they touch the thumbnail's edges
+
+  Changed
+  - Backups: Back Up and Restore From Backup are in the profile menu, replacing the Backups tab
+  - Hotkey Groups: members show their portrait, and a name missing from the Character List is flagged
+  - Appearance: the thumbnail and Client List previews stay in view while the settings under them scroll
+  - Idle CPU use cut by about 90%, less CPU with thumbnails shown, and about 30 MB less memory
+  - Profile switches and view-mode changes are much faster
+  - Log alerts and system changes show about twice as fast
+  - Settings window (formerly Configuration) redesigned: own title bar, settings regrouped by area, and one look shared with the panels and map
+  - Client List, History and Intel panels redesigned, with collapsible headers and a ⋯ settings menu
+  - Tray menu regrouped and translated, with Minimize All Clients and the waiting update's version; Restore Saved Positions is now Move Windows to Saved Positions
+  - Characters, Hotkey Groups, Game Events, Chat Events and Thumbnail Spaces: details split into headed sections
+  - "Unassigned Characters" space renamed "Unassigned"
+  - Client List rates have their own switches and show their units
+  - Notifications are now called alerts
+  - Log Monitoring is shared by every profile
+  - Profiles: alert, text overlay and intel settings regrouped by feature, text styles grouped, and every key saved in camelCase; older versions reset them
+  - Mining Idle is now Laser Idle: fires when a laser sits idle while another keeps mining
+  - Eve Stars: token stored encrypted, and avoided systems come from your Eve Stars saved list
+  - Systems, Travel Mode jumps and activity readings survive a profile switch
+  - Group badges and the Compressed and Docking game events are off by default
+
+  Fixed
+  - Settings no longer crash on the Characters tab when two characters share a name
+  - Placement: Unassigned and Login Screen show which space takes their characters instead of a No region warning
+  - A character's own Opacity can be reset to follow the Appearance tab, and shows grayed while it does
+  - Showing a thumbnail, auto-minimize or a busy client no longer takes focus from the client you're in
+  - Alt+Tab, Alt+Esc, Ctrl+Esc and non-US keys like AZERTY < can be bound as hotkeys
+  - Held hotkeys no longer re-fire or reach the game after a suspend, Save or profile switch, and the Win key no longer sticks
+  - Same system showing different unique colours across thumbnails
+  - Dragged panels stay under the cursor
+  - A briefly locked or unreadable settings file no longer resets your settings
+  - A failed Save keeps your edits so it can be retried
+  - Settings search no longer crashes
+  - Custom sounds on Fleet Follow and Fleet Regrouped no longer crash the app
+  - Cargo Full alerts once per full hold instead of once per laser
+  - Thumbnail texts show non-ASCII characters like Cyrillic instead of garbling them
+  - EVE-O Preview import: RWin hotkeys now fire
+  - Client List: Client 2 sorts before Client 10, and the list keeps its own position instead of moving the thumbnails
+  - Auto-move still corrects a client that was loading during a profile switch
+  - A newly opened client no longer leaves auto-hidden thumbnails hidden
+  - Tray menu: Show Intel Panel shows a hidden map, items that can't work are hidden, group names keep accents and &, and profiles show without .json
+ReleaseNotesUrl: https://github.com/mrmjstc/eve-maj-preview/releases/tag/v1.0.10
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
