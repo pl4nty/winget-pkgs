@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Hetman.PhotoRecovery
-PackageVersion: '7.3'
+PackageVersion: '7.4'
 InstallerType: nullsoft
 Scope: machine
 InstallModes:
@@ -26,7 +26,7 @@ FileExtensions:
 - TIFF
 - X3F
 ProductCode: Hetman Photo Recovery
-ReleaseDate: 2026-10-20
+ReleaseDate: 2026-12-02
 AppsAndFeaturesEntries:
 - ProductCode: Hetman Photo Recovery
 InstallationMetadata:
@@ -34,6 +34,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://hetmanrecovery.com/download/hetman_photo_recovery.exe
-  InstallerSha256: 35268B7D9C81DA65F82676C4F4376FA74CE20A76DDA25CE5B7D090C672F1F341
+  InstallerSha256: B0FD7214A8F0D26F3F824ACDC37C7D2AD33C09A8D863619616238F10777A2B89
 ManifestType: installer
 ManifestVersion: 1.28.0
