@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RedSalamanders.RedXe
+PackageVersion: 1.0.774
+PackageLocale: en-US
+Publisher: RedSalamanders
+PublisherUrl: https://github.com/RedSalamanders
+PublisherSupportUrl: https://github.com/RedSalamanders/RedXe/issues
+Author: RedSalamanders
+PackageName: RedXe
+PackageUrl: https://github.com/RedSalamanders/RedXe
+License: MIT
+LicenseUrl: https://github.com/RedSalamanders/RedXe/blob/main/LICENSE.txt
+Copyright: Copyright (c) 2026 RedSalamander
+ShortDescription: Widget dashboard for the CORSAIR XENEON EDGE display, or a bar on any screen edge
+Description: |-
+  RedXe is a native Windows dashboard for the CORSAIR XENEON EDGE: pages of widgets on its 2560x720 touch canvas,
+  or a fixed or auto-hiding bar on the edge of any monitor. Bundled widgets include Matrix Rain and a shader
+  slideshow, desk and studio clocks, CPU, memory, GPU, network, storage, power, and thermal meters, a process
+  viewer, weather, an application launcher, AV controls, and services for the Logitech MX Creative Console and
+  Zoom meetings. Swipe with two fingers or roll the mouse wheel to change pages; edit the JSON settings file while
+  it runs and the dashboard applies the change at once.
+Moniker: redxe
+Tags:
+- corsair
+- dashboard
+- direct3d
+- touchscreen
+- widgets
+- windows
+- xeneon
+ReleaseNotes: |-
+  Source: ef5b024
+  Engine: d8ace2938e23e4a325b235bb0e567d34b255af68
+  Native inputs: 36bf47501ed8868c29f348593dae0b25333bc199a3cc9d525783cb91d580dde5
+  Qualified run: https://github.com/RedSalamanders/RedXe/actions/runs/48378366417
+  RedXe-1.0.774-x64-Portable.zip: SHA256 1a0c7166841bf97455cdbef22f538b16a86cf445a5908562b24813072ed3910d
+  RedXe-1.0.774-x64-Symbols.zip: SHA256 c2e77abb11e82069a00de2ca550dc767eeef95783805a2a42e1b5e4c0d4c0ea0
+  RedXe-1.0.774-ARM64-Portable.zip: SHA256 8a78cc4b354ea4ef82c6d466dc8caebcb6e012436dc6d543675ed11f3046c37b
+  RedXe-1.0.774-ARM64-Symbols.zip: SHA256 634a96500033a834a4c5cc1893ea0f75f2e0eeb3c05f5c542b411d84b8713d31
+ReleaseNotesUrl: https://github.com/RedSalamanders/RedXe/releases/tag/v1.0.774
+InstallationNotes: |-
+  RedXe installed. Run RedXe from a new terminal, or run install.cmd inside the package folder
+  (%LocalAppData%\Microsoft\WinGet\Packages\RedSalamanders.RedXe_Microsoft.Winget.Source_8wekyb3d8bbwe)
+  to add a Start Menu shortcut; add -StartAtSignIn to start RedXe when you sign in.
+Documentations:
+- DocumentLabel: User guide
+  DocumentUrl: https://github.com/RedSalamanders/RedXe/blob/main/docs/README.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
