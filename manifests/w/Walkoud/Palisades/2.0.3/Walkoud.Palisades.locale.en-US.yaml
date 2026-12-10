@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Walkoud.Palisades
+PackageVersion: 2.0.3
+PackageLocale: en-US
+Publisher: Walkoud
+PublisherUrl: https://github.com/Walkoud
+PublisherSupportUrl: https://github.com/Walkoud/Palisades/issues
+PackageName: Palisades
+PackageUrl: https://github.com/Walkoud/Palisades
+License: MIT
+LicenseUrl: https://github.com/Walkoud/Palisades/blob/HEAD/LICENSE
+ShortDescription: Dynamic desktop overlay for Windows
+Tags:
+- automation
+- customization
+- desktop
+- fences
+- gadget
+- gadgets
+- launcher
+- productivity
+- stardock
+- windows
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
