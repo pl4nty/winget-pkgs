@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuotationFactory.QFC
+PackageVersion: 0.7.2-beta
+PackageLocale: en-US
+Publisher: Quotation Factory
+PublisherUrl: https://github.com/quotationfactory/qf_cli
+PublisherSupportUrl: https://github.com/quotationfactory/qf_cli/issues
+PackageName: Quotation Factory CLI
+PackageUrl: https://github.com/quotationfactory/qf_cli
+License: Proprietary
+LicenseUrl: https://github.com/quotationfactory/qf_cli
+Copyright: Copyright (c) Quotation Factory
+ShortDescription: CLI for the Quotation Factory / Rhodium24 manufacturing API.
+Description: A self-contained command-line tool for discovering, describing, and calling Quotation Factory / Rhodium24 API endpoints with structured JSON output.
+Moniker: qfc
+Tags:
+- api
+- cli
+- manufacturing
+- qfc
+- quotation-factory
+- rhodium24
+ReleaseNotes: |-
+  0.7.2-beta - 2026-12-07
+
+  Skills
+  - Synced the skills to the Quotation Factory "material ownership + pricing" release (MetalHeaven develop, PRs 9573/9575, deployed ~2026-12-06). Audited against the live UAT backend + Document Exchange specs and the MTK party fixture: there is no REST endpoint, OpenAPI tag, or request/response schema drift on the backend, Document Exchange (docsexchanger), or Manufacturing Toolkit surfaces — the MTK party spec (9369d2c84) and the MCP surface map are unchanged. These are behavioral documentation updates only; no CLI code changed.
+    - qf-materials / qf-party-pricing — customer-provided (buyer-supplied) material is excluded from the weight-based purchasing-price tiers as well as from the charged price; a manual cost-price override on customer-provided material is kept but not charged; purchasing-price tiers are selected per shared SKU across all usages of an article, not per BOM item.
+    - qf-bom-item — exactly one material price row per part, on the single stock-owning step (no double-charge when nested/multiple machining steps share one stock); an accepted outsourced stock operation shows a material row only when the seller pays for the material.
+    - qf-supply-chain — documented how material responsibility drives outsourced pricing: supplier-provided material is excluded from the seller's price; seller-provided material is priced from its last estimate and retained.
+    - qf-set-material — PUT …/activities/article and …/activities/keywords now return a 400 validation error (field bomItemIdsAndActivities) on an invalid assignment instead of an opaque 500; surface the message rather than retry (verified against the live UAT spec).
+    - qf-resources — supportsArticle is reported on the primary working step only; stale article capability on secondary steps / resource uploads is ignored.
+    - qf-production — route order determines which step owns the stock cost (surfaces as the material price row's attribution).
+    - qf-projects — re-create-project returns the new projectId before file re-import finishes (asynchronous); copy/import/recreate now preserve part stock keywords.
+ReleaseNotesUrl: https://github.com/QuotationFactory/QF_CLI/releases/tag/v0.7.2-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
