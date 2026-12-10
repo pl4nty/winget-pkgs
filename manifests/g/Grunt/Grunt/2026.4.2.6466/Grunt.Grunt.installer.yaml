@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Grunt.Grunt
+PackageVersion: 2026.4.2.6466
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+ReleaseDate: 2026-12-07
+Installers:
+- Architecture: x86
+  InstallerUrl: https://altuarm.blob.core.windows.net/download/grunt-2026.4-r2-6466-winx86.msi
+  InstallerSha256: 20008D69A8A8003F8178FAF3B7720BBD0A175ACBAFB0C6887044C70487430998
+  ProductCode: '{73DE5F1D-F21B-4499-B2C8-200FC64DDB95}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 26.0.6466
+    ProductCode: '{73DE5F1D-F21B-4499-B2C8-200FC64DDB95}'
+    UpgradeCode: '{2660D05B-0C2A-4797-899C-4CE03085D32E}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Grunt\6466'
+- Architecture: x64
+  InstallerUrl: https://altuarm.blob.core.windows.net/download/grunt-2026.4-r2-6466-winx64.msi
+  InstallerSha256: 9BFF40FAA736C3D38AA5013BAF2575A43C81B4CFFFF1D894C243495612C53038
+  ProductCode: '{817C93E2-CCCD-4123-BE8A-2011195FEFEB}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 26.0.6466
+    ProductCode: '{817C93E2-CCCD-4123-BE8A-2011195FEFEB}'
+    UpgradeCode: '{E98C1BF9-9AF8-47CF-940B-14F8937CED83}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Grunt\6466'
+ManifestType: installer
+ManifestVersion: 1.28.0
