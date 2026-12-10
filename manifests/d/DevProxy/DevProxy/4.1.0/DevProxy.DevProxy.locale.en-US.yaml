@@ -1,0 +1,142 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevProxy.DevProxy
+PackageVersion: 4.1.0
+PackageLocale: en-US
+Publisher: .NET Foundation
+PublisherUrl: https://github.com/dotnet
+PublisherSupportUrl: https://github.com/dotnet/dev-proxy/issues
+PackageName: Dev Proxy
+PackageUrl: https://github.com/dotnet/dev-proxy
+License: MIT License
+LicenseUrl: https://github.com/dotnet/dev-proxy/blob/HEAD/LICENSE
+ShortDescription: Dev Proxy is a command line tool for simulating APIs for testing apps
+Tags:
+- api-mocking
+- api-testing
+- chaos-engineering
+- dev-proxy
+- developer-tools
+- fault-injection
+- http
+- llm
+- mcp
+- microsoft-365
+- microsoft-graph
+- mock-server
+- openapi
+- proxy
+- resilience
+- rest
+ReleaseNotes: |-
+  What's Changed
+  - Bump docker/login-action from 4.6.0 to 4.7.0 by @dependabot[bot] in #2024
+  - Bump Microsoft.Extensions.FileSystemGlobbing from 10.0.13 to 10.0.14 by @dependabot[bot] in #2049
+  - Bump OpenTelemetry and OpenTelemetry.Exporter.OpenTelemetryProtocol by @dependabot[bot] in #2023
+  - Bump Microsoft.Extensions.Configuration and Microsoft.Extensions.Configuration.Json by @dependabot[bot] in #2050
+  - Bump Scriban from 7.5.1 to 7.5.3 by @dependabot[bot] in #2051
+  - Bump System.CommandLine from 2.0.13 to 2.0.14 by @dependabot[bot] in #2052
+  - Bump Markdig from 1.4.2 to 1.5.0 by @dependabot[bot] in #2053
+  - Bump actions/setup-dotnet from 6.0.0 to 6.1.0 by @dependabot[bot] in #2101
+  - Bump Microsoft.Extensions.Configuration.Binder from 10.0.13 to 10.0.14 by @dependabot[bot] in #2054
+  - Bump Markdig from 1.5.0 to 1.5.1 by @dependabot[bot] in #2057
+  - Bump github/codeql-action/analyze from 4.39.1 to 4.39.2 by @dependabot[bot] in #2102
+  - Bump github/codeql-action/init from 4.39.1 to 4.39.2 by @dependabot[bot] in #2103
+  - Bump docker/login-action from 4.7.0 to 4.8.0 by @dependabot[bot] in #2108
+  - Bump Microsoft.EntityFrameworkCore.Sqlite from 10.0.13 to 10.0.14 by @dependabot[bot] in #2104
+  - Bump github/codeql-action/analyze from 4.39.2 to 4.39.3 by @dependabot[bot] in #2106
+  - Bump Markdig from 1.5.1 to 1.6.0 by @dependabot[bot] in #2109
+  - Detect PID reuse in detached instance state by @waldekmastykarz in #2025
+  - Frame stdio stdin by newline so plugins see one message at a time by @waldekmastykarz in #2026
+  - Add per-mock rate to MockResponsePlugin by @waldekmastykarz in #2027
+  - Improve port conflict handling for proxy and API ports by @waldekmastykarz in #2030
+  - Support environment variable placeholders in config and data files by @waldekmastykarz in #2031
+  - Bump OpenTelemetry and OpenTelemetry.Exporter.OpenTelemetryProtocol by @dependabot[bot] in #2123
+  - Run tests in CI on Linux, Windows and macOS by @waldekmastykarz in #2129
+  - Test that plugin JSON schemas match plugin configuration classes by @waldekmastykarz in #2167
+  - Add smoke tests with real HTTP clients through the proxy by @waldekmastykarz in #2169
+  - Silence unreadable /proc/*/environ errors in client smoke tests by @waldekmastykarz in #2175
+  - Bump Scriban from 7.5.3 to 7.6.1 by @dependabot[bot] in #2114
+  - Bump Microsoft.EntityFrameworkCore.Sqlite from 10.0.14 to 10.0.15 by @dependabot[bot] in #2115
+  - Removes classic branch rules in favor of rulesets by @waldekmastykarz in #2182
+  - Add Copilot code review instructions to reduce noise by @waldekmastykarz in #2125
+  - Encode recurring review conventions in Copilot instructions and analyzers by @waldekmastykarz in #2127
+  - Define blocking vs advisory review findings in code review instructions by @waldekmastykarz in #2166
+  - Consolidate .NET CI into a build gate and one test job per OS by @waldekmastykarz in #2183
+  - Bump Microsoft.Extensions.Logging.Abstractions from 10.0.14 to 11.0.0 by @dependabot[bot] in #2121
+  - Bump System.CommandLine from 2.0.14 to 3.0.0 by @dependabot[bot] in #2124
+  - Trust the Dev Proxy root certificate on Linux via 'devproxy cert ensure' by @waldekmastykarz in #2029
+  - Fix missing parameters and headers in generated OpenAPI specs by @waldekmastykarz in #2033
+  - Add functional PR testing skill by @garrytrinder in #2187
+  - Always emit structured result records regardless of log level. Closes #2144 by @waldekmastykarz in #2156
+  - Switch Dev Proxy to Workstation GC to reduce memory use by @waldekmastykarz in #2150
+  - Remove '(Kestrel engine)' from startup console message by @waldekmastykarz in #2178
+  - Load data files when their JSON schema can't be downloaded by @waldekmastykarz in #2148
+  - Print and release buffered request logs on failed and cancelled requests by @waldekmastykarz in #2151
+  - Reduce per-request body copies and mock serving costs by @waldekmastykarz in #2154
+  - Bump Microsoft.Extensions.Configuration and Microsoft.Extensions.Configuration.Binder by @dependabot[bot] in #2185
+  - Bump Microsoft.Extensions.Configuration and Microsoft.Extensions.Configuration.Json by @dependabot[bot] in #2186
+  - Bump Microsoft.OpenApi and Microsoft.OpenApi.YamlReader by @dependabot[bot] in #2180
+  - Emit config validate JSON result as structured output by @waldekmastykarz in #2136
+  - Fix --discover false enabling discovery mode by @waldekmastykarz in #2137
+  - Return devProxy.crt filename for rootCertificate format=crt by @waldekmastykarz in #2087
+  - Show defaults for --as-system-proxy and --install-cert in --help by @waldekmastykarz in #2089
+  - Make rootCertificate format optional and accept pem alias by @waldekmastykarz in #2090
+  - Keep detached daemon from holding the caller's stdio pipes. Closes #2080 by @waldekmastykarz in #2094
+  - Exclude internal message types from ExecutionSummaryPlugin report by @waldekmastykarz in #2088
+  - Fix Graph URL tokenization for parenthesized segments by @waldekmastykarz in #2043
+  - Add 'devproxy plugin list' command. Closes #2056 by @waldekmastykarz in #2110
+  - Add GraphMissingPermissionsGuidancePlugin. Closes #88 by @waldekmastykarz in #2038
+  - UrlDiscoveryPlugin: emit strict JSON from JsonReporter by @waldekmastykarz in #2086
+  - Support bring-your-own LLM (hosted OpenAI-compatible / Azure OpenAI) by @waldekmastykarz in #2035
+  - Include authentication in generated OpenAPI specs. Closes #1147 by @waldekmastykarz in #2028
+  - Fix GraphMissingPermissionsGuidancePlugin tests broken by Graph URL tokenization fix by @waldekmastykarz in #2190
+  - Ignore null entries in files loaded by data loaders. Closes #2176 by @waldekmastykarz in #2177
+  - Make --detach and stop return as soon as the work is done by @waldekmastykarz in #2147
+  - Check for new version without blocking startup by @waldekmastykarz in #2146
+  - Ship JSON schemas and validate against them locally by @waldekmastykarz in #2145
+  - Honor --output json in stop and jwt create by @waldekmastykarz in #2143
+  - Emit command-line parse errors as JSON with --output json by @waldekmastykarz in #2142
+  - Reject out-of-range --api-port as a validation error by @waldekmastykarz in #2141
+  - Add --report-dir option and reportsFolder setting for report output by @waldekmastykarz in #2099
+  - Include request and response schemas in devproxy api show --output json by @waldekmastykarz in #2096
+  - Return written report files when recording stops through the API by @waldekmastykarz in #2095
+  - Support discriminator for oneOf in OpenApiValidationPlugin by @waldekmastykarz in #2042
+  - Add OpenApiMockResponsePlugin to mock APIs from OpenAPI specs by @waldekmastykarz in #2036
+  - Fix main build: add reports to proxy status schema by @waldekmastykarz in #2194
+  - Bump OpenTelemetry and OpenTelemetry.Exporter.OpenTelemetryProtocol by @dependabot[bot] in #2192
+  - Add OpenApiValidationPlugin to validate API traffic against local OpenAPI specs by @waldekmastykarz in #2037
+  - Add top-level validate command. Closes #2055 by @waldekmastykarz in #2111
+  - Add pr-review-loop skill for driving PRs through Copilot review by @waldekmastykarz in #2158
+  - Require STE output in the PR testing skill by @garrytrinder in #2195
+  - Fix reports property in proxy API response schema by @waldekmastykarz in #2193
+  - Don't register as system proxy or install root cert by default in CI by @waldekmastykarz in #2093
+  - devproxy api show: include request body and query parameters for each endpoint by @waldekmastykarz in #2092
+  - Add support for .NET 11. Closes #2112 by @waldekmastykarz in #2113
+  - Rename .NET workflow to 'Build and test' and fix manual dispatch by @waldekmastykarz in #2189
+  - Bump github/codeql-action/analyze from 4.39.3 to 4.39.4 by @dependabot[bot] in #2198
+  - Print canonical docs shortlinks in --help, api show, and plugin errors by @waldekmastykarz in #2098
+  - Bump github/codeql-action/analyze from 4.39.4 to 4.39.5 by @dependabot[bot] in #2200
+  - Bump github/codeql-action/init from 4.39.4 to 4.39.5 by @dependabot[bot] in #2199
+  - Retry deleting smoke test work folders on Windows by @waldekmastykarz in #2188
+  - Write first-run certificate trust prompt to stderr with --output json by @waldekmastykarz in #2155
+  - Remove blank lines from JSON API instructions banner by @waldekmastykarz in #2138
+  - Clarify safe startup exceptions in the PR testing skill by @garrytrinder in #2201
+  - Cache schema validation and load plugin data files from a stream by @waldekmastykarz in #2152
+  - Add devproxy cert export to write the root certificate to a file by @waldekmastykarz in #2091
+  - Add 'devproxy system-proxy reset' and restore previous system proxy settings by @waldekmastykarz in #2100
+  - Validate language-model mock output against the schema in OpenApiMockResponsePlugin by @waldekmastykarz in #2202
+  - Use plain logging for subcommands and require subcommands first by @waldekmastykarz in #2196
+  - Stop hot reload from retaining every previous generation by @waldekmastykarz in #2153
+  - Allow only one Dev Proxy instance to be the system proxy by @waldekmastykarz in #2204
+  - Keep system proxy registered across hot-reload restarts by @waldekmastykarz in #2149
+  - Reject out-of-range port and apiPort from config file by @waldekmastykarz in #2157
+  - Create the root certificate only when it's needed by @waldekmastykarz in #2174
+  - Add memory leak tests for request handling and hot reload by @waldekmastykarz in #2170
+  - Fix IL3000 single-file publish error by @waldekmastykarz in #2205
+  👉 Get started
+  👇 Download
+ReleaseNotesUrl: https://github.com/dotnet/dev-proxy/releases/tag/v4.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
