@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MercatorOcean.Copernicus-Marine-Toolbox
+PackageVersion: 2.5.2
+InstallerType: portable
+Commands:
+- copernicusmarine
+ReleaseDate: 2026-11-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mercator-ocean/copernicus-marine-toolbox/releases/download/v2.5.2/copernicusmarine.exe
+  InstallerSha256: CA00EDD46A5C75D223730B5AA68E4050E12C7C2DF605BF73A82562F2E6DDEE80
+ManifestType: installer
+ManifestVersion: 1.28.0
