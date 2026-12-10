@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JiesiMa.WaveSubs
+PackageVersion: 1.0.12
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: bb1695ad-ec2d-5152-85db-62c64de0e280
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- Publisher: Wave Subs
+  ProductCode: bb1695ad-ec2d-5152-85db-62c64de0e280
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/jason-jm/wavesubs/releases/download/v1.0.12/Wave.Subs.Setup.1.0.12.exe
+  InstallerSha256: 7267A5B007BC2C75E2A3C8D622938DFD29FE5CE55D05BEAAB8E299FCA5F63BFF
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Wave Subs'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/jason-jm/wavesubs/releases/download/v1.0.12/Wave.Subs.Setup.1.0.12.exe
+  InstallerSha256: 7267A5B007BC2C75E2A3C8D622938DFD29FE5CE55D05BEAAB8E299FCA5F63BFF
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
