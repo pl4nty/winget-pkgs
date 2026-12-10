@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: caribouhy.ExaTerm
+PackageVersion: 0.10.3
+ReleaseDate: 2026-11-23
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/caribouHY/exaterm/releases/download/v0.10.3/ExaTerm_0.10.3_x64-setup.exe
+  InstallerSha256: 7BF819CCFF643F3CA25482AB37D7C54AC19B20389C98F935481DED82F2E793F1
+  ProductCode: ExaTerm
+  AppsAndFeaturesEntries:
+  - ProductCode: ExaTerm
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\ExaTerm'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/caribouHY/exaterm/releases/download/v0.10.3/ExaTerm_0.10.3_x64_en-US.msi
+  InstallerSha256: AC605D01626593B8DBC4612EE990DBCBF7BEEB24E3BBDF655082497D8CCAFFE7
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{6DB1BEDF-C544-4AFB-9E95-4341F2E784B1}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{6DB1BEDF-C544-4AFB-9E95-4341F2E784B1}'
+    UpgradeCode: '{6609F8CC-029E-5AE6-BCAB-CDD2B48C164D}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ExaTerm'
+ManifestType: installer
+ManifestVersion: 1.28.0
