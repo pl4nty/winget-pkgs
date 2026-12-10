@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 1.0.81
+PackageLocale: en-US
+Publisher: Protagonist Labs
+PublisherUrl: https://protagonistlabs.app/
+PublisherSupportUrl: https://github.com/limburatorul/file-labs/issues
+PackageName: File Labs
+PackageUrl: https://protagonistlabs.app/filelabs/
+License: MIT
+LicenseUrl: https://github.com/limburatorul/file-labs/blob/main/LICENSE
+ShortDescription: A dual-pane file manager for Windows 11 with tabs, Quick View, and copies that list every conflict up front and show their speed.
+Tags:
+- explorer
+- file-manager
+- productivity
+ReleaseNotes: |-
+  Lighter on its feet
+  File Labs opens folders faster, and looks calmer while it works: the Transfers window was redrawn, and dialogs, Settings and tooltips got the same care.
+  On Windows
+  - Faster. Opening a folder or switching tabs holds the window up about a third less: a folder of 49 files went from 106–187 ms to 79–113 ms, System32 from 104 to 65 ms. Each row in Details is now drawn in one piece instead of being put together from parts.
+  - A folder with 2,000 subfolders no longer stutters while their sizes come in: a second of stutter is now 70 ms. In a folder of thousands the filter waits for a pause in your typing. A search inside files (content:) reads them in pieces and leaves programs and pictures alone. Network drives are no longer asked about folders you have not opened.
+  - Transfers, redrawn. The speed and the time left on top, as "1 h 8 min left", over a calmer chart; each copy or move with a tile in its colour, what it does and where to, and one line of figures. The coloured stripe on the left is gone. Pause, Cancel and Dismiss are small round buttons beside the name. Transfers waiting their turn have a section of their own. The file being copied is named under the figures; it was meant to be there all along and never showed.
+  - A calmer look. In every dialog each button looks like one, and the answer Enter gives is in the accent colour. In questions it now sits on the right, where Rename and Create already were. Settings has a sign beside every page, choices such as row height as one control with the chosen part raised, and switches at the right edge. Tooltips are drawn in File Labs' own style, not as Windows' white boxes. The sidebar's groups lose their frames in the File Labs and macOS 27 themes.
+  - Amber and Phosphor show the age colours again, red for this hour through to grey for years, where they had turned everything one colour.
+  - Fixed: File Labs could close by itself in icon views of big folders of photos. The fault had been there since 1.0.15.
+  On Linux
+  - The Transfers window has the same new look, and gains what it never had there: the total speed, the time left and the chart.
+  Get it
+  - Windows: FileLabs-1.0.81-setup.exe. File Labs offers the update by itself.
+  - Debian, Ubuntu, Mint: filelabs_1.0.81_amd64.deb. Fedora: filelabs-1.0.81-1.x86_64.rpm (install it with sudo dnf install ./filelabs-1.0.81-1.x86_64.rpm). Arch: filelabs-bin-1.0.81-1-x86_64.pkg.tar.zst. Any distribution: the AppImage (it updates itself) or the tarball.
+
+  How it was tested
+  - Speed: the old and the new build run in turn on the same folders, three times each, the median taken; the PC was in use, so the figures carry about 30 ms of noise.
+  - The drawn rows: pictures of the same folder in the old and the new build, compared pixel by pixel in all seven themes; what differs is under a pixel, after a hyphen, in three of them. Columns narrowed to nothing, moved to another order and fitted to their contents, a rename, cut files, search results, text at 125%.
+  - The Transfers window: a slowed copy of made-up files, pictured in all seven themes, and four transfers at once (done, asking, two waiting). On Linux the same on CachyOS, Mint and Fedora.
+  - Dialogs, Settings and tooltips pictured in six themes; the person who asked for the new look tried a running copy with their own settings before it went in.
+  - Self-test: the Windows build, the AppImage on three distributions, and the .deb and .rpm installed on Mint and Fedora, then removed.
+
+  Not tested
+  - The round buttons and the cards under the panes were not clicked by hand, only driven from test hooks.
+  - Two transfers truly running side by side: in the test they ran one after the other.
+  - rpm -i on Fedora 45 refuses a package without a signature; dnf install takes it with a warning.
+ReleaseNotesUrl: https://github.com/limburatorul/file-labs/releases/tag/v1.0.81
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
