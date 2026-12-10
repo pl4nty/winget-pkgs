@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Overcaption.Overcaption
+PackageVersion: 0.5.2
+PackageLocale: en-US
+Publisher: Overcaption
+PublisherUrl: https://overcaption.com/
+PublisherSupportUrl: https://github.com/overcaption/overcaption/issues
+PrivacyUrl: https://overcaption.com/privacy
+Author: Overcaption
+PackageName: Overcaption
+PackageUrl: https://overcaption.com/
+License: Freeware (proprietary; optional paid Pro features)
+LicenseUrl: https://overcaption.com/terms
+Copyright: Copyright © 2026 Overcaption
+ShortDescription: 'Free subtitle editor that runs fully offline: on-device speech recognition (Whisper), a modern cue editor with waveform timeline, local translation, and export to SRT/VTT/ASS or watermark-free burn-in. No account, no uploads.'
+Description: Overcaption is a free desktop subtitle studio for macOS (Apple Silicon) and Windows 10/11. It transcribes video on your machine with Whisper-class speech recognition (word-level timestamps, hallucination filtering), gives you a modern editor to fix text and timing (waveform timeline, keyboard shortcuts, reading-speed and line-length checks), translates locally to around 50 languages with downloadable models, and exports SRT, VTT, ASS and TXT or burns styled subtitles directly into the video without watermark. Everything runs offline — no account, no uploads, nothing leaves your machine. The core app is free with no time limit; a few advanced Pro features are paid.
+Moniker: overcaption
+Tags:
+- captions
+- offline
+- srt
+- subtitle-editor
+- subtitles
+- transcription
+- translation
+- video
+- vtt
+- whisper
+ReleaseNotes: |-
+  Overcaption 0.5.2
+  - Exported video: subtitles and titles now appear on exactly the same frames as in the editor. Before, they could show up a frame or two late.
+  - Stepping frame by frame (the , and . keys) now follows the real frame rate of your video.
+  - Transcribe downloads the speech model and starts with one click.
+  - Minor bug fixes and improvements.
+  Installers below are signed and notarized. The app checks for updates automatically; you can also always fetch the latest from overcaption.com.
+  SHA-256:
+  9093aa9ed8f5f3bc9007a7d796212564ebf36ae7cf41b5c95bb5233e6016bcab  Overcaption-0.5.2-mac-arm64.dmg
+  71372d877b683cd6429606f00d36c0adac64cf2c465dc9d41824b7f7ff9b0e68  Overcaption-0.5.2-win-x64.exe
+ReleaseNotesUrl: https://github.com/overcaption/overcaption/releases/tag/v0.5.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
