@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NimbusAgent.Nimbus
+PackageVersion: 12.5.0
+PackageLocale: en-US
+Publisher: NimbusAgent
+PublisherUrl: https://github.com/nimbus-agent
+PublisherSupportUrl: https://github.com/nimbus-agent/Nimbus/issues
+PackageName: Nimbus
+PackageUrl: https://github.com/nimbus-agent/Nimbus
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/nimbus-agent/Nimbus/blob/HEAD/LICENSE
+ShortDescription: Local-first AI agent framework (headless gateway + CLI)
+Moniker: nimbus
+Tags:
+- agent
+- ai
+- automation
+- cli
+- gateway
+ReleaseNotes: |-
+  What's Changed
+  - feat(desktop): publish the desktop app with each release, labelled experimental (Phase 9 slice 4b-1) by @asafgolombek in #2355
+  - feat(extensions): the contract-version handshake for extensions that declare contractVersions by @asafgolombek in #2351
+  - fix(desktop): repair the AppImage's gateway and CLI, and the macOS smoke's same-build Vault check by @asafgolombek in #2357
+  - fix(deps): move the docs build's css-what to 8.1.0 (three moderate advisories) by @asafgolombek in #2360
+  - feat(release): put the desktop deb and rpm in the apt and dnf repositories (Phase 9 slice 4b-2) by @asafgolombek in #2359
+  - feat(gateway): record the pre-migration backup for the desktop rollback (Phase 9 slice 4c-2a) by @asafgolombek in #2362
+  - feat(desktop): nimbus update in a desktop install asks the app to check now (Phase 9 slice 4c-1) by @asafgolombek in #2361
+  - feat(desktop): roll the desktop app back to the version its last update left (Phase 9 slice 4c-2b) by @asafgolombek in #2363
+  - chore: release main by @nimbus-release-bot[bot] in #2356
+ReleaseNotesUrl: https://github.com/nimbus-agent/Nimbus/releases/tag/v12.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
