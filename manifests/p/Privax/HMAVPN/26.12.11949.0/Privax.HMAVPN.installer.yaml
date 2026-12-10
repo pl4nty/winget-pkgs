@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/21
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Privax.HMAVPN
-PackageVersion: 26.11.11818.0
+PackageVersion: 26.12.11949.0
 InstallerType: exe
 InstallModes:
 - interactive
@@ -11,12 +11,10 @@ InstallerSwitches:
   Silent: /silent
 UpgradeBehavior: install
 AppsAndFeaturesEntries:
-- DisplayName: HMA VPN
-  Publisher: Privax
-  ProductCode: Privax HMA
+- ProductCode: Privax HMA
 Installers:
 - Architecture: x86
-  InstallerUrl: https://www.hidemyass.com/download-thank-you.php?product=HMA-WIN
-  InstallerSha256: 00CE810FDAFEEA47257B55163F8A8C58F5C8386F5128BDCA3B8E5DFE5D95483D
+  InstallerUrl: https://bits.avcdn.net/productfamily_HMA/insttype_PRO/platform_WIN/installertype_ONLINE/build_RELEASE/cookie_mmm_hma_998_999_000_m?alt=en-ww
+  InstallerSha256: F0C08F11E04B34D8D92EE52CE58C08E419A1A9D8EC54B6A0BFA4E38459F329BB
 ManifestType: installer
 ManifestVersion: 1.28.0
