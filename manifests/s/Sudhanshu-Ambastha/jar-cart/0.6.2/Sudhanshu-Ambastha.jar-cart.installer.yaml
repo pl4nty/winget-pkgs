@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sudhanshu-Ambastha.jar-cart
+PackageVersion: 0.6.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: jar-cart.exe
+  PortableCommandAlias: jc
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.2/jar-cart-x86_64-windows.zip
+  InstallerSha256: D9CDBDA59E461B5700C1C7C21A18ABA418289D2E0D47268C89053D4B621ABA58
+ManifestType: installer
+ManifestVersion: 1.28.0

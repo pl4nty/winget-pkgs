@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sudhanshu-Ambastha.jar-cart
+PackageVersion: 0.6.2
+PackageLocale: en-US
+Publisher: Sudhanshu-Ambastha
+PublisherUrl: https://github.com/Sudhanshu-Ambastha
+PublisherSupportUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/issues
+Author: Sudhanshu-Ambastha
+PackageName: jar-cart
+PackageUrl: https://github.com/Sudhanshu-Ambastha/jar-cart
+License: MIT License
+LicenseUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Sudhanshu-Ambastha
+CopyrightUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/blob/main/LICENSE
+ShortDescription: A lightning-fast, no-build Java dependency manager
+Description: jar-cart is a lightning-fast, no-build Java dependency manager. It fetches, caches, and runs JAR artifacts instantly without requiring Maven or Gradle. Designed for simplicity and speed, it enables developers to manage Java dependencies with minimal setup.
+Moniker: jc
+Tags:
+- cli,
+- dependency-manager,
+- go
+- java,
+ReleaseNotes: |-
+  What's New in v0.6.2
+
+  Added
+  - Explicit Script Runner (jar-cart run script <name>): Added nested run script <name> [-- args...] syntax to execute manifest lifecycle scripts (pre<name>, <name>, post<name>) without colliding with Java source targets or class names.
+  - Nested JAR Runner (jar-cart run jar <jar-path>): Added nested run jar <jar-path> [main-class] [-- args...] subcommand under run to execute JAR archives with optional main-class override and forwarded arguments.
+
+  Changed
+  - Automatic XML Manifest Detection: jar-cart now automatically selects jar-cart.xml when jar-cart.json is absent, removing the need to pass --xml or set JAR_CART_XML=1 on XML-based projects.
+  - CLI Help & Documentation: Updated the CLI command table, README.md, and user guide to document run script <name> [-- args...] and run jar <jar-path> [main-class] [-- args...], replacing standalone script and run-jar entries.
+ReleaseNotesUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/tag/v0.6.2
+InstallationNotes: Run 'jc' from your terminal to start using jar-cart. For usage examples and documentation, visit https://github.com/Sudhanshu-Ambastha/jar-cart.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
