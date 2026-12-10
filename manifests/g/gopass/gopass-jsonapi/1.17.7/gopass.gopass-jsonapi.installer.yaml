@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gopass.gopass-jsonapi
+PackageVersion: 1.17.7
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: gopass-jsonapi.exe
+Commands:
+- gopass-jsonapi
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: gopass.gopass
+ReleaseDate: 2026-12-07
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.7/gopass-jsonapi-1.17.7-windows-amd64.zip
+  InstallerSha256: 9B26BA79517D0E36EBAFFC47072A86E90A5B02EBFC69FB8CEDD3D1DAB99FEE7E
+- Architecture: arm64
+  InstallerUrl: https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.7/gopass-jsonapi-1.17.7-windows-arm64.zip
+  InstallerSha256: 0A0E61E9A2D4DFC99AEB0E8BE49C9B88FA50FBF58FDC31EEEDC8A4B364036DC9
+ManifestType: installer
+ManifestVersion: 1.28.0
