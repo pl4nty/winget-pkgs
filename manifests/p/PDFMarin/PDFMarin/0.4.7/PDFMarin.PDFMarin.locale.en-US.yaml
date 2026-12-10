@@ -1,0 +1,72 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PDFMarin.PDFMarin
+PackageVersion: 0.4.7
+PackageLocale: en-US
+Publisher: PDF MARIN
+PublisherUrl: https://pdf-marin.github.io/
+PublisherSupportUrl: https://pdf-marin.github.io/#report
+PrivacyUrl: https://pdf-marin.github.io/terms.html
+PackageName: PDF MARIN
+PackageUrl: https://pdf-marin.github.io/
+License: Proprietary
+LicenseUrl: https://pdf-marin.github.io/terms.html
+Copyright: PDF MARIN
+ShortDescription: A free PDF editor for Windows with true redaction that removes the pixels, plus page editing, drawing measurement, watermarks, page numbers, passwords and compression.
+Description: |-
+  PDF MARIN is a free desktop PDF editor for Windows. It redacts text and images by
+  removing the underlying content rather than drawing a black box over it, and it can
+  extract, reorder, rotate and merge pages, measure dimensions on drawings with a
+  calibrated scale, add watermarks and page numbers, set or remove passwords, and
+  compress files. The user interface is in Japanese.
+Moniker: pdf-marin
+Tags:
+- editor
+- japanese
+- merge
+- page-numbers
+- password
+- pdf
+- pdf-editor
+- redact
+- redaction
+- split
+- viewer
+- watermark
+ReleaseNotes: |-
+  大きな変更
+  - 添付ファイル：PDF に入っている添付ファイルを、左の欄の［添付］で見る・開く・保存できます。［ファイルを添付…］や左の欄へのドロップで足し、消したり説明を直したりもできます。
+  - レイヤー：左の欄の［レイヤー］で、PDF の層の表示・非表示を切り替えられます。印刷も画面の見え方のとおりになり、印刷の窓にその旨が出ます。
+  - PDF/A で保存：［保存・書き出し］›［保存］に［PDF/A で保存］を加えました。埋め込まれていない日本語の字は、画像にせず字のまま埋め込みます。
+  - 他のソフトの注釈：他のソフトで付けた注釈を、元の見た目のまま選ぶ・動かす・大きさを変える・削除できます。ロックや雲形・破線の注釈は、開いて保存しただけでは形を変えません。
+  - 既存の透かしを削除：［保護］›［透かし］の窓から、PDF に入っている透かしを見つけて外せます。
+  - ページ：ページの差し替えを1回でできるようにし、しおりの位置で PDF を分割できるようにしました。
+  - 更新の選び方：新しい版があるときは、［メニュー］の「更新」のページで［今すぐ更新］か［終了時に更新］を選びます（Windows の確認の窓は出ません）。
+  分かりやすくした画面
+  設定の［表示とリボン］（変えるとすぐ反映）、傾き補正（開くと全ページを調べ、一覧からまとめて直す）、オートメーションの画面、Markdown の画面、スナップショットの帯、下の書類タブ。
+  そのほかの追加
+  電子署名の情報を左の欄の［署名］で見る / ページ一覧を「注釈のあるページだけ」に絞る・用紙サイズを表示する（設定）/ 注釈一覧で付箋だけを絞り込んで消す / 画像の印鑑を［スタンプ］でグループに分ける / ［マイドックに追加 ▾］で入れるタブと位置を選ぶ / オートメーションに透かし・しおり・分割・結合を追加し、字とスキャンが混ざった PDF はスキャンのページだけ OCR / 読み上げに高品質の声（使う方だけダウンロード）/ ［機能を探す］から日付印へ / ［ハイライトしてコメント］にショートカットを割り当てられる / ページ一覧で、紙からはみ出した付箋も見える。
+  主な直し
+  墨消しで、変わった作りの PDF の字や絵が消し残る・確かめられないのに消したと言うことがある問題、和文の2段組の論文で文字を選ぶ・読む順が段をまたぐ問題、圧縮で印鑑や注釈の絵が崩れることがある問題、検索の右の欄が UI の倍率に合わない問題ほか、多くの不具合を直しました。
+  0.4.3 以前をお使いの方へ：その版の［終了時に更新］では、この更新が入らないことがあります。更新のお知らせが出たら［今すぐ更新］を選んでください。
+  Major changes
+  - Attachments: view, open and save files attached to a PDF from [Attachments] in the left panel. Add files with [Attach file…] or by dropping them on the left panel, and remove them or edit their descriptions.
+  - Layers: show or hide the layers of a PDF from [Layers] in the left panel. Printing follows what is shown on screen, and the Print window says so.
+  - Save as PDF/A: [Save as PDF/A] under Save & Export > Save. Japanese fonts that are not embedded are embedded as text, not turned into images.
+  - Annotations from other apps: select, move, resize and delete annotations made in other apps while keeping their original look. Locked, cloud and dashed annotations keep their form when you only open and save the file.
+  - Remove existing watermark: find and remove a watermark already in the PDF from the Watermark window under Protect.
+  - Pages: replace pages in one step, and split a PDF at its bookmarks.
+  - Choosing how to update: when a new version is available, choose [Update now] or [Update on exit] on the Update page of the [Menu] (no Windows confirmation window).
+  Clearer windows
+  Settings > View & ribbon (changes apply right away), Deskew (checks every page when it opens and fixes them from one list), Automation, the Markdown view, the snapshot bar and the document tabs at the bottom.
+  Also new
+  See digital signature details from [Signatures] in the left panel / show only pages with annotations in the page list, and show the paper size there (Settings) / filter the annotation list to sticky notes and delete them / group image stamps in [Stamps] / choose the tab and position with [Add to My Dock ▾] / Automation adds watermark, bookmarks, split and merge, and OCRs only the scanned pages of mixed PDFs / a high-quality read-aloud voice (downloaded only if you use it) / find the date stamp from Find a feature / a shortcut can be assigned to Highlight and comment / the page list shows sticky notes that stick out past the page.
+  Main fixes
+  Redaction that could leave text or images behind, or say it removed content it could not check, on PDFs with unusual structure; text selection and reading order crossing columns in two-column Japanese papers; stamps or annotation images that could break when compressing; the search side panel not following the UI scale; and many other fixes.
+  If you are using 0.4.3 or earlier: [Update on exit] in those versions may not install this update. When the update notice appears, please choose [Update now].
+  ファイルのSHA256は添付の SHA256SUMS.txt で確認できます。
+  File hashes are provided in SHA256SUMS.txt.
+ReleaseNotesUrl: https://github.com/pdf-marin/pdf-marin.github.io/releases/tag/v0.4.7
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
