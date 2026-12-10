@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DORON177.BatteryHub
+PackageVersion: 2.0.13
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSuccessCodes:
+- -1073741819
+UpgradeBehavior: install
+ProductCode: 3dbe5c54-f0bc-5ecd-8ed5-c18e28514bdd
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- Publisher: Battery Hub contributors
+  ProductCode: 3dbe5c54-f0bc-5ecd-8ed5-c18e28514bdd
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\battery-hub'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/battery-hub/battery-hub/releases/download/v2.0.13/Battery-Hub-Update-2.0.13.exe
+  InstallerSha256: DFF034727CC1B30DA36AEF0B9F326B0324F8BF8EEE5CAE4799034FF4B2860313
+ManifestType: installer
+ManifestVersion: 1.28.0
