@@ -1,0 +1,125 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: anandprtp.Antra
+PackageVersion: 2.0.0
+PackageLocale: en-US
+Publisher: anandprtp
+PublisherUrl: https://github.com/anandprtp
+PublisherSupportUrl: https://github.com/anandprtp/Antra/issues
+PackageName: Antra
+PackageUrl: https://github.com/anandprtp/Antra
+License: Elastic License 2.0
+LicenseUrl: https://github.com/anandprtp/Antra/blob/HEAD/LICENSE
+ShortDescription: A desktop music library builder that turns Spotify, YouTube Music, Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into a fully tagged local library in FLAC, ALAC, AAC, or MP3.
+Tags:
+- alac
+- amazon-music
+- apple-music
+- deezer
+- flac
+- hi-res
+- hires-audio
+- jellyfin
+- lossless
+- lossless-music
+- music
+- music-library
+- navidrome
+- qobuz
+- tidal
+- youtube-music
+ReleaseNotes: |-
+  What's New in v2.0.0
+  Antra 2.0 is a big step up from 1.1.x: you can now see what you're downloading before you download it, search for songs and albums, and shape your library exactly the way you want it. Many matching, tagging and playlist bugs are fixed too.
+
+  Headline features
+  - Preview before you download — paste a link and see the cover, release info and full tracklist first. Untick what you don't want, then press Download now. Nothing is written to your library until you do.
+  - Search songs and albums — not just artists. Pick Song, Album or Artist and jump straight to the exact track.
+  - New look, with light mode — a brand-new theme engine, Light / Dark / System mode on every theme, cover-art themed colours, and a base-colour × accent picker.
+  - Your downloads survive a restart — the queue is saved, so quitting mid-batch no longer loses your place.
+  - Sign in with your Antra account — log in through your browser. No password is ever typed into the app.
+  - Command palette — press Ctrl/Cmd + K to search and jump to any setting or action.
+  - Linux Flatpak — a Flatpak build alongside the AppImage.
+
+  Your library, your way
+  - Per-tag control — 20 switches for exactly which tags get written, plus a date-format choice.
+  - Text transforms — casing, strip (Album Version), remove duplicate artists, and choose how featured artists are handled (including moving the guest credit into the title so an album isn't split in your player).
+  - More filename tokens — 16 new template tokens, and per-disc CD1/, CD2/ folders.
+  - Playlist storage — keep tracks in a playlist folder, or file them in your library by your folder template. Playlist folders renumber to the current order and report files that left the playlist.
+  - File conflicts — choose overwrite, skip, rename or tag-only.
+  - Cover art settings — naming, size, format and quality.
+  - ReplayGain — track and album loudness tags.
+  - Sidecar files — optional .cue, .nfo and .json next to your downloads.
+  - Post-download command — run your own command after each track.
+  - Explicit rating — the iTunes advisory tag is written on ALAC / AAC files.
+  - Faster library — a persistent library index replaces the rebuild-on-every-run scan.
+
+  Import, export and tools
+  - Import playlists from CSV, M3U, XSPF or JSPF files.
+  - Export a playlist to CSV, M3U, XSPF or JSON.
+  - Save the activity log to a text file, and resize the log / queue panel.
+  - Audio previews in Discover and in the tracklist.
+  - Connection check — one click explains why the Antra servers can't be reached (a filtered network, an interfering antivirus, and so on).
+  - Skeleton loaders while a release resolves.
+
+  Fixes
+  - Stop actually stops on macOS and Linux — downloads no longer keep running in the background.
+  - "Prefer explicit versions" works — it was previously ignored and clean versions were downloaded.
+  - Playlist folders no longer double on every sync (Liked Songs especially).
+  - Errors on the right song — a failed download is now reported against the track that actually failed, and retries target the right row.
+  - Right recording, right mix — extended mixes, radio edits, club mixes and similar versions are no longer swapped for another version of the same title.
+  - Deezer albums load every track — long albums were cut off at 25.
+  - Correct playlist headers — the owner and a full-size cover, and much faster loading when your network blocks direct Spotify access.
+  - Wrong cover art and wrong album data — fixed when one ISRC belongs to several releases.
+  - Better lyrics — more synced lyrics from additional sources, and a lyrics lookup that no longer gets stuck after a temporary outage.
+  - Safer downloads — truncated transfers are rejected instead of kept, and a damaged settings file is no longer silently wiped (a backup copy is kept).
+  - Source fixes — Apple Music ALAC decryption, Amazon and Qobuz error handling, JioSaavn matching, Tidal AAC, and a Qobuz link now uses the track it already names.
+  - Security hardening — the app only opens trusted web links, only sends your sign-in token to Antra's own servers, and the local media server uses a random access token.
+  > Heads up: these builds are not code-signed or notarized yet. Windows may show a SmartScreen warning (More info → Run anyway), and on macOS you may need to right-click the app and choose Open the first time.
+
+  Downloads
+
+  Files
+  - Antra.exe: Windows
+  - Antra-Linux.AppImage: Linux (any distro)
+  - Antra-Linux.flatpak: Linux (Flatpak, bundles WebKit)
+  - Antra-macOS.dmg: macOS Apple Silicon
+  - Antra-macOS-Intel.dmg: macOS Intel
+  Join the community on Telegram and Discord · support Antra on Patreon
+  Linux install
+  Flatpak (recommended - nothing else to install):
+  flatpak install --user ./Antra-Linux.flatpak
+  flatpak run io.github.anandprtp.Antra
+  The Flatpak bundles WebKitGTK via org.gnome.Platform, so there is no
+  webkit2gtk package to install first. Flathub's GNOME runtime is pulled in
+  automatically on first install if you do not already have it.
+  AppImage: download Antra-Linux.AppImage, then install the WebKit dependency for your distro:
+  Ubuntu/Debian:
+  sudo apt install libwebkit2gtk-4.1-0
+  Arch Linux:
+  sudo pacman -S webkit2gtk-4.1
+  Fedora:
+  sudo dnf install webkit2gtk4.1
+  Then make executable and run:
+  chmod +x Antra-Linux.AppImage
+  ./Antra-Linux.AppImage
+  If Ubuntu blocks running it from ~/Downloads, move it first:
+  mv ~/Downloads/Antra-Linux.AppImage ~/
+  cd ~
+  chmod +x Antra-Linux.AppImage
+  ./Antra-Linux.AppImage
+  macOS install
+  Download the DMG for your Mac (Antra-macOS.dmg for Apple Silicon, Antra-macOS-Intel.dmg for Intel), open it, and drag Antra into your Applications folder.
+  On first launch, macOS may block the app with an "Apple could not verify" warning. To open it:
+  1. Open Applications
+  2. Right-click Antra
+  3. Click Open
+  4. Click Open again in the warning dialog
+  Useful notes for macOS:
+  - If the app still does not open, go to System Settings -> Privacy & Security and click Open Anyway if that option appears.
+  - You may need to move the app out of the DMG and into Applications before opening it.
+  - This build is not notarized yet, so the first-run security prompt is expected.
+ReleaseNotesUrl: https://github.com/anandprtp/Antra/releases/tag/v2.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
