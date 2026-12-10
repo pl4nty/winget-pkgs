@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sudhanshu-Ambastha.jar-cart
+PackageVersion: 0.6.3
+PackageLocale: en-US
+Publisher: Sudhanshu-Ambastha
+PublisherUrl: https://github.com/Sudhanshu-Ambastha
+PublisherSupportUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/issues
+Author: Sudhanshu-Ambastha
+PackageName: jar-cart
+PackageUrl: https://github.com/Sudhanshu-Ambastha/jar-cart
+License: MIT License
+LicenseUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Sudhanshu-Ambastha
+CopyrightUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/blob/main/LICENSE
+ShortDescription: A lightning-fast, no-build Java dependency manager
+Description: jar-cart is a lightning-fast, no-build Java dependency manager. It fetches, caches, and runs JAR artifacts instantly without requiring Maven or Gradle. Designed for simplicity and speed, it enables developers to manage Java dependencies with minimal setup.
+Moniker: jc
+Tags:
+- cli,
+- dependency-manager,
+- go
+- java,
+ReleaseNotes: |-
+  🚀 What's Changed in v0.6.3
+
+  🔄 CLI & Documentation
+  - Standardized jcr CLI Alias: Migrated from jc to jcr across installers (install.sh, install.ps1), Homebrew formulas, Chocolatey packages, and SDKMAN! archives to avoid command collisions.
+  - Updated Documentation (README.md & guide.md): Documented jcr alias usage, run script <name> and run jar <jar-path> workflows, Homebrew brew trust setup, and v0.6.3 version overrides.
+  - Windows Executable Metadata: Updated src/versioninfo.json to 0.6.3.
+
+  ⚙️ Release, Packaging & CI/CD Automation
+  - Homebrew Tap Dispatch (trigger-homebrew-dispatch.sh): Updated dispatch payload to target update-jar-cart with pre-flight .sha256 checksum file validation for automated Sudhanshu-Ambastha/homebrew-tap updates.
+  - Installer Hardening (install.sh): Added explicit CLI version argument support (./install.sh v0.6.3), strict shell error handling (set -euo pipefail), and case-insensitive SHA-256 verification.
+  - Packaging & Release Scripts: Hardened build.ps1, package-windows.ps1, package-posix.sh, package-sdkman.sh, package-checksum.sh, and git-commit-push.sh for reliable multi-platform builds.
+
+  📦 Quick Install
+  Linux / macOS:
+  curl -sSL https://raw.githubusercontent.com/Sudhanshu-Ambastha/jar-cart/main/scripts/install.sh | bash
+  Windows (PowerShell):
+  iwr https://raw.githubusercontent.com/Sudhanshu-Ambastha/jar-cart/main/scripts/install.ps1 -UseBasicParsing | iex
+  Homebrew:
+  brew tap Sudhanshu-Ambastha/tap
+  brew trust Sudhanshu-Ambastha/tap
+  brew install jar-cart
+  Chocolatey / WinGet / SDKMAN!:
+  choco install jar-cart
+  winget install Sudhanshu-Ambastha.jar-cart
+  sdk install jarcart
+ReleaseNotesUrl: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/tag/v0.6.3
+InstallationNotes: Run 'jc' from your terminal to start using jar-cart. For usage examples and documentation, visit https://github.com/Sudhanshu-Ambastha/jar-cart.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
