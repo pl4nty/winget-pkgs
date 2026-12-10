@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RedSalamanders.RedXe
+PackageVersion: 1.0.774
+MinimumOSVersion: 10.0.19041.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: RedXeLauncher.exe
+  PortableCommandAlias: RedXe
+Commands:
+- RedXe
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RedSalamanders/RedXe/releases/download/v1.0.774/RedXe-1.0.774-x64-Portable.zip
+  InstallerSha256: 1A0C7166841BF97455CDBEF22F538B16A86CF445A5908562B24813072ED3910D
+- Architecture: arm64
+  InstallerUrl: https://github.com/RedSalamanders/RedXe/releases/download/v1.0.774/RedXe-1.0.774-ARM64-Portable.zip
+  InstallerSha256: 8A78CC4B354EA4EF82C6D466DC8CAEBCB6E012436DC6D543675ED11F3046C37B
+ManifestType: installer
+ManifestVersion: 1.28.0
