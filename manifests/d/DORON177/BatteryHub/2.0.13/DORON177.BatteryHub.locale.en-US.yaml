@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DORON177.BatteryHub
+PackageVersion: 2.0.13
+PackageLocale: en-US
+Publisher: DORON177
+PublisherUrl: https://github.com/DORON177
+PublisherSupportUrl: https://github.com/DORON177/battery-hub/issues
+PackageName: Battery Hub
+PackageUrl: https://github.com/DORON177/battery-hub
+License: MIT
+LicenseUrl: https://github.com/DORON177/battery-hub/blob/main/LICENSE
+Copyright: Copyright (c) 2026 DORON177
+ShortDescription: Live battery monitoring for wireless mice, keyboards, headsets and controllers on Windows.
+Description: Battery Hub reads the battery level of wireless HID peripherals — mice, keyboards, headsets and game controllers — and shows them on a single dashboard with a per-device indicator in the system tray and low-battery notifications. Devices with no known protocol can be set up through a guided calibration wizard that identifies which byte of the HID report carries the battery level, so support is not limited to a fixed list of models. Runs entirely locally and collects no user data.
+Moniker: battery-hub
+Tags:
+- battery
+- battery-monitor
+- bluetooth
+- headset
+- hid
+- keyboard
+- mouse
+- peripherals
+- system-tray
+- wireless
+ReleaseNotes: |-
+  More devices, and fixes for devices that showed an error or the wrong level. Thank you to everyone who sent a report!
+  Confirmed by their owners
+  - G-Wolves VUK on its 8K Receiver-N.
+  - AJAZZ AF82 on its 2.4G dongle.
+  - Razer Mouse Dock Pro: level and charging of the docked mouse.
+  - Logitech G903 and other mice on a one-device LIGHTSPEED receiver: the mouse and its receiver are one card, and charging shows on it.
+
+  New devices (not confirmed on hardware yet, please tell us how yours does)
+  - Mice: ASUS ROG Chakram (the first one; level in steps of 25 %); Glorious Model O 2 PRO and Model D 2 PRO (1K and 4K/8K); Rapoo MT760PRO (NearLink).
+  - Keyboards: ASUS ROG Azoth and other ROG keyboards on the ROG OMNI receiver; AULA S75 Pro on its 2.4G dongle.
+  - Headsets: Razer Nari Essential.
+  - Controllers: GameSir Super Nova.
+
+  Fixed
+  - Tray icons you pin to the taskbar stay pinned when you switch between one icon per device and a single list icon, when a device disconnects, and when you turn the tray off and on. After this update Windows sees the icons as new, so pin the one you want once more.
+  - Wobkey Rainy75 on its 2.4 GHz dongle: its dongle only answers in short windows, so the level was almost never caught. It is now asked in quick bursts.
+  - Ardor Gaming Renegade: it showed a tenth of its level (7 % for 70 %).
+  - AJAZZ AJ179 V2 receiver (also VALKYRIE VK M3): "not answering" on some PCs. The battery request now goes out the way Windows expects.
+  - Redragon M602-KS and Delux M800: "could not get feature report". Their receivers only answer a question of their own exact size, and now get one.
+  - GameSir Nova Lite on its receiver (3537:1040) showed "controller is not answering". We found no way to read it, so Battery Hub no longer claims it.
+
+  Issue page safety
+  Some comments on our issues told people to paste a PowerShell command to "fix" Windows. That command installs malware. Battery Hub never asks you to run commands. Download it only from this Releases page. Our issue bot now hides such comments and warns readers.
+ReleaseNotesUrl: https://github.com/battery-hub/battery-hub/releases/tag/v2.0.13
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
