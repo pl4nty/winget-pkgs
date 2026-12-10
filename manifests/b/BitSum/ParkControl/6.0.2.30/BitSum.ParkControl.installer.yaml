@@ -1,13 +1,12 @@
-# Automatically updated by the winget bot at 2026/Oct/29
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: BitSum.ParkControl
-PackageVersion: 6.0.2.18
-InstallerLocale: en-US
+PackageVersion: 6.0.2.30
 InstallerType: nullsoft
 Scope: machine
 ProductCode: ParkControl
-ReleaseDate: 2025-09-27
+ReleaseDate: 2026-12-10
 AppsAndFeaturesEntries:
 - ProductCode: ParkControl
 InstallationMetadata:
@@ -15,6 +14,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://dl.bitsum.com/files/parkcontrolsetup64.exe
-  InstallerSha256: CA714249D18CF2DAFC9D35F88AFCB85F0F920D508D28AB3DB0A5F234F4AED434
+  InstallerSha256: 4310529778A1DF5C6352DFB54712D4C29A07B483569B04BA99F248F11AE71E7A
 ManifestType: installer
 ManifestVersion: 1.28.0
