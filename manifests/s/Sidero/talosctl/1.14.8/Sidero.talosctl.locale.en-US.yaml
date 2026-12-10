@@ -1,0 +1,113 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sidero.talosctl
+PackageVersion: 1.14.8
+PackageLocale: en-US
+Publisher: Sidero Labs
+PublisherUrl: https://www.talos.dev/
+PublisherSupportUrl: https://github.com/siderolabs/talos/issues
+PrivacyUrl: https://www.siderolabs.com/privacy-policy/
+Author: Sidero Labs
+PackageName: talosctl
+PackageUrl: https://www.talos.dev/
+License: Mozilla Public License 2.0
+LicenseUrl: https://github.com/siderolabs/talos/blob/main/LICENSE
+ShortDescription: A command line tool for communicating with a Talos cluster
+Tags:
+- k8s
+- kubernetes
+- talos
+ReleaseNotes: |-
+  Talos 1.14.8 (2026-12-09)
+  Welcome to the v1.14.8 release of Talos!
+  Please try out the release binaries and report any issues at
+  https://github.com/siderolabs/talos/issues.
+
+  Unattended Install
+  The installer now refuses to install to a disk which is in use (e.g. a partition of the disk is mounted, or the disk is a member of an active RAID array).
+
+  Component Updates
+  Linux: 6.18.67
+  containerd: 2.3.8
+  runc: 1.5.3
+  Talos is built with Go 1.26.12.
+
+  Contributors
+  - Andrey Smirnov
+  - Mateusz Urbanek
+  - Noel Georgi
+  - Ben
+  - Jordan DESNOËS
+  - Kendall Tauser
+  - Noel
+
+  Changes
+  24 commits
+  - e3d06c54f release(v1.14.8): prepare release
+  - e43a2ebe8 chore: fix the branch name for extensions-libvirt
+  - fb44b211f feat: updates via pkgs/tools
+  - 752179804 fix: trust SideroLink tunnel interface in ingress firewall
+  - 9db0e2252 fix: match LVM PVs by device identity, not path
+  - eb82b7c5c fix: don't rerun a failed unattended install over an in-use disk
+  - 0ed290988 fix: bound the filesystem sync in SafeUnmount
+  - a509f8b78 fix: bind maintenance API to the SideroLink interface
+  - da91dec49 fix: only wait for TPM-encrypted volumes before locking the PCR
+  - efa17622b fix: confine Kubernetes container log opens to /var/log/pods
+  - de811a549 test: drop the inner ".." case from the RESOLVE_BENEATH test
+  - 74244ec31 fix: write extension service config files to a detached tmpfs
+  - f369c3992 fix: keep xfs.UnixRoot path resolution inside the root
+  - 0ff0bef1f fix: prevent panics in the Talos ServiceAccount controller
+  - ce1458072 fix: don't skip PCR extension on transient TPM errors
+  - b7778db01 fix: kill leftover workloads before the volume teardown
+  - 33c95253a fix: don't revert the upgrade on a failure of the boot that installed it
+  - 0ddc341ea fix: harden the image verification matching rules
+  - 73d3b6fb4 fix: don't panic machined on bogus cpufreq sysfs reads
+  - 530d5fe6c test: wait for MD arrays to finish rebuilding
+  - 4a1790278 fix: deliver mdadm monitor events written to stderr
+  - e8fb491bf fix: allow user etc files under iscsi and nvme
+  - f04e8f657 fix: enable write-intent bitmap on created md arrays
+  - 742dfaffd chore: bump dis-vulncheck
+
+  Changes from siderolabs/pkgs
+  4 commits
+  - 192ef25 feat: bump dependencies
+  - 126c132 feat: enable acpi ffh address space handler on arm64
+  - ed4d5c3 feat: update Linux firmware to 20261124
+  - 5a84a35 feat: update Linux to 6.18.66
+
+  Changes from siderolabs/tools
+  1 commit
+  - 8e313ce feat: update for security issues
+
+  Dependency Changes
+  - github.com/containerd/containerd/v2 v2.3.7 -> v2.3.8
+  - github.com/siderolabs/pkgs v1.14.0-66-ga1a4897 -> v1.14.0-70-g192ef25
+  - github.com/siderolabs/talos/pkg/machinery v1.14.6 -> v1.14.8
+  - github.com/siderolabs/tools v1.14.0-12-g5959f76 -> v1.14.0-13-g8e313ce
+  - go.etcd.io/etcd/api/v3 v3.7.3 -> v3.7.4
+  - go.etcd.io/etcd/client/pkg/v3 v3.7.3 -> v3.7.4
+  - go.etcd.io/etcd/client/v3 v3.7.3 -> v3.7.4
+  - go.etcd.io/etcd/etcdutl/v3 v3.7.3 -> v3.7.4
+  Previous release can be found at v1.14.7
+
+  Images
+  ghcr.io/siderolabs/flannel:v0.28.11
+  registry.k8s.io/coredns/coredns:v1.14.7
+  registry.k8s.io/etcd:v3.7.4
+  registry.k8s.io/pause:3.10.2
+  registry.k8s.io/kube-apiserver:v1.37.1
+  registry.k8s.io/kube-controller-manager:v1.37.1
+  registry.k8s.io/kube-scheduler:v1.37.1
+  registry.k8s.io/kube-proxy:v1.37.1
+  ghcr.io/siderolabs/kubelet:v1.37.1
+  registry.k8s.io/networking/kube-network-policies:v1.1.2
+  ghcr.io/siderolabs/installer-base:v1.14.8
+  ghcr.io/siderolabs/imager:v1.14.8
+  ghcr.io/siderolabs/talos:v1.14.8
+  ghcr.io/siderolabs/talosctl-all:v1.14.8
+  ghcr.io/siderolabs/overlays:v1.14.8
+  ghcr.io/siderolabs/extensions:v1.14.8
+ReleaseNotesUrl: https://github.com/siderolabs/talos/releases/tag/v1.14.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
