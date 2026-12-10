@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DevProxy.DevProxy
+PackageVersion: 4.1.0
+InstallerType: inno
+Scope: user
+ProductCode: '{4448FDE7-D519-4009-AFE2-0C5D0AA9C3D2}_is1'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: '{4448FDE7-D519-4009-AFE2-0C5D0AA9C3D2}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Dev Proxy'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/dotnet/dev-proxy/releases/download/v4.1.0/dev-proxy-installer-win-x86-v4.1.0.exe
+  InstallerSha256: A3D4A6A8EB116DB97C8DA5E00EF2E3A9E47D0752BCD339355E87B0BFCA5F27D9
+- Architecture: x64
+  InstallerUrl: https://github.com/dotnet/dev-proxy/releases/download/v4.1.0/dev-proxy-installer-win-x64-v4.1.0.exe
+  InstallerSha256: 0D64FD681A1511D252D47BC4E04D2F51618AB52C7DA88CB7603486E36EF395B3
+ManifestType: installer
+ManifestVersion: 1.28.0
