@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NLnetLabs.Unbound
+PackageVersion: 1.26.3
+PackageLocale: en-US
+Publisher: NLnet Labs
+PublisherSupportUrl: https://nlnetlabs.nl/#
+PrivacyUrl: https://nlnetlabs.nl/privacy-and-cookie-statement
+PackageName: Unbound
+License: BSD license
+Copyright: Copyright 2009, NLnet Labs
+ShortDescription: Unbound is a validating, recursive, caching DNS resolver.
+ReleaseNotes: |-
+  Unbound 1.26.3
+  This release has a number of security fixes.
+  The release is signed with the OpenPGP software signing key that is
+  in use since Jan 1st 2026:
+  User ID: NLnet Labs releases signing key G2 <releases@nlnetlabs.nl>
+  Key ID: A144 323D EAAC DF45
+  Fingerprint: 2310 1869 0C4D 903E F419  146A A144 323D EAAC DF45
+  The key is available from https://nlnetlabs.nl/signing-keys .
+  This release consolidates security fixes for issues reported over
+  a period of time. There are fixes for CVE-2026-129515, CVE-2026-129554,
+  CVE-2026-131913, CVE-2026-133557, CVE-2026-133569, CVE-2026-133572,
+  CVE-2026-134904, CVE-2026-134909, CVE-2026-134912, CVE-2026-134918 and
+  CVE-2026-137154.
+  Bug Fixes
+  - Fix CVE-2026-129515, Crash on empty CNAME RRset on ANY and RRSIG
+    queries. Thanks to Yuheng Zhang and Jianjun Chen (Tsinghua University) for
+    the report.
+  - Fix CVE-2026-129554, Possible heap use-after-free when a client query over
+    a stream transport is jostled out. Thanks to Kenichi Suzuki (Internet
+    Initiative Japan Inc.) for the report. Thanks to JPCERT/CC for the
+    coordination.
+  - Fix CVE-2026-131913, CONNECTION_CLOSE with empty reason crashes the
+    DNS-over-QUIC logging path at verbosity 3 and above. Thanks to Yuqi Qiu and
+    Xiang Li (Nankai University, AOSP Lab) for the report.
+  - Fix CVE-2026-133557, Possible arbitrary code execution via the DNS-over-QUIC
+    acknowledgment callback. Thanks to OpenAI Security Research for the
+    report. Thanks to huhpn (Independent Security Researcher) for the
+    report. Thanks to Ben Morris (Anthropic) for the report.
+  - Fix CVE-2026-133569, Possible arbitrary code execution when jostling
+    a DNS-over-QUIC stream. Thanks to Adel Karimi (Perplexity) for the
+    report. Thanks to OpenAI Security Research for the report.
+  - Fix CVE-2026-133572, Leak of uninitialized heap memory on the cleartext error
+    path of DNSCrypt processing. Thanks to Dubh3 for the report.
+  - Fix CVE-2026-134904, Possible crash when combining fast_reload, respip and
+    tags. Thanks to Qifan Zhang (Palo Alto Networks) for the report. Thanks to
+    Yuqi Qiu and Xiang Li (Nankai University, AOSP Lab) for the report.
+  - Fix CVE-2026-134909, Race condition on TCP outbound traffic could lead to
+    denial of service. Thanks to Yuqi Qiu and Xiang Li (Nankai University, AOSP
+    Lab) for the report.
+  - Fix CVE-2026-134912, Case-sensitive comparison for DNS64 PTR query can
+    partially deny synthesis. Thanks to Qifan Zhang (Palo Alto Networks) for the
+    report.
+  - Fix CVE-2026-134918, Possible crash when combining fast_reload and logically
+    malformed configuration. Thanks to Qifan Zhang (Palo Alto Networks) for the
+    report.
+  - Fix CVE-2026-137154, Possible denial of service with
+    tcp-connection-limit. Thanks to Qifan Zhang (Palo Alto Networks) for the
+    report.
+ReleaseNotesUrl: https://github.com/NLnetLabs/unbound/releases/tag/release-1.26.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
