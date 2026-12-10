@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: mrmjstc.EVE-MajPreview
+PackageVersion: 1.0.10
+InstallerType: inno
+Scope: user
+ProductCode: '{250B696E-4677-48C1-B75B-F8B810155B6D}_is1'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: '{250B696E-4677-48C1-B75B-F8B810155B6D}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\EVE-Maj Preview'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mrmjstc/eve-maj-preview/releases/download/v1.0.10/eve-maj-preview-v1.0.10-setup.exe
+  InstallerSha256: 084C90F590AF55AA60D8818878E12D9B9540B95B493CCBDBA908270F723FA0AA
+ManifestType: installer
+ManifestVersion: 1.28.0
