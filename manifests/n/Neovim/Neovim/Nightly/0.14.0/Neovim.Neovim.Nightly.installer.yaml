@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Neovim.Neovim.Nightly
+PackageVersion: 0.14.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+ReleaseDate: 2026-12-09
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Neovim'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/neovim/neovim/releases/download/nightly/nvim-win64.msi
+  InstallerSha256: 0122041813A5DFD00997948E47FBA5E362E296919424FAF96E6167D0587EA633
+  ProductCode: '{AE619C39-185F-4B96-BD54-D6716A55212D}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Neovim
+    ProductCode: '{AE619C39-185F-4B96-BD54-D6716A55212D}'
+    UpgradeCode: '{207A1A70-7B0C-418A-A153-CA6883E38F4D}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/neovim/neovim/releases/download/nightly/nvim-win-arm64.msi
+  InstallerSha256: A015F2BEE4571D13A8622D462371EB8EC65816A3C47C609A27FE395ED4F292E8
+  ProductCode: '{0836DF9E-4F26-4D1C-BAF0-C58028FDF0E3}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Neovim
+    ProductCode: '{0836DF9E-4F26-4D1C-BAF0-C58028FDF0E3}'
+    UpgradeCode: '{207A1A70-7B0C-418A-A153-CA6883E38F4D}'
+ManifestType: installer
+ManifestVersion: 1.28.0
