@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: moq-dev.moq
+PackageVersion: 0.22.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: moq.exe
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/moq-dev/moq/releases/download/moq-cli-v0.22.2/moq-cli-v0.22.2-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 24D6E22894811B9C0DF6C4B43A1A55BECF9748F1984441595F370C4ECFCB4D65
+ManifestType: installer
+ManifestVersion: 1.28.0
