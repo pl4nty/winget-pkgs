@@ -1,0 +1,66 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Northbit.Prisment
+PackageVersion: 2.2.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+FileExtensions:
+- csv
+- docx
+- htm
+- html
+- ics
+- json
+- md
+- mdx
+- mermaid
+- mmd
+- pdf
+- tsv
+- xlsm
+- xlsx
+- yaml
+- yml
+ProductCode: 37bed43e-b250-5511-988e-06b315b98d8b
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- ProductCode: 37bed43e-b250-5511-988e-06b315b98d8b
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://releases.prisment.io/v2.2.1/Prisment-2.2.1-win-x64.exe
+  InstallerSha256: FDED28998A97EFE5C961BEC8E9CA07C0C9509A38118E97E83CC34D1364F3F1AF
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Prisment'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://releases.prisment.io/v2.2.1/Prisment-2.2.1-win-x64.exe
+  InstallerSha256: FDED28998A97EFE5C961BEC8E9CA07C0C9509A38118E97E83CC34D1364F3F1AF
+  InstallerSwitches:
+    Custom: /allusers
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://releases.prisment.io/v2.2.1/Prisment-2.2.1-win-arm64.exe
+  InstallerSha256: 086F0B2EEF9AE8EED166FBF94E8D2FF9FA612CAB41A3C7B06E2BA6D927E2E24A
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Prisment'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://releases.prisment.io/v2.2.1/Prisment-2.2.1-win-arm64.exe
+  InstallerSha256: 086F0B2EEF9AE8EED166FBF94E8D2FF9FA612CAB41A3C7B06E2BA6D927E2E24A
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
