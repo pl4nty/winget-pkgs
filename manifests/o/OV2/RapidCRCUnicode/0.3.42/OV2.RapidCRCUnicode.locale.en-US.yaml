@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OV2.RapidCRCUnicode
+PackageVersion: 0.3.42
+PackageLocale: en-US
+Publisher: RapidCRC
+PublisherUrl: https://www.ov2.eu/
+PackageName: RapidCRC
+PackageUrl: https://www.ov2.eu/programs/rapidcrc-unicode
+License: GNU General Public License, Version 2
+LicenseUrl: https://github.com/OV2/RapidCRC-Unicode/blob/master/LICENSE
+ShortDescription: Extended fork of the open-source file hashing program RapidCRC
+Tags:
+- checksum
+- crc
+- hash
+- md5
+- sha
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
