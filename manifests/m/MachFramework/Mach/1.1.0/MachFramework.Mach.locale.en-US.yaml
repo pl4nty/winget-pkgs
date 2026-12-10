@@ -1,0 +1,194 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MachFramework.Mach
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: Mach
+PublisherUrl: https://machframework.dev/
+PublisherSupportUrl: https://github.com/machframework/mach/issues
+Author: Asaf Dahan
+PackageName: Mach
+PackageUrl: https://machframework.dev/
+License: MIT
+LicenseUrl: https://github.com/machframework/mach/blob/v1.0.0/LICENSE
+Copyright: Copyright (c) 2026 Asaf Dahan
+ShortDescription: A modern C++20 web framework designed for performance, type safety, and a great developer experience.
+Description: Mach is a modern C++20 web framework for building fast, type-safe web applications and APIs, with a focus on performance and developer experience.
+Moniker: mach
+Tags:
+- api
+- backend
+- c++
+- c++20
+- cpp
+- framework
+- http
+- web
+- web-framework
+ReleaseNotes: |-
+  Mach 1.1.0
+  Mach 1.1.0 is the first feature release following Mach's initial stable release, introducing expanded request binding, first-class UUID support, comprehensive HTTP convenience APIs, and more flexible application configuration.
+  This release makes Mach applications more expressive, convenient, and easier to configure while continuing to deliver high-performance HTTP processing.
+  Mach 1.1.0 also achieves a new performance milestone, exceeding 300,000 requests per second in peak benchmark measurements.
+
+  Highlights
+  - Expanded request binding: Explicitly bind request bodies, route parameters, and query parameters, and combine multiple binding sources within a single endpoint.
+  - First-class UUID support: Generate, parse, serialize, and bind UUIDs, with support for versions 4 and 7.
+  - HTTP request and response helpers: Over 100 new convenience methods and typed overloads, including header manipulation, media type inspection, authentication, and content disposition utilities.
+  - Configurable HTTP request limits: Control the maximum permitted sizes of request bodies, headers, and targets.
+  - Byte-size literals: Express byte sizes naturally using SI and IEC units.
+  - Automatic termination handler installation: Benefit from automatic termination handler installation with an explicit opt-out.
+  - Improved performance: Higher measured throughput and lower p99 latency across all seven standard framework benchmark workloads.
+
+  What's New
+
+  Expanded Request Binding
+  Mach 1.1.0 extends its existing JSON body binding capabilities with explicit request binding sources:
+  - mach::Body<T> — binds the request body.
+  - mach::Param<T, Name> — binds a named route parameter.
+  - mach::Query<T, Name> — binds a named query parameter.
+  Multiple binding sources can be combined within a single minimal API handler or controller action, allowing endpoints to declare their input requirements directly through their parameters.
+  app.mapPost("/users/{id:uuid}",
+      [](mach::Param<mach::uuid, "id"> id,
+         mach::Query<bool, "notify"> notify,
+         mach::Body<UpdateUserRequest> user)
+      {
+          // Update the user and optionally send a notification.
+      });
+  For a request such as:
+  POST /users/550e8400-e29b-41d4-a716-446655440000?notify=true
+  Content-Type: application/json
+  {
+      "name": "Alice",
+      "email": "alice@example.com"
+  }
+  Mach automatically binds the UUID route parameter, Boolean query parameter, and JSON request body to their corresponding C++ types.
+  This reduces repetitive request extraction and conversion logic, making endpoint definitions more expressive and easier to maintain.
+  Mach also supports custom types in string conversion and parameter binding through a static tryParse() method returning std::optional<T>.
+
+  First-Class UUID Support
+  Mach introduces mach::uuid, a dedicated UUID type designed to integrate naturally with the framework.
+  Supported capabilities include:
+  - UUID v4 and v7 generation.
+  - UUID parsing and validation.
+  - Comparison and hashing.
+  - JSON serialization and deserialization.
+  - Route and query parameter binding.
+  - UUID route constraints.
+  UUIDs can be generated, parsed, and printed:
+  auto randomId = mach::uuid::v4();
+  auto timeBasedId = mach::uuid::v7();
+  auto parsedId = mach::uuid::parse(
+      "550e8400-e29b-41d4-a716-446655440000");
+  std::cout << parsedId << '
+  ';
+  UUIDs can also be used directly in route constraints through the {name:uuid} syntax:
+  app.mapGet("/users/{id:uuid}",
+      [](mach::Param<mach::uuid, "id"> id)
+      {
+          // Retrieve the user identified by the UUID.
+      });
+  This makes UUID-based resource identification a first-class capability throughout Mach applications.
+
+  HTTP Request and Response Helpers
+  Mach 1.1.0 significantly expands its HTTP convenience APIs, introducing:
+  - 23 convenience getters for common HTTP request headers.
+  - 27 convenience getters for common HTTP response headers.
+  - 26 convenience setters for common HTTP response headers.
+  - 7 typed response header setter overloads for HTTP dates, durations, and method lists.
+  Additional utilities provide:
+  - Media type and charset inspection.
+  - JSON and form media type detection.
+  - Numeric Content-Length inspection.
+  - Authentication scheme and Bearer token inspection.
+  Responses also support convenient content disposition configuration.
+  To instruct the client to download content as an attachment:
+  response.setAttachment("report.pdf");
+  To indicate that content should be displayed inline:
+  response.setInline("document.pdf");
+  Both methods support UTF-8 filenames, ASCII fallback generation, and filename validation:
+  response.setAttachment("résumé.pdf");
+  These additions reduce manual header manipulation while providing more expressive and discoverable HTTP APIs.
+
+  Configurable HTTP Request Limits
+  Applications can now configure maximum sizes for:
+  - HTTP request bodies.
+  - HTTP request headers.
+  - HTTP request targets.
+  These limits provide greater control over resource consumption and allow developers to configure their applications according to their workloads and security requirements.
+  Combined with the new byte-size literals, request limits can be expressed in readable, familiar units:
+  builder
+      .maxRequestBodySize(10_MiB)
+      .maxRequestHeaderSize(16_KiB)
+      .maxRequestTargetSize(8_KiB);
+  Mach also introduces additional fluent configuration methods to mach::AppBuilder, making application configuration more convenient and consistent.
+
+  Byte-Size Literals
+  Mach introduces SI and IEC byte-size literals, allowing developers to express sizes using familiar decimal and binary units instead of manually calculating byte counts.
+  SI units use powers of 1,000, while IEC units use powers of 1,024.
+  constexpr auto decimal = 10_MB;  // 10,000,000 bytes
+  constexpr auto binary  = 10_MiB; // 10,485,760 bytes
+  constexpr auto headerLimit = 16_KiB;
+  constexpr auto bodyLimit   = 32_MiB;
+  These literals are particularly useful when configuring HTTP request limits and other size-based application settings.
+
+  Automatic Termination Handler Installation
+  Mach now automatically installs its termination handler during application construction.
+  No explicit installation call is required for applications using the default configuration.
+  Applications that manage their own termination handling can explicitly disable this behavior:
+  builder.installTerminateHandler(false);
+  The manual mach::installTerminateHandler() function has been deprecated in favor of automatic installation.
+
+  Performance
+  Mach 1.1.0 delivers measurable performance improvements across all seven standard framework benchmark workloads compared with Mach 1.0.0.
+  ──────────────────┬──────────┬──────────┬───────────
+  Workload          │Mach 1.0.0│Mach 1.1.0│Improvement
+  ──────────────────┼──────────┼──────────┼───────────
+  Plaintext         │273,576   │285,101   │+4.21%
+  ──────────────────┼──────────┼──────────┼───────────
+  JSON              │269,754   │274,770   │+1.86%
+  ──────────────────┼──────────┼──────────┼───────────
+  Routing           │266,533   │274,204   │+2.88%
+  ──────────────────┼──────────┼──────────┼───────────
+  Model Binding     │248,484   │255,569   │+2.85%
+  ──────────────────┼──────────┼──────────┼───────────
+  Minimal API       │250,477   │253,292   │+1.12%
+  ──────────────────┼──────────┼──────────┼───────────
+  Controller        │244,758   │250,927   │+2.52%
+  ──────────────────┼──────────┼──────────┼───────────
+  Controller with DI│244,705   │250,880   │+2.52%
+  ──────────────────┴──────────┴──────────┴───────────
+  Throughput is expressed in requests per second. Results represent the median of five measured runs per workload.
+  All seven standard workloads now exceed 250,000 requests per second in median throughput, with improvements in both average and p99 latency.
+  Mach 1.1.0 also establishes a new peak measured throughput of 304,279 requests per second.
+  The release's benchmark campaign included more than 3.7 billion HTTP requests across routing, request processing, binding, controller pipeline, and sustained-load benchmarks.
+  Benchmark results are workload- and environment-dependent. Peak throughput represents a specific benchmark configuration rather than typical application performance.
+  For the complete methodology, benchmark environment, results, and limitations, see the Benchmarks documentation.
+
+  Fixes and Improvements
+  - Strengthened HTTP media type and charset parsing, including validation of malformed and duplicate charset parameters.
+  - Removed incorrect noexcept specifications from HTTP lookup methods that may allocate memory.
+  - Prevented silent truncation of out-of-range application port values.
+  - Increased the minimum supported Boost version to 1.91.0 and updated the fallback version to 1.92.0.
+  - Enforced C++20 consistently across the framework and fetched dependencies.
+  - Corrected MSVC runtime configuration handling.
+  - Separated package generation from installation.
+  - Simplified the CMake testing infrastructure while preserving existing test coverage.
+  - Introduced automated cross-platform regression testing through GitHub Actions.
+  - Unified benchmark runner infrastructure and organized published benchmark results by release version.
+  - Introduced automated website deployment upon publication of new GitHub releases.
+  For the complete list of changes, see the Changelog.
+
+  Compatibility
+  Mach 1.1.0 aims to maintain source compatibility with existing applications.
+  The following compatibility considerations apply:
+  - HTTP exception specifications: Incorrect noexcept specifications have been removed from certain HTTP lookup methods. Existing direct calls require no changes, but code explicitly relying on their non-throwing exception specifications may require adjustments.
+  - Application port types: mach::AppOptions::port and the parameter type of mach::AppBuilder::port() have changed from std::uint16_t to std::uint32_t, allowing invalid port values within the wider range to be detected during application construction.
+ReleaseNotesUrl: https://github.com/machframework/mach/releases/tag/v1.1.0
+InstallationNotes: Mach has been installed successfully. See https://machframework.dev/getting-started/installation/ for platform requirements and instructions for creating your first Mach project.
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://machframework.dev/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
