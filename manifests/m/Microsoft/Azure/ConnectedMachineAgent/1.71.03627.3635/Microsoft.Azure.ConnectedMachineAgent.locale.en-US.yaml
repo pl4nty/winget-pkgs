@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Microsoft.Azure.ConnectedMachineAgent
-PackageVersion: 1.70.03595.3521
+PackageVersion: 1.71.03627.3635
 PackageLocale: en-US
 Publisher: Microsoft Corporation
 PackageName: Azure Connected Machine Agent
