@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HydrusNetwork.HydrusNetwork
+PackageVersion: '698'
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Hydrus Network_is1
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: Hydrus Network_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%SystemDrive%\Hydrus Network'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hydrusnetwork/hydrus/releases/download/v698/Hydrus.Network.698.-.Windows.-.Installer.exe
+  InstallerSha256: 3FEB9F82559FC15594FF0974D4B5EEC5F6EAE8E48A1FA10D10927BF7B2A55BCF
+ManifestType: installer
+ManifestVersion: 1.28.0
