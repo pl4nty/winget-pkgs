@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: riyasy.FlyPhotos
+PackageVersion: 2.9.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-11-19
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\RYFTools\FlyPhotos'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/riyasy/FlyPhotos/releases/download/v2.9.0/FlyPhotosInstaller_2.9.0_x64.msi
+  InstallerSha256: 5D90573802F707F776019B547B1994ADACF2D7D4AFA436F9C932FF7A82397F21
+  ProductCode: '{4011A6F9-C13F-468A-9BAF-0D7C7528459D}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{4011A6F9-C13F-468A-9BAF-0D7C7528459D}'
+    UpgradeCode: '{5565DCCD-EEED-45A0-93FF-4BABC468C2A7}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/riyasy/FlyPhotos/releases/download/v2.9.0/FlyPhotosInstaller_2.9.0_ARM64.msi
+  InstallerSha256: AFA6C11A1C60B3ADE624241C1010EC2647A3EF17E4F91A7FC5A06866265A191E
+  ProductCode: '{2F736757-B524-45A4-9F4C-3A3F88D15706}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{2F736757-B524-45A4-9F4C-3A3F88D15706}'
+    UpgradeCode: '{5565DCCD-EEED-45A0-93FF-4BABC468C2A7}'
+ManifestType: installer
+ManifestVersion: 1.28.0
