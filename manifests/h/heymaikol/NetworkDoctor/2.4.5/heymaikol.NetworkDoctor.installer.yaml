@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: heymaikol.NetworkDoctor
+PackageVersion: 2.4.5
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: netdoc.exe
+  PortableCommandAlias: netdoc
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/heymaikol/network-doctor/releases/download/v2.4.5/netdoc_2.4.5_windows_amd64.zip
+  InstallerSha256: 3563F9C4264812719A89FD012FA7C0FC972714C6755382CB19ECFCD3D6D6DC93
+- Architecture: arm64
+  InstallerUrl: https://github.com/heymaikol/network-doctor/releases/download/v2.4.5/netdoc_2.4.5_windows_arm64.zip
+  InstallerSha256: BADC7BDF547DA3638D84F93E4697233C4D72702119AFD62FC447AB1CA9ECA8E4
+ManifestType: installer
+ManifestVersion: 1.28.0
