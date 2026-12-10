@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Unifan.Carton
+PackageVersion: 0.7.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: unifan.carton
+ReleaseDate: 2026-11-30
+AppsAndFeaturesEntries:
+- ProductCode: unifan.carton
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\carton'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/821869798/carton/releases/download/v0.7.0/carton-0.7.0-win-x64-Setup.exe
+  InstallerSha256: C109A1D989B247268D4F2D38A58C29FB6699C75CE2C606C6F2B271DDC3ECC7AC
+- Architecture: arm64
+  InstallerUrl: https://github.com/821869798/carton/releases/download/v0.7.0/carton-0.7.0-win-arm64-Setup.exe
+  InstallerSha256: A46BCB77FB1015273CC3C52C79F37967A968FE6D5D9FA045F690E65B7093CAFC
+ManifestType: installer
+ManifestVersion: 1.28.0
