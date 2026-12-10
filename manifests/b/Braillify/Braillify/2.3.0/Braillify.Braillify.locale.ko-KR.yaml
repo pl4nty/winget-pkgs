@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Braillify.Braillify
+PackageVersion: 2.3.0
+PackageLocale: ko-KR
+Publisher: Devfive
+PublisherUrl: https://github.com/dev-five-git
+PublisherSupportUrl: https://github.com/dev-five-git/braillify/issues
+PackageName: Braillify
+PackageUrl: https://github.com/dev-five-git/braillify
+License: Apache-2.0
+LicenseUrl: https://github.com/dev-five-git/braillify/blob/HEAD/LICENSE
+ShortDescription: 점역, 역점역 라이브러리
+Tags:
+- braille
+- braille-translator
+- devup-ui
+- hacktoberfest
+- korean
+- nodejs
+- pyo3
+- python
+- rust
+- wasm
+ReleaseNotes: |-
+  braillify@2.2.0 → 2.3.0 - libs/braillify/Cargo.toml
+
+  Minor
+  - Apply the National Institute of Korean Language rulings on the grade-1 symbol, the ever contraction, circled capitals and the n-ary product, read a whole-run groupsign as letters where the rules require it, separate a dash that opens the text, join a spaced hyphen that is not a subtraction sign, and close the editorial gap inside a bracket; report which rule wrote every braille cell; write chemical formulas, reaction equations, structural formulas, electron dot formulas, ring compounds of every shape, fused rings and pedigrees by the science articles; write them in the spatial form in the science_spatial context, and write the units that follow a number inside a formula; let every binding take a reading context such as science; read text with no Hangul and no context as English, writing science notation for it only in the science context; space a colon that runs into Korean content or closes a title in running text, fold the grave accent, dot above and heavy vertical line into the symbols they stand for, keep a Korean word's bracketed figures and a slash after a Korean word out of the math route, split a colon and close a bracket gap before the later rules see the words, write a lone reference mark as an asterisk, read a plus after a number as a superscript only in a grade, tell a tone mark from a middle dot, write a run of superscripts after one sign, write nothing for a LaTeX null right delimiter, keep Roman exclamations, acronym lists, unit ranges and open Roman glosses out of the math route, follow the punctuation spacing of the Korean orthography appendix, abbreviate the Article 18 words after punctuation, and keep units, grades and Korean-number punctuation in the right Roman section; corpus accuracy 456,626 of 467,121 sentences.
+  - Add an uncontracted (grade 1) English option (UEB §2.5.1): EncodeOptions::english_contractions (default true), with EncodeOptions::in_context and encode_to_unicode_with_options / encode_to_braille_font_with_options, and an englishContractions argument in the Node package and english_contractions in the Python package. With it off, English is spelled without wordsigns, groupsigns or shortforms, and grade 1 indicators appear only where another rule needs one (§5.11.1); text containing Hangul is unaffected.
+  - Add encode_with_word_spans and encode_to_unicode_with_word_spans, and translateToUnicodeWithWordSpans in the Node package: one encode reports where each space-separated word of the input lands in the braille, so line wrapping no longer has to encode every prefix of a line.
+  - Add an option to write Korean without abbreviations (약자·약어 미사용), a transcription option outside the 2024 Korean braille regulation: EncodeOptions::korean_contractions (default true), a koreanContractions argument in the Node package and korean_contractions in the Python package. With it off, every syllable is written as initial, vowel and final from the jamo tables (제1–12항), no 제13–17항 syllable abbreviation or 제18항 word abbreviation is used, and '운' after a number is no longer spaced (제44항 [다만] applies to the abbreviation only).
+  - Write English typeforms from formatting spans: encode_with_formatting gives text with no Hangul the UEB §9 italic, bold, underline, script and transcriber-defined indicators (word, symbol or passage form as §9 requires), the same cells as the Markdown input, and FormattingKind gains Italic, Underline and Script. Keep the bold word indicator before a wordsign that starts with the bold prefix (word is ⠘⠂⠘⠺, as §9.3.2 writes She was right with ⠘⠂⠴), and stop writing a blank after an asterisk that ends the text (그리고 is ⠐⠔⠁⠥⠐⠔).
+
+  Patch
+  - Keep the spaces around and inside quotation marks blank (제49항). The quote attachment rule replaced them with the cell ⠈, so a quote that opened or closed mid-word, such as "…"라고, turned every later space on the line into ⠈.
+  - Stop encode_with_formatting from panicking or rejecting valid spans (제56항). Spans next to abbreviations such as 그래서 or around brackets now encode, and a span that starts or ends on a space puts the typeface mark next to the text, not before the blank.
+  - The ipa context now accepts phonetic symbols without enclosing [ ] or / / (제38항): encode_in_context("ðə", "ipa") gives ⠻⠢ instead of an "Invalid symbol character" error, and θɪŋk gives ⠨⠹⠌⠫⠅ instead of an English reading. Automatic detection still requires the brackets.
+  - Encode old Hangul (제19~27항) written with standard Unicode conjoining Jamo, such as ᄒᆞᄫᆞᅀᅡ, jamo by jamo instead of failing with "Invalid Korean part character": archaic initials, vowels and finals, the tone marks U+302E/U+302F, and NFD-decomposed modern syllables, which still encode as modern Hangul.
+  - In the science context, read the digits of a typed chemical formula (H2O, Ca(OH)2, 2H2 + O2 → 2H2O) as subscripts when they follow an element symbol or a closing bracket, as science article 7-3 writes them, and a single counted element (O2) as a formula; keep a space at either edge of a one-line text as one blank cell in every context; and close a formula that ends a Korean sentence with the Roman terminator, as Korean article 29 does, so the science and default contexts agree.
+  - In the English context, write the summation sign as the capital Greek sigma (UEB 4.5.1); write every sign of operation in a calculation that stands alone unspaced and every sign of comparison spaced (UEB 11.2.2), so 2 ÷ 3 and 3 × 4 agree; and report the character UEB cannot write instead of re-reading the whole text by the Korean rules.
+ReleaseNotesUrl: https://github.com/dev-five-git/braillify/releases/tag/braillify(libs/braillify/Cargo.toml)@2.3.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/dev-five-git/braillify/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
