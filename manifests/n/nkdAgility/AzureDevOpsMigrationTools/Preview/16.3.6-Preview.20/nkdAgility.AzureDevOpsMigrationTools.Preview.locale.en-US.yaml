@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nkdAgility.AzureDevOpsMigrationTools.Preview
+PackageVersion: 16.3.6-Preview.20
+PackageLocale: en-US
+Publisher: naked Agility with Martin Hinshelwood & Co.
+PublisherUrl: https://github.com/nkdAgility
+PublisherSupportUrl: https://github.com/nkdAgility/azure-devops-migration-tools/issues
+PackageName: Azure DevOps Migration Tools (Preview)
+PackageUrl: https://github.com/nkdAgility/azure-devops-migration-tools
+License: MIT License
+LicenseUrl: https://github.com/nkdAgility/azure-devops-migration-tools/blob/HEAD/LICENSE
+ShortDescription: Azure DevOps Migration Tools allow you to migrate Teams, Backlogs, Tasks, Test Cases, and Plans & Suites from one Project to another in Azure DevOps / TFS both within the same Organisation, and between Organisations.
+Tags:
+- azure-devops
+- azure-devops-extension
+- azure-devops-migrtation
+- azure-devops-services
+- bulk-editing
+- chocolatey
+- microsoft
+- migration
+- tfs
+- vsts
+ReleaseNotes: |-
+  Azure DevOps Migration Tools v16.3.6-Preview.20
+  Version: 16.3.6-Preview.20
+  Ring: (Preview)
+  Funding for us doing work on this tool is generally through 1) customer funding, or 2) donated free time.
+
+  Sponcer a Feature | Hire us directly
+  Certainly! Please provide the JSON output of the git log or git diff command, and I will generate a structured summary based on the specified instructions.
+
+  Get the tools
+  - Download the MigrationTools-16.3.6-Preview.20.zip file below
+  - Install with Winget with winget install nkdAgility.AzureDevOpsMigrationTools.Preview --version 16.3.6-Preview.20 . There is a delay for aprovals on the winget store, so you may need to wait a few days before this is available.
+  - Install with Chocolatey with choco install vsts-sync-migrator --version 16.3.6-preview0020. There is a delay for aprovals on the chocolatey store, so you may need to wait a few hours before this is available.
+
+  What's Changed
+
+  🏕 Features
+  - ProcessDefinitionProcessor crashes when Processes or ProcessMaps is not set by @MrHinsh in #3487
+  - chore: sync nkda-speckit b679aa3 by @MrHinsh in #3492
+  - chore: sync nkda-speckit ff4d6ef by @MrHinsh in #3493
+  - chore: sync nkda-speckit 97cbb8c by @MrHinsh in #3494
+  - TfsWorkItemEmbededLinkTool ignores Enabled: false by @MrHinsh in #3495
+ReleaseNotesUrl: https://github.com/nkdAgility/azure-devops-migration-tools/releases/tag/v16.3.6-Preview.20
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
