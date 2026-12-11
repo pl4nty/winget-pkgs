@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FoxDenSoftware.WireFox
+PackageVersion: 1.1.0
+InstallerType: portable
+Commands:
+- WireFox
+ReleaseDate: 2026-12-07
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TalviFox/WireFox/releases/download/v1.1.0/WireFox.exe
+  InstallerSha256: D1071958E2538D6E2604A907B2BFB641C6804CC861BA1A415C4B5599780C128D
+ManifestType: installer
+ManifestVersion: 1.28.0
