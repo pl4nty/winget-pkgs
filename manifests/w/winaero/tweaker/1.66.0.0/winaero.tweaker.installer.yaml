@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: winaero.tweaker
+PackageVersion: 1.66.0.0
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: WinaeroTweaker-1.66.0.0-setup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Winaero Tweaker_is1
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- ProductCode: Winaero Tweaker_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Winaero Tweaker'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://winaerotweaker.com/download/winaerotweaker.zip
+  InstallerSha256: 9417EC93C4ADFA0E7C5AC6049EC0DECBFB973E9C12487814B191BC97DD2A67F7
+- Architecture: x64
+  InstallerUrl: https://winaerotweaker.com/download/winaerotweaker.zip
+  InstallerSha256: 9417EC93C4ADFA0E7C5AC6049EC0DECBFB973E9C12487814B191BC97DD2A67F7
+ManifestType: installer
+ManifestVersion: 1.28.0
