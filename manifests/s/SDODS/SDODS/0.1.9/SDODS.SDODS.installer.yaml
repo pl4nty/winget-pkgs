@@ -1,0 +1,61 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SDODS.SDODS
+PackageVersion: 0.1.9
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 1ab93256-297c-501b-8669-fe172c3fd19d
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- Publisher: SDODS
+  ProductCode: 1ab93256-297c-501b-8669-fe172c3fd19d
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/YarlisAISolutions/sdods-releases/releases/download/desktop-v0.1.9/SDODS-Setup-0.1.9-win-x64.exe
+  InstallerSha256: 9CF0387A363410C08BF6E50F61D60D4B0D08EC22BE6BAA8CC3D2E4951008931E
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SDODS'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/YarlisAISolutions/sdods-releases/releases/download/desktop-v0.1.9/SDODS-Setup-0.1.9-win.exe
+  InstallerSha256: 3879D5186BC5589977E2127D3555298C9FBF5E78A6ED740A170EB5A208181DDE
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SDODS'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/YarlisAISolutions/sdods-releases/releases/download/desktop-v0.1.9/SDODS-Setup-0.1.9-win-x64.exe
+  InstallerSha256: 9CF0387A363410C08BF6E50F61D60D4B0D08EC22BE6BAA8CC3D2E4951008931E
+  InstallerSwitches:
+    Custom: /allusers
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/YarlisAISolutions/sdods-releases/releases/download/desktop-v0.1.9/SDODS-Setup-0.1.9-win.exe
+  InstallerSha256: 3879D5186BC5589977E2127D3555298C9FBF5E78A6ED740A170EB5A208181DDE
+  InstallerSwitches:
+    Custom: /allusers
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/YarlisAISolutions/sdods-releases/releases/download/desktop-v0.1.9/SDODS-Setup-0.1.9-win-arm64.exe
+  InstallerSha256: C3376A112F1DEBE19DB447403B9F3D4EABD51AB8CCC850DF5A66C61EF16B59DE
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SDODS'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/YarlisAISolutions/sdods-releases/releases/download/desktop-v0.1.9/SDODS-Setup-0.1.9-win-arm64.exe
+  InstallerSha256: C3376A112F1DEBE19DB447403B9F3D4EABD51AB8CCC850DF5A66C61EF16B59DE
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
