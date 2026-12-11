@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: telcoray.DigitalDetox
+PackageVersion: 2.10.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{42042902-594B-4431-8ED2-5B76A9614A92}_is1'
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- ProductCode: '{42042902-594B-4431-8ED2-5B76A9614A92}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Digital Detox'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/telcoray/DigitalDetox/releases/download/v2.10.0/DigitalDetox-v2.10.0-setup-x64.exe
+  InstallerSha256: 473AB22D52950F6CD339BC5FA543E2C8CB55FC724CBD5854386FF35F4B665896
+ManifestType: installer
+ManifestVersion: 1.28.0
