@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LuqP2.ImageMetaHub
+PackageVersion: 0.24.1
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+Protocols:
+- imagemetahub
+ProductCode: 3c4185f0-d2ca-5561-b7be-39c1c9e9f907
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- ProductCode: 3c4185f0-d2ca-5561-b7be-39c1c9e9f907
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/ImageMetaHub-Setup-0.24.1.exe
+  InstallerSha256: 465DA41ABB54B17B7B13EA67280E3702437A496CEABC3478650A3CF3045715A0
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Image MetaHub'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/ImageMetaHub-Setup-0.24.1.exe
+  InstallerSha256: 465DA41ABB54B17B7B13EA67280E3702437A496CEABC3478650A3CF3045715A0
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
