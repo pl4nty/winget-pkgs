@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PDFMarin.PDFMarin
+PackageVersion: 0.4.7
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: c047670e-e7e7-506a-9ff5-19d3318f6c22
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: c047670e-e7e7-506a-9ff5-19d3318f6c22
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/pdf-marin/pdf-marin.github.io/releases/download/v0.4.7/PDF-MARIN-Setup-0.4.7.exe
+  InstallerSha256: F8DC1231F6CA8E9165F0CC66D184D90A2BBDE94862460BD02A4F413EDFAD51B4
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PDF MARIN'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/pdf-marin/pdf-marin.github.io/releases/download/v0.4.7/PDF-MARIN-Setup-0.4.7.exe
+  InstallerSha256: F8DC1231F6CA8E9165F0CC66D184D90A2BBDE94862460BD02A4F413EDFAD51B4
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
