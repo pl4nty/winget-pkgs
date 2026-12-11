@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PaytaLab.PassOrder
+PackageVersion: 3.5.2.0
+InstallerType: inno
+Scope: machine
+ProductCode: '{1CD9B1BD-EB6D-4284-9D6C-A6577B642FA5}_is1'
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- DisplayName: 패스오더(사장님)
+  ProductCode: '{1CD9B1BD-EB6D-4284-9D6C-A6577B642FA5}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d2myxtdr0j6t4e.cloudfront.net/passorderboss_setup.exe
+  InstallerSha256: 2FD98EF47022D8B3E2C059F53CBF4B33B221A49027EF368EEDD7FF28E4CD2275
+ManifestType: installer
+ManifestVersion: 1.28.0
