@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AurelioAvila.TweakyDriver
+PackageVersion: 2.0.8
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Tweaky Driver'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.pctweaker.app/tweaky-driver/v2.0.8/Tweaky-Driver-2.0.8-x64-setup.exe
+  InstallerSha256: F7C17C0361F48029F7FCE50E6B64D684B58A0ABADF321F6EDE6A27A0BB7D6A32
+ManifestType: installer
+ManifestVersion: 1.28.0
