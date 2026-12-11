@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DataPLANT.ArcCommander
+PackageVersion: 3.0.0
+PackageLocale: en-US
+Publisher: DataPLANT
+PublisherUrl: https://github.com/nfdi4plants
+PublisherSupportUrl: https://github.com/nfdi4plants/ARCCommander/issues
+PackageName: ArcCommander
+PackageUrl: https://github.com/nfdi4plants/ARCCommander
+License: MIT
+LicenseUrl: https://github.com/nfdi4plants/ARCCommander/blob/HEAD/LICENSE
+ShortDescription: Tool to manage your ARCs
+ReleaseNotes: |-
+  What's Changed
+  - Update ARCtrl version to 2.5.1 by @HLWeil in #255
+  - Add Assay and Study Rename functionality by @HLWeil in #256
+  - Change arc get so that downloading lfs files is not the default behavior by @HLWeil in #257
+  - adjust lfs threshold in default configs by @Brilator in #262
+  - Migrate ARCCommander to ARCtrl 3.1.0 by @olscholz in #267
+  - Changes to GitHelper functions by @olscholz in #269
+  - Updated Notes and Assembly for v3.0.0 by @olscholz in #270
+
+  New Contributors
+  - @olscholz made their first contribution in #267
+ReleaseNotesUrl: https://github.com/nfdi4plants/ARCCommander/releases/tag/v3.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
