@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MasterPackager.MasterPackagerDev
+PackageVersion: 2.4.0
+PackageLocale: en-US
+Publisher: Master Packager
+PublisherUrl: https://www.masterpackager.com/developer
+PublisherSupportUrl: https://www.masterpackager.com/support
+PrivacyUrl: https://www.masterpackager.com/privacy-policy
+PackageName: Master Packager Dev
+License: Proprietary
+LicenseUrl: https://www.masterpackager.com/terms-masterpackagerdev
+Copyright: Copyright (c) 2026 Master Packager Ltd. All rights reserved.
+ShortDescription: Enables developers to create enterprise-quality Windows application packages (MSI, MSIX) that end-users love, enterprises want, and the Windows OS needs.
+Tags:
+- MSI Authoring
+- MSI Builder
+- MSI Installer
+- MSI Package
+- MSI Package Creator
+- MSIX Authoring
+- MSIX Packaging
+- Package Creation
+- Software Installer
+- Windows Installer
+- developer
+- isv
+- msi
+- msix
+- package
+- windows
+PurchaseUrl: https://www.masterpackager.com/pricing#MasterPackagerDev
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
