@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MullvadVPN.MullvadVPN.beta
+PackageVersion: 2026.7-beta1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 2A356FD4-03B7-4F45-99B4-737BE580DC82
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: 2A356FD4-03B7-4F45-99B4-737BE580DC82
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mullvad/mullvadvpn-app/releases/download/2026.7-beta1/MullvadVPN-2026.7-beta1_x64.exe
+  InstallerSha256: 41628D2B3AAA239A75DD1E6056F0BF34F630061E9CD19866CE5C6FD3CEE578D5
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Mullvad VPN'
+- Architecture: arm64
+  InstallerUrl: https://github.com/mullvad/mullvadvpn-app/releases/download/2026.7-beta1/MullvadVPN-2026.7-beta1_arm64.exe
+  InstallerSha256: BC3A40B192993AE2C20BD236A6E0C2558FD0A246F1F37631A68C10FE848D4F7E
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Mullvad VPN'
+ManifestType: installer
+ManifestVersion: 1.28.0
