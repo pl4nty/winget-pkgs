@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rockbenben.QuickText
+PackageVersion: 1.5.1
+PackageLocale: en-US
+Publisher: rockbenben
+PublisherUrl: https://github.com/rockbenben
+PublisherSupportUrl: https://github.com/rockbenben/QuickText/issues
+Author: rockbenben
+PackageName: QuickText
+PackageUrl: https://github.com/rockbenben/QuickText
+License: MIT
+LicenseUrl: https://github.com/rockbenben/QuickText/blob/HEAD/LICENSE
+ShortDescription: Windows tray snippet manager & text expander — recall by pinyin or abbreviation, pasted at the cursor
+Moniker: quicktext
+Tags:
+- clipboard
+- pinyin
+- productivity
+- snippet
+- text-expander
+- tray
+ReleaseNotes: |-
+  What's new / 更新内容
+  This update is recommended if you use elevated autostart. The installer also updates permission requirements, so choose a download that fits your PC permissions. / 如果你使用管理员自启，这次更新值得升级。安装包的权限要求也有调整，请按你的电脑权限选择下载方式。
+  Before upgrading / 升级前须知
+  - Installer requires administrator rights: The setup installer now defaults to Program Files and requires UAC elevation. If you do not have administrator rights, download a portable ZIP build and run it directly. / 安装包默认安装至 Program Files 且需要管理员权限；若无管理员权限，请下载便携 ZIP 版解压运行。
+  - Elevated autostart from standard accounts: Administrator accounts running QuickText without elevation can now enable elevated startup directly. Both portable builds and copies installed outside Program Files are supported. / 管理员账户以普通权限运行 QuickText 时，也能直接开启管理员自启；便携版与任意非系统目录副本均受支持。
+
+  Fixed / 修复
+  - Startup setting rollback: If switching between standard and elevated autostart fails, QuickText automatically rolls back to previous startup settings, preventing duplicate or missing startup entries. / 切换普通自启与管理员自启失败时，自动恢复原有自启设置，避免自启项丢失或重复注册。
+
+  Changed / 变更
+  - Settings layout: Refined sidebar width, category icons, section spacing, and dividers for cleaner option navigation. / 设置页调整了侧栏宽度、分类图标、分组间距与分隔线，层级更清晰。
+  Which package? / 下载哪个？
+  - QuickText-v1.5.1-setup.exe — Official installer with runtime included (installs to Program Files). / 官方安装包，内置运行环境（默认装入 Program Files）。
+  - QuickText-v1.5.1-win-x64.zip — Portable edition with .NET runtime included; unzip and run anywhere on Windows 10/11 x64. Take this if you are unsure. / x64 自包含便携版（含运行环境），解压即用；拿不准、内网离线机、U 盘随身带首选。
+  - QuickText-v1.5.1-win-x64-needs-dotnet10.zip — Compact edition; requires .NET 10 Desktop Runtime. / x64 精简版，需系统已安装 .NET 10 桌面运行时。
+  - QuickText-v1.5.1-win-arm64.zip — Portable edition for Windows on Arm. / ARM64 自包含便携版。
+  - QuickText-v1.5.1-win-arm64-needs-dotnet10.zip — Compact ARM64 edition (requires ARM64 .NET 10 Desktop Runtime). / ARM64 精简版。
+  Verify your download / 校验下载
+  Binaries are unsigned; Windows SmartScreen may show an unknown-publisher warning on first launch (click More info → Run anyway). Verify via either method: / 程序未包含商业代码签名，首次运行可点击「更多信息 → 仍要运行」放行。可通过以下任一方式校验：
+  gh attestation verify <file> -R rockbenben/QuickText   # Proves built by this repo / 证明由本仓库构建
+  certutil -hashfile <file> SHA256                       # Compare with SHA256SUMS.txt / 与 SHA256SUMS.txt 比对
+ReleaseNotesUrl: https://github.com/rockbenben/QuickText/releases/tag/v1.5.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
