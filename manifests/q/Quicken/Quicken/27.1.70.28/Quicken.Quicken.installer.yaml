@@ -1,10 +1,9 @@
-# Automatically updated by the winget bot at 2026/Nov/04
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Quicken.Quicken
-PackageVersion: 27.1.69.53
+PackageVersion: 27.1.70.28
 MinimumOSVersion: 10.0.0.0
-InstallerLocale: en-US
 InstallerType: exe
 Scope: machine
 InstallModes:
@@ -14,14 +13,14 @@ InstallerSwitches:
   Silent: /s /a /s
   SilentWithProgress: /s /a /s
 UpgradeBehavior: install
-ReleaseDate: 2025-12-19
-ProductCode: '{62D93E3E-2F8E-42BD-9343-896F4F0031D3}'
 Dependencies:
   PackageDependencies:
   - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ProductCode: '{62D93E3E-2F8E-42BD-9343-896F4F0031D3}'
+ReleaseDate: 2026-12-11
 Installers:
 - Architecture: x86
   InstallerUrl: https://download.quicken.com/windows/Quicken.exe
-  InstallerSha256: 33698E9A1998AB893B92A652651674194157D892085AFE65699DA1CD0C050122
+  InstallerSha256: 405C74E4D02A0896DB1C26EFC230499C2C9F9847DFD77E2A8BB6D21B547EEA6D
 ManifestType: installer
 ManifestVersion: 1.28.0
