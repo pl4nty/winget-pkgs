@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: heymaikol.NetworkDoctor
+PackageVersion: 2.4.5
+PackageLocale: en-US
+Publisher: Michael Placzek
+PublisherUrl: https://github.com/heymaikol
+PublisherSupportUrl: https://github.com/heymaikol/network-doctor/issues
+PackageName: Network Doctor
+PackageUrl: https://heymaikol.github.io/network-doctor/
+License: Apache-2.0
+LicenseUrl: https://github.com/heymaikol/network-doctor/blob/HEAD/LICENSE
+ShortDescription: Terminal UI that diagnoses network connectivity and explains where the connection breaks
+Moniker: network-doctor
+Tags:
+- cli
+- diagnostics
+- network
+ReleaseNotes: |-
+  What's Changed
+  - Report stdout write failures in SSH verification results by @heymaikol in #561
+  - Document the Go 1.27.4 minimum for source installs by @heymaikol in #563
+  - Complete the offline lab fuzz subcommand by @heymaikol in #565
+  - Distinguish unknown interface state from an observed down link by @heymaikol in #564
+  - Explain which release SBOMs contain Go dependencies by @heymaikol in #566
+  - Build Network Doctor releases with Go 1.27.5 by @heymaikol in #569
+  - Clarify how to compare support snapshots by @heymaikol in #570
+  - Bump charmbracelet/vhs-action from 2.1.1 to 3.0.0 by @dependabot[bot] in #549
+  - Document offline lab fuzz replay in the simulator manual by @heymaikol in #567
+  - Update x/net to address CVE-2026-97044 in IDNA normalization by @heymaikol in #572
+  - Skip duplicate TUI layout in short terminals by @heymaikol in #571
+  If Network Doctor saves you time, you can support its development on GitHub Sponsors.
+ReleaseNotesUrl: https://github.com/heymaikol/network-doctor/releases/tag/v2.4.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
