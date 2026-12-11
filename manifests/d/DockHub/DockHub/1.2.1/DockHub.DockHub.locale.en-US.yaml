@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DockHub.DockHub
+PackageVersion: 1.2.1
+PackageLocale: en-US
+Publisher: DockHub
+PublisherUrl: https://github.com/sametgurtuna
+PublisherSupportUrl: https://github.com/sametgurtuna/DockHub/issues
+PackageName: DockHub
+PackageUrl: https://github.com/sametgurtuna/DockHub
+License: MIT License
+LicenseUrl: https://github.com/sametgurtuna/DockHub/blob/HEAD/LICENSE
+ShortDescription: A modern, glassmorphic dynamic dock and live widgets for Windows
+Description: A lightweight and customizable dock application for Windows with dynamic widgets, glassmorphic design, and real-time system monitoring.
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/sametgurtuna/DockHub/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

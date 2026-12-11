@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DockHub.DockHub
+PackageVersion: 1.2.1
+InstallerType: inno
+ProductCode: '{6F2B7E14-3C1A-4D5B-9E27-8A41C0D5B3F2}_is1'
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: '{6F2B7E14-3C1A-4D5B-9E27-8A41C0D5B3F2}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/sametgurtuna/DockHub/releases/download/v1.2.1/DockHub-Setup-1.2.1-x64.exe
+  InstallerSha256: 9B905AE5CF91AE9B299A0A2D1D21CBC3ABF0B93CB2D367F5CEA6493ACDFA5BBE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\DockHub'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/sametgurtuna/DockHub/releases/download/v1.2.1/DockHub-Setup-1.2.1-x64.exe
+  InstallerSha256: 9B905AE5CF91AE9B299A0A2D1D21CBC3ABF0B93CB2D367F5CEA6493ACDFA5BBE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\DockHub'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/sametgurtuna/DockHub/releases/download/v1.2.1/DockHub-Setup-1.2.1-arm64.exe
+  InstallerSha256: 3B0C7498AAD7C6C5D52095741556F09F6073683CE7436383B47BC23DDEB5EE0F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\DockHub'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/sametgurtuna/DockHub/releases/download/v1.2.1/DockHub-Setup-1.2.1-arm64.exe
+  InstallerSha256: 3B0C7498AAD7C6C5D52095741556F09F6073683CE7436383B47BC23DDEB5EE0F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\DockHub'
+ManifestType: installer
+ManifestVersion: 1.28.0
