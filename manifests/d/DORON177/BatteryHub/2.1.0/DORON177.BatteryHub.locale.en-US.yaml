@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DORON177.BatteryHub
+PackageVersion: 2.1.0
+PackageLocale: en-US
+Publisher: DORON177
+PublisherUrl: https://github.com/DORON177
+PublisherSupportUrl: https://github.com/DORON177/battery-hub/issues
+PackageName: Battery Hub
+PackageUrl: https://github.com/DORON177/battery-hub
+License: MIT
+LicenseUrl: https://github.com/DORON177/battery-hub/blob/main/LICENSE
+Copyright: Copyright (c) 2026 DORON177
+ShortDescription: Live battery monitoring for wireless mice, keyboards, headsets and controllers on Windows.
+Description: Battery Hub reads the battery level of wireless HID peripherals — mice, keyboards, headsets and game controllers — and shows them on a single dashboard with a per-device indicator in the system tray and low-battery notifications. Devices with no known protocol can be set up through a guided calibration wizard that identifies which byte of the HID report carries the battery level, so support is not limited to a fixed list of models. Runs entirely locally and collects no user data.
+Moniker: battery-hub
+Tags:
+- battery
+- battery-monitor
+- bluetooth
+- headset
+- hid
+- keyboard
+- mouse
+- peripherals
+- system-tray
+- wireless
+ReleaseNotes: |-
+  A big one: 20 new devices, and fixes for devices that showed an error or the wrong level. Most of it came from reading each maker's own software to see exactly how it asks for the battery. Thank you to everyone who sent a report!
+  Confirmed by their owners
+  - Razer Nari Essential on its USB dongle.
+
+  New devices (not confirmed on hardware yet, please tell us how yours does)
+  - Keyboards: AULA keyboards on the 8K Wireless Receiver (such as the HERO 68 XS); Akko keyboards on Akko's 2.4G receiver; BASIKE BA-KEY391 and Royal Kludge keyboards on the 258a:0150 receiver; KRUX Drox; ATK YOGO 75 PRO; DAREU keyboards on the 260d:0042 receiver; Rapoo V700DIY-98 and V700-DIY 87.
+  - Headsets: AirPods Max and Beats headphones (Studio3, Solo3, BeatsX, Powerbeats3) over Bluetooth, in steps of 10 %; Misiom Alpha Pro and Scorpio (needs Misiom's O HUB driver installed); HECATE G3 Max; ENDORFY Viro Wireless; MCHOSE V9 Turbo.
+  - Mice: HUAWEI CD28-S on its NearLink receiver; MSI GM41 Lightweight Wireless; MCHOSE G3 V2 and G3 V2 Pro; Ninjutso TEN / TEN AIR.
+  - Other: XP-Pen pen tablets over Bluetooth (such as the Deco mini7W V2); Flydigi Controller Charging Dock 2 Pro (shows the docked controller's level).
+
+  Changed
+  - Logitech G733: the level now follows Logitech's own battery curve for each G733 model, taken from G HUB, so it is much closer to what G HUB shows.
+  - Razer devices that give Windows no name (Mouse Dock Pro, DeathAdder V3 Pro dongle) are named instead of "Unknown device".
+
+  Fixed
+  - Razer wireless mice: when Razer Synapse or Chroma answered first, Battery Hub gave up with "device did not accept the request". It now asks again, the way Razer's own software does.
+  - Ninjutso Sora V3 on its 2.4G receiver: "could not send to the device". It is now asked on every channel Ninjutso's own panel uses.
+  - Generic 2.4G mice on the 1EA7 receiver: the card showed a level that never changed. That number only says whether the mouse is on; this receiver gives no battery level, and the card now says so.
+  - Rapoo MT760PRO: "mouse is not answering". It only sends its level now and then, so the card now waits for it and keeps the last level.
+  - NuPhy Air75 V3 on its dongle: the card now says the keyboard gives no battery level over its dongle (NuPhy IO shows none either). Thanks @fanatic789!
+  - Settings → Run check no longer suggests reinstalling when Windows is just slow to list your USB devices.
+
+  Stay safe
+  Battery Hub never asks you to run commands. If a comment on an issue tells you to paste a PowerShell command, don't: it's malware. Download Battery Hub only from this Releases page.
+ReleaseNotesUrl: https://github.com/battery-hub/battery-hub/releases/tag/v2.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
