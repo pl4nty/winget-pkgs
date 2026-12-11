@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HydrologicEngineeringCenter.HEC-RAS
+PackageVersion: 7.0.2
+PackageLocale: en-US
+Publisher: Hydrologic Engineering Center
+PublisherUrl: https://www.hec.usace.army.mil/
+Author: Hydrologic Engineering Center
+PackageName: HEC-RAS
+PackageUrl: https://www.hec.usace.army.mil/software/hec-ras/
+License: Proprietary
+Copyright: Copyright (c) 2020 Flexera. All Rights Reserved.
+ShortDescription: The Hydrologic Engineering Center's River Analysis System (or simply HEC-RAS) is river water modeling software.
+Description: |-
+  The Hydrologic Engineering Center's River Analysis System (or simply HEC-RAS) is for modeling water flowing through systems of rivers and open channels.
+  It allows the user to perform one-dimensional steady flow, one and two-dimensional unsteady flow calculations, sediment transport/mobile bed computations, and water temperature/water quality modeling.
+Tags:
+- united-states-army
+- united-states-military
+- united-states-of-america-army
+- united-states-of-america-military
+- unitedstatesarmy
+- unitedstatesmilitary
+- unitedstatesofamericaarmy
+- unitedstatesofamericamilitary
+- us-army
+- us-military
+ReleaseNotes: |-
+  Introduction
+  20 Oct 2026  Version 7.0.2 of the River Analysis System (HEC-RAS) is released. This version supersedes previous versions.
+  Version 7.0.2 is primarily a bug-fix version for version 7.0.1.
+  - A list of major and minor the bugs can be found on the Resolved Issues page.
+
+  Installation
+  The installation program and all documentation for HEC-RAS are available on the HEC website at https://www.hec.usace.army.mil .  This new release is installed independently of any previous versions of the software.  Users may have the new version and previous versions of HEC-RAS software installed simultaneously for parallel use or testing.  HEC-RAS Version 7.0.2 is fully compatible with projects developed in any previous version of the software.
+  The installation process includes steps of selecting a directory for the HEC-RAS Version 7.0 software files and making other settings (e.g., creating a desktop shortcut, if desired).  Use the following steps to install the program on the Microsoft Windows® operating system:
+  1. Download the HEC-RAS installation package from the HEC website to a temporary folder on the computer.
+  2. Run the installation program. In Windows Explorer, double-click the icon for the installation program.  Note, you need administrator privileges to run the installer.
+  3. Follow the on-screen prompts to install the program.
+  Warning!
+  HEC-RAS Version 7.0.2 will only run on 64-bit Windows operating systems, including 64-bit versions of Windows 7, 8.0, 8.1, 10 and 11.  Also, make sure your operating system is up to date with all of the Microsoft patches for that version of the operating system before trying to install HEC-RAS.
+
+  Support Policy
+  Technical support for program users within the Corps of Engineers is provided through an annual subscription service.  Subscribing offices can expect full support from HEC staff in the routine application of the program.  Users are strongly urged to consult with HEC staff on the technical feasibility of using the program before beginning a project with unique requirements.  Extended support for large or complex projects can be arranged under a separate reimbursable project agreement.
+  Reporting of suspected program errors is unrestricted and we will reply to all correspondence concerning such errors.  We are continuously working to improve the program and possible bugs should always be reported.  Reports should include a written description of the steps that lead to the problem and the effects that result from it.  If we cannot reproduce the reported problem, we may ask you to send a copy of your project.
+  Report program errors through the following channels:
+  - Go to our web site at hec.usace.army.mil then go to the HEC-RAS support page.
+  - Send email to ras@usace.army.mil.
+ReleaseNotesUrl: https://www.hec.usace.army.mil/confluence/rasdocs/rasrn/7.0.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
