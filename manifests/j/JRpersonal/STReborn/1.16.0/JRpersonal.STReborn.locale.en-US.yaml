@@ -1,0 +1,143 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JRpersonal.STReborn
+PackageVersion: 1.16.0
+PackageLocale: en-US
+Publisher: JRpersonal
+PublisherUrl: https://github.com/JRpersonal
+PublisherSupportUrl: https://github.com/JRpersonal/streborn/issues
+PrivacyUrl: https://st-reborn.de/privacy/
+Author: Jens Roggenfelder
+PackageName: ST Reborn
+PackageUrl: https://st-reborn.de/
+License: Apache-2.0
+LicenseUrl: https://github.com/JRpersonal/streborn/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 Jens Roggenfelder
+ShortDescription: Cloud-free revival for Bose SoundTouch speakers. Unofficial community project, not affiliated with Bose.
+Description: |-
+  ST Reborn (STR) brings internet radio, Spotify Connect, the hardware preset keys and multiroom back to Bose SoundTouch speakers after the Bose cloud shutdown. The desktop app installs a small agent onto the speaker over your home network and then controls every speaker running STR, with no Bose cloud and no account.
+  STR is an independent open source project. It is not affiliated with, endorsed by or sponsored by Bose Corporation. Bose and SoundTouch are registered trademarks of Bose Corporation.
+Moniker: st-reborn
+Tags:
+- bose
+- internet-radio
+- multiroom
+- right-to-repair
+- soundtouch
+- speaker
+- spotify-connect
+ReleaseNotes: |-
+  STR v1.16.0
+  Built from commit: 81e91c592d8011962846d9feb7d32dd768651f3c
+  Workflow run: https://github.com/JRpersonal/streborn/actions/runs/48639617887
+
+  What's changed in v1.16.0
+
+  New features
+  - A speaker in the list that is off or paused gets a Play button that continues where it stopped (app)
+  - Old firmware updates step by step over the network before a USB stick is needed (app)
+  - The firmware update leads through the Bose app first, then over the network, and only then by USB stick (app)
+  - The sticker sheet can print only the keys that changed since your last print (app)
+  - Transfer keys and Print stickers are easy to find: buttons of their own in the classic layout and in the keys settings, and together in the keys' ⋯ menu on the Radio tab of the new layout, with a dot when printed stickers are out of date (app)
+
+  Fixes
+  - A Spotify stream is no longer saved to a key that no Spotify account on the speaker can play; the app says what to do instead
+  - A music folder on a preset key started from standby is silent until its first song plays at the start volume
+  - A music folder on a preset key, pressed while the speaker is off, no longer plays the previous station first
+  - A speaker switched on with a preset key or the power button starts at its start volume right away and keeps it, instead of jumping to the old level or the level saved with the preset
+  - Jumping inside a song from a media server that cannot jump no longer skips to the next song
+  - The Wi-Fi symbol no longer turns red on a SoundTouch 10 just because it is playing
+  - The firmware update from the app also finds the update page of a SoundTouch 10 on older Bose firmware
+  - While a music folder from a preset key plays, that key stays highlighted instead of a key holding the current song
+  - A Spotify key saved without an account says so and how to fix it, instead of sending you to Spotify support (app)
+  - A long note on a key now wraps across the whole key tile instead of stretching it into a narrow column (app)
+  - Blocked Spotify accounts without a known name are named by their keys on every speaker, not only the selected one (app)
+  - Moving a favourite with the arrow keys no longer makes the list jump (app)
+  - Shuffle and Repeat show the same state on the Library screen and in More controls (app)
+  - The "Free" note on the Spotify screen speaks of the account logged in now, not of every key on the speaker (app)
+  - The Transfer button's tooltip speaks of keys and speakers, sticker names are no longer cut off, and the keys panel shows its heading once (app)
+  - The USB stick button says right below itself why it did not start, instead of only scrolling up (app)
+  - The firmware step says when its stick is ready, and the STR stick section stays closed meanwhile (app)
+  - The library says when a music server is not on your speakers yet, right at the Add to speakers button (app)
+  - The lines in the install and stick wait screens share one left edge (app)
+  - The note after saving a key goes away again instead of staying on the key (app)
+  - The clock switch shows off in the 10-second mode until you switch the clock on yourself (display)
+  - The song shown for 10 seconds now leaves the display dark afterwards unless you switched the clock on yourself (display)
+  - The phone page explains how to add your music server when none is added yet (phone)
+  - Account names that Spotify was too busy to hand out are asked for again later instead of staying "unknown" (spotify)
+  - Old "Spotify blocks this account" notices from engines before the login fix are cleared once after the update (spotify)
+
+  Downloads
+  ──────────────────────────────────────┬───────────────────────────
+  Platform                              │File
+  ──────────────────────────────────────┼───────────────────────────
+  Windows desktop app                   │STR-Windows.exe
+  ──────────────────────────────────────┼───────────────────────────
+  macOS desktop app                     │STR-macOS.dmg
+  ──────────────────────────────────────┼───────────────────────────
+  Linux desktop app (x86_64)            │STR-Linux-x64.tar.gz
+  ──────────────────────────────────────┼───────────────────────────
+  Linux desktop app (ARM64)             │STR-Linux-arm64.tar.gz
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .deb (Debian, Ubuntu, x86_64)   │STR-Linux-x64.deb
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .deb (Raspberry Pi OS, ARM64)   │STR-Linux-arm64.deb
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .rpm (Fedora, openSUSE, x86_64) │STR-Linux-x64.rpm
+  ──────────────────────────────────────┼───────────────────────────
+  Linux .rpm (Fedora, openSUSE, ARM64)  │STR-Linux-arm64.rpm
+  ──────────────────────────────────────┼───────────────────────────
+  Stick agent (ARMv7l, real target)     │streborn-armv7l
+  ──────────────────────────────────────┼───────────────────────────
+  Stick agent (ARM64, reserve)          │streborn-arm64
+  ──────────────────────────────────────┼───────────────────────────
+  Stick agent (amd64, test rig)         │streborn-amd64
+  ──────────────────────────────────────┼───────────────────────────
+  Spotify sidecar (go-librespot, ARMv7l)│go-librespot-armv7l
+  ──────────────────────────────────────┼───────────────────────────
+  Checksums                             │SHA256SUMS
+  ──────────────────────────────────────┼───────────────────────────
+  Machine-readable                      │manifest.json
+  ──────────────────────────────────────┴───────────────────────────
+  The website at st-reborn.de fetches manifest.json to render the current download links. All file names are stable (no version in the name), so every file, the desktop apps included, has a permanent /releases/latest/download/<file> URL.
+
+  System requirements
+  ───────┬──────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows│Windows 10 or 11, 64-bit. The app uses Microsoft Edge WebView2; Windows 7 and 8 are not supported.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS  │macOS 12 Monterey or newer.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  Linux  │64-bit (x86_64) with WebKitGTK (webkit2gtk 4.x) on a current glibc-based distribution.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  Speaker│Bose SoundTouch 10, 20, 30 or Portable on the final Bose firmware (27.0.6).
+  ───────┴──────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Verify your download
+  Every binary in this release is attested by GitHub's build provenance system.
+  # SHA256 checksum
+  sha256sum -c SHA256SUMS
+  # Sigstore attestation (requires GitHub CLI)
+  gh attestation verify STR-Windows.exe --owner JRpersonal
+
+  Code signing
+  Windows: signed with a Certum Open Source code signing certificate. SmartScreen may still warn while the signature builds download reputation.
+  macOS: signed with a Developer ID certificate and notarized by Apple. The app and the disk image each carry a stapled ticket, so Gatekeeper opens them without a warning, offline included.
+  Any warning you do see, and the exact click path past it, is documented on the website Verify page.
+
+  VirusTotal scan
+  Each binary in this release is uploaded to VirusTotal on build, so the unsigned apps' heuristic false-positives are checkable. Live reports for this exact build:
+  ───────────┬───────────────
+  Platform   │Report
+  ───────────┼───────────────
+  Windows    │VirusTotal
+  ───────────┼───────────────
+  macOS      │VirusTotal
+  ───────────┼───────────────
+  Linux x64  │VirusTotal
+  ───────────┼───────────────
+  Linux ARM64│VirusTotal
+  ───────────┴───────────────
+ReleaseNotesUrl: https://github.com/JRpersonal/streborn/releases/tag/v1.16.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
