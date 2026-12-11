@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ReincubateLtd.CamoStudio
+PackageVersion: 2.10.2.30078
+InstallerType: wix
+Scope: machine
+ProductCode: '{4DB039C4-470A-457E-9A0E-44C532C6D8F7}'
+AppsAndFeaturesEntries:
+- ProductCode: '{4DB039C4-470A-457E-9A0E-44C532C6D8F7}'
+  UpgradeCode: '{DA69AD92-B274-452D-8BC3-F6571EEFB0EA}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Camo Studio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://releases.reincubate.com/camo/camo-windows-2.10.2.30078.msi
+  InstallerSha256: EB2D9C4665476B8770F95A90C7CF6E20B5141286756F78383AD5EB975B6BC833
+ManifestType: installer
+ManifestVersion: 1.28.0

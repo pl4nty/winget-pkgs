@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ReincubateLtd.CamoStudio
+PackageVersion: 2.10.2.30078
+PackageLocale: en-US
+Publisher: Reincubate Ltd
+PackageName: Camo Studio
+License: Proprietary
+ShortDescription: Use your phone as a webcam
+ReleaseNotesUrl: https://reincubate.com/support/camo/release-notes/#2.10.2.30078
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
