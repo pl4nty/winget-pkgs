@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TIANLI0.THRM
+PackageVersion: 3.10.0
+InstallerType: exe
+Scope: machine
+ProductCode: THRM
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- DisplayVersion: 3.7.3
+  ProductCode: THRM
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\THRM'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TIANLI0/THRM/releases/download/v3.10.0/THRM-amd64-installer.exe
+  InstallerSha256: 5B753860870A3AA82DDD90BF0101CA4CBDB407785DE2D0AA48237865175F23D5
+ManifestType: installer
+ManifestVersion: 1.28.0
