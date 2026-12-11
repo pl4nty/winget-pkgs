@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Copilot.Prerelease
+PackageVersion: 1.0.126-0
+PackageLocale: en-US
+Publisher: GitHub, Inc.
+PublisherUrl: https://github.com/home/
+PublisherSupportUrl: https://support.github.com/
+PrivacyUrl: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+PackageName: Copilot CLI (Preview)
+PackageUrl: https://github.com/github/copilot-cli
+License: Proprietary
+LicenseUrl: https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms
+Copyright: Copyright (c) GitHub 2025. All rights reserved.
+CopyrightUrl: https://github.com/github/copilot-cli?tab=License-1-ov-file
+ShortDescription: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
+Description: GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow.
+Moniker: copilot-prerelease
+Tags:
+- cli
+- copilot
+- github
+ReleaseNotes: |-
+  Improved
+  - Sandbox errors explain how to recover from unset or empty variables in denied paths, and /sandbox shows how to escape a literal $ as $$ when editing a denied path.
+  - Sandboxed shells now always isolate GH_CONFIG_DIR on all platforms (fixing gh --version on Windows with sandbox.auth.gh off) and deny overlapping grants to existing host gh config files. Users who previously relied on a readable GH_CONFIG_DIR with sandbox.auth.gh off must enable sandbox.auth.gh: true for GitHub CLI authentication. On Windows hosts that cannot enforce deniedPaths, launching from %USERPROFILE% with an existing %APPDATA%\GitHub CLI directory now fails closed; launch from a project directory or update Windows.
+  - Log out of an unavailable saved account directly from /user switch without changing which other account is active.
+  Fixed
+  - Copilot Fusion uses earlier tool results when revising a response, helping it avoid repeating work such as starting a second worker for the same task.
+  - PowerShell commands on Windows report accurate exit codes in Constrained Language mode and still run if a shell initialization script fails.
+  - Copilot Fusion shows its fallback warning below the prompt it applies to, even when a model catalog warning appears during the turn.
+  - Sandbox errors now identify when host rules block a destination based on its resolved IP address, instead of incorrectly reporting a network reachability restriction.
+  - On Windows, sandboxed commands can run workspace Python virtual environments backed by trusted system-wide CPython installs, even when the base interpreter is not on PATH.
+  - On macOS, local Git commands such as git status work in the sandbox even when Git and GitHub CLI authentication are disabled.
+  - A permission prompt that must be scrolled to the end before approving no longer shows its Yes as the highlighted, selectable answer while Enter and 1 do nothing; it is drawn like the other unavailable answers until the end is reached.
+  - The mouse wheel over a permission prompt that must be scrolled to the end before approving now scrolls its content, so approval can be unlocked without a Page Down key.
+  - Prevent unresponsive MCP server sign-ins and token refreshes from leaving the CLI waiting indefinitely.
+  - Keep highlighted text readable on light terminal backgrounds when a busy startup delays color detection.
+  - Assisted Permissions asks for approval less often for eligible Git pushes alongside commands like git ls-remote, or when PowerShell merges error output into standard output.
+  - Assisted Permissions can automatically approve safe file listings that use shell wildcards, reducing unnecessary approval prompts.
+ReleaseNotesUrl: https://github.com/github/copilot-cli/releases/tag/v1.0.126-0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/github/copilot-cli/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
