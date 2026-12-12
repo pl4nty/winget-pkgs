@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SilvioLindstedt.WhisPaste
+PackageVersion: 1.5.7
+PackageLocale: en-US
+Publisher: Silvio Lindstedt
+PublisherUrl: https://whispaste.de/
+PublisherSupportUrl: https://github.com/whispaste/whispaste/issues
+PackageName: WhisPaste
+PackageUrl: https://whispaste.de/
+License: MIT
+LicenseUrl: https://github.com/whispaste/whispaste/blob/main/LICENSE
+ShortDescription: 'Cross-platform voice input: hotkey, speak, paste anywhere.'
+Moniker: whispaste
+Tags:
+- dictation
+- productivity
+- speech-to-text
+- transcription
+- voice
+ReleaseNotes: |-
+  What's new in v1.5.7
+  - No space at the start of a line in web text fields such as YouTube comments.
+  - English “I” and its contractions (I'm, I've, I'll, I'd) are capitalised.
+  - Language shortcuts say whether they record: the two that only switch the language are grouped under “Switch language (no recording)”.
+  - Clear names for what happens after a dictation: “Copy to clipboard only”, “Paste”, “Paste and keep on clipboard” and “Don't paste or copy”.
+  - “Clipboard after pasting” appears only where WhisPaste actually pastes with it.
+  - Disabled buttons look disabled.
+  - Tidier menus: the Dictionary's ⋯ menu holds only actions, its switches moved to Settings.
+  - Traceable model removals: the log says which model file was removed and why.
+  - Windows: safer text conversion and Store calls.
+
+  1.5.x Highlights
+  - Names from your contacts in the Dictionary.
+  - Holding the dictation shortcut works on GNOME 50 (Ubuntu 26.04).
+  - Parakeet no longer crawls on old graphics cards (Windows).
+  - Shortcuts with the numeric keypad on Windows.
+  - Snap version checks its microphone and Auto-Paste connections and shows the commands you need.
+ReleaseNotesUrl: https://github.com/whispaste/whispaste/releases/tag/v1.5.7
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
