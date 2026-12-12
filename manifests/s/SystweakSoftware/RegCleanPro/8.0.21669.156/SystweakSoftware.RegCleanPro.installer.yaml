@@ -1,12 +1,13 @@
-# Automatically updated by the winget bot at 2026/Sep/12
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: SystweakSoftware.RegCleanPro
-PackageVersion: 8.45.81.1242
+PackageVersion: 8.0.21669.156
+InstallerType: inno
+ReleaseDate: 2026-12-12
 Installers:
-- Architecture: x86
-  InstallerType: inno
+- Architecture: x64
   InstallerUrl: https://cdn.systweak.com/setups/baps/rcpg_systweak-default.exe?of=rcpg.exe
-  InstallerSha256: 13DFD5EEC47CCA77C5CCD271B95266C7E746D828D26C2D936D3240F32A1F5CC9
+  InstallerSha256: 55D3C6A1113ADAA2F51766B879BB574E93D5F9012D10EBB55D834D5A98F68FEE
 ManifestType: installer
 ManifestVersion: 1.28.0
