@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: moq-dev.moq
+PackageVersion: 0.22.3
+PackageLocale: en-US
+Publisher: moq-dev
+PublisherUrl: https://github.com/moq-dev
+PublisherSupportUrl: https://github.com/moq-dev/moq/issues
+PackageName: moq
+PackageUrl: https://moq.dev/
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/moq-dev/moq/blob/main/LICENSE-MIT
+ShortDescription: Command-line tool to publish and subscribe to Media over QUIC broadcasts.
+Moniker: moq
+Tags:
+- media
+- moq
+- quic
+- streaming
+ReleaseNotes: |-
+  What's Changed
+  - chore: release by @moq-bot[bot] in #11024
+  - chore(ci): pin mbx 2.0.0 on release (backport #10833) by @kixelated in #10919
+  - fix(net): backport relay safety, perf, and mixed-version rank fixes to release by @kixelated in #11192
+  - fix(net): backport five stability fixes to release by @kixelated in #11222
+  - fix(net): backport minted lite-07 claim stranding to release by @kixelated in #11245
+  - test(ffi): backport manual test-clock fix for cold claim datagrams test to release by @kixelated in #11270
+  - fix(kuic): read CRYPTO data through rustls' read_hs_in_space (backport #11260) by @kixelated in #11269
+  - chore: release by @moq-bot[bot] in #11201
+  - fix(rs): make pending sibling workspace dev-dependencies path-only (backport #10848, #11277) by @kixelated in #11293
+ReleaseNotesUrl: https://github.com/moq-dev/moq/releases/tag/moq-cli-v0.22.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
