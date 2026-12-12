@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FernloopTechnologies.WhatsAppAIPro
+PackageVersion: 2.3.16
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 0e11ef54-7db6-5c68-a26b-5e856e20bd9a
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: 0e11ef54-7db6-5c68-a26b-5e856e20bd9a
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://cdn.whatsappaipro.com/WhatsApp-AI-Pro-Setup-2.3.16.exe
+  InstallerSha256: 980C5A1D78CDB371CF05D110124CA20C42BFCD04C311BD7DB6A4470E79735AC6
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\WhatsApp AI Pro'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://cdn.whatsappaipro.com/WhatsApp-AI-Pro-Setup-2.3.16.exe
+  InstallerSha256: 980C5A1D78CDB371CF05D110124CA20C42BFCD04C311BD7DB6A4470E79735AC6
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
