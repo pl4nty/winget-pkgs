@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: wslkit.skrog
+PackageVersion: 0.13.1
+PackageLocale: en-US
+Publisher: wslkit
+PublisherUrl: https://github.com/wslkit
+PublisherSupportUrl: https://github.com/wslkit/skrog/issues
+PackageName: Skrog
+PackageUrl: https://github.com/wslkit/skrog
+License: Apache-2.0
+LicenseUrl: https://github.com/wslkit/skrog/blob/main/LICENSE
+Copyright: Copyright (c) Skrog contributors
+ShortDescription: Run the upstream Docker Engine on Windows via WSL2, with no licence fees.
+Description: |-
+  Skrog serves the real Docker Engine API on the named pipe docker.exe already
+  talks to, backed by upstream dockerd running in a WSL2 distro it owns. Compose,
+  Dev Containers, Testcontainers, buildx and the Docker CLI work unmodified,
+  because the thing answering is genuinely dockerd.
+
+  It is headless by design: no GUI, no Kubernetes, no tray ceremony, and no
+  licence fee. A supervisor starts the engine at logon, survives crashes,
+  `wsl --shutdown` and sleep/resume, and idle-stops the engine to return its RAM.
+  `skrog lock` pins the exact dockerd, containerd, runc and BuildKit commits so a
+  laptop and a CI runner install the same engine.
+
+  Installing this package places the skrog command on PATH. It does not provision
+  anything: run `skrog install` next to set up the engine, then `skrog start`.
+  Skrog does not install a docker CLI - use Docker Desktop's, or `skrog cli install`.
+Moniker: skrog
+Tags:
+- containers
+- devcontainers
+- docker
+- docker-engine
+- dockerd
+- testcontainers
+- windows
+- wsl
+- wsl2
+ReleaseNotes: |-
+  A security release. The default engine moves to 29.10.2, which fixes nine BuildKit CVEs
+  and moves to Go 1.27.5, and the bundled docker CLI moves with it, picking up a fix for
+  Windows junction handling (CVE-2026-115540). Nothing else changes.
+  Security
+  - The default engine is 29.10.2 (#602), built with Go 1.27.5. It vendors BuildKit
+    0.35.2 into dockerd, which fixes nine BuildKit CVEs: writes outside the state directory
+    during local source transfers (CVE-2026-147367, CVE-2026-147368), daemon crashes from
+    malformed input (CVE-2026-147362, CVE-2026-147363, CVE-2026-147364, CVE-2026-147369),
+    build cache poisoning through ambiguous or inconsistent Git references (CVE-2026-147365,
+    CVE-2026-147366), and unsigned content appended to signed Git tags (CVE-2026-148832). It
+    also takes golang.org/x/net 0.64.0 (CVE-2026-97044, CVE-2026-97047), x/crypto
+    0.60.0 and gRPC 1.85.1. Existing installs move with skrog engine upgrade; 29.10.1
+    stays in the manifest, so skrog engine rollback returns to it.
+  - The standalone buildkitd in the rootfs is 0.35.2, from 0.33.1. The same CVEs affect
+    every BuildKit up to 0.35.1 and there is no 0.33.x fix. Nothing starts it by default,
+    but it ships.
+  - The bundled docker CLI is 29.10.2, from 29.10.1, built with Go 1.27.5. It fixes
+    Windows junction handling in scoped path resolution (CVE-2026-115540, moby/sys/symlink
+    0.3.1) and takes golang.org/x/net 0.64.0. Its TLS connections now use hybrid
+    post-quantum key exchange by default. amd64 is Docker's own zip, checksum verified
+    against Docker's published .sha256; arm64 is built here (dockercli-v29.10.2).
+
+  Changed
+  - containerd is 2.3.8, from 2.3.7, a patch release with no CVEs: image pushes no
+    longer hang when registry authorization fails, and pulls no longer try registry hosts
+    configured without pull capability. Skrog stays on the 2.3 line, as decided in #573,
+    even though moby's own build moved to 2.4. runc stays at 1.5.3.
+
+  Fixed
+  - docker CLI 29.10.2 brings upstream fixes: a failed connection upgrade now shows the
+    daemon's error message instead of a generic one, and canceling a streaming request
+    (such as docker logs -f or docker events) no longer prints spurious connection
+    errors (docker/cli#7600).
+ReleaseNotesUrl: https://github.com/wslkit/skrog/releases/tag/v0.13.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
