@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: telcoray.DigitalDetox
+PackageVersion: 2.11.0
+PackageLocale: en-US
+Publisher: telcoray
+PublisherUrl: https://github.com/telcoray
+PublisherSupportUrl: https://github.com/telcoray/DigitalDetox/issues
+Author: telcoray
+PackageName: Digital Detox
+PackageUrl: https://github.com/telcoray/DigitalDetox
+License: MIT
+LicenseUrl: https://github.com/telcoray/DigitalDetox/blob/HEAD/LICENSE
+ShortDescription: Locks your screen for a set amount of time, so you actually take that break.
+Description: |-
+  Digital Detox is a small Windows app that locks the screen for a chosen duration, from 1 to 999 minutes.
+  The lock screen covers every monitor and shows a countdown; common shortcuts such as the Windows key and Alt+Tab are blocked, and the screen switches off gradually.
+  It unlocks by itself when the time is up, lives in the system tray and can start with Windows.
+Moniker: digitaldetox
+Tags:
+- break
+- digital-detox
+- focus
+- lock-screen
+- productivity
+- timer
+- wellbeing
+ReleaseNotes: |-
+  Android
+  - Harder emergency exit: hidden behind 5 taps on the lock-screen timer, requires a continuous 30-second hold followed by a 5-second confirmation tap, and is limited to 5 uses per day (resets at 05:00).
+  - 2-hour no-exit window: pick 2 consecutive hours between 08:00 and 18:00 when emergency exit is completely disabled (cannot be changed while locked or during the active window).
+  - Wait in the morning: enabled by default (starts from the next morning, still toggleable); 15- and 30-minute morning locks have no emergency exit, while 45- and 60-minute locks keep it.
+  - Tighter lock protection: dismisses the notification shade during a lock (Android 12+), sends Settings / system manager / package installer back to Home, and restores an active lock after reboot when the Accessibility service reconnects.
+  - Blocking-off warning: shows a banner on all tabs whenever the Accessibility service is turned off.
+  - Better Sync & notifications: refreshes Sync immediately on Wi-Fi changes and improves countdown notification visibility.
+
+  Windows & Android
+  - Italian UI: automatically follows the system language (Italian or English).
+  - Pomodoro presets: quick 15/3, 25/5 and 50/10 presets inside Change times.
+  - Corner reminder card (Windows): highlights break duration with a badge and fixes a stray taskbar icon.
+ReleaseNotesUrl: https://github.com/telcoray/DigitalDetox/releases/tag/v2.11.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/telcoray/DigitalDetox/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
