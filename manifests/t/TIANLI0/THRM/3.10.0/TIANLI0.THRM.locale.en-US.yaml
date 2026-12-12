@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TIANLI0.THRM
+PackageVersion: 3.10.0
+PackageLocale: en-US
+Publisher: TIANLI0
+PublisherUrl: https://github.com/TIANLI0/THRM
+PublisherSupportUrl: https://github.com/TIANLI0/THRM/issues
+Author: TIANLI0
+PackageName: THRM
+PackageUrl: https://github.com/TIANLI0/THRM
+License: MIT
+LicenseUrl: https://github.com/TIANLI0/THRM/blob/main/LICENSE
+Copyright: Copyright © 2026 TIANLI0
+ShortDescription: Flydigi BS-series cooler controller
+Description: Open-source controller for Flydigi BS-series laptop coolers, featuring smart fan curves, hardware monitoring, RGB control, profiles, and Windows/Linux support.
+Moniker: thrm
+Tags:
+- cooling
+- fan-control
+- flydigi
+- hardware-monitoring
+- laptop-cooler
+- rgb
+- system-tray
+- temperature-monitoring
+ReleaseNotes: |-
+  更新亮点 / Highlights
+  - THRM 新增俄语界面，托盘菜单、快捷键通知与 Windows 安装器的应用选项和协议也提供俄语。感谢 @AceAsket。
+    Russian is now available in the app, tray menus, hotkey notifications, and the Windows installer's app options and license.
+  - 新增实验性 macOS 13+ 通用构建，支持 Apple Silicon 和 Intel。此版本采用临时签名，未经 Apple 公证。对应提交的 DMG 可从 Actions 下载至 12 月 14 日。 下载 macOS 构建
+    The experimental macOS 13+ build supports Apple Silicon and Intel. The ad-hoc signed, unnotarized DMG is available from the linked Actions artifact through December 14.
+  - Linux 诊断包现在包含 hidraw 设备快照，方便排查散热器识别和权限问题。仓库也新增了社区维护的 Nix Flake 和 NixOS 模块。 Nix 打包说明
+    Linux diagnostic bundles now include a hidraw device snapshot. The repository also provides a community-maintained Nix flake and NixOS module.
+
+  修复与改进 / Fixes and Improvements
+  - 切换语言时，内置默认曲线会更新显示名称，自定义曲线保留原名。翻译后的错误提示保留请求名、超时时间、驱动路径和签名者信息，核心服务恢复提示会显示当前平台的可执行文件名。
+    The built-in default curve follows the selected language. Custom names stay as entered. Translated errors retain diagnostic details, and Core recovery guidance names the correct executable for the platform.
+  - Windows 混合显卡模式下，温度桥接会跳过处于 D3 休眠状态的 NVIDIA 独显，避免轮询将其唤醒。核心服务重启时会等待旧命名管道释放。
+    On Windows hybrid-GPU systems, temperature polling skips NVIDIA GPUs in D3 sleep. Core also waits for the previous named pipe to close on restart.
+  - Windows 自动更新在启动安装器前校验数字签名和发布者。固件刷写增加了下载来源、哈希和镜像大小检查。
+    Windows updates check the installer signature and publisher before launch. Firmware flashing adds source, hash, and image-size checks.
+  查看自 v3.9.0 以来的全部改动 / Full changelog
+ReleaseNotesUrl: https://github.com/TIANLI0/THRM/releases/tag/v3.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
