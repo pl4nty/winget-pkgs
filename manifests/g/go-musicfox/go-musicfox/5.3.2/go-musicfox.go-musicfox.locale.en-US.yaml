@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: go-musicfox.go-musicfox
+PackageVersion: 5.3.2
+PackageLocale: en-US
+Publisher: go-musicfox
+PublisherUrl: https://github.com/go-musicfox/go-musicfox
+PublisherSupportUrl: https://github.com/go-musicfox/go-musicfox/issues/new
+PackageName: go-musicfox
+PackageUrl: https://github.com/go-musicfox/go-musicfox
+License: GPL-3.0
+LicenseUrl: https://github.com/go-musicfox/go-musicfox/blob/HEAD/LICENSE
+ShortDescription: A netease music player in terminal.
+Description: A netease music player in terminal.
+Moniker: go-musicfox
+Tags:
+- cli
+- golang
+- musicfox
+- netease-music
+ReleaseNotes: |-
+  Changelog
+
+  Bug fixes
+  - 2dfa707 fix(player): sync mpv timer with time-pos and add audio buffer (#745)
+
+  CI
+  - 1fbae22 chore(build): unify workflow display names
+ReleaseNotesUrl: https://github.com/go-musicfox/go-musicfox/releases/tag/v5.3.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
