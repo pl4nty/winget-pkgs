@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JRpersonal.STReborn
+PackageVersion: 1.16.1
+InstallerType: portable
+Commands:
+- streborn
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/JRpersonal/streborn/releases/download/v1.16.1/STR-Windows.exe
+  InstallerSha256: BF3FDCF83D019C2A5845A646EAB6FF17E4F8583F534D375308D474AB7F6491C6
+ManifestType: installer
+ManifestVersion: 1.28.0
