@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: heymaikol.NetworkDoctor
+PackageVersion: 2.5.0
+PackageLocale: en-US
+Publisher: Michael Placzek
+PublisherUrl: https://github.com/heymaikol
+PublisherSupportUrl: https://github.com/heymaikol/network-doctor/issues
+PackageName: Network Doctor
+PackageUrl: https://heymaikol.github.io/network-doctor/
+License: Apache-2.0
+LicenseUrl: https://github.com/heymaikol/network-doctor/blob/HEAD/LICENSE
+ShortDescription: Terminal UI that diagnoses network connectivity and explains where the connection breaks
+Moniker: network-doctor
+Tags:
+- cli
+- diagnostics
+- network
+ReleaseNotes: |-
+  What's Changed
+  - Clarify network traffic in the support-report example by @heymaikol in #573
+  - Skip full LAN map rendering when the panel cannot fit by @heymaikol in #574
+  - Clarify what to share in a public network field report by @heymaikol in #575
+  - Check diagnosis verdict laws in one state traversal by @heymaikol in #576
+  - Wait for Zsh completion signals instead of fixed sleeps by @heymaikol in #577
+  - Consolidate contextual help behavior checks by @heymaikol in #580
+  - Consolidate the HTTP/2 probe test fixture by @heymaikol in #581
+  - Bump golang.org/x/sys from 0.50.0 to 0.51.0 in the non-breaking group across 1 directory by @dependabot[bot] in #579
+  - Make Network Doctor’s homepage product-first by @heymaikol in #583
+  - Consolidate watch, retest, and layout UI test families by @heymaikol in #582
+  - Run the snapshot source-binding test in integration lanes by @heymaikol in #578
+  - Reuse simulator binaries within namespace integration tests by @heymaikol in #584
+  - Recommend a patched Go toolchain for source installs by @heymaikol in #586
+  - Document the Arch User Repository install options by @heymaikol in #587
+  - Simplify Actions menu cursor regression tests by @heymaikol in #588
+  - Consolidate duplicate diagnosis cases into the matrix by @heymaikol in #589
+  - Reuse OSPF capture staging in import tests by @heymaikol in #590
+  - Capture macOS child state when route cleanup tests fail by @heymaikol in #591
+  - Clarify Homebrew installs on Intel Macs by @heymaikol in #592
+  - Enforce simulator library scenario coverage in Linux CI by @heymaikol in #585
+  - Read privacy-reduced support snapshots before enabling new exports by @heymaikol in #594
+  - Require a completed challenge before checking cleanup by @heymaikol in #595
+  - Show first-time users what to run next in netdoc help by @heymaikol in #596
+  - Make Network Doctor’s homepage easier to scan by @heymaikol in #600
+  - Reject commands that mix --version with other work by @heymaikol in #607
+  - Reduce Linux netlink receive buffer allocations by @heymaikol in #597
+  - Keep documentation readable on narrow screens by @heymaikol in #608
+  - Help new users get from install to their first diagnosis by @heymaikol in #609
+  - Stop the desktop app overstating internet access by @heymaikol in #610
+  - Make contributor checks test what actually runs by @heymaikol in #611
+  - Stop contributor checks when Git can’t list tracked files by @heymaikol in #612
+  - Tell users how to fix an invalid diagnostic target by @heymaikol in #599
+  - Let visitors read the DNS demo without playing it by @heymaikol in #613
+  - Keep diagnosis tests focused on distinct guarantees by @heymaikol in #614
+  - Get to the first step faster in the docs by @heymaikol in #615
+  - Explain that private reports can still involve network checks by @heymaikol in #616
+  - Reuse immutable PMTU probe payloads lazily by @heymaikol in #617
+  - Rate BGP counterfactual forwarding from correlation bundles by @heymaikol in #598
+  - Make long documentation paragraphs easier to read by @heymaikol in #618
+  - Help users recover after install and prepare reports before checkout by @heymaikol in #619
+  - Help visitors find the docs when a link is out of date by @heymaikol in #620
+  - Serve the recovery page at the path GitHub Pages uses by @heymaikol in #621
+  - Get to common tasks faster in the Network Doctor reference by @heymaikol in #622
+  - Explain which Windows ZIP to download and how to run it by @heymaikol in #623
+  - Make dense documentation easier to scan on desktop by @heymaikol in #624
+  - Verify the root 404 page in the built documentation site by @heymaikol in #625
+  - Remove the DoH cancellation test's deadline-order race by @heymaikol in #627
+  - Put common Reference tasks before the source notes by @heymaikol in #626
+  - Help Mac users run Network Doctor for the first time by @heymaikol in #628
+  - Test SSH deadlines without leaving a background process by @heymaikol in #630
+  - Make the support report command readable on phones by @heymaikol in #629
+  - Help people choose the right support report by @heymaikol in #632
+  - Stop an already-cancelled SSH check before contacting the host by @heymaikol in #633
+  If Network Doctor saves you time, you can support its development on GitHub Sponsors.
+ReleaseNotesUrl: https://github.com/heymaikol/network-doctor/releases/tag/v2.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
