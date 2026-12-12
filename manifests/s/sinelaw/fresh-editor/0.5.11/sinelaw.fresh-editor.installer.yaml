@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sinelaw.fresh-editor
+PackageVersion: 0.5.11
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: fresh.exe
+  PortableCommandAlias: fresh
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 87AA0036FCD38C5CFC01BC46EF5DA6761E6E08320C39F6A9BEFC096A4CE536A1
+- Architecture: arm64
+  InstallerUrl: https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 6C04A38EC069EE282943C40078A375DEAE21997D207276A19A683DDB03A544C7
+ManifestType: installer
+ManifestVersion: 1.28.0
