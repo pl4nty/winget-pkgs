@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DavidObando.Oahu
+PackageVersion: 1.1.41
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Oahu_is1
+ReleaseDate: 2026-12-12
+AppsAndFeaturesEntries:
+- ProductCode: Oahu_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/DavidObando/Oahu/releases/download/v1.1.41/Oahu-1.1.41-win-x64-Setup.exe
+  InstallerSha256: 9535334D034C7542619DF10ABE2D42C429BEEE98A6E2C979642D89E75FDA0194
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Oahu'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/DavidObando/Oahu/releases/download/v1.1.41/Oahu-1.1.41-win-x64-Setup.exe
+  InstallerSha256: 9535334D034C7542619DF10ABE2D42C429BEEE98A6E2C979642D89E75FDA0194
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Oahu'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/DavidObando/Oahu/releases/download/v1.1.41/Oahu-1.1.41-win-arm64-Setup.exe
+  InstallerSha256: 9B08D1E6E2A2BB2846AFBE5D381548F6A8E9B1B5DF3E423781F880FF2503088A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Oahu'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/DavidObando/Oahu/releases/download/v1.1.41/Oahu-1.1.41-win-arm64-Setup.exe
+  InstallerSha256: 9B08D1E6E2A2BB2846AFBE5D381548F6A8E9B1B5DF3E423781F880FF2503088A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Oahu'
+ManifestType: installer
+ManifestVersion: 1.28.0

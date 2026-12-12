@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DavidObando.Oahu
+PackageVersion: 1.1.41
+PackageLocale: en-US
+Publisher: David Obando
+PublisherUrl: https://github.com/DavidObando
+PublisherSupportUrl: https://github.com/DavidObando/Oahu/issues
+Author: David Obando
+PackageName: Oahu
+PackageUrl: https://github.com/DavidObando/Oahu
+License: GPL-3.0
+LicenseUrl: https://github.com/DavidObando/Oahu/blob/HEAD/LICENSE
+ShortDescription: A standalone Audible downloader and decrypter
+Description: |-
+  Oahu is an Audible downloader app for Windows, macOS, and Linux.
+  Features include direct download from the Audible server, sign-in via standard web browser,
+  library browsing with title selection, download and conversion to plain .m4b files,
+  detailed progress monitoring, and optional export as .aax files.
+Moniker: oahu
+Tags:
+- audible
+- audiobook
+- decrypter
+- downloader
+- m4b
+ReleaseNotes: |-
+  What's Changed
+  - Apply current gsfmt to the whole repo by @DavidObando in #70
+  - Remove timing race from bounded-concurrency scheduler test by @DavidObando with @Copilot in #74
+  - Fix race in SignInFlow_Start_Sets_State by controlling fake login completion by @DavidObando with @Copilot in #73
+  - Stop swallowing codesign errors and verify notarization status (#75) by @DavidObando in #76
+  - Show Oahu instead of Avalonia App in the macOS menu bar and About dialog by @DavidObando in #77
+  - Fix dependency advisories and upgrade GSharp SDK to 0.5.26 by @DavidObando in #78
+  - Add native terminal cover images with Kitty and Sixel fallback by @DavidObando in #86
+  - Fix validated findings from AI-generated bug reports by @DavidObando in #87
+  - Fix history reader async-iterator disposal race by @DavidObando in #88
+  - Switch the desktop app to Goo with the Deck design by @DavidObando in #90
+  - Update app icon to Hex Core theme and refresh README hero image by @DavidObando in #91
+  - Fix library filter edge cases and shortcuts by @DavidObando in #92
+ReleaseNotesUrl: https://github.com/DavidObando/Oahu/releases/tag/v1.1.41
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
