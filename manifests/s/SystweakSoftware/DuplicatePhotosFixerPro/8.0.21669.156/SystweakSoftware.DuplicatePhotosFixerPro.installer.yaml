@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SystweakSoftware.DuplicatePhotosFixerPro
+PackageVersion: 8.0.21669.156
+InstallerType: inno
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.systweak.com/setups/dpfw/baps/dpfsetupipg_dpfw-site.exe?of=dpfsetupipg_.exe
+  InstallerSha256: 55D3C6A1113ADAA2F51766B879BB574E93D5F9012D10EBB55D834D5A98F68FEE
+ManifestType: installer
+ManifestVersion: 1.28.0
