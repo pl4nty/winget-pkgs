@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Oracle.JDK.21
+PackageVersion: 21.0.12.1
+Commands:
+- jar
+- jarsigner
+- java
+- javac
+- javadoc
+- javap
+- javaw
+- jconsole
+- jdeprscan
+- jdeps
+- jlink
+- jmod
+- jps
+- jshell
+- jstat
+- keytool
+FileExtensions:
+- class
+- jar
+- java
+ReleaseDate: 2026-07-15
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://download.oracle.com/java/21/archive/jdk-21.0.12.1_windows-x64_bin.msi
+  InstallerSha256: E1DDB09DD0AF3A78383D5115230A7DA1EE7C1055DC0A1C71DEC5B33BAEE86752
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: '{EAAE4648-306F-5360-8CAA-C93D6F5C2298}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Java(TM) SE Development Kit 21.0.12.1 (64-bit)
+    ProductCode: '{EAAE4648-306F-5360-8CAA-C93D6F5C2298}'
+    UpgradeCode: '{64A3A4F4-B792-11D6-A78A-00B0D0200210}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Java\jdk-21.0.12.1'
+- Architecture: x64
+  InstallerType: portable
+  InstallerUrl: https://download.oracle.com/java/21/archive/jdk-21.0.12.1_windows-x64_bin.exe
+  InstallerSha256: 07F166595579AF2702F90A717D99F18FFA53E00E62C62E359F5D48D5A899000D
+  ProductCode: '{4D090225-3565-56C2-8ECB-9153E42067C3}'
+ManifestType: installer
+ManifestVersion: 1.28.0
