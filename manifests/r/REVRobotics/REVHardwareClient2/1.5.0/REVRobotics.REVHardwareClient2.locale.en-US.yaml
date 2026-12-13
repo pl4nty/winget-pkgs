@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: REVRobotics.REVHardwareClient2
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: REV Robotics
+PackageName: REV Hardware Client 2
+License: Unfree
+ShortDescription: The REV Hardware Client 2 (RHC2) is software designed to make managing REV devices easier for the user.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
