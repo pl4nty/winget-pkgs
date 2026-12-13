@@ -1,0 +1,89 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LuqP2.ImageMetaHub
+PackageVersion: 0.24.1
+PackageLocale: en-US
+Publisher: LuqP2
+PublisherUrl: https://github.com/LuqP2
+PublisherSupportUrl: https://github.com/LuqP2/Image-MetaHub/issues
+PackageName: Image MetaHub
+PackageUrl: https://github.com/LuqP2/Image-MetaHub
+License: MPL-2.0
+LicenseUrl: https://github.com/LuqP2/Image-MetaHub/blob/main/LICENSE
+ShortDescription: Local-first search & organizer for AI-generated images (prompt, model, LoRA, seed, ComfyUI workflow). Fully offline.
+Description: Image MetaHub is a free, local-first desktop application for browsing, searching, and organizing AI-generated images. It reads the generation metadata embedded in files produced by ComfyUI, Stable Diffusion, and similar tools (prompt, model, LoRA, seed, sampler, and full workflow) and lets you filter and search your entire library instantly. Built for large collections, it runs completely offline and never uploads your images or data.
+Moniker: imagemetahub
+Tags:
+- ai
+- comfyui
+- image-viewer
+- metadata
+- organizer
+- stable-diffusion
+ReleaseNotes: |-
+  Image MetaHub v0.24.1
+
+  [0.24.1] - [2026-12-07]
+
+  Added
+  - Image Notes: Add, edit, and delete notes in the image viewer, and find images by their notes in Library search. You can also restore notes embedded in the original image.
+  - Configurable ComfyUI Workspace Sidebars: Added an optional, resizable right sidebar alongside the existing left sidebar. Each panel can independently display Library, Prompts, or Models, preserving its own active tab, filters, search, and scroll position. Browse reference images on one side while composing prompts or accessing model trigger words on the other.
+  - Video Comparison: Compare videos side by side with independent playback and seeking controls, including mixed image and video selections. Use Play All to start the compared videos together in the main or detached comparison window.
+  - Canvas Shapes & Web Shortcuts: Added callout boxes and directional arrows with customizable appearance. Drag XML .webloc shortcuts for HTTP or HTTPS URLs from macOS Finder onto Canvas to create Link Cards.
+  - Canvas Custom 3D Thumbnails: Adjust the camera angle of individual 3D assets and save the current view as their Canvas thumbnail. Each asset card preserves its own camera configuration and can be reset to its default view.
+  - Library Rating Sort: Added a Highest Rated First sorting option, with unrated assets displayed last and rating order preserved when creating Smart Frames.
+
+  Improved
+  - ComfyUI Workspace Image Previews: Hover over a Library thumbnail to see an image preview and its positive prompt beside the cursor while you scroll. Use the thumbnail menu to pin the preview and copy a longer prompt.
+  - ComfyUI Workspace Library Controls: Improved image selection controls and added quick deletion directly from Library rows, with a five-second inline Undo option.
+  - Canvas Library Panel: Favorite hearts and star ratings are now displayed directly on asset thumbnails, making it easier to identify preferred assets before adding them to a board.
+  - Canvas Text Editing: Text boxes now automatically expand to accommodate their content as you type. Empty boxes show placeholder text that disappears when you start editing.
+
+  Fixed
+  - ComfyUI Native Image Workflow Metadata: Fixed incorrect or missing prompts in images generated using the official MOSS Image, Krea2 Turbo, and MiniMax H3 Image workflows. Image MetaHub now recovers the original user-submitted prompt when the embedded workflow contains it.
+  - ComfyUI A1111 Style Prompt Metadata: Added support for Enferlain's A1111 Style Prompt custom nodes, including saved prompt widgets and linked text inputs. Previously indexed images are automatically reprocessed to recover missing prompts.
+  - ComfyUI Connection Indicator: Fixed the connection status indicator disappearing from the application header when navigating away from the ComfyUI Workspace.
+
+  Downloads
+  Choose the appropriate installer for your operating system:
+
+  Windows
+  - Installer: ImageMetaHub-Setup-0.24.1.exe
+  - Format: NSIS installer with desktop and start menu shortcuts
+  - Size: ~85MB
+
+  macOS
+  - Intel Macs: ImageMetaHub-0.24.1.dmg
+  - Apple Silicon: ImageMetaHub-0.24.1-arm64.dmg
+  - Format: DMG packages with proper entitlements
+  - Requirements: macOS 13 (Ventura) or later
+
+  Linux
+  - Universal: ImageMetaHub-0.24.1.AppImage
+  - Format: Portable AppImage (no installation required)
+  - Dependencies: None (fully self-contained)
+
+  System Requirements
+  - OS: Windows 10+, macOS 13 (Ventura) or later, Ubuntu 18.04+ (or equivalent)
+  - RAM: 4GB minimum, 8GB recommended
+  - Storage: 100MB for application + space for your image collections
+
+  Documentation
+  - README
+  - Architecture
+  - Changelog
+
+  Known Issues
+  - Safari, Firefox, and Brave browsers don't support the File System Access API on macOS
+  - Use Chrome, Vivaldi, Edge, or the Desktop App for full functionality
+
+  Feedback
+  Found a bug or have a feature request? Open an issue!
+  Released on 2026-12-08
+ReleaseNotesUrl: https://github.com/LuqP2/Image-MetaHub/releases/tag/v0.24.1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/LuqP2/Image-MetaHub/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
