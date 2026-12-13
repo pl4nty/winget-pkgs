@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.VisualStudioCode.Insiders.CLI
+PackageVersion: 1.151.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: code-insiders.exe
+  PortableCommandAlias: code-insiders
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/vscode_cli_win32_x64_cli.zip
+  InstallerSha256: A6FC3A3A90FA14910006BF6E1F297C8FD75887B22AE4E88BC96F87B2BC3526B1
+- Architecture: arm64
+  InstallerUrl: https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/vscode_cli_win32_arm64_cli.zip
+  InstallerSha256: 600D59B8419FFA8A0EB9ACF53B8717361F3B2294174BAEFAD3A462B5D807564E
+ManifestType: installer
+ManifestVersion: 1.28.0
