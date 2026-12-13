@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SureshJanakiReddy.GeminiDesktop
+PackageVersion: 0.17.1
+Commands:
+- gemini-desktop
+ReleaseDate: 2026-12-13
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/sureshjsreddy/gemini-desktop/releases/download/v0.17.1/Gemini.Desktop_0.17.1_x64-setup.exe
+  InstallerSha256: B3F90143B17CA3AC2CAE74373CD885CDD59039E339D3A8F8D710CA27FFA41DA7
+  ProductCode: Gemini Desktop
+  AppsAndFeaturesEntries:
+  - Publisher: geminidesktop
+    ProductCode: Gemini Desktop
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Gemini Desktop'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/sureshjsreddy/gemini-desktop/releases/download/v0.17.1/Gemini.Desktop_0.17.1_x64_en-US.msi
+  InstallerSha256: 6BE2D2C46F62284847FA613B778D9E4C037D381903848A72101C18015AF4864A
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{ACB7B9C3-FA30-47C2-8004-0665F6435D49}'
+  AppsAndFeaturesEntries:
+  - Publisher: geminidesktop
+    ProductCode: '{ACB7B9C3-FA30-47C2-8004-0665F6435D49}'
+    UpgradeCode: '{985AFC27-7B36-5C34-AD21-7F9C5862BA55}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Gemini Desktop'
+ManifestType: installer
+ManifestVersion: 1.28.0
