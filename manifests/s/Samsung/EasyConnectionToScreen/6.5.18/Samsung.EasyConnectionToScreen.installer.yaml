@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Samsung.EasyConnectionToScreen
+PackageVersion: 6.5.18
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{C41B94F1-65EF-44B7-B36B-2C1F0EEC4F22}'
+ReleaseDate: 2026-07-22
+AppsAndFeaturesEntries:
+- ProductCode: '{C41B94F1-65EF-44B7-B36B-2C1F0EEC4F22}'
+  UpgradeCode: '{0EA67090-230A-428F-9D6C-12BB99E9CAF0}'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Samsung\Easy Connection to Screen'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloadcenter.samsung.com/content/SW/202607/20260722175725905/Easy_Connection_to_Screen-6.5.18-win64.msi
+  InstallerSha256: 7916922B5DAB0154079DF3693D13A5CB2A9D26953C3F1DCF49DB2FDA6789A0CD
+ManifestType: installer
+ManifestVersion: 1.28.0
