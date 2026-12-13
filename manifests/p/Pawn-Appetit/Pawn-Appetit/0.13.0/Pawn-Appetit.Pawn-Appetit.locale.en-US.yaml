@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Pawn-Appetit.Pawn-Appetit
+PackageVersion: 0.13.0
+PackageLocale: en-US
+Publisher: Pawn Appétit
+PublisherUrl: https://github.com/Pawn-Appetit/pawn-appetit
+PublisherSupportUrl: https://github.com/Pawn-Appetit/pawn-appetit/issues
+Author: Pawn Appétit
+PackageName: Pawn Appétit
+PackageUrl: https://github.com/Pawn-Appetit/pawn-appetit
+License: GPL-3.0
+LicenseUrl: https://github.com/Pawn-Appetit/pawn-appetit/blob/main/LICENSE
+Copyright: Copyright © Pawn Appétit
+ShortDescription: A chess game analysis tool for Windows
+Moniker: pawn-appetit
+Tags:
+- chess
+- chess-analysis
+- chess-gui
+- open-source
+- pgn-viewer
+- rust
+- tauri
+- uci
+ReleaseNotes: |-
+  What's Changed
+  - fix: compress persisted tab state to avoid sessionStorage quota overflow by @dcadenas in #420
+  - perf: virtualize move notation to fix freeze on large repertoires by @dcadenas in #421
+  - fix: open file navigates to the board view by @dcadenas in #422
+  - feat: fork chooser to pick continuations at branch points by @dcadenas in #423
+  - fix: prevent duplicate games when refreshing chess.com/lichess accounts by @dcadenas in #424
+  - Fix memory size refresh by @dcadenas in #425
+  - fix: restore Accounts in the sidebar nav by @dcadenas in #427
+  - feat: faster partial position search with booster, richer query board, and position results by @dcadenas in #426
+  - Update Italian translation by @albanobattistella in #432
+  - fix: opening a PGN from Downloads fails by @dcadenas in #433
+  - fix: remember database filters and skip unreachable games in cached search by @dcadenas in #435
+  - fix: analysis arrow keys, play-from-here, and off-target board clicks by @dcadenas in #434
+  - fix: chess.com sync dropping late dailies and duplicating re-imports by @dcadenas in #436
+  - fix: PGN dates render a day early in UTC-negative timezones by @dcadenas in #437
+  - feat: game end times and duplicate cleanup for chess.com imports by @dcadenas in #439
+  - fix: timezone regression test breaks tsc builds by @dcadenas in #438
+  - feat: complete and merge zh-CN translation by @zh-Translator in #443
+
+  New Contributors
+  - @dcadenas made their first contribution in #420
+  - @albanobattistella made their first contribution in #432
+  - @zh-Translator made their first contribution in #443
+ReleaseNotesUrl: https://github.com/Pawn-Appetit/pawn-appetit/releases/tag/v0.13.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
