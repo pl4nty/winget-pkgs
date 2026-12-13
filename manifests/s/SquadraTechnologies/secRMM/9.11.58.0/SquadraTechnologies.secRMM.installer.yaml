@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SquadraTechnologies.secRMM
+PackageVersion: 9.11.58.0
+InstallerType: zip
+NestedInstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: secRMMInstallx86.msi
+  InstallerUrl: https://www.squadratechnologies.com/StaticContent/ProductDownload/secRMM/9.11.0.0/secRMMInstallx86.zip
+  InstallerSha256: E2D0E1364528093E59DBFDE47053DCAAADA733FE04907DE4BA7690BD93BCD3F4
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  ProductCode: '{43909DFA-C13F-4B19-9D86-7D0157B8A81D}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{43909DFA-C13F-4B19-9D86-7D0157B8A81D}'
+    UpgradeCode: '{4F3F7D7B-E712-4566-B7ED-9E664B70C556}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\secRMM'
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: secRMMInstallx64.msi
+  InstallerUrl: https://www.squadratechnologies.com/StaticContent/ProductDownload/secRMM/9.11.0.0/secRMMInstallx64.zip
+  InstallerSha256: FC08A6EE83D430168D5C9E2CB38BF765D7092E609F5FCDA5B2FBF457B03313C2
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  ProductCode: '{66E28A2D-6874-4DD8-82AA-3B66C659528E}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{66E28A2D-6874-4DD8-82AA-3B66C659528E}'
+    UpgradeCode: '{4F3F7D7B-E712-4566-B7ED-9E664B70C556}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\secRMM'
+ManifestType: installer
+ManifestVersion: 1.28.0
