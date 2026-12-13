@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 2.0.2
+InstallerType: inno
+Scope: machine
+ProductCode: '{7E4C2B9A-3F1D-4C8E-9A6B-51D0C2E8F4A7}_is1'
+ReleaseDate: 2026-12-13
+AppsAndFeaturesEntries:
+- ProductCode: '{7E4C2B9A-3F1D-4C8E-9A6B-51D0C2E8F4A7}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ProtagonistLabs\File Labs'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/limburatorul/file-labs/releases/download/v2.0.2/FileLabs-2.0.2-setup.exe
+  InstallerSha256: 24730E1805FAD8C88BAC43BAB1C9305D078BF8E6F39B8150E37614CB7CDD7997
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 2.0.2
+PackageLocale: en-US
+Publisher: Protagonist Labs
+PublisherUrl: https://protagonistlabs.app/
+PublisherSupportUrl: https://github.com/limburatorul/file-labs/issues
+PackageName: File Labs
+PackageUrl: https://protagonistlabs.app/filelabs/
+License: MIT
+LicenseUrl: https://github.com/limburatorul/file-labs/blob/main/LICENSE
+ShortDescription: A dual-pane file manager for Windows 11 with tabs, Quick View, and copies that list every conflict up front and show their speed.
+Tags:
+- explorer
+- file-manager
+- productivity
+ReleaseNotes: |-
+  One more thing 1.0 did right, back in 2.0.
+  Fixed
+  - Files dropped on the empty space right of the columns go into the open folder again. 2.0 counted a folder's row across the whole width, so files dragged out of an archive and let go there landed inside whatever folder was on that row.
+  SHA-256 of FileLabs-2.0.2-setup.exe: 24730e1805fad8c88bac43bab1c9305d078bf8e6f39b8150e37614cb7cdd7997
+ReleaseNotesUrl: https://github.com/limburatorul/file-labs/releases/tag/v2.0.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
