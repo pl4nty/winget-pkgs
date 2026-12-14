@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TechyGeeksHome.LingoGeek
+PackageVersion: 1.0.4
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{2E6F9A41-7C08-4B3D-9A15-6D48E0C7B932}_is1'
+ReleaseDate: 2026-12-03
+AppsAndFeaturesEntries:
+- ProductCode: '{2E6F9A41-7C08-4B3D-9A15-6D48E0C7B932}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/techygeekshome/LingoGeek/releases/download/1.0.4/LingoGeekSetup.exe
+  InstallerSha256: 3D60A2C64762060074B5CA75F922BB9E132EDAD4A2B1458CD262E9CADBE75B9E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\LingoGeek'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/techygeekshome/LingoGeek/releases/download/1.0.4/LingoGeekSetup.exe
+  InstallerSha256: 3D60A2C64762060074B5CA75F922BB9E132EDAD4A2B1458CD262E9CADBE75B9E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\LingoGeek'
+ManifestType: installer
+ManifestVersion: 1.28.0
