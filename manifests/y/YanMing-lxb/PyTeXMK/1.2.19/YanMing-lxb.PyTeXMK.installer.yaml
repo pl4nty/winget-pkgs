@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YanMing-lxb.PyTeXMK
+PackageVersion: 1.2.19
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pytexmk\pytexmk.exe
+  PortableCommandAlias: pytexmk
+ReleaseDate: 2026-12-14
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/YanMing-lxb/PyTeXMK/releases/download/v1.2.19/pytexmk-1.2.19-windows-x64.zip
+  InstallerSha256: 74CFEF5DD749491EC392F6A058EEA56A254E62E02AE68A4E2EAAC62AA0CD6BC7
+ManifestType: installer
+ManifestVersion: 1.28.0
