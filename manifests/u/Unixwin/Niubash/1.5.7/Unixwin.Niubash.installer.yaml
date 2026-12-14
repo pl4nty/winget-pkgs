@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Unixwin.Niubash
+PackageVersion: 1.5.7
+InstallerType: inno
+ProductCode: '{7D8B7341-8F4D-4C56-91F0-4AD220D41DB1}_is1'
+ReleaseDate: 2026-12-12
+AppsAndFeaturesEntries:
+- ProductCode: '{7D8B7341-8F4D-4C56-91F0-4AD220D41DB1}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/unixwin/niubash/releases/download/v1.5.7/niubash-v1.5.7-win-x64-setup.exe
+  InstallerSha256: 7EEAF11F463C5C9129955C914CC94E7D5E58A849AA6D70AA8A05579E152001AF
+  InstallerSwitches:
+    Silent: /VERYSILENT /NORESTART /SUPPRESSMSGBOXES /CURRENTUSER
+    SilentWithProgress: /SILENT /NORESTART /SUPPRESSMSGBOXES /CURRENTUSER
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Niubash'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/unixwin/niubash/releases/download/v1.5.7/niubash-v1.5.7-win-x64-setup.exe
+  InstallerSha256: 7EEAF11F463C5C9129955C914CC94E7D5E58A849AA6D70AA8A05579E152001AF
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Niubash'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/unixwin/niubash/releases/download/v1.5.7/niubash-v1.5.7-win-arm64-setup.exe
+  InstallerSha256: 1E8BE6270F4143B806D21AF634B3E9D92273BBC9C5AEBD7F592D84DB233D36FB
+  InstallerSwitches:
+    Silent: /VERYSILENT /NORESTART /SUPPRESSMSGBOXES /CURRENTUSER
+    SilentWithProgress: /SILENT /NORESTART /SUPPRESSMSGBOXES /CURRENTUSER
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Niubash'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/unixwin/niubash/releases/download/v1.5.7/niubash-v1.5.7-win-arm64-setup.exe
+  InstallerSha256: 1E8BE6270F4143B806D21AF634B3E9D92273BBC9C5AEBD7F592D84DB233D36FB
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Niubash'
+ManifestType: installer
+ManifestVersion: 1.28.0
