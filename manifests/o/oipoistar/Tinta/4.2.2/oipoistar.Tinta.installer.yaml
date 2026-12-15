@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: oipoistar.Tinta
+PackageVersion: 4.2.2
+InstallerType: portable
+Commands:
+- tinta
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/oipoistar/tinta/releases/download/v4.2.2/tinta.exe
+  InstallerSha256: 7A539D359691ABE68D9D70DA3876415D6CC894E2D663BE7A03DEB4754CCB6789
+ManifestType: installer
+ManifestVersion: 1.28.0
