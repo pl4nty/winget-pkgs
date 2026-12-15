@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: hatayama.uloop
+PackageVersion: 3.21.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: uloop.exe
+  PortableCommandAlias: uloop
+Commands:
+- uloop
+ReleaseDate: 2026-12-14
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hatayama/unity-cli-loop/releases/download/dispatcher-v3.21.2/uloop-dispatcher-windows-amd64.zip
+  InstallerSha256: FD7B10BDDD6BEDBF2B3F193400C130BBF73C97AC4B0D7E1B708571A752736C72
+ManifestType: installer
+ManifestVersion: 1.28.0
