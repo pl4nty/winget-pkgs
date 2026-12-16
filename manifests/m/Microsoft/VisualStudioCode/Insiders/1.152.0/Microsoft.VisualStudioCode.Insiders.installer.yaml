@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.VisualStudioCode.Insiders
+PackageVersion: 1.152.0
+InstallerType: inno
+InstallerSwitches:
+  Custom: /mergetasks=!runcode addcontextmenufiles addcontextmenufolders associatewithfiles addtopath
+Commands:
+- code-insiders
+ReleaseDate: 2026-12-16
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://vscode.download.prss.microsoft.com/dbazure/download/insider/86f21e2bcda198a999fc22383ce0ad879b07342e/VSCodeUserSetup-x64-1.152.0-insider.exe
+  InstallerSha256: 26AD4B6538B261DDD903865AF832A0574858E2C1DDEBCA08E76DB20648CB7723
+  ProductCode: '{217B4C08-948D-4276-BFBB-BEE930AE5A2C}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{217B4C08-948D-4276-BFBB-BEE930AE5A2C}_is1'
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Microsoft VS Code Insiders'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://vscode.download.prss.microsoft.com/dbazure/download/insider/86f21e2bcda198a999fc22383ce0ad879b07342e/VSCodeSetup-x64-1.152.0-insider.exe
+  InstallerSha256: 191D2B3DA23BD540DC2F6D2B3CE756D5CAA06596C7988F6335AE531A74D79A58
+  ProductCode: '{1287CAD5-7C8D-410D-88B9-0D1EE4A83FF2}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{1287CAD5-7C8D-410D-88B9-0D1EE4A83FF2}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Microsoft VS Code Insiders'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://vscode.download.prss.microsoft.com/dbazure/download/insider/86f21e2bcda198a999fc22383ce0ad879b07342e/VSCodeUserSetup-arm64-1.152.0-insider.exe
+  InstallerSha256: CDF1E866AF33F63B62314427D9C37E50D423148445D149B92E9634064848ACE9
+  ProductCode: '{69BD8F7B-65EB-4C6F-A14E-44CFA83712C0}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{69BD8F7B-65EB-4C6F-A14E-44CFA83712C0}_is1'
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Microsoft VS Code Insiders'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://vscode.download.prss.microsoft.com/dbazure/download/insider/86f21e2bcda198a999fc22383ce0ad879b07342e/VSCodeSetup-arm64-1.152.0-insider.exe
+  InstallerSha256: 1053B5DAA0958619C04BD8E7BA2A8767788EA6E2C5EC270E46CC4721880B849C
+  ProductCode: '{0AEDB616-9614-463B-97D7-119DD86CCA64}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{0AEDB616-9614-463B-97D7-119DD86CCA64}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Microsoft VS Code Insiders'
+ManifestType: installer
+ManifestVersion: 1.28.0
