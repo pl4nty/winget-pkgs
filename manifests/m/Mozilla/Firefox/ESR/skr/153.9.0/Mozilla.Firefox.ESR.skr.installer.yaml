@@ -1,0 +1,86 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.Firefox.ESR.skr
+PackageVersion: 153.9.0
+Scope: machine
+UpgradeBehavior: install
+Protocols:
+- http
+- https
+- mailto
+FileExtensions:
+- avif
+- htm
+- html
+- pdf
+- shtml
+- svg
+- webp
+- xht
+- xhtml
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x86
+  InstallerType: nullsoft
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win32/skr/Firefox%20Setup%20153.9.0esr.exe
+  InstallerSha256: B36FAEAEFE400385A7BA366D2414375851970FBC5F1399D7CF348CC30934F76F
+  InstallerSwitches:
+    Silent: /S /PreventRebootRequired=true
+    SilentWithProgress: /S /PreventRebootRequired=true
+    InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+  ProductCode: Mozilla Firefox
+  AppsAndFeaturesEntries:
+  - ProductCode: Mozilla Firefox
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Mozilla Firefox'
+- Architecture: x86
+  InstallerType: wix
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win32/skr/Firefox%20Setup%20153.9.0esr.msi
+  InstallerSha256: 7480990AE6390AE11079380823A39A510A360F06AA1998B03AAEF75D4F97CFD5
+  ProductCode: '{1294A4C5-9977-480F-9497-C0EA1E630130}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Mozilla Firefox 153.9.0esr x86 skr
+    ProductCode: '{1294A4C5-9977-480F-9497-C0EA1E630130}'
+    UpgradeCode: '{3118AB4C-B433-4FBB-B9FA-8F9CA4B5C103}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%Temp%'
+- Architecture: x64
+  InstallerType: nullsoft
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win64/skr/Firefox%20Setup%20153.9.0esr.exe
+  InstallerSha256: 9DA7FAAB69026C6D1277F4A266348CC25A8D860EB000C879AFC3D78B285F025B
+  InstallerSwitches:
+    Silent: /S /PreventRebootRequired=true
+    SilentWithProgress: /S /PreventRebootRequired=true
+    InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+  ProductCode: Mozilla Firefox
+  AppsAndFeaturesEntries:
+  - ProductCode: Mozilla Firefox
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Mozilla Firefox'
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win64/skr/Firefox%20Setup%20153.9.0esr.msi
+  InstallerSha256: E0E8AA944258D34706B82D771D29DF7A0D7A7C7789EA599CF84B338E67714F66
+  ProductCode: '{1294A4C5-9977-480F-9497-C0EA1E630130}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Mozilla Firefox 153.9.0esr x64 skr
+    ProductCode: '{1294A4C5-9977-480F-9497-C0EA1E630130}'
+    UpgradeCode: '{3118AB4C-B433-4FBB-B9FA-8F9CA4B5C103}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%Temp%'
+- Architecture: arm64
+  InstallerType: nullsoft
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/win64-aarch64/skr/Firefox%20Setup%20153.9.0esr.exe
+  InstallerSha256: 01CE58613A0749D0AF5E8726D6D7EDDDF79226CFD0C9F1DF865DF48C42B2389B
+  InstallerSwitches:
+    Silent: /S /PreventRebootRequired=true
+    SilentWithProgress: /S /PreventRebootRequired=true
+    InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+  ProductCode: Mozilla Firefox
+  AppsAndFeaturesEntries:
+  - ProductCode: Mozilla Firefox
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Mozilla Firefox'
+ManifestType: installer
+ManifestVersion: 1.28.0
