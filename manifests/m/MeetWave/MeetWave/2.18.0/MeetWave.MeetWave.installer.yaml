@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MeetWave.MeetWave
+PackageVersion: 2.18.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 21c20d55-0d3b-5fe9-bfa7-aa375691ff83
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: 21c20d55-0d3b-5fe9-bfa7-aa375691ff83
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\@meetwavedesktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.meetwave.io/release/MeetWave-Setup-2.18.0.exe
+  InstallerSha256: 8DBE85572C5820DB28784F31376B621776361F88B3DC9D5D7B2E60E2B9B4D14A
+ManifestType: installer
+ManifestVersion: 1.28.0
