@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HiToysMaker.fontplayer
+PackageVersion: 0.5.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 字玩
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: fontplayer
+  ProductCode: 字玩
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\字玩'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/HiToysMaker/fontplayer/releases/download/v0.5.0/fontplayer_0.5.0_x64-setup.exe
+  InstallerSha256: 13B25E65F09419571B44EF8C0D69005A93362D7734D85A4653225D9798390E9A
+ManifestType: installer
+ManifestVersion: 1.28.0
