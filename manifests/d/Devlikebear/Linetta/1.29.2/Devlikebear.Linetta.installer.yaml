@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Devlikebear.Linetta
+PackageVersion: 1.29.2
+UpgradeBehavior: install
+ReleaseDate: 2026-12-13
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/devlikebear/linetta/releases/download/v1.29.2/Linetta_1.29.2_x64-setup.exe
+  InstallerSha256: CED3B37ADF54B5A8897198E4BD56385ECEDBC1A44CB81B3110F4ACF0E9388A82
+  ProductCode: Linetta
+  AppsAndFeaturesEntries:
+  - ProductCode: Linetta
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Linetta'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/devlikebear/linetta/releases/download/v1.29.2/Linetta_1.29.2_x64_en-US.msi
+  InstallerSha256: C832905AF97380C7DF830B59DEA650B1F55EDB9D043C66B5345C427BE14BD21A
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{01FE8961-131D-48AF-A854-2DE3142EA755}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{01FE8961-131D-48AF-A854-2DE3142EA755}'
+    UpgradeCode: '{C5563E48-36A1-5925-B6E0-52F8820C2851}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Linetta'
+ManifestType: installer
+ManifestVersion: 1.28.0

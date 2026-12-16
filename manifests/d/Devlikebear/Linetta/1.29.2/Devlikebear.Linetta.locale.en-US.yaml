@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Devlikebear.Linetta
+PackageVersion: 1.29.2
+PackageLocale: en-US
+Publisher: devlikebear
+PublisherUrl: https://github.com/devlikebear
+PublisherSupportUrl: https://github.com/devlikebear/linetta/issues
+PrivacyUrl: https://github.com/devlikebear/linetta/blob/v1.6.0/docs/privacy-policy.md
+Author: devlikebear
+PackageName: Linetta
+PackageUrl: https://github.com/devlikebear/linetta
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/devlikebear/linetta/blob/v1.6.0/LICENSE
+ShortDescription: Local-first desktop writing app for long-form fiction.
+Moniker: linetta
+Tags:
+- desktop
+- fiction
+- writing
+ReleaseNotes: |-
+  What's Changed
+  - fix(provider): Antigravity가 내 MCP 서버를 함께 띄워 답변 없이 멈추던 문제 by @devlikebear in #424
+  - chore: release v1.29.2 by @devlikebear in #425
+ReleaseNotesUrl: https://github.com/devlikebear/linetta/releases/tag/v1.29.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
