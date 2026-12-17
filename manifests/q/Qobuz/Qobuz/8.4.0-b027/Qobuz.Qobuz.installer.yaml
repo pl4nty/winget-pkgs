@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Qobuz.Qobuz
+PackageVersion: 8.4.0-b027
+InstallerType: exe # Squirrel
+Scope: user
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+ProductCode: Qobuz
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: Qobuz
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Qobuz'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://desktop.qobuz.com/releases/win32/x64/windows7_8_10/8.4.0-b027/Qobuz_Installer.exe
+  InstallerSha256: 46E1BCAE89B4D3DED6E07D4471810F07895C0F6EB86A8CE2C9084009FBF20CF6
+ManifestType: installer
+ManifestVersion: 1.28.0
