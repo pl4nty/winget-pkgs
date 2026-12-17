@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Log4OM2.Log4OM2
+PackageVersion: 2.42.1.0
+PackageLocale: en-US
+Publisher: Log4OM2
+PublisherUrl: https://www.log4om.com/
+PublisherSupportUrl: https://www.log4om.com/support-request/
+Author: Daniele Pistollato IW3HMH
+PackageName: Log4OM2
+PackageUrl: https://www.log4om.com/download/
+License: Proprietary
+Copyright: Log4OM is provided freely to you by Daniele Pistollato IW3HMH
+ShortDescription: Amateur Radio Log.
+ReleaseNotesUrl: https://www.log4om.com/download/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
