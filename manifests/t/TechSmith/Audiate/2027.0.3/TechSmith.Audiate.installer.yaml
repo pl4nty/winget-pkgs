@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TechSmith.Audiate
+PackageVersion: 2027.0.3
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: bc3871fa-d9e7-5868-bad9-e52aadd9d163
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- DisplayName: Audiate 2027.0.3
+  ProductCode: bc3871fa-d9e7-5868-bad9-e52aadd9d163
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\techsmith-audiate'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn-audiate.cloud.techsmith.com/audiate/Audiate%20Setup%202027.0.3.exe
+  InstallerSha256: 90C8AE6C83B2C849C764AFD6359FD24F95ECF44E80B3283DC02F818BE00EE78E
+ManifestType: installer
+ManifestVersion: 1.28.0
