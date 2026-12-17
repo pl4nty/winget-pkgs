@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pvolok.mprocs
+PackageVersion: 0.12.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: dekit.exe
+  PortableCommandAlias: mprocs
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/pvolok/dekit/releases/download/v0.12.0/dekit-x86_64-pc-windows-msvc.zip
+  InstallerSha256: E27B65BEFA0EF6142C5E0705401DEFDB890D1DAE65E961FAB4DA9A448BB2A734
+ManifestType: installer
+ManifestVersion: 1.28.0
