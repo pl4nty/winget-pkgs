@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dosa.achu
+PackageVersion: 26.12.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+ProductCode: 5cd4f8da-f5b1-5199-8671-64f5614de8d1
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: 5cd4f8da-f5b1-5199-8671-64f5614de8d1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\achu'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/QAInsights/achu/releases/download/v26.12.00/achu-Setup-26.12.0.exe
+  InstallerSha256: 4EB90CF499C0A06D3D6E9BD662460B50CDACCF41068B46D535F822F85006D821
+- Architecture: x64
+  InstallerUrl: https://github.com/QAInsights/achu/releases/download/v26.12.00/achu-Setup-x64-26.12.0.exe
+  InstallerSha256: 5E8831963CFF378A91AA2F9CF162E8884AE8153D305D3B9420780C719E5DB9E2
+- Architecture: arm64
+  InstallerUrl: https://github.com/QAInsights/achu/releases/download/v26.12.00/achu-Setup-arm64-26.12.0.exe
+  InstallerSha256: 15FD80796B61E3274E2466F4C3B960659B7ADE5A07C96B23C7FFA2B5DF3B20E5
+ManifestType: installer
+ManifestVersion: 1.28.0

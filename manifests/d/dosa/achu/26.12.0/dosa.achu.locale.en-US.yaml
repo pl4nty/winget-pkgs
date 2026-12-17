@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dosa.achu
+PackageVersion: 26.12.0
+PackageLocale: en-US
+Publisher: NaveenKumar Namachivayam
+PublisherUrl: https://github.com/QAInsights
+PublisherSupportUrl: https://github.com/QAInsights/achu/issues
+PackageName: achu
+PackageUrl: https://github.com/QAInsights/achu
+License: MIT
+LicenseUrl: https://github.com/QAInsights/achu/blob/HEAD/LICENSE
+Copyright: Copyright © 2026 NaveenKumar Namachivayam
+ShortDescription: A lightweight Windows desktop application for beautifying screenshots.
+Tags:
+- ai
+- github-issue
+- ocr-recognition
+- productivity
+- screenshot-utility
+- tools
+ReleaseNotes: |-
+  What's Changed
+  - feat(docs): improve agentic readiness for achu.app by @QAInsights in #32
+  - fix: support Mod+Shift+Z redo and case-insensitive undo #33
+  - chore: refresh built-in AI model lists and migrate retired defaults by #34
+  - fix: only show Before → After success toasts on real success by #35
+  - fix: correct contradictory Open Graph size warning by in #36
+  - feat: replace native alert() popups with in-app toasts by in #37
+  - ci: run lint and Vitest on pull requests by in #39
+  - chore: fix package description, per-OS package scripts and Node engine by #40
+  - feat: canvas zoom with Ctrl/Cmd+wheel, pinch and keyboard shortcuts by #38
+ReleaseNotesUrl: https://github.com/QAInsights/achu/releases/tag/v26.12.00
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
