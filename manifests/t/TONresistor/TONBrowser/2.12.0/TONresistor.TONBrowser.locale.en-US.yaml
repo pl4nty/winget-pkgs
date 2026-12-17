@@ -1,0 +1,80 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TONresistor.TONBrowser
+PackageVersion: 2.12.0
+PackageLocale: en-US
+Publisher: TON Browser Team
+PublisherUrl: https://github.com/TONresistor
+PublisherSupportUrl: https://github.com/TONresistor/Tonnet-Browser/issues
+PackageName: TON Browser
+PackageUrl: https://github.com/TONresistor/Tonnet-Browser
+License: MIT
+LicenseUrl: https://github.com/TONresistor/Tonnet-Browser/blob/main/LICENSE
+ShortDescription: Native browser for the TON network
+Tags:
+- blockchain
+- browser
+- privacy
+- ton
+- web3
+ReleaseNotes: |-
+  Tonnet Browser v2.12.0 lets you manage multiple wallets, switch between them from the sidebar, and open TON Sites faster. This release also fixes issues with tabs, browsing history, Messenger, and settings.
+  Download Tonnet Browser
+  SHA-256 checksums
+  Multiple wallets
+  - Open Settings → Wallet to create, import, rename, or recover a wallet.
+  - Select the wallet name on the Wallet page or in the sidebar to switch accounts.
+  - Use one Wallet password for multiple wallets. Each wallet keeps its own recovery phrase.
+  - Confirm your recovery phrase when creating a wallet. You can also restore available local backups from Settings.
+  - When importing a wallet, editing the recovery phrase clears previous results and prevents an earlier search from replacing the current list of accounts.
+  When you switch wallets, Tonnet Browser disconnects existing TON Connect sessions and clears pending payment approvals. Reconnect the apps you want to use with the new wallet.
+  When you reset your Wallet password using a recovery phrase, other wallets may still require the previous password or their own recovery phrases.
+
+  Faster TON Sites
+  - Tonutils-Proxy v1.13.0 reduces the number of TON DNS requests, finds site addresses faster, and starts streaming HTTP responses earlier.
+  - For up to 30 seconds after you close or leave a TON Site, the browser keeps one blank view ready to reopen that domain. It does not fetch the page in advance.
+  - TON Storage can now start looking up files while the loading screen appears. When the proxy has identified a storage bag, the browser can open its file list without waiting for the site icon.
+
+  ENS compatibility
+  When you enable Settings → Name Services → Resolve .eth domains (ENS), the browser now uses the ENS Universal Resolver to read on-chain contenthash records for ADNL and TON Storage.
+  If you own a .eth site and your domain relies on an adnl text record, set an ADNL contenthash so visitors can continue to reach your site. The proxy no longer falls back to the text record.
+
+  Browsing and history
+  - Back and Forward now preserve your place across domains, redirects, and internal pages.
+  - Opening several tabs in quick succession keeps the last tab you selected active, even if another tab finishes loading later.
+  - Switching tabs no longer brings a previously visited site back over an internal page.
+  - History groups visits by your local calendar day and keeps the latest full URL when visits are grouped together.
+  - Address bar suggestions and DNS results now follow your latest query, even when earlier requests finish later.
+  - You can retry a connection manually after automatic connection fails.
+
+  Messenger, settings, and bookmarks
+  - Messenger clears the connecting message when a room connection fails. If a direct message fails to send, the new draft you started typing stays intact.
+  - Wallet and Bridge settings preserve unsaved edits when validation or saving fails. You can correct the affected field and retry.
+  - Changing seeding in the Storage sidebar leaves unrelated settings pending.
+  - Bookmarks and folders now use the same ordering logic when you move them.
+
+  Under the hood
+  This release simplifies wallet session checks, transfer recovery, swap quotes, HTTP 402 payment approvals, and Cocoon funding. It also improves cleanup when tabs close or the browser shuts down, strengthens checks between application modules, and reports more specific history and update errors.
+
+  Desktop downloads
+  ─────────────────┬──────────────────────────────────────────────
+  Platform         │Downloads
+  ─────────────────┼──────────────────────────────────────────────
+  Windows x64      │Installer or Portable
+  ─────────────────┼──────────────────────────────────────────────
+  macOS 13 or later│Universal DMG for Apple silicon and Intel
+  ─────────────────┼──────────────────────────────────────────────
+  Linux x64        │AppImage or DEB
+  ─────────────────┼──────────────────────────────────────────────
+  Linux ARM64      │AppImage or DEB
+  ─────────────────┴──────────────────────────────────────────────
+  The checksum file now uses the exact filenames published with the release.
+
+  Contributors
+  Thanks to @designervoid for their first contribution, fixing the Messenger connection indicator in #149.
+  Release pull request #156
+  Full changelog from v2.11.0 to v2.12.0
+ReleaseNotesUrl: https://github.com/TONresistor/Tonnet-Browser/releases/tag/v2.12.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
