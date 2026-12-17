@@ -1,0 +1,85 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TONresistor.TONBrowser
+PackageVersion: 2.12.1
+PackageLocale: en-US
+Publisher: TON Browser Team
+PublisherUrl: https://github.com/TONresistor
+PublisherSupportUrl: https://github.com/TONresistor/Tonnet-Browser/issues
+PackageName: TON Browser
+PackageUrl: https://github.com/TONresistor/Tonnet-Browser
+License: MIT
+LicenseUrl: https://github.com/TONresistor/Tonnet-Browser/blob/main/LICENSE
+ShortDescription: Native browser for the TON network
+Tags:
+- blockchain
+- browser
+- privacy
+- ton
+- web3
+ReleaseNotes: |-
+  Tonnet Browser v2.12.1 lets you register .ton domains through auctions directly in the browser. You can also manage your domains and collectible Telegram usernames in Wallet, find people and rooms in Messenger, and track unread messages while you browse.
+  Download Tonnet Browser
+  SHA-256 checksums
+  Register a .ton domain
+  - Open TON DNS and search for a name to see whether it is available, already registered, or up for auction.
+  - For an available name, check the minimum bid and auction duration. Place the first bid to start the auction.
+  - For an active auction, see the highest bidder, current bid, and time remaining. Review your bid in GRAM before confirming it in Wallet.
+  - If your active wallet has the highest bid, Tonnet shows You are the highest bidder and prevents you from bidding against yourself.
+  - Track bids and refunds in Wallet → Transactions. Each identified auction transaction shows the domain name.
+  - For registered domains, check the owner, expiration date, and DNS records. Messenger text records such as msg_id and msg_room now appear by name.
+  When you win an auction, open Wallet → NFTs and select the domain. You can use Claim Domain to finalize ownership, or edit a record or transfer the domain to finalize it as part of that action.
+
+  Manage domains and Telegram usernames
+  - Select a .ton domain or collectible .t.me username in Wallet → NFTs to view and edit its DNS records or transfer it to another wallet.
+  - Update the wallet address, Messenger public key, subdomain resolver, and custom text records directly from the NFT details.
+  - Point a TON Site to an ADNL address or select Hosting in TON Storage and enter a bag ID. You can set the separate TON Storage record independently.
+  - Check the renewal date and renew a .ton domain from the same screen.
+  - Tonnet generates .ton domain images locally so the wallet can show thumbnails without waiting for an image download.
+
+  Messenger
+  - Open a direct conversation or a room from the same search field. Enter a .ton name, a .t.me name, or a public key. If a key could refer to either, Messenger asks which one to open.
+  - Open a contact or room profile from the conversation header. You can copy a contact’s public key directly from their profile.
+  - Choose Profile → Link a TON name to link your Messenger identity. For manual setup, copy the record name and value into a new DNS text record.
+  - Unread badges appear in the sidebar. The browser status bar also shows your unread direct message count and opens Messenger in one click.
+  - When you are reading older messages, a new message indicator lets you jump to the latest messages without losing your place.
+  - Outgoing messages appear immediately in direct chats and rooms while they are being sent. You can retry a failed send.
+  - Press Shift + Enter to start a new line and Enter to send.
+  - Closing search clears the room filter so the full list is visible again.
+
+  Wallet and transfers
+  - Review the NFT thumbnail and name on the transfer screen. Add a plain or encrypted comment and view comments in transaction details.
+  - Enter amounts with a decimal point or comma. Going back from the confirmation screen in the sidebar keeps your recipient, amount, and comment.
+  - The wallet sidebar now opens at 350 pixels by default. Send, Swap, and NFT screens share the same navigation controls, and confirmation buttons wrap when space is limited.
+  - Review the estimated fee before publishing post-quantum reserve keys and check the status of a pending request.
+
+  Browsing and appearance
+  - Toolbars, sidebars, and wallet panels share more consistent colors and typography. Address bar suggestions and context menus in the address bar and on sites follow the selected theme.
+  - TON Storage file listings now follow your theme without changing the appearance of files or websites inside a storage bag.
+  - Hiding the status bar or removing the last bookmark and folder gives the space back to the page. The status bar clock no longer shifts nearby items as the seconds change.
+  - Resizing vertical tabs keeps the right panel clear. Find in Page stays aligned with the page as panels move and keeps your search and results.
+  - The bookmark reset prompt now makes clear that it removes both bookmarks and folders.
+  - Tip buttons now show the GRAM icon next to each amount.
+  If you used the Utya Duck theme, Tonnet switches to Resistance Dog and keeps your other preferences.
+
+  Under the hood
+  This release updates Vite to 7.3.8 and consolidates shared theme styles across the browser.
+
+  Desktop downloads
+  ─────────────────┬──────────────────────────────────────────────
+  Platform         │Downloads
+  ─────────────────┼──────────────────────────────────────────────
+  Windows x64      │Installer or Portable
+  ─────────────────┼──────────────────────────────────────────────
+  macOS 13 or later│Universal DMG for Apple silicon and Intel
+  ─────────────────┼──────────────────────────────────────────────
+  Linux x64        │AppImage or DEB
+  ─────────────────┼──────────────────────────────────────────────
+  Linux ARM64      │AppImage or DEB
+  ─────────────────┴──────────────────────────────────────────────
+  Release pull request #159
+  Full changelog from v2.12.0 to v2.12.1
+ReleaseNotesUrl: https://github.com/TONresistor/Tonnet-Browser/releases/tag/v2.12.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
