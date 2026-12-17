@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuotationFactory.QFC
+PackageVersion: 0.7.8-beta
+PackageLocale: en-US
+Publisher: Quotation Factory
+PublisherUrl: https://github.com/quotationfactory/qf_cli
+PublisherSupportUrl: https://github.com/quotationfactory/qf_cli/issues
+PackageName: Quotation Factory CLI
+PackageUrl: https://github.com/quotationfactory/qf_cli
+License: Proprietary
+LicenseUrl: https://github.com/quotationfactory/qf_cli
+Copyright: Copyright (c) Quotation Factory
+ShortDescription: CLI for the Quotation Factory / Rhodium24 manufacturing API.
+Description: A self-contained command-line tool for discovering, describing, and calling Quotation Factory / Rhodium24 API endpoints with structured JSON output.
+Moniker: qfc
+Tags:
+- api
+- cli
+- manufacturing
+- qfc
+- quotation-factory
+- rhodium24
+ReleaseNotes: |-
+  0.7.8-beta - 2026-12-15
+
+  Added — HiggX Agent Runtime: prod environment
+  The HiggX Agent Runtime is now deployed to prod and the CLI targets it out of the box. qfc --env prod --service agentsruntime … (and the agentsruntime spec auto-merge in qfc mcp, plus the authoring MCP
+  pointer in qfc env show) now resolve to the live prod host instead of reporting
+  AGENT_RUNTIME_API_NOT_CONFIGURED.
+  - Prod base URL: https://agent-runtime-prd.quotationfactory.com. Note the host label is prd, not
+    prod — there is no agent-runtime-prod host. Verified live against Azure DNS (zone
+    quotationfactory.com) and over HTTPS.
+  - dev and uat are unchanged. An explicit qfc config set agent-runtime-base-url <url> /
+    QFC_AGENT_RUNTIME_BASE_URL still overrides the preset for any environment.
+ReleaseNotesUrl: https://github.com/QuotationFactory/QF_CLI/releases/tag/v0.7.8-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: QuotationFactory.QFC
+PackageVersion: 0.7.8-beta
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: qfc.exe
+  PortableCommandAlias: qfc
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/QuotationFactory/QF_CLI/releases/download/v0.7.8-beta/qfc-win-x64.zip
+  InstallerSha256: 5622EBB8303AA63C7716656A18D9D796B09D7421243250BB3E61FA8207109ACC
+ManifestType: installer
+ManifestVersion: 1.28.0
