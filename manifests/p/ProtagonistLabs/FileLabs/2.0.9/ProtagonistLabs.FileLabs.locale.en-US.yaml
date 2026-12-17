@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 2.0.9
+PackageLocale: en-US
+Publisher: Protagonist Labs
+PublisherUrl: https://protagonistlabs.app/
+PublisherSupportUrl: https://github.com/limburatorul/file-labs/issues
+PackageName: File Labs
+PackageUrl: https://protagonistlabs.app/filelabs/
+License: MIT
+LicenseUrl: https://github.com/limburatorul/file-labs/blob/main/LICENSE
+ShortDescription: A dual-pane file manager for Windows 11 with tabs, Quick View, and copies that list every conflict up front and show their speed.
+Tags:
+- explorer
+- file-manager
+- productivity
+ReleaseNotes: |-
+  On some PCs File Labs could freeze when the screen woke up, for example when someone connected remotely, or come back from sleep pale and unreadable.
+  New
+  - Settings → Appearance → Graphics: OpenGL, DirectX or Vulkan draws File Labs' windows. If the window misbehaves after the PC wakes, try another one; it takes effect the next time File Labs starts. Blur and Tint need OpenGL, so with DirectX or Vulkan the window is solid.
+
+  Fixed
+  - File Labs no longer waits on the screen's refresh before drawing, which froze it when the screen woke for a remote session. Animations still run at your screen's refresh rate.
+  SHA-256 of FileLabs-2.0.9-setup.exe: 9a17d813e3e84d18994fc2bbe27aa8578a8cbb02ae0dc08c662693ba47285d4b
+ReleaseNotesUrl: https://github.com/limburatorul/file-labs/releases/tag/v2.0.9
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
