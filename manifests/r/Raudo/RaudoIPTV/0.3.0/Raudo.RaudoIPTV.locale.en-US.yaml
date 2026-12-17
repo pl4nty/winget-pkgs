@@ -1,0 +1,59 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Raudo.RaudoIPTV
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: Raudo
+PublisherUrl: https://raudoiptv.com/
+PublisherSupportUrl: https://github.com/realpdro/raudo-iptv-releases/issues
+PackageName: Raudo IPTV
+PackageUrl: https://raudoiptv.com/
+License: Proprietary
+Copyright: Copyright (c) 2026 Raudo
+ShortDescription: A native IPTV player for Windows. You bring your own M3U or Xtream Codes playlist.
+Description: |-
+  Raudo is a native IPTV player for Windows 10 and 11. It is the player — you bring your own playlist (an M3U/M3U8 link or your Xtream Codes credentials). Raudo does not include, host or provide any channels, streams or media content.
+
+  Features: catch-up and EPG guide, speed control to reach the live edge, recording and picture-in-picture, parental control, favorites and folders. Free, no account, no ads, and it updates itself.
+Moniker: raudo
+Tags:
+- epg
+- iptv
+- iptv-player
+- m3u
+- media-player
+- player
+- xtream
+- xtream-codes
+ReleaseNotes: |-
+  Nuevo diseño
+  - Raudo IPTV estrena diseño, con el mismo estilo que la app del móvil:
+    Inicio, Canales, Guía, Películas, Series y Buscar, con las secciones arriba.
+  - Inicio: el canal que estabas viendo en un recuadro con vista previa en
+    directo, «Continuar viendo» (películas, episodios y los últimos canales),
+    tus favoritos y los estrenos del catálogo.
+  - Los logos de los canales se ven enteros y con su forma, sin achatar.
+  - Efecto cristal en Canales, Guía, Películas y Series.
+  - Fichas nuevas de películas y series, y buscador a pantalla completa.
+  - Icono nuevo, el mismo que en el iPhone.
+
+  Nuevo en Ajustes
+  - Idioma: elige en qué idioma ves la aplicación (12 idiomas).
+  - Control parental completo: crea un PIN, elige qué grupos esconder y
+    bloquea el contenido para adultos en canales, películas y series.
+  - Tus datos: copia de seguridad, borrar el historial y restablecer la
+    aplicación.
+
+  Mejorado
+  - En el reproductor, la latencia, la velocidad e «Ir al directo» están junto
+    al volumen, y los FPS del canal junto a la calidad.
+  - La lista de canales del reproductor se abre en el canal que suena y no se
+    cierra al cambiar de canal.
+  - Clic derecho en un canal o sobre el vídeo: «Copiar ID».
+  - Al restaurar la ventana, vuelve centrada.
+  La actualización es automática: la próxima vez que abras Raudo IPTV se
+  descarga sola y se instala al reiniciar la aplicación.
+ReleaseNotesUrl: https://github.com/realpdro/raudo-iptv-releases/releases/tag/v0.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

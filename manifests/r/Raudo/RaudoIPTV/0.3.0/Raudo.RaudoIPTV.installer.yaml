@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Raudo.RaudoIPTV
+PackageVersion: 0.3.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: d64a54d4-8466-5792-bddc-c1ce5ddaff8c
+ReleaseDate: 2026-12-13
+AppsAndFeaturesEntries:
+- Publisher: Pedro
+  ProductCode: d64a54d4-8466-5792-bddc-c1ce5ddaff8c
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/realpdro/raudo-iptv-releases/releases/download/v0.3.0/Raudo-IPTV-Setup.exe
+  InstallerSha256: E607B48EE90B657B806C52B6683DA903F762FDE8B401D73E4E492E6A28998560
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Raudo IPTV'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/realpdro/raudo-iptv-releases/releases/download/v0.3.0/Raudo-IPTV-Setup.exe
+  InstallerSha256: E607B48EE90B657B806C52B6683DA903F762FDE8B401D73E4E492E6A28998560
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
