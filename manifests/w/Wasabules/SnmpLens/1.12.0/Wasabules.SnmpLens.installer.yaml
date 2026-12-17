@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.12.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: SnmpLens
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- Publisher: Geoffrey Lecoq
+  ProductCode: SnmpLens
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\SnmpLens'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/SnmpLens/SnmpLens/releases/download/v1.12.0/SnmpLens-windows-amd64-setup.exe
+  InstallerSha256: 1D5CCA2658A6A37846721DFD92916713A6B41E64750D13AB3866CC081685DD14
+ManifestType: installer
+ManifestVersion: 1.28.0
