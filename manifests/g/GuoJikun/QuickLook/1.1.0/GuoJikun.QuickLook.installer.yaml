@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GuoJikun.QuickLook
+PackageVersion: 1.1.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ProductCode: quicklook
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- Publisher: jikun
+  ProductCode: quicklook
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\quicklook'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/GuoJikun/quicklook/releases/download/v1.1.0/quicklook_1.1.0_x64-setup.exe
+  InstallerSha256: 298330ACC1A3288DDFD1DBB14F418ED54EBE92B22EF126135343647C02A20145
+  InstallerSwitches:
+    Custom: /CurrentUser
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/GuoJikun/quicklook/releases/download/v1.1.0/quicklook_1.1.0_x64-setup.exe
+  InstallerSha256: 298330ACC1A3288DDFD1DBB14F418ED54EBE92B22EF126135343647C02A20145
+  InstallerSwitches:
+    Custom: /AllUsers
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/GuoJikun/quicklook/releases/download/v1.1.0/quicklook_1.1.0_arm64-setup.exe
+  InstallerSha256: 7BB8D7CC7329A80269D4D03DBE59F0CE1EC6EC6307116ED0013E9A86BFA599CD
+  InstallerSwitches:
+    Custom: /CurrentUser
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/GuoJikun/quicklook/releases/download/v1.1.0/quicklook_1.1.0_arm64-setup.exe
+  InstallerSha256: 7BB8D7CC7329A80269D4D03DBE59F0CE1EC6EC6307116ED0013E9A86BFA599CD
+  InstallerSwitches:
+    Custom: /AllUsers
+ManifestType: installer
+ManifestVersion: 1.28.0
