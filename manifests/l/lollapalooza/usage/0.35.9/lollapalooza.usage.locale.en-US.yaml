@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.35.9
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Added
+  - Beginner Mode says what Claude changed in each turn. When Claude edits or creates files, one or two plain sentences ("This turn's highlight") appear above the terms, saying what changed for you first, and mentioning a deletion, a push, an install, or a file you never asked about. Press 7 to see the file and up to four changed lines, each with a plain explanation. /terms keeps a history of past highlights. Haiku receives up to 4,000 characters of the changes, so it uses a little more Claude quota on those turns; turns without file edits ask the same as before.
+  - A Sun Moon Lake panel. The whole panel is a live lake: the sky and the island sit behind the first card, their reflection behind the second, and light flickers down the water to the bottom. The sky follows your Mac or PC clock, from morning mist to a moonlit night with a lit pagoda and fireflies. When a quota is nearly used up, rain moves in until it recovers. Reduce Motion shows a still scene, and the animation pauses after 30 seconds unattended like every other panel.
+  - A Sky Lanterns panel. Paper lanterns rise over the Pingxi old street and its railway, in three sizes so near ones drift past large and far ones fade into a river of lights. The sky stays between dusk and night: it shows dusk by day and turns to night between 6:30 and 7:30 pm on your Mac or PC clock. When a quota is nearly used up, wind and cloud roll in and the stars fade until it recovers. Reduce Motion shows a still scene, and the animation pauses after 30 seconds unattended like every other panel.
+
+  Changed
+  - Clear Replies gives shorter replies. In 0.35.8 Clear Replies re-explained everything mentioned earlier in the conversation, so replies often ran long. Replies now open with the conclusion, finish in a few plain sentences, and leave the checking steps and details until you ask. Code, commands, paths, and error messages are still quoted exactly. If Clear Replies is already on, the change applies the next time usage starts.
+
+  繁體中文
+
+  新增
+  - 新手模式會說這輪 Claude 改了什麼。 Claude 修改或新增檔案的那輪，名詞上方會多一兩句白話「這輪重點」，先講對你有什麼影響；有刪檔、推送、安裝，或改到你沒提過的檔案，也會順帶一句。按 7 可以看是哪個檔、最多 4 行改動，每行附白話說明。/terms 會留下過去的「這輪重點紀錄」。改動最多送 4,000 字元給 Haiku，所以這幾輪會多用一點 Claude 額度；沒改檔的輪次跟以前一樣。
+  - 日月潭面板。 整個面板是一座即時繪製的湖：天空和小島在第一張卡片後面，倒影在第二張後面，水光一路閃到最底下。天色跟著電腦的時間走，從清晨薄霧到月夜，晚上塔會亮燈、湖面有螢火。額度快用完時會下雨，恢復後放晴。開啟「減少動態效果」時只顯示靜止畫面；跟其他面板一樣，30 秒沒人看就暫停動畫。
+  - 平溪天燈面板。 天燈從平溪老街和鐵道升起，分大中小三層：近的從眼前飄過，遠的匯成一條燈河。天色只有黃昏和夜晚兩種：白天顯示黃昏，照電腦時間在晚上 6:30 到 7:30 之間轉成夜晚。額度快用完時會起風、雲霧變多、星星變淡，恢復後放晴。開啟「減少動態效果」時只顯示靜止畫面；跟其他面板一樣，30 秒沒人看就暫停動畫。
+
+  變更
+  - 好懂模式的回覆變短了。 0.35.8 的好懂模式會把前面提過的名詞和事情都重新解釋一遍，回覆常常拉得很長。現在回覆一開頭就給結論，用幾句白話講完，檢查過程和細節等你問了才補。程式碼、指令、路徑和錯誤訊息仍然照原文，不會被改寫。已經開著好懂模式的話，下次啟動 usage 就會套用。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.35.9
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
