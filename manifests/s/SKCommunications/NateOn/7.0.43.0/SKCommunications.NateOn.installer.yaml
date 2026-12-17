@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SKCommunications.NateOn
+PackageVersion: 7.0.43.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{EA77EC9A-C82F-4F80-8B7D-D32C09A9C25F}'
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://nateondownload.nate.com/download/NATEON70.exe
+  InstallerSha256: 15F40BE9AC41A59AB8D237393EE33034DA694BD331889B3FDF1F3A952CABF459
+ManifestType: installer
+ManifestVersion: 1.28.0
