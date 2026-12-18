@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: riyasy.FlyPhotos
+PackageVersion: 2.9.0
+PackageLocale: en-US
+Publisher: RYF Tools
+PublisherUrl: https://github.com/riyasy
+PublisherSupportUrl: https://github.com/riyasy/FlyPhotos/issues
+Author: riyasy
+PackageName: Fly Photos
+PackageUrl: https://github.com/riyasy/FlyPhotos
+License: GPL-3.0
+LicenseUrl: https://github.com/riyasy/FlyPhotos/blob/HEAD/LICENSE
+ShortDescription: A blazing fast ultra-light photo viewer replacement for Windows. Works similar to Picasa Photo Viewer.
+Description: Fly Photos is one of the fastest photo viewers for Windows, designed as a modern replacement for the now-discontinued Google Picasa Photo Viewer. Built with WinUI 3, WinRT, and Win2D, it delivers smooth animations, instant startup, and an efficient viewing experience.
+ReleaseNotes: |-
+  ❤️ Support FlyPhotos' development by sponsoring or by downloading from Microsoft Store
+  ✨ New Features & Improvements
+  - PDF viewing. Open PDF files just like photos. Flip through pages and zoom in; text and vector graphics are re-rendered at the current zoom, so they stay sharp at any zoom level. Password-protected PDFs are not supported. (#279)
+  - A ground-up GPU SVG engine. SVGs are now drawn as GPU vectors by Fly's own engine built directly on Direct2D, instead of being rasterized to a bitmap, so they stay razor-sharp at any zoom.
+    - Even huge, complex SVGs like detailed maps, technical diagrams and Inkscape artwork open fast and pan and zoom smoothly with low memory use, which likely makes FlyPhotos one of the fastest SVG viewers on Windows. (#224)
+    - SVGs that use the filter effects feConvolveMatrix, feDisplacementMap, feImage or feTile are not drawn by the GPU engine yet. Fly falls back to its earlier renderer for these files, so they still display correctly, but as a 2000 px image rather than vectors, and may look soft when zoomed in far.
+  - Reworked photo loading
+    - Simplified, more stable threading model.
+    - Parallel loads are now capped at 8 previews and 4 high-quality loads at a time. Previously the preview loads scaled with the CPU core count, so a 16- or 32-core PC could run 16 or 32 at once. If you notice any slowdown, please open an issue or share your feedback.
+  - Updated to .NET 11 and the latest Windows App SDK, plus updated third-party dependent libraries.
+  🐞 Bug Fixes
+  - Fixed very high memory use and a crash when opening a folder of large JXL files on many-core CPUs. Previews that need a full-image decode (JXL, HEIC/AVIF without a stored thumbnail, some DNGs) now run at most 4 at a time instead of one per CPU core. (#276)
+  - Fixed a 1px transparent gap at the top edge of the photo window. (#280)
+  - Many stability fixes around navigation, renaming, deleting and closing the window.
+  ❓ FAQ
+  Got questions, or running into an issue? Please check out our Frequently Asked Questions (FAQ) page for quick answers and troubleshooting steps.
+  Thanks to everyone who reported issues and suggested improvements. Looking forward to your feedback on this release.
+ReleaseNotesUrl: https://github.com/riyasy/FlyPhotos/releases/tag/v2.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
