@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: shader-slang.slang
+PackageVersion: 2026.24.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bin\slangc.exe
+- RelativeFilePath: bin\slangd.exe
+- RelativeFilePath: bin\slangi.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-12-15
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/shader-slang/slang/releases/download/v2026.24.1/slang-2026.24.1-windows-x86_64.zip
+  InstallerSha256: CE59E80BC83F2D7356E77EE5BB91BA28FA22EFED293C1215E1CF3ED99C2A4CD2
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/shader-slang/slang/releases/download/v2026.24.1/slang-2026.24.1-windows-aarch64.zip
+  InstallerSha256: 03A5D87F28C76E055209BDC1C3F965C8125E42CB6D015444552FFEE1A405BEB6
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
