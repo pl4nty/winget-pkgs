@@ -1,0 +1,87 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Unixwin.Niubash
+PackageVersion: 1.5.8
+PackageLocale: en-US
+Publisher: Unixwin
+PublisherUrl: https://github.com/unixwin
+PublisherSupportUrl: https://github.com/unixwin/niubash/issues
+Author: unixwin team
+PackageName: Niubash
+PackageUrl: https://github.com/unixwin/niubash
+License: MIT
+LicenseUrl: https://github.com/unixwin/niubash/blob/master/LICENSE
+ShortDescription: AI-native Bash-compatible shell for Windows
+Description: Niubash is a native Windows shell that runs Bash-compatible commands without WSL or a virtual machine. It includes the rubash language engine, Unix commands from WinuxCmd, a git-aware prompt, and a plugin system.
+Moniker: niu
+Tags:
+- bash
+- command-line
+- shell
+- terminal
+- windows
+ReleaseNotes: |-
+  Niubash v1.5.8 packages for Windows, Linux, and macOS.
+  Engine: rubash git 4baeefabb85c — every platform build in this release compiled that same revision, pinned by scripts/release/rubash-pin.json and fail-hard verified at fetch time (rubash#827). The release compiles the pinned engine, not "whatever rubash master was when the pipeline ran".
+  Verify locally with niu --version, which prints the same revision.
+  Windows (x64, ARM64): Inno Setup installers (*-setup.exe) add both {app} and {app}\winuxcmd\bin to user PATH on fresh install and upgrade (keeping winuxcmd\usr\bin off PATH), plus Windows Terminal profile integration; portable archives bundle niu with WinuxCmd and bash/sh shims.
+  Portable download guide (niubash#470): prefer *.tar.gz — it is hardlink-native. The bundled payload ships real NTFS hardlinks (the whole git.exe family is one shared binary, awk/gawk likewise, exactly what wpm install lays down), so the tarball is roughly half the zip's download size and unpacks to a much smaller on-disk tree; tar -xf <file>.tar.gz works out of the box on Windows 10 1803+ and any modern Linux/macOS, and on a filesystem without hardlink support (FAT32/exFAT) extraction degrades gracefully to independent byte-identical copies with no loss of function. *.7z is the smallest download (solid LZMA already collapses the shared payloads) but current 7-Zip releases restore the shared families as independent copies — every file is byte-identical, only disk usage grows. The classic *.zip is unchanged, stores every payload in full, and remains for tooling that only speaks zip.
+  Windows packages come with the must-install bundle pre-installed (niubash#189, niubash#209): niugit (native Windows git — the full plugin distro's five entries install through git, so a fresh machine without git.exe no longer fails niu setup), gawk 5.4.1 with plain awk working too, plus ripgrep (rg) and fd — all landing in the bundled WinuxCmd root as wpm JSON-package payloads, assembled at CI time with no runtime downloads, no runtime archive formats, and no symlinks.
+  Pre-install is best-effort, not a promise. Architecture coverage is generated from the pinned manifest at release time:
+  - Windows x64: gawk, niugit, ripgrep, fd
+  - Windows ARM64: niugit, ripgrep, fd
+  On a leg where a package has no pinned artifact (currently gawk on ARM64), the package ships WITHOUT that entry. Entries with no artifact for your architecture cannot be added with wpm until one is published; entries skipped by a transport or pin-verification failure can be retried after install with winuxcmd wpm install <name>.
+  The pre-install list and its recorded exclusions live in scripts/release/preinstall.json.
+  niubash-skill-v<version>.zip is the AI agent skill bundle (SKILL.md + references, WinuxCmd-skill layout): unpack it into an agent skills directory, or let the shell do it — niu skill install embeds the same content.
+  Linux (x86_64, aarch64; glibc): portable tarballs with the niu binary, README, and LICENSE — Unix builds bundle nothing, native system tools are used. Untar anywhere and run ./niu.
+  macOS (aarch64, x86_64): portable tarballs with the niu binary, README, and LICENSE. Untar anywhere and run ./niu.
+  Every artifact was smoke-verified on the build OS of the job that produced it, before upload: niu -c 'echo ok', printf 'a
+  b
+  ' | niu -c 'sort | head -1', an offline NIU_PLUGIN_SPEC=<empty> niu plugin sync --bootstrap (exit 0, no output, no network), and a niu --version check against this tag and the engine revision.
+  Integrity (niubash#311): SHA256SUMS lists the SHA-256 of every shipped artifact, and each Windows installer has a .sha256 sidecar beside it. niu --self-update verifies the installer against the sidecar before running it and aborts rather than execute anything it cannot verify. The same digests feed the winget manifest InstallerSha256.
+  Highlights
+
+  Highlights
+  - Ships with rubash 1.5.8 and WinuxCmd 1.2.9 — see each project's own changelog for their changes.
+  - Everyday scripts run faster: declare integer assignments skip the scratch-environment build (rubash #4699), the shell pid is cached instead of a getpid syscall per command (rubash #4707), and commands without redirects skip redirect planning (rubash #4708).
+  - Fixed the escaping of double-quoted elements in array literals — the stray backslash left in \" reported in #1312 (rubash #4712).
+  - /etc/hosts, /etc/networks, /etc/services and /etc/protocols now resolve to the corresponding files under the Windows system directory (rubash #4723).
+  - Fixed here-strings and heredocs on fd ≥ 3 being drained early when a background job, process substitution or coproc child starts (rubash #4735).
+  - tr now streams its input in chunks (WinuxCmd #2193); wpm link-uninstall and global-flag handling fixes (WinuxCmd #2115, #2118).
+
+  Added
+  - Per-machine dual-layer runtime, WT fragments, HKLM association (#1202)
+  - Deliver Ctrl-\ SIGQUIT through the engine quit face (#1293)
+
+  Fixed
+  - niu --self-update now waits for the installer and reports its verdict honestly: the silent Inno Setup installer actually fails and rolls back (installer exit code 5, DeleteFile against a niu.exe image a running session still maps) while niu printed "Niubash will finish updating after open Niubash sessions close" and exited 0 without ever seeing the rollback. The update now parks its own image and the hardlinked bash/sh faces aside as .old-<pid> names (which the installer's sweeps already clean), runs the installer as a real child, and waits: exit 0 reports "Update finished: Niubash is installed", a non-zero exit reports the code with the advice to close other Niubash sessions and re-run, and the run exits with a distinct status 7 (a REPL session that handed off stays open, since nothing was replaced). An unelevated all-users install — which can neither park its image inside the administrator-owned tree nor wait — now refuses the launch up front when other sessions hold the installation, instead of prompting for an update doomed to roll back.
+  - The console discipline niu leaves behind is the one it captured (#1214): interactive exit now replays the startup console baseline one last time (GNU exit_shell's tty restore), closing the last boundary in the canonical-mode restore chain — a foreground child that flipped the console raw (a killed TUI, an aborted agent CLI, a final stty raw line) no longer leaves the terminal in that face after niu quits. A ConPTY regression suite pins the face every foreground command and child process sees: canonical (ENABLE_PROCESSED_INPUT | ENABLE_LINE_INPUT | ENABLE_ECHO_INPUT, no VT input), including after a script sets stty raw at an earlier prompt. The stty -a dump's isig/icanon tokens and trailing sane -icanon summary are the engine builtin's hardcoded applet-shape rendering and remain upstream in rubash (src/builtins/stty.rs).
+  - Point branch references from master to main (#1292)
+  - Restore LF line endings in api-ledger.md copy (#1323)
+
+  Changed
+  - Unit tests split into standalone test files (#894 code governance, 35 PRs): #1230, #1237, #1238, #1240, #1241, #1246, #1247, #1248, #1249, #1250, #1251, #1254, #1255, #1260, #1261, #1262, #1263, #1264, #1265, #1266, #1267, #1268, #1269, #1270, #1271, #1272, #1273, #1274, #1275, #1276, #1277, #1278, #1279, #1299, #1303
+  - Docs, README and contributor-list refreshes (10 PRs): #1289, #1290, #1315, #1316, #1317, #1318, #1319, #1320, #1321, #1322
+  - Extract plugins/assets unit tests into assets_tests.rs (#1236)
+  - Record script_driver::inject_console_ctrl_quit (mirror of rubash#4647) (#1294)
+  - Tiered integration sweep — tier-1 in PR CI, bounded nightly sweep (#1296)
+  - Close the tier-C executor seams onto the rubash#4249 Phase-1 faces (#1302)
+  - Extract inline unit tests to src/bin/bash_tests.rs (#1311)
+
+  Licenses & Source
+  Niubash itself is MIT (LICENSE in this repository and at the root of every package). The Windows packages bundle third-party payloads pre-installed from scripts/release/preinstall.json; each component ships its canonical license text under licenses\<component>\ in the package tree, and the installer wizard surfaces niubash's own license at install time:
+  - gawk — GPL-3.0-or-later; upstream & Corresponding Source: https://www.gnu.org/software/gawk/ (GNU gawk 5.4.1; the payload's DLL closure libreadline8/libncurses6/libmpfr-6/libgmp-10 is GPL-covered and ships under the same license). Provenance sheet: scripts/release/licenses/gawk/PROVENANCE.md (staged as licenses\gawk\ in every Windows package).
+  - niugit — GPL-2.0-only; upstream & Corresponding Source: https://github.com/git-for-windows/git — Corresponding Source for this build: the Git for Windows v2.56.0.windows.4 source tarball, rebuilt by unixwin/niu-git (patches/ + scripts/build.py recipe: https://github.com/unixwin/niu-git). Provenance sheet: scripts/release/licenses/niugit/PROVENANCE.md (staged as licenses
+  iugit\ in every Windows package).
+  - ripgrep — MIT OR Unlicense; upstream & Corresponding Source: https://github.com/BurntSushi/ripgrep. Provenance sheet: scripts/release/licenses/ripgrep/PROVENANCE.md (staged as licenses\ripgrep\ in every Windows package).
+  - fd — MIT OR Apache-2.0; upstream & Corresponding Source: https://github.com/sharkdp/fd. Provenance sheet: scripts/release/licenses/fd/PROVENANCE.md (staged as licenses\fd\ in every Windows package).
+  The pre-install caveat above applies per leg: a build that shipped without a given entry (no matching artifact for that architecture) also shipped without that entry's payload — the component and its license directory are simply absent from that package.
+
+  What's Changed
+  - chore(runtime): extract doctor embedded tests into sibling module (Refs #894) by @caomengxuan666 in #1230
+  - chore(runtime): extract plugins/assets unit tests into assets_tests.rs by @caomengxuan666 in #1236
+  - chore(runtime): extract setup_wizard unit tests into sibling file (#894) by @caomengxuan666 in #1250
+ReleaseNotesUrl: https://github.com/unixwin/niubash/releases/tag/v1.5.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
