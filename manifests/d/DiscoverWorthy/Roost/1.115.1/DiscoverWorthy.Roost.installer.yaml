@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DiscoverWorthy.Roost
+PackageVersion: 1.115.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: DiscoverWorthy Roost
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: DiscoverWorthy Roost
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\DiscoverWorthy Roost'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.discoverworthy.com/roost/DiscoverWorthy-Roost-Setup-1.115.1.exe
+  InstallerSha256: 10A5271E1AAF3968FBF9B9F2BF1FC08F7090EE14FD52F567DDE3151E0091455F
+ManifestType: installer
+ManifestVersion: 1.28.0
