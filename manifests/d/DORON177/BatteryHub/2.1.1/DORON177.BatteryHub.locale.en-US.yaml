@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DORON177.BatteryHub
+PackageVersion: 2.1.1
+PackageLocale: en-US
+Publisher: DORON177
+PublisherUrl: https://github.com/DORON177
+PublisherSupportUrl: https://github.com/DORON177/battery-hub/issues
+PackageName: Battery Hub
+PackageUrl: https://github.com/DORON177/battery-hub
+License: MIT
+LicenseUrl: https://github.com/DORON177/battery-hub/blob/main/LICENSE
+Copyright: Copyright (c) 2026 DORON177
+ShortDescription: Live battery monitoring for wireless mice, keyboards, headsets and controllers on Windows.
+Description: Battery Hub reads the battery level of wireless HID peripherals — mice, keyboards, headsets and game controllers — and shows them on a single dashboard with a per-device indicator in the system tray and low-battery notifications. Devices with no known protocol can be set up through a guided calibration wizard that identifies which byte of the HID report carries the battery level, so support is not limited to a fixed list of models. Runs entirely locally and collects no user data.
+Moniker: battery-hub
+Tags:
+- battery
+- battery-monitor
+- bluetooth
+- headset
+- hid
+- keyboard
+- mouse
+- peripherals
+- system-tray
+- wireless
+ReleaseNotes: |-
+  A big one again: about 30 new devices, real levels for several that only showed "on" or "full", and fixes for cards that got stuck. As before, most of it comes from reading each maker's own software to see exactly how it asks for the battery. Thank you to everyone who sent a report!
+  Confirmed by their owners
+  - AULA S75 Pro on its 2.4G dongle, Redragon M602-KS on its receiver, Razer Barracuda X (2022) on its 2.4 GHz dongle.
+  - Keychron M3 on the Keychron Link (add it with Set up).
+  - SONY INZONE H9 (first version), tested on a real H9 by @xunmo1, who wrote it (pull request #461). The level shows while INZONE Hub is closed.
+
+  New devices (not confirmed on hardware yet, please tell us how yours does)
+  - Keyboards: MelGeek keyboards on the MG-Dongle; PMO Aurora 80, P75, WAVE 75 and PMO 80; Dark Project ONIONITE 87; ATK A87 Ultra, A98 Ultra and RS8 Neo on their 8K receivers; GANSS GS3104T-PRO on its 2.4G dongle.
+  - Mice: Glorious Model O 2 / D 2 / O 2 Mini Wireless, Series One PRO, Model O PRO and Model D PRO Wireless; MCHOSE G7 Max; Genesis Zircon 660 Pro; LunaFury TYPE33; Darmoshark M5 Pro; FGG MADLIONS MAD G; Redragon King Pro 4K; Rapoo VT9, VT9 PRO 4K (first version) and Rapoo MT-series mice on receiver 187b; Keychron mice on the Keychron Link and Link-KM; mice on the "USB Receiver" 1919:1919.
+  - Headsets: Razer BlackShark V2 Pro (2023) on its 2.4 GHz dongle; Logitech G522 LIGHTSPEED; Turtle Beach Stealth 500P on its dongle; ENDORFY Viro Wireless on its other receivers; SONY INZONE H7 (first version); ASUS ROG Cetra Open Wireless earbuds; the headset on a Yealink BT51 dongle.
+  - Controllers: GameSir Cyclone 2; GameSir G7 Pro 8K (its real level, not the Xbox "full"); BEITONG BTP-KP70A (exact level instead of Windows' four steps).
+  - Other: Maono PD100W microphone on its Wireless Mic RX.
+
+  Changed
+  - Mice on HS6209 2.4G receivers (1ea7, 32c2, UGREEN, Trust GXT 929 HELOX): they showed only whether the mouse was on; they now show its level.
+  - Scyrox and Pulsar mice: the level is worked out from the battery voltage, the way Scyrox's S-center and Pulsar's configurator do, so it matches their apps.
+  - Razer Mouse Dock Pro: the card shows which mouse is on the dock.
+  - Icons: a keyboard, mouse, headset or controller on a receiver with a plain name ("2.4G Dongle") gets its own icon instead of the plug.
+  - Charging now shows on DAREU mice with the second charging state, KRUX Drox, and BY Tech mice (PIAO, EWEADN) below full.
+  - DAREU TG receivers, Logitech G PRO X 2 and GameSir Nova 2 Lite are asked the way their makers' own apps ask.
+
+  Fixed
+  - CORSAIR Virtuoso MAX, HS80 MAX and Void Wireless v2: "Cannot write to hid device". The request is now sent the way Windows expects for these receivers.
+  - XP-Pen tablets over Bluetooth (confirmed by an owner) could drop out when other paired Bluetooth devices were slow to answer.
+  - Telink mice on 320f receivers showed "off" when the first way of asking was refused; the other ways are now tried too.
+  - Tray at start: it now shows the last saved levels right away instead of Battery Hub's own icon until each device was read.
+  - ROG OMNI RECEIVER (and other devices that come back with a new serial number): the card follows the device instead of showing "not connected" and offering it as new.
+  - CORSAIR K63 Wireless: showed a level only while iCUE was open.
+  - Headsets on the C-Media receiver 291d:385d (Secret Gear SX2 Ultra, GamePro Skadi) were taken for an MCHOSE V9 PRO and showed "not answering".
+  - Cards made with Set up that kept timing out now fall back to Battery Hub's own reader.
+  - Send device report no longer points you to another product's report just because the USB id is shared.
+  - Set up scans show messages past byte 32.
+
+  Stay safe
+  Battery Hub never asks you to run commands. If a comment on an issue tells you to paste a PowerShell command, don't: it's malware. Download Battery Hub only from this Releases page.
+ReleaseNotesUrl: https://github.com/battery-hub/battery-hub/releases/tag/v2.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
