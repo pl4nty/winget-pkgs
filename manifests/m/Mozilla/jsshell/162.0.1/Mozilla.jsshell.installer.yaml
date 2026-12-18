@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.jsshell
+PackageVersion: 162.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: js.exe
+FileExtensions:
+- xdr
+ReleaseDate: 2026-12-15
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://archive.mozilla.org/pub/firefox/releases/162.0.1/jsshell/jsshell-win32.zip
+  InstallerSha256: 12021A0F01A0BE5A510418524D35F8AA2CE500382E74E4DF362131FA057AD06B
+- Architecture: x64
+  InstallerUrl: https://archive.mozilla.org/pub/firefox/releases/162.0.1/jsshell/jsshell-win64.zip
+  InstallerSha256: 12953953844DC5F9CC9C4D1B92AB264E60E43F4B34970215D55E065292E90B99
+- Architecture: arm64
+  InstallerUrl: https://archive.mozilla.org/pub/firefox/releases/162.0.1/jsshell/jsshell-win64-aarch64.zip
+  InstallerSha256: BA61F982E0C35E28A8D080C199447F03D3C45C1E25D6B39BF4D50FE5BB5A68BC
+ManifestType: installer
+ManifestVersion: 1.28.0
