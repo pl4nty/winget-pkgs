@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WeCreat.MakeIt
+PackageVersion: 3.0.8
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 63b84bef-ee5a-53c3-85cb-c5d9282a5113
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- ProductCode: 63b84bef-ee5a-53c3-85cb-c5d9282a5113
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WeCreat\makeit-builder'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://package.wecreatapp.com/windows/release/WeCreat%20MakeIt!-V3.0.8.exe
+  InstallerSha256: 4FFB1A0D33100554664CC382D8880F4A6FDF7ABC579011EADE0D421EF3679583
+ManifestType: installer
+ManifestVersion: 1.28.0
