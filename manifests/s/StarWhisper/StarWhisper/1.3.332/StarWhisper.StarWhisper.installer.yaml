@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: StarWhisper.StarWhisper
+PackageVersion: 1.3.332
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 29109fef-3aa3-5be2-b27c-e33d2492b33f
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: 29109fef-3aa3-5be2-b27c-e33d2492b33f
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\StarWhisper'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://starwhisper.ai/downloads/StarWhisper-Setup-Base-1.3.332.exe
+  InstallerSha256: A30BE01A58D6796A8BC7BCFB8DD09C62ACB95ACBD5CD85CF20D9F21EC5ACC17D
+ManifestType: installer
+ManifestVersion: 1.28.0
