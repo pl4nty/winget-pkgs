@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sdercolin.recstar
+PackageVersion: 1.2.1
+PackageLocale: en-US
+Publisher: sdercolin
+PublisherUrl: https://github.com/sdercolin
+PublisherSupportUrl: https://github.com/sdercolin/recstar/issues
+Author: sdercolin
+PackageName: Recstar
+PackageUrl: https://github.com/sdercolin/recstar
+License: Apache-2.0
+LicenseUrl: https://github.com/sdercolin/recstar/blob/HEAD/LICENSE.txt
+ShortDescription: Recording application for voicebank developers of UTAU or other concatenative singing voice synthesizers
+Description: Restar is a reclist recording application made for voicebank developers of UTAU or other concatenative singing voice synthesizers
+ReleaseNotes: |-
+  Desktop only. This is a test build for the new audio engine; mobile apps are not updated.
+  What's Changed
+  - New audio engine miniaudio (Beta) on desktop, selectable in Settings → Audio Engine, with a choice of audio backend (e.g. WASAPI / DirectSound / WinMM on Windows, CoreAudio on macOS, PulseAudio / ALSA / JACK on Linux). Java Sound remains the default.
+  - Fixed decoding of 24-bit WAV files
+  - The Windows and Ubuntu packages now bundle Java 21
+  - macOS (Intel) builds are no longer provided
+
+  Help us test miniaudio
+  1. Open Settings, set Audio Engine to miniaudio (Beta) and try the available Audio Backend options.
+  2. Check that your input/output devices are listed, then record and play back a few lines.
+  3. Try different sample rates and bit depths, and re-record a line then play it back right away.
+  Please report anything unexpected in Issues, including your OS, the selected backend and device, and the log if an error dialog asks you to open it. We're especially interested in Windows (all backends), Linux (PulseAudio / PipeWire / ALSA / JACK) and comparisons with Java Sound on the same device.
+ReleaseNotesUrl: https://github.com/sdercolin/recstar/releases/tag/1.2.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
