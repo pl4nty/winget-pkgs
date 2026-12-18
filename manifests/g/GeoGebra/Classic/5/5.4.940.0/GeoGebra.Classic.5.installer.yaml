@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GeoGebra.Classic.5
+PackageVersion: 5.4.940.0
+ReleaseDate: 2026-12-17
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\GeoGebra 5.4'
+Installers:
+- Architecture: x86
+  InstallerType: nullsoft
+  InstallerUrl: https://download.geogebra.org/installers/5.4/GeoGebra-Windows-Installer-5-4-940-0.exe
+  InstallerSha256: 1AAA58EF33AC1AFBEC98C008B1B3C7C8E56E9FDFAC538EE5465E1151CA405CA8
+  ProductCode: GeoGebra 5
+  AppsAndFeaturesEntries:
+  - DisplayName: GeoGebra 5
+    ProductCode: GeoGebra 5
+- Architecture: x86
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://download.geogebra.org/installers/5.4/GeoGebra-Windows-Installer-5-4-940-0.msi
+  InstallerSha256: 2BE2879CD4E19D03B5DF242ACF142B5213CBEAFE347D305E9B3909AB2B9225D4
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{D44FFF47-306C-4198-9899-832C1DAA4566}'
+  AppsAndFeaturesEntries:
+  - DisplayName: GeoGebra 5
+    ProductCode: '{D44FFF47-306C-4198-9899-832C1DAA4566}'
+    UpgradeCode: '{05CF25F8-B534-47E2-A66A-B7E1F1EDE637}'
+ManifestType: installer
+ManifestVersion: 1.28.0
