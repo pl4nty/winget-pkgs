@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GreenYogaInc.PDFLiteViewer
+PackageVersion: 1.0.21
+MinimumOSVersion: 10.0.19041.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: PdfLiteViewer.exe
+  PortableCommandAlias: PdfLiteViewer
+ReleaseDate: 2026-12-08
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/greenyogainc/pdf-lite-viewer/releases/download/v1.0.21/PdfLiteViewer-1.0.21-win-x64.zip
+  InstallerSha256: 432C75A53EA274AD2B4BD9A0F0F2FC7CD176B04B5CF3887B2F586D584486339B
+- Architecture: arm64
+  InstallerUrl: https://github.com/greenyogainc/pdf-lite-viewer/releases/download/v1.0.21/PdfLiteViewer-1.0.21-win-arm64.zip
+  InstallerSha256: C5A71D3366BD858982C3A9D97AD981FBB7F0C582EE89AC6C4AFF4230F81DF453
+ManifestType: installer
+ManifestVersion: 1.28.0
