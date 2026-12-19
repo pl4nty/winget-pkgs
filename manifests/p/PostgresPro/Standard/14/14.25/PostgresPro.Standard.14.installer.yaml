@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PostgresPro.Standard.14
+PackageVersion: '14.25'
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  InstallLocation: /D=<INSTALLPATH>
+UpgradeBehavior: install
+ProductCode: PostgreSQL 14 (64bit)
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- DisplayName: PostgreSQL 14 (64bit)
+  Publisher: Postgres Professional Russia
+  ProductCode: PostgreSQL 14 (64bit)
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PostgreSQL\14'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://repo.postgrespro.ru/win/64/PostgreSQL_14.25_64bit_Setup.exe
+  InstallerSha256: 5E5C6320C79ED65DCA1DDFC3BAD09C257D356B51F1E33EEABD44542BAF9FFACA
+ManifestType: installer
+ManifestVersion: 1.28.0
