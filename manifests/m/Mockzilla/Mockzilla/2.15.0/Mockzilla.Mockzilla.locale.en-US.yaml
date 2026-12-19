@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mockzilla.Mockzilla
+PackageVersion: 2.15.0
+PackageLocale: en-US
+Publisher: Mockzilla
+PublisherUrl: https://github.com/mockzilla
+PublisherSupportUrl: https://github.com/mockzilla/mockzilla/issues
+PackageName: Mockzilla
+PackageUrl: https://github.com/mockzilla/mockzilla
+License: MIT
+LicenseUrl: https://github.com/mockzilla/mockzilla/blob/HEAD/LICENSE
+ShortDescription: OpenAPI mock server with realistic responses, request validation, latency and error simulation, and upstream proxy fallback
+Description: Mockzilla is an open-source mock server for OpenAPI specifications. Point it at a spec and get a working API mock in seconds with realistic schema-based responses, request validation, configurable latency and errors, multiple APIs on one server, and upstream proxying with automatic mock fallback. Use it locally, in CI/CD, or in offline and air-gapped environments.
+Moniker: mockzilla
+Tags:
+- api
+- mock
+- mocking
+- openapi
+- testing
+ReleaseNotes: |-
+  Features
+  - history.disableURL and replay.disableURL in app.yml, or ROUTER_HISTORY_DISABLE_URL and ROUTER_REPLAY_DISABLE_URL in the env. Each hides its explorer endpoints and UI tab and keeps recording; replays are still recorded and served. Use them on a server open to anyone without basic auth, where the history would otherwise show each caller the requests others sent. enabled: false still hides the URL and stops recording.
+
+  Fixes
+  - In portable mode, ROUTER_REPLAY_ENABLED=false now hides the Replay tab and endpoints. Before, it stopped recording but left an empty tab.
+
+  Docs
+  - A Basic Auth section in the app config docs. It covers basicAuth in app.yml and the MOCKZILLA_BASIC_AUTH_* env vars, and notes that it guards the explorer, never the mocks.
+  - history.enabled and replay.enabled are described correctly: they also stop recording.
+  - The env var table lists every switch, and the config JSON schema has the new fields.
+
+  What's Changed
+  - Let history and replay hide their URL and keep recording by @cubahno in #113
+ReleaseNotesUrl: https://github.com/mockzilla/mockzilla/releases/tag/v2.15.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
