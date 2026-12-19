@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CabinInteractive.HAMRSPro
+PackageVersion: 2.55.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: ff4b10f3-f7a8-5a5f-a9ab-c8654926a055
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: ff4b10f3-f7a8-5a5f-a9ab-c8654926a055
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\hamrs-pro'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://hamrs-dist.s3.amazonaws.com/hamrs-pro-2.55.0-win-ia32.exe
+  InstallerSha256: 8843ED2D3593E5E4F4F7B59E9E3797A57DEEBD96EF0C984CD4B0913F1A082588
+- Architecture: x64
+  InstallerUrl: https://hamrs-dist.s3.amazonaws.com/hamrs-pro-2.55.0-win-x64.exe
+  InstallerSha256: D6F960E3206CC84F2C4821FACC703CF8A1D098852E23E216A6D09745B734293F
+ManifestType: installer
+ManifestVersion: 1.28.0
