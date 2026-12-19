@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: fsprojects.Paket
+PackageVersion: 12.0.2
+InstallerType: portable
+Commands:
+- paket
+ReleaseDate: 2026-12-13
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/fsprojects/Paket/releases/download/12.0.2/paket.exe
+  InstallerSha256: DEA3D1A2B09C3E1A6574998E228B930D7B372FD46E7463A68837D7AF8880F5C9
+ManifestType: installer
+ManifestVersion: 1.28.0
