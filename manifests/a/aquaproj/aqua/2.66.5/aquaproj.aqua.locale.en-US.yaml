@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: aquaproj.aqua
+PackageVersion: 2.66.5
+PackageLocale: en-US
+Publisher: aquaproj
+PublisherUrl: https://github.com/aquaproj
+PublisherSupportUrl: https://github.com/aquaproj/aqua/discussions
+PackageName: aqua
+PackageUrl: https://github.com/aquaproj/aqua
+License: mit
+LicenseUrl: https://github.com/aquaproj/aqua/blob/main/LICENSE
+ShortDescription: Declarative CLI Version manager written in Go
+Description: |
+  Declarative CLI Version manager written in Go.
+  Support Lazy Install, Registry, and continuous update by Renovate.
+  CLI version is switched seamlessly
+Moniker: aqua
+Tags:
+- cli
+- oss
+- version-manager
+ReleaseNotes: |-
+  Security
+
+  GHSA-99cr-849j-pg44 Validate command names
+  The alias of command_aliases in aqua.yaml and the file names of a package in a registry were put into file paths as they were written.
+  aqua creates the links of all packages in $AQUA_ROOT_DIR/bin before it checks the policy, so a crafted alias in an untrusted aqua.yaml, or a crafted file name in a registry it names, could make aqua delete or replace files outside $AQUA_ROOT_DIR, whatever the policy says.
+  For details, please see the security advisory GHSA-99cr-849j-pg44.
+  We recommend updating aqua to v2.66.5 or later.
+  aqua now requires these command names to be a single file name:
+  - alias and command of command_aliases in aqua.yaml (including aliases with no_link: true)
+  - files[].name of a package in a registry, after overrides and version_overrides are applied, and the command name aqua derives from the package when it has no files
+  A command name is rejected if it:
+  - is empty, . or ..
+  - contains /, \, : or control characters
+  Names such as gh2, kubectl-1.30 and foo.exe work as before.
+  - aqua install, aqua update, aqua update-checksum and aqua vacuum init skip a package with an invalid command name and log ignore a package because a command name is invalid, as they do for a package with an invalid version. The log says which value is invalid (command_alias, command_alias_command or file_name).
+  - aqua which, aqua exec (including running a command through aqua-proxy), aqua cp, aqua update <command> and aqua remove <command> fail when the package of the command has an invalid command name.
+  - aqua remove -m l <package> fails without removing anything of a package with an invalid file name.
+  - aqua generate -i stops at a package whose first file name is invalid, without writing its file.
+  In addition, aqua checks that the links it creates and removes are directly in $AQUA_ROOT_DIR/bin, and that the files aqua cp writes are directly in the output directory.
+ReleaseNotesUrl: https://github.com/aquaproj/aqua/releases/tag/v2.66.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

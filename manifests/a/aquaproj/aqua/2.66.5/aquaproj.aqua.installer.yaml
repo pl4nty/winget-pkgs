@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: aquaproj.aqua
+PackageVersion: 2.66.5
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: aqua.exe
+  PortableCommandAlias: aqua
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/aquaproj/aqua/releases/download/v2.66.5/aqua_windows_amd64.zip
+  InstallerSha256: E8C24944AFB537B7759E31D710D403F58DB13380611CB27333898FDE7A51F2B8
+- Architecture: arm64
+  InstallerUrl: https://github.com/aquaproj/aqua/releases/download/v2.66.5/aqua_windows_arm64.zip
+  InstallerSha256: 312CF8B0524974C49D752D381776A3BED3F707D727F68F441B6D3A409127BAAC
+ManifestType: installer
+ManifestVersion: 1.28.0
