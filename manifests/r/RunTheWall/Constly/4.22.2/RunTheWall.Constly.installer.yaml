@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RunTheWall.Constly
+PackageVersion: 4.22.2
+MinimumOSVersion: 10.0.17134.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- markdown
+- md
+- mdx
+ProductCode: Constly
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: Constly
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Constly'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.constly.com/v4.22.2/Constly_4.22.2_x64-setup.exe
+  InstallerSha256: E8F9A108EB4CC80F6A8BEF07C1CFD62DC7AE25A478EEEACAF9B30472FB1BEF78
+ManifestType: installer
+ManifestVersion: 1.28.0
