@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Grunt.Grunt
+PackageVersion: 2026.4.2.6466
+PackageLocale: en-US
+Publisher: Grunt
+PrivacyUrl: https://app.grunt.pro/legal
+PackageName: Grunt
+PackageUrl: https://app.grunt.pro/download
+License: Proprietary
+ShortDescription: Grunt is a powerful add-in for PowerPoint that lets you create stunning visualizations.
+ReleaseNotes: |-
+  What’s new
+  Grunt 2026.4 introduces Grunt ONE, the first installment of our new generation of AI products. Connect Grunt to AI agents, and build presentations from your data using Grunt charts, Visual Grids and Gantts (starting with Claude, but wider support arriving soon). Edit your Grunts through conversation, in the Grunt Web Studio, or directly in PowerPoint.  Let your AI agent manage data connections and set up rules for Visual Grids. Your creations are available under Grunt ONE assets in the Library, and your AI agent can also place and edit Grunt objects in your open slides. Every chart and Visual Grid remains an editable Grunt object, so you can move naturally between asking your AI agent and making the finishing touches yourself. More Grunt ONE features and wider support for additional AI agents are on the way.
+  Grunt ONE features require Grunt ONE access. Reach out to us if you want to learn more about getting access.
+  Loaded cursor: When you insert multiple assets from the content library, you can now insert and place them individually throughout your presentation (and see previews of what you insert where).
+
+  Revision 2
+  December 7, 2026
+  Loaded cursor: When you insert multiple assets from the content library, you can now insert and place them individually throughout your presentation (and see previews of what you insert where).
+  - Fixed an error when placing an object with a horizontal, vertical or very narrow drag.
+  - Fixed issues connecting to and updating Excel workbooks in OneDrive or SharePoint folders, including folders synced after PowerPoint started and workbooks with unsaved changes.
+  - Fixed an issue where rotated stacked area charts failed to render when their categories contained names instead of dates.
+  - Fixed an issue where removing graphics from table cells could leave their previous colors and sizing behind.
+  - Improved diagnostic logging for Excel connection errors to help support identify their cause.
+
+  Revision 1
+  November 17, 2026
+  - Fixed an issue where automatic label colors could have poor contrast on slides with gradient, texture or picture backgrounds.
+  - Fixed issues in Library where the window could freeze.
+  - Fixed an issue on Mac where the Floater could disappear.
+  - Fixed an issue where highly transparent colors were difficult to distinguish in the color picker, while preserving the transparency of the selected color.
+  - Improved the Troubleshooter to detect connectivity problems.
+
+  Fixes
+  - Improved editor startup and chart-processing performance by reducing unnecessary work and loading the Data Editor only when needed.
+  - Fixed a bug where hovering over area and line charts could highlight the wrong series or make individual data points difficult to select.
+  - Fixed an issue where hiding the value axis could change a chart’s apparent scale, even when a manual minimum or maximum was set.
+  - Fixed a bug where bar-width and gap controls could appear far below a selected date axis.
+  - Fixed an issue where unusually long chart labels could cause chart creation or export to fail.
+  - Fixed an issue where saved Data Editor row heights and column widths were not consistently preserved.
+  - Fixed an issue where Excel-connected charts could miss workbook saves when the connection’s file path used different capitalization.
+  - Fixed issues where Library thumbnails could show an older version of the asset or remain stuck on a placeholder.
+  - Fixed an issue where Grunt AI could unintentionally hide labels or legends, or lose default settings, when a request did not explicitly include those options.
+  - Fixed an issue on Mac where closing and reopening PowerPoint without choosing Restart could incorrectly count as a failed update.
+ReleaseNotesUrl: https://www.grunt.io/release-version/2026.4
+InstallationNotes: |-
+  Since it's an add-in for Microsoft PowerPoint, you HAVE TO prepare a valid PowerPoint installation
+  in advanced. Supported versions are Microsoft 365 or Microsoft PowerPoint 2021 / 2019 / 2016.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
