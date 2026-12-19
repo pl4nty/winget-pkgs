@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ThioJoe.DynamicLightingKeyIndicator
+PackageVersion: 1.2.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.22621.0
+InstallerType: msix
+UpgradeBehavior: install
+Protocols:
+- key-lighting-indicator
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.WindowsAppRuntime.1.6
+    MinimumVersion: 1.6.9
+PackageFamilyName: d0c925b6-90d6-4ee7-a5c8-d9b08b62723e_2j1v9x1w65e2w
+RestrictedCapabilities:
+- runFullTrust
+- uiAccess
+ReleaseDate: 2026-12-13
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\d0c925b6-90d6-4ee7-a5c8-d9b08b62723e_1.2.0.0_x64__2j1v9x1w65e2w'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ThioJoe/Dynamic-Lighting-Key-Indicator/releases/download/v1.2.0/Dynamic-Lighting-Key-Indicator_1.2.0.0_x64.msix
+  InstallerSha256: 6EC4FDCFE7E6F3E387DC05A5E8B6176D5F3DD5F505FC1FBA21A31CD52A02C3C3
+  SignatureSha256: CF413793E0EB62F4EE2098E51E70252C3D6B38299631980CE384CE232D0BE801
+ManifestType: installer
+ManifestVersion: 1.28.0
