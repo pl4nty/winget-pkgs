@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LeawoSoftware.Blu-rayPlayer
+PackageVersion: 3.0.0.8
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2010.x64
+  - PackageIdentifier: Oracle.JavaRuntimeEnvironment
+ProductCode: '{CF7F52BF-DEE0-44CD-A7E1-AADD5CCECCDD}_is1'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- DisplayName: Leawo Blu-ray Player version  3.0.0.8
+  ProductCode: '{CF7F52BF-DEE0-44CD-A7E1-AADD5CCECCDD}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Leawo\Blu-ray Player'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d1.amazonfile.net/download/leawo_com/blurayplayer_setup.exe
+  InstallerSha256: 808622ECAD407C3F436AB54C6E42DCF4AEA41ECBAF5331E2B63F2786FD062D0B
+ManifestType: installer
+ManifestVersion: 1.28.0
