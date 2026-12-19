@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Corona.Solar2D
+PackageVersion: 26.0.3739
+InstallerType: wix
+Scope: machine
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: APP_INSTALL_FOLDER="<INSTALLPATH>"
+ProductCode: '{59F69AFB-0D40-43E1-921C-BBFB85853B66}'
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- DisplayName: Corona
+  Publisher: Corona Labs Inc.
+  ProductCode: '{59F69AFB-0D40-43E1-921C-BBFB85853B66}'
+  UpgradeCode: '{BB44BFEB-9C3B-47FA-9D99-F4316EED9091}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Corona Labs\Corona'
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/coronalabs/corona/releases/download/3739/Solar2D-Windows-2026.3739.msi
+  InstallerSha256: BA4A54B1424D0B1BA3723B3A4E236E2634633F6202E1F1495DCCDB2A2CA74AA7
+ManifestType: installer
+ManifestVersion: 1.28.0
