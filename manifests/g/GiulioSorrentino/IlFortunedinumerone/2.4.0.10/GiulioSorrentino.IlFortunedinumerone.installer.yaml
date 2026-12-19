@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GiulioSorrentino.IlFortunedinumerone
+PackageVersion: 2.4.0.10
+InstallerType: wix
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ilfortunedinumeronematerial'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/GiulianoSpaghetti/ilfortunedinumeronematerial/releases/download/2.4.0.0/ilfortunedinumerone-2.4.0.10-material-amd64.msi
+  InstallerSha256: 0616E6B82F3F730713139265853B67978733C2B9D796A19A21B007347DA7D567
+  ProductCode: '{477E4D53-8455-4DD6-B16F-8722656C571A}'
+  ReleaseDate: 2026-12-19
+  AppsAndFeaturesEntries:
+  - ProductCode: '{477E4D53-8455-4DD6-B16F-8722656C571A}'
+    UpgradeCode: '{477E4D53-8455-4DD6-B16F-8722452C570F}'
+- Architecture: x64
+  InstallerUrl: https://github.com/GiulianoSpaghetti/ilfortunedinumeronematerial/releases/download/2.4.0.0/ilfortunedinumerone-2.4.0.8-material-amd64.msi
+  InstallerSha256: A25DA4D4AA5B485EAF406A7E523A024B1A8E8BAACEE98B0574B129B80A18AC83
+  ProductCode: '{477E4D53-8455-4DD6-B16F-8722656C5718}'
+  ReleaseDate: 2026-12-01
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 2.4.0.8
+    ProductCode: '{477E4D53-8455-4DD6-B16F-8722656C5718}'
+    UpgradeCode: '{477E4D53-8455-4DD6-B16F-8722452C570F}'
+- Architecture: x64
+  InstallerUrl: https://github.com/GiulianoSpaghetti/ilfortunedinumeronematerial/releases/download/2.4.0.0/ilfortunedinumerone-2.4.0.9-material-amd64.msi
+  InstallerSha256: 2C632D00CD6D0251373FB9C1B1964D126D70D91CB09268E26569DDC36F8ABF71
+  ProductCode: '{477E4D53-8455-4DD6-B16F-8722656C5719}'
+  ReleaseDate: 2026-12-11
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 2.4.0.9
+    ProductCode: '{477E4D53-8455-4DD6-B16F-8722656C5719}'
+    UpgradeCode: '{477E4D53-8455-4DD6-B16F-8722452C570F}'
+ManifestType: installer
+ManifestVersion: 1.28.0
