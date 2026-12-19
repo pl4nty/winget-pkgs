@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LinklyAI.LinklyAI
+PackageVersion: 1.9.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Protocols:
+- linkly-ai
+ProductCode: Linkly AI
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: Linkly AI
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Linkly AI'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://updater.linkly.ai/v3/v1.9.0/Linkly%20AI_1.9.0_x64-setup.exe
+  InstallerSha256: 0317BBA2541300B18E9CC94B80E428C75559D23E4583B98E5F23DDD0975404D7
+ManifestType: installer
+ManifestVersion: 1.28.0
