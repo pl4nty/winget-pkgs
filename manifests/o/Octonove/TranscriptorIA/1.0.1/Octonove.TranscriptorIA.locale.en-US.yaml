@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Octonove.TranscriptorIA
+PackageVersion: 1.0.1
+PackageLocale: en-US
+Publisher: Octonove
+PublisherUrl: https://simplificaconia.com/
+PublisherSupportUrl: https://simplificaconia.com/contacto/
+PackageName: TranscriptorIA
+PackageUrl: https://simplificaconia.com/transcribir-audio-a-texto-gratis/
+License: MIT
+LicenseUrl: https://github.com/Octonove/transcriptor-ia/blob/HEAD/LICENSE
+Copyright: Copyright (c) Octonove
+ShortDescription: Transcribe audio and video to text and SRT subtitles with local Whisper AI. Free, private and unlimited. UI in Spanish.
+Moniker: transcriptoria
+Tags:
+- spanish
+- speech-to-text
+- subtitles
+- transcription
+- whisper
+ReleaseNotes: |-
+  Save corrected subtitles with original timestamps and support undo.
+  Corrige el texto antes de guardar el SRT. Mantén una línea por subtítulo para conservar los tiempos originales. Puedes deshacer los cambios con Ctrl+Z.
+ReleaseNotesUrl: https://github.com/Octonove/transcriptor-ia/releases/tag/v1.0.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
