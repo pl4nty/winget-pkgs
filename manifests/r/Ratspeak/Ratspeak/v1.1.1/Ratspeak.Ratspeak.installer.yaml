@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ratspeak.Ratspeak
+PackageVersion: v1.1.1
+InstallModes:
+- silent
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: uninstallPrevious
+ReleaseDate: 2026-11-20
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/ratspeak/Ratspeak/releases/download/v1.1.1/Ratspeak-v1.1.1-windows-x64-setup.exe
+  InstallerSha256: 098FD5A0622C6EE9EF0C12252A3E43AAFDE5414F7C589DC442E80AE1B737DDF6
+  ProductCode: Ratspeak
+  AppsAndFeaturesEntries:
+  - ProductCode: Ratspeak
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Ratspeak'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/ratspeak/Ratspeak/releases/download/v1.1.1/Ratspeak-v1.1.1-windows-x64.msi
+  InstallerSha256: AD7B2B244C91AC5A5E5A9241C0F2DB6A561C2F6F2287EA44391C6856705ACECE
+  ProductCode: '{76523C7A-1E7E-4F56-9F43-A8177A04C875}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{76523C7A-1E7E-4F56-9F43-A8177A04C875}'
+    UpgradeCode: '{A3360DE7-B884-5F05-91C9-B14A55D17949}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Ratspeak'
+ManifestType: installer
+ManifestVersion: 1.28.0
