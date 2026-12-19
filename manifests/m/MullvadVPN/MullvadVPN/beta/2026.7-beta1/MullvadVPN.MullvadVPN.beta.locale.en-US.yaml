@@ -1,0 +1,106 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MullvadVPN.MullvadVPN.beta
+PackageVersion: 2026.7-beta1
+PackageLocale: en-US
+Publisher: Mullvad VPN
+PublisherUrl: https://mullvad.net/
+PublisherSupportUrl: https://mullvad.net/help
+PrivacyUrl: https://mullvad.net/en/help/privacy-policy
+Author: Mullvad VPN
+PackageName: Mullvad VPN (Beta)
+PackageUrl: https://mullvad.net/
+License: GPL-3.0
+LicenseUrl: https://github.com/mullvad/mullvadvpn-app/blob/main/LICENSE.md
+Copyright: © 2025 Mullvad VPN AB
+CopyrightUrl: https://github.com/mullvad/mullvadvpn-app/blob/main/README.md
+ShortDescription: Mullvad is an open-source commercial virtual private network service based in Sweden.
+Description: Mullvad is an open-source commercial virtual private network service based in Sweden.
+Tags:
+- network
+- open-source
+- privacy
+- private
+- private-network
+- security
+- vpn
+ReleaseNotes: |-
+  This release is for desktop only.
+  Here is a list of all changes since last release 2026.6:
+  Added
+  - Add support for the MULLVAD_LOCKDOWN_ON_INVALID_SETTINGS environment variable. Set it to false
+    to disable the lockdown mode fallback if the settings file fails to parse and is reset.
+  - Add a new access method: Domain fronting. Domain fronting is a way to reach the API via
+    proxies. The access method is enabled by default.
+
+  Linux
+  - Add back support for managing DNS via NetworkManager.
+
+  Changed
+  - Update LWO to improved v2 protocol.
+  - Remove mullvad tunnel set daita-direct-only command. Superseded by automatic multihop setting.
+  - Improve obfuscation performance by using GotaTun. This mainly affects Shadowsocks.
+  - Require the post-quantum X25519MLKEM768 key exchange for TLS connections to the Mullvad API.
+  - Disable TLS session tickets to reduce the ability to track clients over time.
+  - Remove old log files, such as OpenVPN and wireguard-go logs.
+  - Perform the ephemeral peer exchange using smoltcp.
+  - Migrate Multihop modes from on/off to never, when-needed or always.
+  - Filters are now applied separately for entry and exit location, whereas previously the filter
+    was used for both.
+  - Update the Lockdown mode and Kill switch settings to better explain their purpose and where they
+    intersect and where they differ.
+  - Update gotatun to 0.10.3.
+
+  Linux
+  - Remove dependency on iproute2 when using GotaTun with IPv6.
+  - Stop embedding a dpkg-sig signature in .deb packages. apt verifies the signature on the
+    repository, not one inside the package, and the tool making these signatures has been removed
+    from Debian. .rpm packages are still signed, since dnf does verify that signature.
+  - Fix regression introduced in 2026.5 where the "Start minimized" setting disappeared from the UI.
+  - Fix issue where a fractional scaling value below 100% could cause the app to scale improperly.
+
+  Windows
+  - Reuse the tunnel adapter when reconnecting instead of creating a new one every time. This saves
+    around 0.2 s when reconnecting.
+  - Rename the tunnel adapter used by GotaTun to "Mullvad GotaTun". Both it and the "Mullvad" adapter
+    used by WireGuardNT are now kept alive between connections, so they cannot share a name.
+  - Make the timestamps embedded in the Rust Windows binaries + winfw.dll deterministic.
+    Required for reproducible builds.
+  - Stop embedding absolute build machine PDB paths in the Rust Windows binaries + winfw.dll.
+    Required for reproducible builds.
+  - Fix bug where the UI was partially cut off by a few pixels on the right side.
+
+  Removed
+
+  Windows
+  - Remove netsh-based DNS configuration. All Windows build older than 22H2 support configuring DNS
+    via the iphlpapi IP helper API.
+
+  Fixed
+  - Fix LWO not working with with multihop, DAITA on, and PQ off.
+
+  Linux
+  - Parse the resolv.conf format using resolv-conf crate. This will lead to fewer false negatives
+    when detecting if NetworkManager manages DNS.
+  - Fix DNS breaking after some indeterminate amount of time when using NetworkManager.
+
+  Windows
+  - Fix "Failed to open named pipe" error.
+
+  Security
+  - Prevent LAN traffic from leaking into the tunnel when "local network sharing" is enabled.
+
+  macOS
+  - Fix local privilege escalation attack in the uninstall script. This could be used by admin users
+    to obtain root privileges during uninstall.
+  - Only run launch daemon if binary cdhash matches the expected one for mullvad-daemon. This
+    prevents possible privilege escalation from admin to root (GHSA-f33p-7hj4-mvwj).
+
+  Windows
+  - Apply gRPC pipe ownership check correctly on Windows. This fixes the advisory
+    GHSA-wchj-r66m-4m48.
+ReleaseNotesUrl: https://github.com/mullvad/mullvadvpn-app/releases/tag/2026.7-beta1
+PurchaseUrl: https://mullvad.net/en/account/create
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
