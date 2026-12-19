@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stremio.Stremio
+PackageVersion: 4.4.183
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- torrent
+ProductCode: Stremio
+ReleaseDate: 2026-03-27
+AppsAndFeaturesEntries:
+- ProductCode: Stremio
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\LNV\Stremio-4'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.strem.io/shell-win/v4.4.183/Stremio+4.4.183.exe
+  InstallerSha256: 6545226DA612168B537599403D222447D7067A5EAF60493095AFABE22DEEDFA5
+ManifestType: installer
+ManifestVersion: 1.28.0
