@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: heymaikol.NetworkDoctor
+PackageVersion: 2.5.2
+PackageLocale: en-US
+Publisher: Michael Placzek
+PublisherUrl: https://github.com/heymaikol
+PublisherSupportUrl: https://github.com/heymaikol/network-doctor/issues
+PackageName: Network Doctor
+PackageUrl: https://heymaikol.github.io/network-doctor/
+License: Apache-2.0
+LicenseUrl: https://github.com/heymaikol/network-doctor/blob/HEAD/LICENSE
+ShortDescription: Terminal UI that diagnoses network connectivity and explains where the connection breaks
+Moniker: network-doctor
+Tags:
+- cli
+- diagnostics
+- network
+ReleaseNotes: |-
+  What's changed
+  - Watch: Copy a privacy-reduced incident summary with y. It keeps the verdict, recovery state, elapsed time, and observation gaps, without the original host/interface labels, absolute timestamps, or free-form diagnostic text. Review it before sharing; it is not anonymous. Saving with w still writes the full local .ndoc for replay. (#677)
+  - Simulator and Hunt: Link a recovery to a failed check only when the evidence supports the connection. A lasting fault is no longer dismissed simply because something else recovered. Added a simulator regression for a lasting reference-egress failure and clarified what a single diagnostic run can establish. (#654, #674, #685)
+  - Installation and documentation: The README gives more self-contained installation steps and points to the official site. The simulator installation requirements and Reference task links are easier to find. (#675, #676, #681, #682, #686)
+  - Maintenance: Updated Go dependencies and pinned build/CI inputs. Isolated a flaky Watch test from host route events without changing production route watching. (#688, #689, #690, #693)
+  Website: Clearer installation and demo presentation, and upload-free eligibility for optional Personal Network Diagnosis. These are site changes, not features of the CLI release. (#679, #678, #691, #692)
+  Compare with v2.5.1
+  If Network Doctor saves you time, you can support its development on GitHub Sponsors.
+ReleaseNotesUrl: https://github.com/heymaikol/network-doctor/releases/tag/v2.5.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
