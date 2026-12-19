@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FarManager.FarManager
+PackageVersion: 3.0.6767
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.farmanager.com/files/Far30b6767.x86.20261218.msi
+  InstallerSha256: A23DB814C8C2BAE84CCA562BBC241477F7969EAD9D060873C7C0F0D5921DFBED
+  ProductCode: '{8C0DA6CD-8B47-49F1-844D-04AFE4EA6575}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{8C0DA6CD-8B47-49F1-844D-04AFE4EA6575}'
+    UpgradeCode: '{795A974D-CE83-476D-9C1F-FC59F8C60709}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Far Manager'
+- Architecture: x64
+  InstallerUrl: https://www.farmanager.com/files/Far30b6767.x64.20261218.msi
+  InstallerSha256: 8A061E31F218D138284BF539DD5075B258E979ED8696A119433C0CF1205220AE
+  ProductCode: '{FA433C21-9E16-48F0-ACD3-705BA7BC510D}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{FA433C21-9E16-48F0-ACD3-705BA7BC510D}'
+    UpgradeCode: '{A37EC11A-94EE-41FC-B116-E6FF79545B70}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Far Manager'
+- Architecture: arm64
+  InstallerUrl: https://www.farmanager.com/files/Far30b6767.ARM64.20261218.msi
+  InstallerSha256: 92E1549C4B1D5849ACA682D92A0AD345A8AAE11CB0805155F9D7D522A538497A
+  ProductCode: '{BCDAFCAA-B0CF-4BE7-AB10-B2430EABF304}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{BCDAFCAA-B0CF-4BE7-AB10-B2430EABF304}'
+    UpgradeCode: '{6B681E22-3D74-44E1-81C9-DF9D8B29529F}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Far Manager'
+ManifestType: installer
+ManifestVersion: 1.28.0
