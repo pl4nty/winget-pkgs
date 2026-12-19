@@ -1,0 +1,164 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MechanicalAdvantage.AdvantageScope
+PackageVersion: 27.0.0-beta-1
+PackageLocale: en-US
+Publisher: Littleton Robotics
+PublisherUrl: https://github.com/Mechanical-Advantage
+PublisherSupportUrl: https://github.com/Mechanical-Advantage/AdvantageScope/issues
+Author: Littleton Robotics
+PackageName: Advantage Scope
+PackageUrl: https://github.com/Mechanical-Advantage/AdvantageScope
+License: BSD-3-Clause
+LicenseUrl: https://github.com/Mechanical-Advantage/AdvantageScope/blob/HEAD/LICENSE
+Copyright: Copyright © 2021-2026 Littleton Robotics
+ShortDescription: A robot diagnostics, log review/analysis, and data visualization application for FIRST teams.
+Description: AdvantageScope is a robot diagnostics, log review/analysis, and data visualization application for FIRST teams developed by Team 6328. It reads logs in WPILOG, Hoot (CTRE), REVLOG (REV Robotics), Road Runner, CSV, NI DS log, and RLOG file formats, plus live robot data viewing using NT4, Phoenix, RLOG, or FTC Dashboard streaming. AdvantageScope can be used with any WPILib project, but is also optimized for use with our AdvantageKit log replay framework. Note that AdvantageKit is not required to use AdvantageScope.
+Tags:
+- advantagescope
+- data-visualization
+- first-robotics-competition
+- first-tech-challenge
+- frc
+- logging
+ReleaseNotes: |-
+  This is the first beta release of AdvantageScope for 2027. For more information, check the What’s New in 2027? page of the documentation. Feedback, feature requests, and bug reports are welcome on the issues page. Thank you to everyone who contributed to this release, including @blaze-developer, @Gold856, @ThadHouse, @harnwalN, @j5155, @blaine141, @MicahMaphet, @rylanmoseley, @zachwaffle4, and FRC Team 6907 The G.O.A.T.!
+  THIS IS A BETA. You will encounter issues not present in stable releases. Users looking for a stable release should download AdvantageScope v26.0.2, the latest 2026 release.
+  ──────────────────────────────────
+  Common Downloads
+  ──────────────────────────────────
+  🪟 Windows x64
+  ──────────────────────────────────
+  🍎 macOS Apple Silicon
+  ──────────────────────────────────
+  🍎 macOS Intel
+  ──────────────────────────────────
+  🐧 Linux x86 Deb
+  ──────────────────────────────────
+  🍋‍🟩 Systemcore (Lite)
+  ──────────────────────────────────
+  All Downloads
+  ──────────────┬────────┬──────────
+  Windows       │x64     │arm64
+  ──────────────┼────────┼──────────
+  macOS         │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/deb     │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/rpm     │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/pacman  │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/AppImage│x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/snap    │x64     │
+  ──────────────┼────────┼──────────
+  Linux/flatpak │x64     │arm64
+  ──────────────┴────────┴──────────
+  Full Changelog
+  Systemcore & WPILib 2027 Compatibility
+  - Changed the default robot address to robot.local, allowing live connections and log downloads without configuring a team number
+  - Added menu bar shortcuts for USB and Wi-Fi Systemcore addresses and removed the legacy USB roboRIO address shortcut
+  - Added log downloading support for Systemcore using SFTP, while retaining backwards-compatible FTP log downloading for the roboRIO
+  - Added placeholder text to the robot log path preference
+  - Added the "Systemcore Diagnostics" live mode to connect directly to Systemcore's built-in NetworkTables server
+  - Added support for the unified 2027 Center/Red coordinate system (center-field origin facing away from the red alliance, consistent across FRC and FTC)
+    - Evergreen and Axes fields now default to the Center/Red coordinate system, while prior season fields retain their original coordinate system by default (#577)
+    - Added automatic alerts to assist with coordinate system transitions (#576)
+  - Updated WPILib NetworkTables layout support for the DriverStation table name (allwpilib#9047)
+  - Added support for WPILib 2027's Telemetry and Tunables APIs, including the new telemetry Mechanism2d format and "mutable" NetworkTables topic metadata
+  - Added a button in the sidebar to copy all tuned values to the clipboard for sharing or exporting back to robot code
+  - Added support for 2027 robot mode formats across AdvantageKit, DataLog, and NetworkTables, including utility/test mode with updated timeline colors (#537)
+  - Added support for 2027 joystick data formats, including touchpads, updated POV representations, and alternative button mappings (#544)
+  - Added a preference for timestamp display mode to keep large Systemcore epoch timestamps readable (see the "Timestamps" documentation page) (#554)
+  - Added clamping of WPILOG timestamps based on program start time
+  - Updated remaining WPILib struct unit definitions
+  - Added support for renamed swerve velocity struct types in WPILib 2027
+  - Removed support for the legacy numeric array logging format
+  - Fixed support for mDNS robot addresses (robot.local, roborio-XXXX-frc.local) and subfolders when downloading logs
+  - Fixed system time parsing from AdvantageKit 2027 logs
+  - Fixed parsing of SwerveModuleVelocity in both current and legacy formats and prevented crashes when parsing units from SwerveModuleVelocity values (#553, @blaze-developer)
+
+  AdvantageScope Lite
+  - Added AdvantageScope Lite, a browser-based version of AdvantageScope hosted directly by Systemcore and integrated into the FIRST Driver Station (#385, #389)
+  - Includes a dedicated FIRST Driver Station mode with simplified features and a built-in diagnostic layout (#543)
+  - Supports uploading custom 3D field and robot assets (#411, @j5155)
+  - Supports compressed .wpilogxz logs, non-bundled configuration JSON files, and non-root URL hosting (#499, #500, #502, #540, @ThadHouse)
+
+  FIRST Driver Station Integration
+  - Added the "Driver Station" live mode for streaming real-time match state, comms metrics, battery voltage, and joystick inputs from a local FIRST Driver Station on both desktop and AdvantageScope Lite
+  - Added support for FIRST Driver Station .wpilog logging formats, including robot mode, joysticks, match info, program start time, and console output
+  - Added a prompt when opening a Driver Station .wpilog file on desktop to launch a dedicated window pre-configured with appropriate tabs
+  - Removed the default NI Driver Station log folder path preference on Windows
+
+  Multi-Language & RTL Support
+  - Added multi-language localization across the desktop app, documentation site, mobile apps (AdvantageScope XR and AdvantageTune), and AdvantageScope Lite in 14 languages: English (US), Spanish (Latin America), French, Dutch, Portuguese (Brazil), Romanian, Turkish, Russian, Kazakh, Hebrew, Arabic, Hindi, Simplified Chinese, and Traditional Chinese
+  - Added full right-to-left (RTL) UI and layout support for Hebrew and Arabic across desktop, AdvantageScope Lite, and documentation
+  - Added localization support for unit names (including derivatives and integrals), number formatting, 3D asset names, metadata headers, source list types and primitives, line graph robot modes, and window titles
+  - Added automatic language detection and localized images/diagrams for online documentation
+  - Added translation feedback links in the app and documentation
+  - Fixed keyboard shortcuts on non-Latin keyboard layouts
+
+  Log Formats & Live Data
+  - Added support for WPILOG Universal Logging (child logs), allowing a single .wpilog file to contain synchronized vendor logs, CSV data, and child WPILOG streams in a unified sidebar tree (#561)
+  - Updated revlog-converter dependency to version 2.0.0 and improved .revlog support (#572, @rylanmoseley)
+  - Added REVLOG icons to the log download window
+  - Added support for new Hoot (.hoot) robot and match state keys
+  - Significantly improved LogField performance when loading and graphing logs, especially for Hoot logs (#585)
+  - Improved the multi-log timestamp synchronization algorithm when aligning logs from multiple sources (#586)
+  - Improved connection reliability for Phoenix Diagnostics
+  - Renamed "NetworkTables 4" to "NetworkTables"
+  - Fixed a memory error when parsing large .revlog files (#512)
+  - Fixed handling of timestamps from hidden schema fields
+  - Fixed unit metadata parsing for numeric array children (#589, @blaze-developer)
+  - Fixed timestamp handling when viewing AdvantageKit logs along with high-frequency data sources (#498)
+  - Fixed low-bandwidth streaming logic for struct-based robot states
+  - Fixed handling of NetworkTables property update messages
+
+  Field Visualization (2D, 3D, & XR)
+  - Added pan, zoom, and right-click robot-locked camera controls to the 2D Field tab (#556)
+  - Added option to fade-out 2D and 3D ghosts when poses are stale (#573, @blaze-developer)
+  - Added tile grid lines on 2D and 3D FTC fields (#527, @blaze-developer)
+  - Added support for 3.25" AprilTags on FTC fields
+  - Added open-source licenses to the AdvantageScope XR settings pane
+  - Updated 2D and 3D Field tabs to remember whether an FRC or FTC field was last used when opening new tabs
+  - Removed the experimental warning when switching to FTC fields
+  - Added a special-case performance optimization for rendering large game piece arrays on the 3D field (#478)
+  - Fixed ghost robots disappearing behind transparent field elements on the 3D field
+  - Fixed an issue causing AdvantageScope XR fields to render with incorrect field-configured offsets (#530, @blaze-developer)
+  - Fixed safe area handling for the recording popup, tap controls, and client loading symbol in AdvantageScope XR
+
+  Line Graph, Timeline, & Units
+  - Added a color-coded "Show Robot Mode" bar on the line graph for autonomous, teleoperated, utility, and disabled periods (#537)
+  - Added dynamic point size scaling on the line graph based on zoom level
+  - Added a help overlay on the line graph and timeline to guide users on scrolling and zooming gestures (#545)
+  - Improved rendering and legibility of large timestamp values on the line graph and timeline axes
+  - Added support for new unit types and conversions:
+    - Power (watts, horsepower, etc.)
+    - Ratios (dimensionless, percent)
+    - Temperature in Kelvin (#484, @blaze-developer)
+    - Potato energy (#514, #535, @harnwalN)
+    - British English unit spellings (e.g. metres)
+    - Suffixes for WPILib's unit library (#564, @zachwaffle4)
+  - Fixed integration behavior for stepped line graphs (#504, @blaze-developer)
+  - Fixed visual glitches when hiding line graph previews
+  - Fixed robot state rendering glitches on the line graph
+  - Fixed an issue that could prevent interaction with the timeline
+  - Fixed timeline mark opacity
+  - Fixed a bug causing the robot mode to briefly render incorrectly when loading a log file
+
+  Console, Video, & Metadata
+  - Added support for ANSI escape sequences (colors and text styles) in the Console tab
+  - Fixed a crash when filtering console data on a paused live source (#519, @blaze-developer)
+  - Fixed local video import (#473, @blaine141)
+  - Fixed video synchronization for autonomous periods other than 15 seconds (#489, @blaze-developer)
+  - Fixed scrolling on the Metadata table (#399)
+
+  UI & Accessibility
+  - Switched UI icons to Material Symbols (#563)
+  - Added keyboard tab navigation for input controls across the application
+  - Added descriptive tooltips for all input controls across the application
+ReleaseNotesUrl: https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v27.0.0-beta-1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
