@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Zimwiki.Zim
+PackageVersion: 0.77.2
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 404fbece-3a0a-4f4f-b1f1-82ce46af9696
+ReleaseDate: 2026-07-26
+AppsAndFeaturesEntries:
+- ProductCode: 404fbece-3a0a-4f4f-b1f1-82ce46af9696
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Zim Desktop Wiki'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://zim-wiki.org/downloads/zim-desktop-wiki-0.77.2-setup-w64_x86.exe
+  InstallerSha256: 4BD117D4B913EB2ADFA8661E3C1593A21186F5633629C2326F5275F487E51E4B
+ManifestType: installer
+ManifestVersion: 1.28.0
