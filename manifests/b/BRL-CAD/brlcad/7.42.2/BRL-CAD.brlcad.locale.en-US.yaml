@@ -1,0 +1,61 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BRL-CAD.brlcad
+PackageVersion: 7.42.2
+PackageLocale: en-US
+Publisher: BRL-CAD Development Team
+PublisherUrl: https://github.com/BRL-CAD
+PublisherSupportUrl: https://github.com/BRL-CAD/brlcad/issues
+Author: BRL-CAD Development Team
+PackageName: BRLCAD
+PackageUrl: https://github.com/BRL-CAD/brlcad
+License: LGPL License
+LicenseUrl: https://github.com/BRL-CAD/brlcad/blob/main/COPYING
+Copyright: Copyright (c) 1984-2023 United States Government as represented by the U.S. Army Research Laboratory.
+CopyrightUrl: https://github.com/BRL-CAD/brlcad/blob/main/COPYING
+ShortDescription: BRL-CAD is a powerful cross-platform open source combinatorial solid modeling system.
+Moniker: brlcad
+Tags:
+- cad
+ReleaseNotes: |-
+  --- 2026-03-13 Release 7.42.2 ---
+  Follow-on patch release to 7.42.0 correcting a couple of corner case
+  BoT raytracing behaviors, incorporating behaviorial fixes for a number
+  of commands, updating dependencies, and various documentation updates.
+  - fixed BoT crash when invalid data present - Chris McGregor
+  - updated stepcode to upstream SHA1 74b6fe4 - Cliff Yapp
+  - replaced yedit with brledit as libbu fallback editor - Cliff Yapp
+  - updated libtiff dependency to v4.7.1 - Cliff Yapp
+  - updated OpenCV dependency to v4.13.0 - Cliff Yapp
+  - updated PUGIXML dependency to v1.15 - Cliff Yapp
+  - updated LMDB dependency to v0.9.35 - Cliff Yapp
+  - updated libjpeg-turbo dependency to v3.1.3 - Cliff Yapp
+  - updated sqlite dependency to v3.51.2 - Cliff Yapp
+  - updated assimp dependency to v6.0.4 - Cliff Yapp
+  - updated GDAL dependency to v3.12.1 - Cliff Yapp
+  - updated PROJ dependency to v9.7.1 - Cliff Yapp
+  - updated libpng dependency to v1.6.54 - Cliff Yapp
+  - improved get/adjust/attr help text - Josh Baker
+  - created manpage for 'adjust' command - Josh Baker
+  - improved 'B' manpage options and usage - Josh Baker
+  - improved 'voxelize' manpage usage and examples - Josh Baker
+  - improved 'draw' manpage options and usage - Josh Baker
+  - improved 'get' manpage - Josh Baker
+  - improved 'view' manpage options, usage, and examples - Josh Baker
+  - improved 'gqa' command usage and help text - Josh Baker
+  - corrected various manpage typos and spacing - Josh Baker
+  - fixed open cmd reporting when database not open - Cliff Yapp
+  - updated g2asc to exit if input file == output file - Cliff Yapp
+  - updated asc2g to exit if input file == output file - Cliff Yapp
+  - fixed default file-create behavior of open command - Cliff Yapp
+  - fixed bot -h crash when database not open - Cliff Yapp
+  - fixed libged nirt cmd -c backout option support - Cliff Yapp
+  - fixed bot subcmd help printing - Cliff Yapp
+  - corrected BoT shotline behavior when starting ray pt in mesh
+    - Sean Morrison Chris McGregor Cliff Yapp
+  - fixed gist never returning on some models - Chris McGregor
+  - improved gist weight gathering speed and accuracy - Chris McGregor
+ReleaseNotesUrl: https://github.com/BRL-CAD/brlcad/releases/tag/rel-7-42-2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
