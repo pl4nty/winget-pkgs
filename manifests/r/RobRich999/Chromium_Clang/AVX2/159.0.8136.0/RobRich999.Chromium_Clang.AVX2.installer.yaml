@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RobRich999.Chromium_Clang.AVX2
+PackageVersion: 159.0.8136.0
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-10-31
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RobRich999/Chromium_Clang/releases/download/v159.0.8136.0-r1732321-win64-avx2/mini_installer.exe
+  InstallerSha256: 6E1B36F38C925BD1F9F08BBF2399D3CAC7B2CBF8E30E11B0A8FCAA0A49850E5A
+ManifestType: installer
+ManifestVersion: 1.28.0
