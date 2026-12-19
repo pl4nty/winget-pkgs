@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IDrive.IDrive
+PackageVersion: 7.0.1.27
+Scope: machine
+ReleaseDate: 2026-12-19
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerType: inno
+  InstallerUrl: https://static.idriveonlinebackup.com/downloads/121926/IDriveWinSetup.exe
+  InstallerSha256: 947C49266A5EA94B7312F4D2019AB1AA1551D12C3DD522F60A334C75D2F360C6
+  ProductCode: IDrive_is1
+  AppsAndFeaturesEntries:
+  - ProductCode: IDrive_is1
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\IDriveWindows'
+- Architecture: x86
+  InstallerType: wix
+  InstallerUrl: https://static.idriveonlinebackup.com/downloads/msi/121926/IDriveWinSetup.msi
+  InstallerSha256: 14C0E4E96B126A964197923F988E46DC218F1BDFB190B3195E9B7BAA295C8029
+  ProductCode: '{970431CA-27E6-446F-ACA3-136AA559E5E3}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{970431CA-27E6-446F-ACA3-136AA559E5E3}'
+    UpgradeCode: '{455A8D3A-8B02-4B43-B42A-DEB59240BE20}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\EXEMSI.COM'
+ManifestType: installer
+ManifestVersion: 1.28.0
