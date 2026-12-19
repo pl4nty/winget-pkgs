@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BerndBestel.grocy-desktop
+PackageVersion: 2.18.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{FB8C7A48-9F44-4FC1-B37A-3D7E81FCF13F}'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: '{FB8C7A48-9F44-4FC1-B37A-3D7E81FCF13F}'
+  UpgradeCode: '{78F7234C-0724-4B82-8FF7-4CA0E8761871}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\grocy-desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/grocy/grocy-desktop/releases/download/v2.18.0/grocy-desktop_2.18.0.msi
+  InstallerSha256: 4226F890ED0BA52B73C15D3D7CC52A029A1FAC64060A2CA4DA9D68E7D3C9382C
+ManifestType: installer
+ManifestVersion: 1.28.0
