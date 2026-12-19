@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: REVRobotics.REVHardwareClient2
+PackageVersion: 1.6.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: RevHardwareClient_67pj6kdmb6vg6
+RestrictedCapabilities:
+- runFullTrust
+- unvirtualizedResources
+ReleaseDate: 2026-12-18
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\RevHardwareClient_1.6.0.0_x64__67pj6kdmb6vg6'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://rhc2.revrobotics.com/download/rev-hardware-client-1.6.0.x64.msix
+  InstallerSha256: 3BEF209A4E525F72EFCF774DDAE5EE839733C85548EAD976F8CE61F7379C9BF5
+  SignatureSha256: 5FD263C58B1649B7B752B2CC7AAB765BF80A75D1EF8E707E538D7C960C8A0FBE
+ManifestType: installer
+ManifestVersion: 1.28.0
