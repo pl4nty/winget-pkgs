@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dhdtech.ooshare
+PackageVersion: 1.0.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ooshare.exe
+ReleaseDate: 2026-08-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dhdtech/ooshare.io/releases/download/v1.0.3/ooshare_1.0.3_windows_amd64.zip
+  InstallerSha256: DC284B74C65FBACF337C77A12A5F4E68BDEAAC059D06C1E98F1E2FDE5EBFC903
+ManifestType: installer
+ManifestVersion: 1.28.0
