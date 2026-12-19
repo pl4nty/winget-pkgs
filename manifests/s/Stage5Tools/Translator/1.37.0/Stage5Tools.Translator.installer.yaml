@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stage5Tools.Translator
+PackageVersion: 1.37.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+Protocols:
+- stage5-translator
+FileExtensions:
+- avi
+- mkv
+- mov
+- mp4
+- webm
+ProductCode: 3934dcbd-1ef6-5ce0-b182-24803d0fbb8d
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Mikey Lee
+  ProductCode: 3934dcbd-1ef6-5ce0-b182-24803d0fbb8d
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Video Tools\Translator'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mikey1384/translator/releases/download/v1.37.0/Translator-Setup-1.37.0.exe
+  InstallerSha256: 4951F12D0E41F7007EEA788B2275E243F18509E13E667418786C48CF40C7C688
+ManifestType: installer
+ManifestVersion: 1.28.0
