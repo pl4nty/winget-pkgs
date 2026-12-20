@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Geeks3D.FurMark.1
+PackageVersion: 1.39.4.0
+InstallerType: inno
+Scope: machine
+ProductCode: '{2397CAD4-2263-4CD0-96BE-E43A980B9C9A}_is1'
+ReleaseDate: 2026-10-06
+AppsAndFeaturesEntries:
+- ProductCode: '{2397CAD4-2263-4CD0-96BE-E43A980B9C9A}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Geeks3D\Benchmarks\FurMark'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.geeks3d.com/downloads/2026/fm1/FurMark_1.39.4_Setup.exe
+  InstallerSha256: 88D2D4224E5B3DA0670E475C1C8EFAC49DDABFDC63EABEC19A58564ECA2D456E
+ManifestType: installer
+ManifestVersion: 1.28.0
