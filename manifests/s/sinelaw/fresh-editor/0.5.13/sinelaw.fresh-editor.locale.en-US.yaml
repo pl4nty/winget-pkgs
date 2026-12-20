@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sinelaw.fresh-editor
+PackageVersion: 0.5.13
+PackageLocale: en-US
+Publisher: sinelaw
+PublisherUrl: https://github.com/sinelaw
+PublisherSupportUrl: https://github.com/sinelaw/fresh/issues
+Author: Noam Lewis
+PackageName: fresh-editor
+PackageUrl: https://github.com/sinelaw/fresh
+License: GPL-2.0
+LicenseUrl: https://github.com/sinelaw/fresh/blob/main/LICENSE
+Copyright: Copyright (c) sinelaw
+ShortDescription: A modern terminal-based text editor with TypeScript plugin support
+Description: Fresh is a modern terminal-based text editor. It features LSP support, syntax highlighting, multi-cursor editing, TypeScript plugins, and an intuitive interface.
+Tags:
+- editor
+- lsp
+- plugins
+- syntax-highlighting
+- terminal
+- text-editor
+- tui
+ReleaseNotes: |-
+  0.5.13
+  For live updates on Fresh, follow me on X.
+  > Most config options below can be changed in the Settings UI - run Open Settings from the command palette (Ctrl+P).
+
+  Features
+  - Right-to-left text (Hebrew, Arabic) - mixed-direction lines are reordered and Arabic letters joined, in buffers and the integrated terminal; a right-to-left locale mirrors the UI; document direction can be set per file from View > Bidirectional Text. New Hebrew and Arabic UI translations. See Right-to-Left Text (#3997, #4003, #4006)
+  - Markdown and Typst compose: code blocks drawn as pictures (#3964, #3972, #3973, #3990, #4012, #4016)
+    - Compose mode now opens Typst documents too (#3976, #3977)
+    - Built-in TeX, TikZ and Typst renderers, and LilyPond and ABC scores that highlight the note under the cursor; text is shown where a terminal can't draw images
+    - For full-resolution pictures, run Fresh in a terminal with kitty graphics (e.g. kitty, Ghostty, WezTerm) or sixel (e.g. xterm -ti vt340); other terminals get coarse half blocks
+    - Pictures can be turned off by a setting, or per document with Markdown: Toggle Pictures
+    - A corner popup names missing programs, with install help that suggests a command for your platform (#3998, #4008, #4015)
+    - Code-block tools only run in a trusted folder (#3984)
+  - Export to HTML or PDF (experimental) - File → Export writes a Markdown document, source code or a terminal's scrollback as an HTML page or PDF, with diagrams and formulas drawn, several page styles and a live preview; PDFs are typeset by Fresh itself. See Exporting (#4019)
+  - Lean 4 support - syntax highlighting, the lake serve language server, and proof checks for Lean code blocks in compose mode (#3982, #3984)
+  - Themes can auto-hide scrollbars and split dividers, turn off the ~ past end of file, and extend the gutter to the bottom of the pane (#3975)
+  - Pane maximize and close buttons are spaced apart and themeable (#3929, reported by @hossamdash; #3992)
+  - Settings: a Reset button on each changed setting replaces the footer's Reset (#3978)
+  - Ctrl+Right-Click is a rebindable mouse binding, so plugins' mouse_click hooks receive it when it's unbound (#3932, reported by @milanpanic2; #3994)
+  - --locale is remembered for later starts (#4006)
+  - More plugins translated - dashboard, flash, k8s-workspace, rust-lsp and workboard (#3997)
+  - Plugin API additions - an image widget, scrolling columns, binary file read/write, text typesetting, and editor.getRenderedRows() (#3969, #4019)
+
+  Bug Fixes
+  - Full-sync and universal LSP servers stay in step with edits - they receive every change and save, their diagnostics no longer go stale, and two servers sharing a name each keep their own capabilities (#3970, reported by @FreeHarry; #3995)
+  - LSP semantic colours no longer flash back to grammar colours while typing (#3933, reported by @milanpanic2; #3993)
+  - Emoji with a variation selector (e.g. ⚠️) lay out correctly - rulers, clicks, wrapping, panels, popups and tab labels no longer shift by a column (#3956, reported by @brunnerh; #3996)
+  - fresh --diff fixes - the + button no longer opens stray tabs, and both sides are named when the tab bar auto-hides (#3960, #3961, reported by @Korkman; #3991)
+  - Dev containers on Windows hosts - LSP paths under a mounted subfolder are correct, the terminal tab is named for the container, and the build log follows its output (#3963; #3965, #3968)
+  - Package manager fixes - a failed install or upgrade restores the previous version, a same-named package from another source is refused, language packs apply their settings and LSP to their files, and fresh init theme writes a usable theme (#3967)
+  - Clicking a selected top-level row's arrow in a sidebar tree folds it, e.g. in Markdown Contents (#3828, reported by @MuellerSeb; #3971 by @aksbhaskar)
+  - A file still being written opens editable and complete - e.g. a commit's diff in Git Log no longer opens read-only or misses appended text (#4000)
+
+  Internals
+  - Faster editor startup and per-frame conceal/wrap work; test reliability fixes (#3957, #3966, #3989)
+  - AUR package builds again (#3985; #3986 by @magicdude4eva)
+ReleaseNotesUrl: https://github.com/sinelaw/fresh/releases/tag/v0.5.13
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
