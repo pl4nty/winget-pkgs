@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: control-theory.gonzo
+PackageVersion: 0.5.2
+PackageLocale: en-US
+Publisher: control-theory
+PublisherUrl: https://github.com/control-theory
+PublisherSupportUrl: https://github.com/control-theory/gonzo/issues
+PackageName: Gonzo
+PackageUrl: https://github.com/control-theory/gonzo
+License: MIT
+LicenseUrl: https://github.com/control-theory/gonzo/blob/HEAD/LICENSE
+ShortDescription: Gonzo! The Go based TUI log analysis tool
+Tags:
+- ai
+- golang
+- logs
+- ollama
+- openai
+- opentelemetry
+- otel
+- otlp
+- terminal
+- tui
+ReleaseNotes: |-
+  Highlights
+
+  Fixes
+  - Built-in skins (dracula, nord, matrix, ...) now load without copying them to ~/.config/gonzo/skins/; a user file with the same name still overrides (#176)
+  - loki-batch: batch expansion no longer drops every log line after the first in a stream (#188)
+  - Custom formats: an unclosed [ in a field path no longer hangs gonzo (#187)
+  - Web dashboard: fixed a data race in the log summary when no AI provider is configured (#186)
+
+  Dependencies
+  - Go dependency group bump, 5 updates (#185)
+
+  Changelog
+  - e6651ae: Bump the go-deps group with 5 updates (#185) (@dependabot[bot])
+  - d5a3ce2: fix(engine): hold read lock during generateStatisticalSummary in QuerySummary (#186) (@751836594)
+  - 4d46b41: fix(formats): avoid infinite loop on unclosed bracket in parseJSONPath (#187) (@751836594)
+  - e3c29cb: fix(formats): pass current path segment to reconstructStructure in expandPath (#188) (@751836594)
+  - 4922d88: fix(tui): load built-in skins without copying them to the config dir (#176) (@Manoj7ar)
+ReleaseNotesUrl: https://github.com/control-theory/gonzo/releases/tag/v0.5.2
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/control-theory/gonzo/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
