@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Hetman.InternetSpy
-PackageVersion: '4.4'
+PackageVersion: '4.5'
 InstallerType: nullsoft
 Scope: machine
 InstallModes:
@@ -11,7 +11,7 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: Hetman Internet Spy
-ReleaseDate: 2026-10-09
+ReleaseDate: 2026-12-02
 AppsAndFeaturesEntries:
 - ProductCode: Hetman Internet Spy
 InstallationMetadata:
@@ -19,6 +19,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://hetmanrecovery.com/download/hetman_internet_spy.exe
-  InstallerSha256: B942EFB71B410E0A30A193CFE72C978B3B106BF6D2EFF75433F6D5C55CC88947
+  InstallerSha256: 05C6C5392DC82100BD39859BA6F9EC2796834394B16B5E1F3EE36C4B585F64F3
 ManifestType: installer
 ManifestVersion: 1.28.0
