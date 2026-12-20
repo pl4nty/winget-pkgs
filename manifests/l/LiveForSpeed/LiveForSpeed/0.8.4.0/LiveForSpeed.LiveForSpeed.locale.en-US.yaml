@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LiveForSpeed.LiveForSpeed
+PackageVersion: 0.8.4.0
+PackageLocale: en-US
+Publisher: Live for Speed
+PackageName: Live for Speed
+PackageUrl: https://www.lfs.net/
+License: Proprietary (Demoware)
+Copyright: © Live for Speed
+ShortDescription: A serious racing simulator. No arcade modes, no steering aids - YOU have to do the driving.
+Moniker: lifeforspeed
+Tags:
+- car
+- driving
+- driving-simulator
+- drivingsimulator
+- formula-1
+- formula-one
+- formula1
+- formulaone
+- games
+- racing
+- rallycross
+- videogame
+PurchaseUrl: https://www.lfs.net/shop/licenseselect
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
