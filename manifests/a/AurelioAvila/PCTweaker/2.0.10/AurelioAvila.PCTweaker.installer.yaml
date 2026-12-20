@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AurelioAvila.PCTweaker
+PackageVersion: 2.0.10
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://dl.pctweaker.app/pc-tweaker/v2.0.10/pc-tweaker-app_2.0.10_x64-setup.exe
+  InstallerSha256: 3FF53A232FCE859969F1D02FFFFBC94ADC31866C699DA5F70909A96FDD292187
+  InstallerSwitches:
+    Silent: /S
+  ProductCode: PC Tweaker
+  AppsAndFeaturesEntries:
+  - ProductCode: PC Tweaker
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\PC Tweaker'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://dl.pctweaker.app/pc-tweaker/v2.0.10/pc-tweaker-app_2.0.10_x64_en-US.msi
+  InstallerSha256: C2CE5DF858DF2664CB5C59F944E42E2233D73ACDA088A85D208E52B72AC067FB
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{CDBC2B2D-14A9-4AE3-ACD2-8778D967449E}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{CDBC2B2D-14A9-4AE3-ACD2-8778D967449E}'
+    UpgradeCode: '{8D2CADB9-D0FC-51AC-989D-06B9BDCE5614}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\PC Tweaker'
+ManifestType: installer
+ManifestVersion: 1.28.0
