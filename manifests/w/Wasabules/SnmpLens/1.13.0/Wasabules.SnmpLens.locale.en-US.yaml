@@ -1,0 +1,68 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.13.0
+PackageLocale: en-US
+Publisher: Wasabules
+PublisherUrl: https://snmplens.com/
+PublisherSupportUrl: https://github.com/SnmpLens/SnmpLens/issues
+Author: Geoffrey Lecoq
+PackageName: SnmpLens
+PackageUrl: https://snmplens.com/
+License: MIT
+LicenseUrl: https://github.com/SnmpLens/SnmpLens/blob/main/LICENSE
+ShortDescription: Free SNMP MIB browser, trap receiver and alert router. Walk devices over v1, v2c and v3, edit MIBs with diagnostics, chart OIDs and route alerts to syslog, a webhook or email.
+Description: SnmpLens is an open-source SNMP MIB browser for Windows, macOS and Linux, in a single native binary with no runtime and no agent. It walks and sets OIDs over SNMPv1, v2c and v3, renders conceptual tables as tables by splitting the INDEX per RFC 2578, receives traps and INFORMs, charts polled OIDs over time, and routes alerts to syslog over UDP, TCP or TLS, to a webhook, or to email. It also finds and fetches the vendor MIBs a library lacks from public collections, and runs simulated SNMP devices to practise and test against.
+Moniker: snmplens
+Tags:
+- mib
+- mib-browser
+- mib-editor
+- network-monitoring
+- snmp
+- snmp-simulator
+- snmpv3
+- trap-receiver
+ReleaseNotes: |-
+  What's new in v1.13.0
+
+  Features
+  - IP scanner. A new view of the Network tab, beside the discovery, finds every host on a range, whether or not it speaks SNMP.
+    - Each address gets an echo request and a TCP connection to the ports you choose. A host is listed when either is answered, a refused connection included, since only a host sends the reset.
+    - Each host is shown with its name (reverse DNS), MAC address, round trip, TTL and open ports, as it answers.
+    - It reads prefixes, spans (10.0.0.10-50) and lists, IPv4 or IPv6, up to 65 536 addresses, and offers this machine's own network first.
+    - Add one host or all of them to the targets, or export the list to CSV. Anonymous Mode masks the addresses, names and MACs.
+    - In the native window only.
+  - Ping options. In the native window, the ping lists each echo as soon as it is answered or lost, with the statistics updated as it goes.
+    - A number of echoes up to 100, or until stopped.
+    - The interval (200 ms to 5 s) and each echo's timeout (500 ms to 10 s).
+    - The size, as ping -s counts it, and on Linux "don't fragment" for MTU tests: an echo too large for the path is said to be too big to send unfragmented.
+    - Or TCP connections timed to a port, for a host whose firewall drops ICMP.
+  - A context menu in the MIB editor's text. In the native window, right-click in the text or press Shift+F10. It offers only what applies to the name there:
+    - go to its definition (also F12), in the file or by opening the module that defines it;
+    - copy its OID, show it in the MIB tree, GET or WALK it;
+    - fix or mute the problem at that place;
+    - highlight every place the name is written;
+    - undo, redo, cut, copy, paste, select all, find and go to a line;
+    - comment or uncomment lines, also with Ctrl+/.
+  - RFC1213-MIB ships with the standard MIBs. 3 361 modules of the MIB index import from it. A vendor MIB importing the route table, the at or egp groups or MIB-II's counters from RFC1213-MIB stayed in error until the module was fetched. It is now loaded beside IF-MIB, IP-MIB and the others, and changes none of their objects.
+
+  Fixes
+  - The MIB editor said that ipRouteDest imported from RFC1213-MIB "resolves to nothing, whichever MIBs are loaded". RFC1213-MIB defines it: the error now names the module a name needs, and says nothing once it is loaded.
+  - Native window:
+    - Settings › General did not save the theme chosen.
+    - The MIB editor kept the file list, the verdicts, the completion and the open file's analysis from before a MIB load (Reload All MIBs, the Library, a fetch) until a restart. It now reads them again after every load.
+    - Reload All MIBs now lists the folders again before loading, so a file added to an added folder is loaded without reopening the section.
+    - The busy icon now turns while something is under way, as in the classic window.
+    - The header's status (the trap listener, the simulator, the version) is centred, as in the classic window.
+  - The macOS disk image is created with an explicit size: v1.12.0's first macOS build had run out of space in it.
+
+  Under the hood
+  - The site's demo, SnmpLens compiled to WebAssembly, is rebuilt with this release.
+  - The site shows the download count again, and the README is up to date with versions 1.10 to 1.12.
+ReleaseNotesUrl: https://github.com/SnmpLens/SnmpLens/releases/tag/v1.13.0
+Documentations:
+- {}
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
