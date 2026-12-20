@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 6.77.0
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebcli-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebCLI
+PackageUrl: https://docs.nebcore.ai/nebcli
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+ShortDescription: Command-line tool for the NebCore platform that brokers short-lived cloud, cluster, and code-host credentials.
+Description: NebCLI is the single command-line tool for working with the NebCore platform from your terminal. You sign in once, and NebCLI then hands short-lived credentials to the standard tools you already use, including aws, kubectl, helm, and git. It never creates or stores a long-lived secret. When a task needs cloud, cluster, registry, or code-host access, NebCLI requests a short-lived credential, writes it where the matching standard tool already looks, and steps aside. NebCLI also validates Helm charts against platform rules before they merge, sets up and inspects clusters from a written description, and runs a self-check that diagnoses sign-in and connectivity problems.
+Moniker: nebcli
+Tags:
+- aws
+- cli
+- credentials
+- developer-tools
+- devops
+- helm
+- kubernetes
+- nebcore
+ReleaseNotes: |-
+  Breaking changes
+  - nebcli admin oidc setup-aws now refuses --output-dir, which it never read; it reads the issuer files from --oidc-secrets-dir, and --output-dir is a flag of nebcli admin oidc generate and download only.
+
+  Features
+  - nebcli automation data-migration gate runs an application data migration command with its output discarded and prints one line of counts, checksums and declared error codes.
+  - nebcli login connects the Gemini CLI to NebCore memory and NebGuard, like Claude Code and Codex.
+  - nebcli github publish in an agent run now publishes a change to its GitHub Actions files when the run's task grant allows that write, and refuses it otherwise.
+  - nebcli github publish publishes the checked-out branch, merge commits included, so its commits reach GitHub signed as the platform App.
+  - In a platform run, nebcli github publish writes the branch with the run's own repository grant instead of the person's sign-in.
+  - On-prem stand-up refuses a host with less than 64 GB of memory or fewer than 12 CPUs, naming what the host has and what to add.
+  - On a VM, the host check reads the router's MAC address and refuses a VM on its hypervisor's NAT or host-only network, naming the bridged adapter setting.
+  - Cluster bootstrap proves the LAN router answers the gateway address kube-vip holds and stops with the fix when it does not.
+
+  Bug Fixes
+  - A host safeguard that was stopped at its time limit now runs again on its next due time instead of failing at once.
+  - Helm addon-maps keeps each kind the primary roots file declares under retiringKinds in the primary platform project, so Argo CD still prunes the objects of a kind no root renders any more.
+  - Bootstrapping a management cluster no longer installs the retired release verification add-on; Argo Rollouts analysis runs check each release instead.
+  - nebcli memory setup --host codex keeps the hook and folder approvals Codex saves inside its block instead of refusing with managed configuration changed, and a real edit of its server names the file and the step that clears it.
+  - A rerun of the on-prem control plane step now removes a control-plane taint or load balancer exclusion an earlier failed attempt left on the node and sets its add-on label, and a failed taint or label change fails the step instead of being ignored.
+  - nebcli github publish in a run names a commit GitHub holds on any branch by its SHA instead of sending it again as a new commit.
+  - Host safeguards on an on-prem node now keep the rootkit scanner's listed backdoor ports out of the ports outbound connections use, so the daily rootkit scan no longer fails when a connection happens to take one of them.
+  - nebcli tenant member disable now says that a disable ends every platform link the member holds, as a removal does, and enable says that only sign-in comes back.
+  - Cancelling a NebPilot run now needs a reason, and a missing or blank one is refused before anything is sent.
+  - The host patch report counts a security update of a held package or of a held GPU driver set package as held, not as a pending security update.
+  - runtime-provision no longer fails a launch with exit 255 or 1 when a GitHub grant confirms late, names many repositories or is slow to write on a busy node.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebcli-dist/releases/tag/v6.77.0
+Documentations:
+- DocumentLabel: Authentication
+  DocumentUrl: https://docs.nebcore.ai/nebcli/authentication
+- DocumentLabel: Commands
+  DocumentUrl: https://docs.nebcore.ai/nebcli/commands
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebcli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
