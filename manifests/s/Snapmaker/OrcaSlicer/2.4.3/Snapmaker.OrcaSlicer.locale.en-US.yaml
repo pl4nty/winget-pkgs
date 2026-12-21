@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Snapmaker.OrcaSlicer
+PackageVersion: 2.4.3
+PackageLocale: en-US
+Publisher: Snapmaker
+PublisherUrl: https://www.snapmaker.com/
+PublisherSupportUrl: https://support.snapmaker.com/
+Author: Snapmaker
+PackageName: Snapmaker Orca Slicer
+PackageUrl: https://www.snapmaker.com/snapmaker-orca
+License: GNU General Public License v3.0
+LicenseUrl: https://github.com/Snapmaker/OrcaSlicer/blob/HEAD/LICENSE.txt
+Copyright: Copyright (c) Snapmaker
+ShortDescription: Snapmaker Orca Slicer is a slicing software optimized for Snapmaker 3D printers, based on OrcaSlicer, offering advanced control, customization, and high-quality print preparation.
+ReleaseNotes: |-
+  New Features
+  1. Added global statistics for total filament usage in the multi-plate slicing.
+  Before
+  Now
+
+  Improvements
+  1. Startup update prompt now supports displaying images and text together.
+  Before
+  Now
+  2. Improved G-code generation speed.
+
+  Bug Fixes
+  1. Fixed an issue on Linux where switching the software language to a non-Chinese/non-English option caused an abnormality.
+  2. Fixed an issue where disabling "Wall Gap" caused the Z-axis to descend before traveling to the Prime Tower after a tool change, leading to material buildup and stringing on the build plate.
+  3. Fixed unnecessary load/retract actions during tool changes at the build plate edge in same-material multi-color printing.
+
+  新增功能
+  1. 多盘切片面板新增耗材总用量全局统计信息。
+  Before
+  Now
+
+  体验优化
+  1. 软件启动时的更新提示支持同时展示图片和文字。
+  Before
+  Now
+  2. 提升 Gcode 生成速度。
+
+  问题修复
+  1. 修复在Linux平台切换软件语言为非中英文时，切换后出现异常的问题。
+  2. 修复关闭“外墙缺口”选项时会导致取到新头后先执行 Z 轴下降，后空驶到擦拭塔，导致在打印板上积料拉丝的问题。
+  3. 修复同材料多色打印时，床板边缘换头会产生多余的装填回抽的问题。
+ReleaseNotesUrl: https://github.com/Snapmaker/OrcaSlicer/releases/tag/v2.4.3
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/Snapmaker/OrcaSlicer/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
