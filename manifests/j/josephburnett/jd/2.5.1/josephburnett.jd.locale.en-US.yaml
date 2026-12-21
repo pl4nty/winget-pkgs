@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: josephburnett.jd
+PackageVersion: 2.5.1
+PackageLocale: en-US
+Publisher: Joseph Burnett
+PublisherUrl: https://github.com/josephburnett
+PublisherSupportUrl: https://github.com/josephburnett/jd/issues
+Author: Joseph Burnett
+PackageName: JSON diff and patch
+PackageUrl: https://github.com/josephburnett/jd
+License: MIT
+LicenseUrl: https://github.com/josephburnett/jd/blob/master/LICENSE
+Copyright: Copyright (c) 2016 Joseph Burnett
+CopyrightUrl: https://github.com/josephburnett/jd/blob/master/LICENSE
+ShortDescription: JSON diff and patch.
+Description: |
+  jd is a commandline utility and Go library for diffing and patching JSON and YAML values. It supports a native jd format (similar to unified format) as well as JSON Merge Patch (RFC 7386) and a subset of JSON Patch (RFC 6902). Try it out at http://play.jd-tool.io/.
+Moniker: jd
+Tags:
+- diff
+- json
+- patch
+- yaml
+ReleaseNotes: |-
+  Security release. Patches and diffs from untrusted input could crash or exhaust memory.
+  What's Changed
+  - Reject out of range list indexes in patches. A negative or very large index would panic. Reported and fixed by Ief Falot.
+  - Reject NaN and infinity when creating nodes. YAML .nan and .inf would panic on render.
+  - Reject paths longer than 10000 elements. A long path in a merge patch would overflow the stack.
+  - Stop copying the path at every level of merge patches.
+  - Coalesce JSON Patch adds in linear time.
+  - Bound Myers diff memory. Lists with an edit distance above 2047 now get a non-minimal diff.
+  - Compare with the same options when walking back the LCS table. A negative precision in a path option would panic.
+  - Remove dead debug logging from diff processors. Diffing deep objects was quadratic.
+ReleaseNotesUrl: https://github.com/josephburnett/jd/releases/tag/v2.5.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
