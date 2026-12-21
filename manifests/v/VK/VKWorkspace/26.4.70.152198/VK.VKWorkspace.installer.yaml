@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Dec/20
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: VK.VKWorkspace
-PackageVersion: 26.4.60.150847
+PackageVersion: 26.4.70.152198
 InstallerType: wix
 InstallModes:
 - silent
@@ -12,16 +12,16 @@ InstallerSwitches:
   SilentWithProgress: /qn
   InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
   Custom: REBOOT=ReallySuppress
-ProductCode: '{C772E11D-3996-4875-B31F-61628ED786FD}'
-ReleaseDate: 2026-11-03
+ProductCode: '{FAE2CB64-DD06-4A1D-8D3D-D9AFDEE014AB}'
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
-- ProductCode: '{C772E11D-3996-4875-B31F-61628ED786FD}'
+- ProductCode: '{FAE2CB64-DD06-4A1D-8D3D-D9AFDEE014AB}'
   UpgradeCode: '{9B255270-DC22-4E60-BE61-146374B1288A}'
 InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\VK WorkSpace'
 Installers:
 - Architecture: x64
   InstallerUrl: https://hb.bizmrg.com/vkteams-www/win/x64/vkworkspace.msi
-  InstallerSha256: A2CCEDC6BC8E452D1D57CF3FC2CE5DC10FC6C82A4055B11EC8B595872F61B208
+  InstallerSha256: 5F4275D1EB0AF47D05267D5200D9D36833913D94D462D1F476A77F9DE289D4DE
 ManifestType: installer
 ManifestVersion: 1.28.0
