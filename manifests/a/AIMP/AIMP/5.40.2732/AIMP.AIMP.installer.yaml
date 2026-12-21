@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AIMP.AIMP
+PackageVersion: 5.40.2732
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /AUTO /SILENT
+  SilentWithProgress: /AUTO
+  Upgrade: /UPDATE
+UpgradeBehavior: install
+FileExtensions:
+- aac
+- ac3
+- ape
+- cda
+- dts
+- flac
+- it
+- m4a
+- m4b
+- midi
+- mo3
+- mod
+- mp1
+- mp2
+- mp3
+- mpc
+- mtm
+- ofr
+- ogg
+- opus
+- rmi
+- s3m
+- spx
+- tak
+- tta
+- umx
+- wav
+- wma
+- wv
+- xm
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: AIMP
+Installers:
+- Architecture: x86
+  InstallerUrl: https://aimp.ru/files/desktop/builds/aimp_5.40.2732_w32.exe
+  InstallerSha256: B9AC647E6F479C80A68D69B1E14BA06434C5B6039A0EFA654AB653BA498795D3
+- Architecture: x64
+  InstallerUrl: https://aimp.ru/files/desktop/builds/aimp_5.40.2732_w64.exe
+  InstallerSha256: E9CAF24331C7D85A25A47DA1D97133F587A6B186CBBFE97F84582554697DEFA3
+ManifestType: installer
+ManifestVersion: 1.28.0
