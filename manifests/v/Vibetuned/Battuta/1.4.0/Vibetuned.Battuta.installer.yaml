@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Vibetuned.Battuta
+PackageVersion: 1.4.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: battuta
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- ProductCode: battuta
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\battuta'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vibetuned/battuta/releases/download/v1.4.0/battuta_1.4.0_x64-setup.exe
+  InstallerSha256: 8F6AD6CECBA101DAAAE55FF7BB7C7A5AB93A822E2E1F2B433C58F795EE50A837
+ManifestType: installer
+ManifestVersion: 1.28.0
