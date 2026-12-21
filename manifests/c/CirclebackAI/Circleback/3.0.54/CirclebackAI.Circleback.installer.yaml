@@ -1,8 +1,8 @@
-# Created using wingetcreate 1.28.1.0
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: CirclebackAI.Circleback
-PackageVersion: 3.0.53
+PackageVersion: 3.0.54
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -10,6 +10,7 @@ InstallModes:
 - silent
 UpgradeBehavior: install
 ProductCode: baffa12c-9c44-5c54-938b-0f0bab38132a
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
 - Publisher: Circleback
   ProductCode: baffa12c-9c44-5c54-938b-0f0bab38132a
@@ -18,6 +19,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://download.circleback.ai/windows/nsis/x64
-  InstallerSha256: F34EAC7DA2EC72A9A31BB75C2C43EC30F06B4048F1B20969698155ABB5F584EE
+  InstallerSha256: 4817994820468B7E153CE56500CE888B4BE2B2EE0BD631A13571771472AECB9A
 ManifestType: installer
 ManifestVersion: 1.28.0
