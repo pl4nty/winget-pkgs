@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PeterPawlowski.foobar2000.EncoderPack
+PackageVersion: 2026-12-18
+InstallerType: nullsoft
+ReleaseDate: 2026-12-18
+InstallationMetadata:
+  DefaultInstallLocation: -\foobar2000\encoders
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.foobar2000.org/downloads/Free_Encoder_Pack-2026-12-18.exe
+  InstallerSha256: 66CCB8A6B6129957CF3A10BF8FFCA0288D11378B27A4BDB1A8A43E0501B6813A
+ManifestType: installer
+ManifestVersion: 1.28.0
