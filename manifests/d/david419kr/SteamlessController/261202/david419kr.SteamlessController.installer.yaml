@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: david419kr.SteamlessController
+PackageVersion: '261202'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Nefarius.HidHide
+ProductCode: '{4E6FF864-969A-44C6-B4AC-848F22D5EF57}_is1'
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- DisplayVersion: '1.0'
+  ProductCode: '{4E6FF864-969A-44C6-B4AC-848F22D5EF57}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\SteamlessController'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/david419kr/steamless-controller-XB-PS-NS/releases/download/Build-261202/SteamlessController-Setup-261202.exe
+  InstallerSha256: B2B022B5A6802E9BF8DB878C036AF88A4F86003722413A57F0F6EF2161574283
+ManifestType: installer
+ManifestVersion: 1.28.0
