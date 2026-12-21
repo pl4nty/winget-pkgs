@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RSSNext.Folo
+PackageVersion: 1.19.0
+InstallerType: portable
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+Commands:
+- Folo
+ProductCode: Folo
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: Folo
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RSSNext/Folo/releases/download/desktop/v1.19.0/Folo-1.19.0-windows-x64.exe
+  InstallerSha256: 5F17BACABA296F74DC39D44109CD88C4F5EFF989499087A3D3A21A22FF5A0916
+ManifestType: installer
+ManifestVersion: 1.28.0
