@@ -1,0 +1,98 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WinDirStat.WinDirStat.Beta
+PackageVersion: .2.10.5.2026-12-19
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-12-20
+Installers:
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x86
+  InstallerType: msix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/beta/v.2.10.5/2026-12-19/WinDirStat_x86.msix
+  InstallerSha256: 69986A392B971E29C2F125F444E403F50ED07EFA6B18786AC1D1A9E66BA9CE4F
+  SignatureSha256: 1DABA14C4688397838DDA6A231F78197BC7F8D4F943F02A474A6791F5554DAAA
+  UpgradeBehavior: install
+  PackageFamilyName: WinDirStatTeam.WinDirStat_fwg4687h5hqam
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\WinDirStatTeam.WinDirStat_2.10.5.0_x86__fwg4687h5hqam'
+- Architecture: x86
+  InstallerType: wix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/beta/v.2.10.5/2026-12-19/WinDirStat-x86.msi
+  InstallerSha256: B6814BBD32676C104BA67A8F698876421DF1A3924FEC9DFD665B6494B2E64D6F
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{C1D2B03B-57EB-4665-9C0E-8FE3831962D2}'
+  AppsAndFeaturesEntries:
+  - Publisher: WinDirStat Team
+    DisplayVersion: 2.10.5.2543
+    ProductCode: '{C1D2B03B-57EB-4665-9C0E-8FE3831962D2}'
+    UpgradeCode: '{E211CCFB-D706-4919-B2FF-0F7F426EA27B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\WinDirStat'
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/beta/v.2.10.5/2026-12-19/WinDirStat_x64.msix
+  InstallerSha256: C128CF7747837042BA1F9D3EE1085DBE926263B47693B12B58D68E59AACCEDF1
+  SignatureSha256: 2DCA23F714A56A831FB905D67F9C260C0DE6DF7683335705C1DF815B3873FE34
+  UpgradeBehavior: install
+  PackageFamilyName: WinDirStatTeam.WinDirStat_fwg4687h5hqam
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\WinDirStatTeam.WinDirStat_2.10.5.0_x64__fwg4687h5hqam'
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/beta/v.2.10.5/2026-12-19/WinDirStat-x64.msi
+  InstallerSha256: D4631C20860E4880F0AC244A0676D9FA40EFB4E1E3761A09A83234C8A27C22B6
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{12E35753-B490-4FB8-B357-14A17127A561}'
+  AppsAndFeaturesEntries:
+  - Publisher: WinDirStat Team
+    DisplayVersion: 2.10.5.2543
+    ProductCode: '{12E35753-B490-4FB8-B357-14A17127A561}'
+    UpgradeCode: '{E211CCFB-D706-4919-B2FF-0F7F426EA27B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinDirStat'
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: arm64
+  InstallerType: msix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/beta/v.2.10.5/2026-12-19/WinDirStat_arm64.msix
+  InstallerSha256: D4F6FB3C370578F7834ED2F7C878BBE3CB3967233C7320C12ECD24C777C6FFFA
+  SignatureSha256: 9A1C7BD2546EB303B7D2AF45E887015E1BB00F8DDB749D4265E7E380D166D8FE
+  UpgradeBehavior: install
+  PackageFamilyName: WinDirStatTeam.WinDirStat_fwg4687h5hqam
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\WinDirStatTeam.WinDirStat_2.10.5.0_arm64__fwg4687h5hqam'
+- Architecture: arm64
+  InstallerType: wix
+  InstallerUrl: https://github.com/windirstat/windirstat/releases/download/beta/v.2.10.5/2026-12-19/WinDirStat-arm64.msi
+  InstallerSha256: AB27B5C4B811033F632B0C404A976371744AF692D6099E2FBB7E092A0E563092
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{00B2208A-1A00-4AFD-AC9C-6CB6C5718E12}'
+  AppsAndFeaturesEntries:
+  - Publisher: WinDirStat Team
+    DisplayVersion: 2.10.5.2543
+    ProductCode: '{00B2208A-1A00-4AFD-AC9C-6CB6C5718E12}'
+    UpgradeCode: '{E211CCFB-D706-4919-B2FF-0F7F426EA27B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinDirStat'
+ManifestType: installer
+ManifestVersion: 1.28.0
