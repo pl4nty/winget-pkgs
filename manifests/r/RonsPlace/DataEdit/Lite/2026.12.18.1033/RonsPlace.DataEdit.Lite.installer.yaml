@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RonsPlace.DataEdit.Lite
+PackageVersion: 2026.12.18.1033
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Rons Data Edit_is1
+AppsAndFeaturesEntries:
+- DisplayName: Rons Data Edit 2026.12.18.1033
+  ProductCode: Rons Data Edit_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://www.ronsplace.ca/contentproduct/data-edit/setup.exe
+  InstallerSha256: 0B8C95FAFD65F2B4A5875EEFEE415E58585890A04164B288ED8974156D3172A9
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Rons Place Software\Rons Data Edit'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://www.ronsplace.ca/contentproduct/data-edit/setup.exe
+  InstallerSha256: 0B8C95FAFD65F2B4A5875EEFEE415E58585890A04164B288ED8974156D3172A9
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Rons Place Software\Rons Data Edit'
+ManifestType: installer
+ManifestVersion: 1.28.0
