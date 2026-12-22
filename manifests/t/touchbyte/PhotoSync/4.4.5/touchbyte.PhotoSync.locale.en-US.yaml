@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: touchbyte.PhotoSync
+PackageVersion: 4.4.5
+PackageLocale: en-US
+Publisher: touchbyte GmbH
+PublisherUrl: https://www.photosync-app.com/
+PublisherSupportUrl: https://www.photosync-app.com/support.html
+PrivacyUrl: https://www.photosync-app.com/legal-notice.html
+Author: touchbyte
+PackageName: PhotoSync
+PackageUrl: https://www.photosync-app.com/
+License: Proprietary
+LicenseUrl: https://www.photosync-app.com/legal-notice.html
+Copyright: Copyright (c) touchbyte GmbH
+CopyrightUrl: https://www.photosync-app.com/legal-notice.html
+ShortDescription: Wirelessly transfer & backup your photos & videos.
+Description: Wirelessly transfer & backup your photos & videos.
+Moniker: photosync
+Tags:
+- android
+- backup
+- ios
+- photos
+- transfer
+- videos
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

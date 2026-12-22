@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: touchbyte.PhotoSync
+PackageVersion: 4.4.5
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Apple.Bonjour
+    MinimumVersion: 3.1.0.1
+ReleaseDate: 2026-08-31
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://www.photosync-app.com/tl_files/photosync/publish/win/photosync_setup.445/photosync_setup.exe
+  InstallerSha256: 49BD1087881811D6DF7E62ED6AD7D9AC08B60613643DEE765E13EC455EE67CE7
+  InstallerSwitches:
+    Custom: /NORESTART /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://www.photosync-app.com/tl_files/photosync/publish/win/photosync_setup.445/photosync_setup.exe
+  InstallerSha256: 49BD1087881811D6DF7E62ED6AD7D9AC08B60613643DEE765E13EC455EE67CE7
+  InstallerSwitches:
+    Custom: /NORESTART /ALLUSERS
+  ElevationRequirement: elevatesSelf
+ManifestType: installer
+ManifestVersion: 1.28.0
