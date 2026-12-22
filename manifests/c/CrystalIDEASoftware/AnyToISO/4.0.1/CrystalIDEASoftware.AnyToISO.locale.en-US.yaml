@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CrystalIDEASoftware.AnyToISO
+PackageVersion: 4.0.1
+PackageLocale: en-US
+Publisher: CrystalIDEA Software
+PackageName: AnyToISO
+License: Proprietary
+Copyright: Copyright © CrystalIDEA Software
+ShortDescription: Ultimate Optical Disk Imaging Utility / Extractor / ISO Creator.
+ReleaseNotesUrl: https://crystalidea.com/anytoiso/release-notes
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
