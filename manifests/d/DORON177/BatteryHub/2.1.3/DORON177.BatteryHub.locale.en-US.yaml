@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DORON177.BatteryHub
+PackageVersion: 2.1.3
+PackageLocale: en-US
+Publisher: DORON177
+PublisherUrl: https://github.com/DORON177
+PublisherSupportUrl: https://github.com/DORON177/battery-hub/issues
+PackageName: Battery Hub
+PackageUrl: https://github.com/DORON177/battery-hub
+License: MIT
+LicenseUrl: https://github.com/DORON177/battery-hub/blob/main/LICENSE
+Copyright: Copyright (c) 2026 DORON177
+ShortDescription: Live battery monitoring for wireless mice, keyboards, headsets and controllers on Windows.
+Description: Battery Hub reads the battery level of wireless HID peripherals — mice, keyboards, headsets and game controllers — and shows them on a single dashboard with a per-device indicator in the system tray and low-battery notifications. Devices with no known protocol can be set up through a guided calibration wizard that identifies which byte of the HID report carries the battery level, so support is not limited to a fixed list of models. Runs entirely locally and collects no user data.
+Moniker: battery-hub
+Tags:
+- battery
+- battery-monitor
+- bluetooth
+- headset
+- hid
+- keyboard
+- mouse
+- peripherals
+- system-tray
+- wireless
+ReleaseNotes: |-
+  Fourteen more devices and families, and a big round of fixes: alerts, charging, time left and devices that got stuck. Thank you to everyone who sent a report, and to Tsuki-07, serge-create and onkeld2313 for their code!
+  Tested on the real device
+  - AJAZZ AK820 Pro with the Jackrabbit QMK firmware, on its 2.4G dongle.
+  - CHERRY XTRFY K63W Pro on its USB cable (by Tsuki-07).
+  - Attack Shark G3 Pro on its receiver and cable (by serge-create).
+  - Confirmed by their owners: AirPods Max over Bluetooth (in steps of 10 %) and MCHOSE G7 Max on its receiver.
+
+  New devices (not confirmed on hardware yet, please tell us how yours does)
+  - Mice: Finalmouse UltralightX; Cosmic Byte Aether; G-Wolves HTX Mini; CHERRY XTRFY mice on their 1K receiver, and the M64 Wireless on its cable; Fantech KANATA WIRELESS WG9RD and other mice made by YXT; mice on the 1ea7:0067 receiver.
+  - Keyboard: MCHOSE G87 V2 on its 1K receiver.
+  - Headsets: Fractal Design Scape; MCHOSE S9 PRO.
+  - Controllers: ASUS ROG Raikiri II; GameSir G7 Pro on its 2.4G dongle in PC mode.
+
+  Fixed
+  - Starting: a damaged settings file no longer stops Battery Hub from starting; it goes back to the last good copy.
+  - Stuck devices: a device that got stuck while being read recovers without restarting the app.
+  - Alerts: no more low battery alerts from a level saved days ago. "Fully charged" now comes at 100 %, while still on the cable.
+  - Charging: a device could stay marked as charging with no charger.
+  - Time left: hours when a headset or controller was off no longer count. The history now keeps the full 7 days.
+  - Separate cards: two identical dongles without a serial number (by onkeld2313), and two Logitech devices on one Bolt receiver (not confirmed on hardware yet), each get their own card.
+  - Start with Windows stays off when you switch it off in Task Manager or Windows Settings.
+  - Tray panel opens next to the taskbar when that is at the top or side of the screen.
+  - MCHOSE V9 PRO with newer firmware, and Sony INZONE H9 / H7 when slow to answer.
+  - Rapoo VT9 PRO 4K, Rapoo MT760PRO and the NVIDIA SHIELD controller (not confirmed on hardware yet).
+
+  Changed
+  - Battery colours are the same everywhere: red up to 20 %, orange up to 45 %.
+  - Remove asks for a second click, because it also deletes the device's history.
+  - A card that can't be read says why in plain words.
+  - The missing Spanish, Chinese and Hebrew texts are translated, and screen readers get more labels.
+
+  Stay safe
+  Battery Hub never asks you to run commands. If a comment on an issue tells you to paste a PowerShell command, don't: it's malware. Download Battery Hub only from this Releases page or the Microsoft Store.
+ReleaseNotesUrl: https://github.com/battery-hub/battery-hub/releases/tag/v2.1.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
