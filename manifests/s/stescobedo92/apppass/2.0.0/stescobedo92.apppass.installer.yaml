@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: stescobedo92.apppass
+PackageVersion: 2.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: apppass.exe
+  PortableCommandAlias: apppass
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/stescobedo92/apppass/releases/download/v2.0.0/apppass-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 5276A7641BAFB3B93AFF4B160916982660F1018497F862CBA6EECCC2A5285D54
+ManifestType: installer
+ManifestVersion: 1.28.0
