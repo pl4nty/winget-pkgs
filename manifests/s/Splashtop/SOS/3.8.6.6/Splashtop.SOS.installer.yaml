@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Splashtop.SOS
+PackageVersion: 3.8.6.6
+InstallerType: portable
+ReleaseDate: 2026-12-16
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.splashtop.com/sos/SplashtopSOS.exe
+  InstallerSha256: 4A5DA52B4FE9932A3D1EEC616429F881D4B84519AA0CB40A3A4C51465D037C1F
+ManifestType: installer
+ManifestVersion: 1.28.0
