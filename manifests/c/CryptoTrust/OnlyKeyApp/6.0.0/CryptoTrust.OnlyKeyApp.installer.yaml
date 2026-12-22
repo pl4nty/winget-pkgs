@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CryptoTrust.OnlyKeyApp
+PackageVersion: 6.0.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: OnlyKey
+ReleaseDate: 2026-11-27
+AppsAndFeaturesEntries:
+- DisplayName: OnlyKey
+  ProductCode: OnlyKey
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\OnlyKey'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/trustcrypto/OnlyKey-App/releases/download/v6.0.0/OnlyKey_6.0.0.exe
+  InstallerSha256: B746ADCA98D0FD90E79F40A42159EB504F77BEF274C7FF5F5D905A763E7ECA6B
+ManifestType: installer
+ManifestVersion: 1.28.0
