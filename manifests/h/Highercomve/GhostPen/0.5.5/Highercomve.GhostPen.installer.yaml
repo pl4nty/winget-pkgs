@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Highercomve.GhostPen
+PackageVersion: 0.5.5
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: dev.ghostpen.Oriel
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: dev.ghostpen.Oriel
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\GhostPen'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/highercomve/GhostPen/releases/download/v0.5.5/ghostpen-0.5.5-setup.exe
+  InstallerSha256: 42AC00133C1F4C5A053F525220FDA957DFD4C1770845EDF3B169122215B19438
+ManifestType: installer
+ManifestVersion: 1.28.0
