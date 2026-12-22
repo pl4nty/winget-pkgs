@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ArmagetronAdvanced.ArmagetronAdvanced
+PackageVersion: 0.2.9.3.1
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Armagetron Advanced
+ReleaseDate: 2026-10-08
+AppsAndFeaturesEntries:
+- ProductCode: Armagetron Advanced
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Armagetron Advanced'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://launchpad.net/armagetronad/0.2.9/0.2.9.3.1/+download/armagetronad-0.2.9.3.1.win32.exe
+  InstallerSha256: C4124711021FD421F32E12AE963132FF0A48E90C92DF3A426D44C2678EF14F32
+ManifestType: installer
+ManifestVersion: 1.28.0
