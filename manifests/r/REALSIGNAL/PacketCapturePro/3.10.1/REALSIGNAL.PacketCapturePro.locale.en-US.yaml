@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: REALSIGNAL.PacketCapturePro
+PackageVersion: 3.10.1
+PackageLocale: en-US
+Publisher: REALSIGNAL PTE. LTD.
+PublisherUrl: https://github.com/REALSIGNAL
+PublisherSupportUrl: https://github.com/REALSIGNAL/packet-capture-pro-app/issues
+PackageName: Packet Capture Pro
+PackageUrl: https://github.com/REALSIGNAL/packet-capture-pro-app
+License: Proprietary
+ShortDescription: HTTP/HTTPS packet capture and API debugging proxy
+Tags:
+- android-app
+- capture
+- debugging-tool
+- desktop-app
+- http
+- https
+- ios-app
+- packetcapture
+- websocket
+ReleaseNotes: |-
+  Windows & macOS
+
+  What's New
+  - ✨ [OPT] Added custom filters to the data list so you can find the records you need faster.
+  - ✨ [OPT] Refreshed the home screen for a cleaner, easier browsing experience.
+
+  更新内容
+  - ✨ [OPT] 数据列表新增自定义筛选，支持按需设置筛选条件，快速查找所需数据。
+  - ✨ [OPT] 优化首页视觉样式，提升首页浏览体验。
+ReleaseNotesUrl: https://github.com/REALSIGNAL/packet-capture-pro-app/releases/tag/v3.10.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
