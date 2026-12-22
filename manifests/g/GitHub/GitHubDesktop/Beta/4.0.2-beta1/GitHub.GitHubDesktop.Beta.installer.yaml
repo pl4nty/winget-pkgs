@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GitHub.GitHubDesktop.Beta
+PackageVersion: 4.0.2-beta1
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-x64.msi
+  InstallerSha256: BB785C2049B90B82AFEE499B9BA6BAFAA05260B495DE5EF05126FEFC53E4905C
+  ProductCode: '{E013410D-0232-4F4A-B232-3BC3488862D1}'
+  AppsAndFeaturesEntries:
+  - DisplayName: GitHub Desktop Deployment Tool
+    DisplayVersion: 4.0.2.0
+    ProductCode: '{E013410D-0232-4F4A-B232-3BC3488862D1}'
+    UpgradeCode: '{00D8E2EE-13EA-5BEB-87F0-70EFC46A7D4A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\GitHub Desktop Deployment'
+- Architecture: x64
+  InstallerType: exe # Squirrel
+  Scope: user
+  InstallerUrl: https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-x64.exe
+  InstallerSha256: 14C03FD0B60F89CCA8DEC4E19174EEFFF065B8EE7B1704D30857AD5243F866A9
+  InstallerSwitches:
+    Silent: --silent /s
+    SilentWithProgress: --silent /s
+  ProductCode: GitHubDesktop
+  AppsAndFeaturesEntries:
+  - DisplayName: GitHub Desktop
+    ProductCode: GitHubDesktop
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\GitHubDesktop'
+- Architecture: arm64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-arm64.msi
+  InstallerSha256: EF0B551148905477CC42D0A38DDA2BA5CB64448B04712804FAC53B2B0705CD34
+  ProductCode: '{24E95B62-B72F-40F6-BD5A-09AF8716C56B}'
+  AppsAndFeaturesEntries:
+  - DisplayName: GitHub Desktop Deployment Tool
+    DisplayVersion: 4.0.2.0
+    ProductCode: '{24E95B62-B72F-40F6-BD5A-09AF8716C56B}'
+    UpgradeCode: '{00D8E2EE-13EA-5BEB-87F0-70EFC46A7D4A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\GitHub Desktop Deployment'
+- Architecture: arm64
+  InstallerType: exe # Squirrel
+  Scope: user
+  InstallerUrl: https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-arm64.exe
+  InstallerSha256: D3CE84C25B0F9A7DC64CA58C71FA6A2AA4C9E9E8D7385616FD834877FD1F1035
+  InstallerSwitches:
+    Silent: --silent
+    SilentWithProgress: --silent
+  ProductCode: GitHubDesktop
+  AppsAndFeaturesEntries:
+  - DisplayName: GitHub Desktop
+    ProductCode: GitHubDesktop
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\GitHubDesktop'
+ManifestType: installer
+ManifestVersion: 1.28.0
