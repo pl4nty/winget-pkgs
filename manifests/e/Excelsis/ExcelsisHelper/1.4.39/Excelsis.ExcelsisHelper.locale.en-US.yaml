@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Excelsis.ExcelsisHelper
+PackageVersion: 1.4.39
+PackageLocale: en-US
+Publisher: Excelsis contributors
+PublisherUrl: https://github.com/simonsystem609
+PublisherSupportUrl: https://github.com/simonsystem609/ExcelsisHelper/issues
+PackageName: Excelsis Helper
+PackageUrl: https://simonsystem609.github.io/ExcelsisHelper/
+License: GPL-3.0-only
+LicenseUrl: https://github.com/simonsystem609/ExcelsisHelper/blob/excelsis-helper-v1.4.33/LICENSE
+ShortDescription: Local Windows workflow companion for SOLIDWORKS.
+Description: |-
+  Open-source SOLIDWORKS workflow helper with local document tools, automation,
+  thumbnails, and manufacturing utilities. Requires SOLIDWORKS for CAD features.
+  The installer and macros are unsigned. Review the release notes before installing.
+Moniker: excelsishelper
+Tags:
+- cad
+- solidworks
+- workflow
+ReleaseNotes: |-
+  Excelsis Helper 1.4.39 improves search and adds reference-only ERP file links.
+  - Recents and Doc Search rank direct filename and folder matches first. Both can
+    queue a reference for an existing ERP file-link inbox on the mapped share.
+    The inbox path and user start blank and are set in Settings.
+  - A standalone CAM copy macro saves numbered part copies. The BOM macros add
+    localized weldment cut lists and stock plans. DXF export uses evaluated
+    geometry, and macro output folders use Unicode-aware opening.
+  - CAD model export can create the configured inbox and retry supported GLB
+    exports under source and target safety checks.
+  - The public installer uses Electron 42.11.18 and includes both independently
+    rebuilt native utilities and nine bundled macros.
+  The installer is unsigned. Use SHA256SUMS.txt to verify the download. The
+  attached source archive contains the exact corresponding source. Offline tests
+  and package checks passed. Live SOLIDWORKS and ERP queue acceptance is pending.
+  ClamAV reports the same signature on this installer and the unchanged Electron
+  binary from upstream. The audit records the independent attribution checks.
+  Build, licensing and release audit
+ReleaseNotesUrl: https://github.com/simonsystem609/ExcelsisHelper/releases/tag/excelsis-helper-v1.4.39
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
