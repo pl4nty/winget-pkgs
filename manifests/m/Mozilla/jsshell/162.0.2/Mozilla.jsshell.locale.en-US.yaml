@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.jsshell
+PackageVersion: 162.0.2
+PackageLocale: en-US
+Publisher: Mozilla
+PackageName: jsshell
+License: MPLv2
+ShortDescription: The SpiderMonkey shell provides a command line interface to the JavaScript engine.
+Tags:
+- ionmonkey
+- javascript
+- js-shell
+- requirescmd
+- spidermonkey
+ReleaseNotes: |-
+  Fixed
+  - Fixed some right-to-left text, such as Hebrew and Arabic, appearing with its letters reversed on sites such as X and YouTube. (Bug 2104849)
+  - Fixed incoming WebRTC calls failing to connect in some web-based phone systems. (Bug 2106541)
+  - Fixed tabs crashing on some websites that use certain SVG text effects. (Bug 2103866)
+  - Fixed Firefox crashing when deleting a large number of history entries in the Library window. (Bug 1851430)
+  - Fixed some websites showing a blank page after a link was followed. (Bug 2104051)
+
+  Changed
+  - Streaming uploads with the Fetch API are temporarily disabled because some uploads could arrive empty. (Bug 2106544)
+
+  Unresolved
+  - Firefox may use excessive memory and then freeze or crash at startup when the Grammarly extension (version 8.941.0) is installed and a very large number of tabs are open. As a workaround until Grammarly releases a fix, start Firefox in Troubleshoot Mode and disable Grammarly from the Add-ons Manager.
+  - Reference link to 162.0.1 release notes.
+ReleaseNotesUrl: https://www.firefox.com/en-US/firefox/162.0.2/releasenotes/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
