@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HetoAndrade.VozDigitada
+PackageVersion: 1.12.2101
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+UpgradeBehavior: install
+ProductCode: '{E87FD3CC-491E-4BB9-B888-B2EF71D6FB0D}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{E87FD3CC-491E-4BB9-B888-B2EF71D6FB0D}_is1'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hetoandrade/hetoandrade.github.io/releases/download/vozdigitada-v1.12.2101/VozDigitada_Setup_v1.12.2101.exe
+  InstallerSha256: 2407BF7C512E0FF4DD8A614F0D09E6C02503BCCE8CB71DAE18BD7C14F8D4709B
+ManifestType: installer
+ManifestVersion: 1.28.0
