@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: netless-io.flat
+PackageVersion: 2.3.6
+PackageLocale: en-US
+Publisher: Agora
+PackageName: Flat
+License: https://github.com/netless-io/flat/blob/main/LICENSE
+ShortDescription: Project flat is the Web, Windows and macOS client of Agora Flat open source classroom.
+ReleaseNotes: |-
+  What's Changed
+  - Update README.md by @TripleTre in #2164
+  - feat: add flat ai speaking teacher features by @hqer927 in #2166
+
+  New Contributors
+  - @TripleTre made their first contribution in #2164
+ReleaseNotesUrl: https://github.com/netless-io/flat/releases/tag/v2.3.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
