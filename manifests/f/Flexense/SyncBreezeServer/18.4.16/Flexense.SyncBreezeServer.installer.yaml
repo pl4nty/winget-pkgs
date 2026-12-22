@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.SyncBreezeServer
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Sync Breeze Server
+ReleaseDate: 2026-11-11
+AppsAndFeaturesEntries:
+- ProductCode: Sync Breeze Server
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.syncbreeze.com/setups/syncbreezesrv_setup_v18.4.16.exe
+  InstallerSha256: 2856DFC7E1F52B94ABBF32F325FF33671A270B0A19C322FD1EA21D8210B02FA5
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Sync Breeze Server'
+- Architecture: x64
+  InstallerUrl: https://www.syncbreeze.com/setups_x64/syncbreezesrv_setup_v18.4.16_x64.exe
+  InstallerSha256: 998B6464927B5B43934DA32508C268804775A7062D9DCE1B63EF10E7152322DF
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Sync Breeze Server'
+ManifestType: installer
+ManifestVersion: 1.28.0
