@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Burnaware.BurnAwarePro
+PackageVersion: '19.7'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: BurnAware Professional_is1
+ReleaseDate: 2026-12-06
+AppsAndFeaturesEntries:
+- ProductCode: BurnAware Professional_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\BurnAware Professional'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.burnaware.com/downloads/burnaware_pro_19.7.exe
+  InstallerSha256: 1D5561ADBCDDE49A01923F446DC762F4DD71ABC79653FE4DBE0258B5C914CEB6
+- Architecture: x64
+  InstallerUrl: https://www.burnaware.com/downloads/burnaware_pro_19.7_x64.exe
+  InstallerSha256: E5B10749B7F5DD4603B5F054A77D5C6D2B687ACA177004CEB79B65B0A7067731
+ManifestType: installer
+ManifestVersion: 1.28.0
