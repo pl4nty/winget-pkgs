@@ -1,0 +1,62 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AdrienCros.Avash
+PackageVersion: 0.24.1
+PackageLocale: en-US
+Publisher: Adrien Cros
+PublisherUrl: https://github.com/AdrienAvalon
+PublisherSupportUrl: https://github.com/AdrienAvalon/avash/issues
+PackageName: Avash
+PackageUrl: https://github.com/AdrienAvalon/avash
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/AdrienAvalon/avash/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Adrien Cros
+CopyrightUrl: https://github.com/AdrienAvalon/avash/blob/main/LICENSE
+ShortDescription: Native, fast and secure SSH, RDP and VNC connection manager
+Description: Avash brings your SSH terminals, your Windows remote desktops (RDP), your VNC desktops, your serial consoles and your file transfers (SFTP) into a single native application. It reads and writes your ~/.ssh/config as it is, keeps passwords in the system credential store, verifies host keys for SSH and RDP before any credential leaves, shares a local folder as a drive on the remote desktop, and imports PuTTY and MobaXterm sessions. Built with Tauri 2 and Rust; requires the WebView2 runtime, shipped with Windows 10 and 11.
+Moniker: avash
+Tags:
+- mobaxterm
+- putty
+- rdp
+- rdp-client
+- remote-desktop
+- rust
+- sftp
+- ssh
+- ssh-client
+- tauri
+- terminal
+- vnc
+- vnc-client
+ReleaseNotes: |-
+  Avash 0.24.1
+
+  Sécurité
+  - RDP : un serveur ne peut plus arrêter la session en annonçant une image
+    immense. Une mise à jour bitmap de quelques octets, aux dimensions
+    annoncées de 65 535 pixels de côté, faisait réserver plusieurs gigaoctets
+    au processus RDP, qui s'arrêtait avec la session. Ces dimensions sont
+    désormais refusées avant toute réservation.
+  - RDP : un certificat de licence au module RSA nul ou trop court est
+    refusé ; un module nul arrêtait la connexion.
+  - Les traces de diagnostic RDP (AVASH_RDP_TRACE) ne contiennent plus les
+    secrets de l'échange de licence ni le cookie de reconnexion automatique :
+    des premiers elles ne gardent que la longueur, le second n'y paraît plus.
+  Vérifier un fichier téléchargé : sha256sum --ignore-missing -c SHA256SUMS depuis le dossier de téléchargement, et gh attestation verify <fichier> --repo AdrienAvalon/avash --signer-workflow AdrienAvalon/avash/.github/workflows/release.yml --source-ref refs/tags/v0.24.1 --deny-self-hosted-runners pour sa provenance. La nomenclature logicielle (SBOM, SPDX) est jointe et attestée elle aussi. Le rapport de vérification (avash-v0.24.1-verification.md) dit ce qui a été contrôlé sur ces fichiers : durcissement des binaires, avis de sécurité des dépendances, analyse antivirus. Mise à jour intégrée depuis une version installée, à la demande : pastille de version, ou « Vérifier les mises à jour » dans les Paramètres.
+
+  What's Changed
+  - chore(distribution): empreintes de la 0.24.0 by @AdrienAvalon in #121
+  - docs(readme): badge SonarCloud by @AdrienAvalon in #122
+  - ci: workflow Qualité réparé, palier de vérification rapide by @AdrienAvalon in #123
+  - test: cas que la campagne de mutation laissait passer by @AdrienAvalon in #124
+  - fix(rdp): bornes et secrets des copies portées, reports de correctifs amont by @AdrienAvalon in #125
+  - chore: régénération après une montée de dépendance, relevé de couverture by @AdrienAvalon in #126
+  - Avash 0.24.1 by @AdrienAvalon in #127
+ReleaseNotesUrl: https://github.com/AdrienAvalon/avash/releases/tag/v0.24.1
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/AdrienAvalon/avash/blob/main/README.en.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
