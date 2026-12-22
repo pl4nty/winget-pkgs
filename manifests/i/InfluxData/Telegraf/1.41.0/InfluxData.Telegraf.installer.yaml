@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: InfluxData.Telegraf
+PackageVersion: 1.41.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: telegraf-1.41.0\telegraf.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-12-14
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.influxdata.com/telegraf/releases/telegraf-1.41.0_windows_amd64.zip
+  InstallerSha256: 600528319D754731998E665FFA2BA51D4E17A82E2F4824C3686DEE3533CA0C32
+ManifestType: installer
+ManifestVersion: 1.28.0
