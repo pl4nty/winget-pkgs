@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HyperFetch.HyperFetch
+PackageVersion: 2.8.14
+PackageLocale: en-US
+Publisher: HyperFetch
+PublisherUrl: https://tanumay-deb.github.io/HyperFetch/
+PublisherSupportUrl: https://github.com/tanumay-deb/HyperFetch/issues
+PrivacyUrl: https://tanumay-deb.github.io/HyperFetch/privacy.html
+Author: Tanumay Goswami
+PackageName: HyperFetch
+PackageUrl: https://tanumay-deb.github.io/HyperFetch/
+License: MIT
+LicenseUrl: https://github.com/tanumay-deb/HyperFetch/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Tanumay Goswami
+ShortDescription: A download manager that fetches each file over many connections at once, with streaming video and torrents built in.
+Description: |-
+  HyperFetch splits a download across many connections, resumes where it stopped,
+  saves HLS streams and videos from web pages, and downloads torrents and magnets
+  without a second program. A browser extension for Chrome, Edge and Firefox hands
+  downloads to it. Free and open source; everything runs on this computer.
+Moniker: hyperfetch
+Tags:
+- download-manager
+- downloader
+- hls
+- m3u8
+- magnet
+- torrent
+- video-downloader
+ReleaseNotes: |-
+  Moving downloads
+  - "Move to…" can be cancelled: while a download moves, its menu has
+    Cancel move. What was copied so far is removed, and the download stays
+    where it was.
+  - An unfinished video can be moved too, even while it downloads: it
+    pauses, what it has downloaded goes with it, and it carries on in the
+    new folder. A video that cannot be stopped is left where it is, and
+    HyperFetch says so.
+  Fixes
+  - Several links dropped on the window as text, one per line, are added
+    one by one. They were added as one link that failed.
+  - Stream videos whose server sends each part without saying which bytes
+    it holds download again; 2.8.13 stopped at the first part.
+  Browser extension 1.9.10
+  Thumbnails
+  - Videos in a grid, such as the thumbnails on a channel page, now get the
+    small arrow instead of the full "Download" button, so it covers less of
+    the picture and gets less in the way of a preview. Before, only boxes
+    smaller than 360 x 200 got the arrow; now it is any under 480 x 270.
+ReleaseNotesUrl: https://github.com/tanumay-deb/HyperFetch/releases/tag/v2.8.14
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
