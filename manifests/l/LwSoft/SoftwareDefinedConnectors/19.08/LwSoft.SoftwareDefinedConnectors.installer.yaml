@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LwSoft.SoftwareDefinedConnectors
+PackageVersion: '19.08'
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: SDC_19.08x64_setup.exe
+Scope: machine
+ProductCode: '{45FF64ED-6E83-4CF9-A711-46179D30EC82}_is1'
+ReleaseDate: 2026-10-03
+AppsAndFeaturesEntries:
+- DisplayName: SDC19x64 version 19.08x64
+  DisplayVersion: 19.08x64
+  ProductCode: '{45FF64ED-6E83-4CF9-A711-46179D30EC82}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LwSoft\SDC19x64'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.lw-sdc.com/wp-content/uploads/SDC_19.08x64_setup.zip
+  InstallerSha256: BB7AE5C870CD69295DE4DA77D08EC7A92BED6E7012E044A26FB4231F216A9132
+ManifestType: installer
+ManifestVersion: 1.28.0

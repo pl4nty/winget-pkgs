@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LwSoft.SoftwareDefinedConnectors
+PackageVersion: '19.08'
+PackageLocale: en-US
+Publisher: LwSoft
+PackageName: Software Defined Connectors
+License: GLP
+ShortDescription: Set of programs for amateur radio station.
+ReleaseNotesUrl: https://www.lw-sdc.com/?page_id=79
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
