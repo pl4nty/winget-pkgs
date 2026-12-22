@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WinSCP.WinSCP.RC
+PackageVersion: 6.6.4-
+PackageLocale: en-US
+Publisher: Martin Prikryl
+Author: Martin Prikryl
+PackageName: WinSCP RC
+PackageUrl: https://winscp.net/
+License: GNU General Public License
+LicenseUrl: https://winscp.net/eng/docs/license
+ShortDescription: WinSCP is an open source free SFTP client, FTP client, WebDAV client, S3 client and SCP client for Windows. Its main function is file transfer between a local and a remote computer. Beyond this, WinSCP offers scripting and basic file manager functionality.
+Moniker: winscprc
+Tags:
+- ftp
+- ftps
+- s3
+- scp
+- sftp
+- webdav
+- winscp
+ReleaseNotesUrl: https://winscp.net/eng/docs/history#6.6.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
