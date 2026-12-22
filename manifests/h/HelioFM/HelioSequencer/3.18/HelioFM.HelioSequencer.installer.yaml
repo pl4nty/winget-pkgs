@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HelioFM.HelioSequencer
+PackageVersion: '3.18'
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-09-12
+Installers:
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Helio.exe
+  InstallerUrl: https://ci.helio.fm/helio-3.18-x32.zip
+  InstallerSha256: DB0C2D093FB2C6781B3397F516CAF923FB2C4BF5C112036535124E28840844A2
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Helio.exe
+  InstallerUrl: https://ci.helio.fm/helio-3.18-x64.zip
+  InstallerSha256: 6AEDDE6371A41F8FC2C45F48181694FD2C018501E760BAD8BDA02D3E4922A3C2
+- Architecture: neutral
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://ci.helio.fm/helio-3.18.exe
+  InstallerSha256: 1D3BF17C81AA2CD290D955AA01098E27A80C3B23D9802A97A8037EC3273A8445
+  UpgradeBehavior: install
+  ProductCode: '{E140D17C-F52A-4B2D-94BA-DA406EA9C4BF}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{E140D17C-F52A-4B2D-94BA-DA406EA9C4BF}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Helio'
+ManifestType: installer
+ManifestVersion: 1.28.0
