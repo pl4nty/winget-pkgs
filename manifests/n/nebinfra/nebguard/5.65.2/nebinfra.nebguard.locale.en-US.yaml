@@ -1,0 +1,64 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebguard
+PackageVersion: 5.65.2
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebguard-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebGuard
+PackageUrl: https://docs.nebcore.ai/nebguard
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebguard-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebguard-dist/blob/main/LICENSE
+ShortDescription: Policy-driven guardrails for AI coding agents and autonomous agents.
+Description: NebGuard sits between an AI coding agent and the actions it takes, such as running shell commands, editing files, pushing to git, and applying infrastructure changes. It checks each action against a library of rules at the moments that matter and responds in one of four ways. It allows the action, adds a guiding note, blocks the action before it runs, or injects context that keeps the agent on task. Rules are organized into six domains covering security, development, devops, itsm, ai-governance, and business. The same engine and the same rules run on a developer laptop and inside an agent pod in a cluster, and every decision is recorded so teams get an audit trail for compliance and security review.
+Moniker: nebguard
+Tags:
+- ai-agents
+- ai-governance
+- cli
+- coding-assistant
+- guardrails
+- nebcore
+- policy-engine
+- security
+ReleaseNotes: |-
+  Features
+  - While a repository's merge queue is paused or its main branch is failing, a push, pull request, GitHub Actions run or rerun that would start checks on a branch the merge queue builds is refused, and it passes again once the merge queue resumes and main is passing.
+  - An administrator of your organization can still start those checks when the command's reason marker names one of the emergency kinds the refusal lists, or a repair of main while main is only failing.
+  - While a repository's merge queue is paused or its main branch is failing, an administrator's merge or push that goes around the merge queue now passes only when its reason marker names one of the emergency kinds the refusal lists, or a repair of main while main is only failing.
+  - A merge that turns on auto-merge, or whose reason marker sits in a body, a quoted argument or another line, never goes around the merge queue.
+
+  Bug Fixes
+  - NebGuard prepares fewer patterns before it checks a command, so each check takes less processor time.
+  - A commit or pull request message file is now read from the folder the command moves to with cd or pushd, and a relative message file in a folder the guard cannot know is no longer read from the starting folder.
+  - A push that names no destination branch is judged by the branch your git configuration sends it to.
+  - A branch switch that a command negates, or that a stash branch or a GitHub checkout makes, is followed as the shell runs it.
+  - A push to a protected branch is refused however its options shorten --all or --mirror and however the branch name is spelled.
+  - A long text file read from a later line now shows the right line numbers where lines were left out.
+  - A rule that checks the commands a call runs now also checks the script an echo, printf or heredoc hands to a shell.
+  - A session now opens without waiting for the disk to flush, so starts on busy hosts are faster.
+  - A session whose record was cut short by a machine crash now opens again instead of refusing every start.
+  - A session write of scratch files into the shared memory folder is refused when your organization has rule bypass turned on; it is refused in both blocking modes, and a reason marker still passes.
+  - nebguard fp now says a false-positive report waits in your organization's console until an administrator shares it, unless your organization chose automatic sharing.
+  - Tool calls on busy hosts ask the disk to flush less often, because finished hook work is now cleaned up in shared commits.
+  - The local usage history again retires old sessions and projects and compacts itself, instead of failing every maintenance pass with "key required" and growing without bound.
+  - Writing a text or log file that quotes an error response call no longer draws the error detail leak warning, while the same call in code still does.
+  - A Python command that only searches text for a pattern mentioning the NebGuard folder now runs, while one that opens or changes that folder is still refused.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebguard-dist/releases/tag/v5.65.2
+Documentations:
+- DocumentLabel: Concepts
+  DocumentUrl: https://docs.nebcore.ai/nebguard/concepts
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebguard
+- DocumentLabel: Setup
+  DocumentUrl: https://docs.nebcore.ai/nebguard/setup
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
