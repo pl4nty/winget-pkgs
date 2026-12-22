@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: coldhighsun.AIUsageMonitor.Cli
+PackageVersion: 0.8.1
+PackageLocale: en-US
+Publisher: coldhighsun
+PublisherUrl: https://github.com/coldhighsun
+PublisherSupportUrl: https://github.com/coldhighsun/AIUsageMonitor/issues
+PackageName: AIUsageMonitor.Cli
+PackageUrl: https://github.com/coldhighsun/AIUsageMonitor
+License: MIT
+LicenseUrl: https://github.com/coldhighsun/AIUsageMonitor/blob/HEAD/LICENSE
+ShortDescription: Read-only CLI/WPF analytics for Claude Code's local usage data — usage reports, model breakdowns, and cost estimates without calling the Anthropic API.
+Tags:
+- ai
+- anthropic
+- claude
+- claude-code
+- cli
+- cost-tracking
+- dashboard
+- developer-tools
+- dotnet
+- usage-monitor
+ReleaseNotes: |-
+  What's Changed
+  - Bump the nuget-major group with 5 updates by @dependabot[bot] in #59
+  - Bump Microsoft.NET.Test.Sdk, xunit.runner.visualstudio and xunit.v3 by @dependabot[bot] in #60
+ReleaseNotesUrl: https://github.com/coldhighsun/AIUsageMonitor/releases/tag/v0.8.1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/coldhighsun/AIUsageMonitor/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
