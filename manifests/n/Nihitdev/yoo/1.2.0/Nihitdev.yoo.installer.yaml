@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nihitdev.yoo
+PackageVersion: 1.2.0
+InstallerType: portable
+Commands:
+- yoo
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nihitdev/yo-cli/releases/download/v1.2.0/yoo-windows-x86_64.exe
+  InstallerSha256: 050734848F2D5E3152FB9E250AB1D6D1DAE0CECCE0C36285E29526A657195E4C
+ManifestType: installer
+ManifestVersion: 1.28.0
