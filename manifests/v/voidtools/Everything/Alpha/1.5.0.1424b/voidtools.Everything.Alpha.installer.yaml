@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: voidtools.Everything.Alpha
+PackageVersion: 1.5.0.1424b
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: install
+ReleaseDate: 2026-10-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1424b.x86-Setup.exe
+  InstallerSha256: 4D4E951775FB35DB25D23EEEA11184A5EED72C76099BF555BDDCD76592877CB2
+- Architecture: x64
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1424b.x64-Setup.exe
+  InstallerSha256: CA2B380DA56FBBE4A52332EC451A5C88C36D98C795BE01F6F43730BB6DB86652
+ManifestType: installer
+ManifestVersion: 1.28.0
