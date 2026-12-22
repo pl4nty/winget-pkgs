@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Zenarmor.Zenarmor
+PackageVersion: 2.7.5
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  Silent: /qn
+  SilentWithProgress: /qb
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  Custom: /norestart
+UpgradeBehavior: install
+ProductCode: '{ADD3A9C7-7CD5-4E28-A713-BD149B1886D8}'
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- Publisher: Sunny Valley Cyber Security Inc.
+  ProductCode: '{ADD3A9C7-7CD5-4E28-A713-BD149B1886D8}'
+  UpgradeCode: '{CAB0814F-C6A4-58A3-9AA2-AB37BEDF2351}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Zenarmor'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://updates.zenarmor.net/desktop/Zenarmor_2.7.5_x86_64.msi
+  InstallerSha256: 1920E3642720C7E09F7F4F7F7A2E27B1BDE5E899AA6A0B45F8DC36652043BD17
+ManifestType: installer
+ManifestVersion: 1.28.0
