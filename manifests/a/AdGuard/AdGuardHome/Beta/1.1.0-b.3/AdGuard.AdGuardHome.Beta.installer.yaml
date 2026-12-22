@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AdGuard.AdGuardHome.Beta
+PackageVersion: 1.1.0-b.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: AdGuardHome\AdGuardHome.exe
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.1.0-b.3/AdGuardHome_windows_386.zip
+  InstallerSha256: DEF924B89E62EB23FF5E6D0B5CD637DCE0FBC41CA353CCEA0A575494ABE4E554
+- Architecture: x64
+  InstallerUrl: https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.1.0-b.3/AdGuardHome_windows_amd64.zip
+  InstallerSha256: C92B6B47C4FFE7192795FE130E808B90C8D5583FFF5BDF092A462878B1491AC2
+- Architecture: arm64
+  InstallerUrl: https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.1.0-b.3/AdGuardHome_windows_arm64.zip
+  InstallerSha256: E93E4FA872AD0A0AE28B84BD3C86884B3007F6DB0BAD66ABA94CBCDFF8673B25
+ManifestType: installer
+ManifestVersion: 1.28.0
