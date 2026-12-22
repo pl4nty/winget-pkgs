@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Meituan.TabbitBrowser.CN
+PackageVersion: 2.0.50.0
+InstallerType: exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+UpgradeBehavior: install
+Protocols:
+- http
+- https
+- mailto
+- tabbit-browser
+- tel
+- webcal
+FileExtensions:
+- htm
+- html
+- pdf
+- shtml
+- svg
+- webp
+- xht
+- xhtml
+ProductCode: Tabbit Browser
+ReleaseDate: 2026-12-14
+Installers:
+- Architecture: x64
+  InstallerUrl: https://releases.tabbit-ai.com/upgrade/windows/stable_x64_cn/Tabbit%20Browser_stable_x64_cn_2.0.50.exe
+  InstallerSha256: CA846B01A486B53D40DB847DEC441BCABB107390F23A1911E922EECD18DF8992
+ManifestType: installer
+ManifestVersion: 1.28.0
