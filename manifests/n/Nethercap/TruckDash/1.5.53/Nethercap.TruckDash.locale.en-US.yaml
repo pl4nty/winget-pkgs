@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Nethercap.TruckDash
+PackageVersion: 1.5.53
+PackageLocale: en-US
+Publisher: Nethercap
+PublisherUrl: https://github.com/Nethercap
+PublisherSupportUrl: https://github.com/Nethercap/truck-companion/issues
+PrivacyUrl: https://trucksim-dash.com/privacy.html
+Author: Nethercap
+PackageName: Truck Dash
+PackageUrl: https://trucksim-dash.com/
+License: MIT
+LicenseUrl: https://github.com/Nethercap/truck-companion/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nethercap (Truck Dash)
+ShortDescription: Free GPS and second screen dashboard for Euro Truck Simulator 2 and American Truck Simulator.
+Description: Truck Dash reads the game's telemetry on your PC and shows a live map with your route, speed, fuel, job and delivery time on a phone, tablet or second monitor through the browser. It works over the internet or on your own Wi-Fi without internet, needs no account and no admin rights, and installs the telemetry plugin for you. Free and open source (MIT).
+Moniker: truckdash
+Tags:
+- american-truck-simulator
+- ats
+- dashboard
+- ets2
+- euro-truck-simulator-2
+- gps
+- second-screen
+- telemetry
+- trucksim
+ReleaseNotes: |-
+  What's new
+  - Build my map: the map you build also marks the traffic lights and level crossings of each
+    junction, so the dashboard shows the next one under the turn ("Traffic light in 200 m"), as it
+    does with the maps it downloads.
+  - In-game overlay: under the turn and its lane arrows, the next traffic light and level crossing
+    with how far they are, as on the dashboard. The dashboard sends them; the setting that turns
+    them off there turns them off here too.
+  - In-game overlay: it can go on another monitor. In Setup, press Move and drag it off the game;
+    it stays where you leave it instead of snapping back. It still shows only while the game is in
+    front, and if that monitor is unplugged it goes back to the game.
+  - In-game overlay: the shortcut that shows and hides it can be any key. In Setup, click the
+    shortcut and press what you want: an F key on its own, or a letter or number with Ctrl, Alt or
+    Shift. The game sees the key too: F8 and F9 do nothing in ETS2 and ATS by default, F11 does.
+  Full history: CHANGELOG.md
+
+  Download
+  Built automatically by GitHub Actions from this tag (see the "Build client" workflow run for the full log).
+  SHA-256
+  - TruckDash-windows.zip: 2fb929708f39a36fc571f58ff9675a56cd3b6ce09f706ff99e7c5d88e2ad4c37
+  - TruckDash.exe: 3aa8fcde443fa642afa679c5f0502ca60fda5e22494ddd8912f45e03b244711d
+  TruckDash-MapBuilder-*.zip is optional: the client downloads it by itself, only if you use "Build my map" for map mods that are not on our servers. It is GPL-3.0 (built from truckermudgeon/maps with our patch; source in builder/).
+  Windows SmartScreen may warn about an unrecognized app because the executable is not code-signed: click "More info" → "Run anyway". Some antivirus engines flag the file for the same reason (an unsigned one-file PyInstaller executable that unpacks itself at startup) — it is a false positive; the source and this build log are public, and a code signing certificate for open source projects is in progress. The client is open source, needs no admin rights and never writes to the game or your saves.
+ReleaseNotesUrl: https://github.com/Nethercap/truck-companion/releases/tag/v1.5.53
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
