@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Magicsplat.TclTk
+PackageVersion: 1.18.0
+InstallerType: wix
+InstallerSwitches:
+  InstallLocation: APPLICATIONFOLDER="<INSTALLPATH>"
+ReleaseDate: 2026-06-30
+InstallationMetadata:
+  DefaultInstallLocation: Tcl8.6
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/magicsplat/files/magicsplat-tcl/tcl-8.6.18-installer-1.18.0-x86.msi/download
+  InstallerSha256: A4E150A79588D18E8C0FD0F81E35AAEEF27E2668B0E771623479A2D169117FD8
+  ProductCode: '{EECAF047-2AC8-4604-9BA0-5302E296ECC8}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{EECAF047-2AC8-4604-9BA0-5302E296ECC8}'
+    UpgradeCode: '{413F733E-BBB8-47C7-AD49-D9E4B039438C}'
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/magicsplat/files/magicsplat-tcl/tcl-8.6.18-installer-1.18.0-x64.msi/download
+  InstallerSha256: 0087660642D745630B6F017F4133CD9FEC55147C08177D168AD420417BB6A7A0
+  ProductCode: '{D2EF0B74-5936-47DB-A58B-12BBC886BD1A}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{D2EF0B74-5936-47DB-A58B-12BBC886BD1A}'
+    UpgradeCode: '{413F733E-BBB8-47C7-AD49-D9E4B039438C}'
+ManifestType: installer
+ManifestVersion: 1.28.0
