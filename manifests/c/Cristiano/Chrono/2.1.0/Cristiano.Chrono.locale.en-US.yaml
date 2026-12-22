@@ -1,0 +1,64 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Cristiano.Chrono
+PackageVersion: 2.1.0
+PackageLocale: en-US
+Publisher: Cristiano
+PublisherUrl: https://cristianobleve.com/
+PublisherSupportUrl: https://github.com/cristianobleve/chrono/issues
+Author: Cristiano Bleve
+PackageName: Chrono
+PackageUrl: https://github.com/cristianobleve/chrono
+License: MIT
+LicenseUrl: https://github.com/cristianobleve/chrono/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Cristiano Bleve
+ShortDescription: Issue tracking and project management desktop app for software teams.
+Description: |
+  Chrono is a lightweight, keyboard-first issue tracking and project management platform built for modern engineering teams.
+  Features:
+  - Low-memory standalone desktop runtime powered by Tauri 2 and WebView2 (under 45 MB idle RAM).
+  - Offline-first architecture with local SQLite database and background Supabase cloud sync.
+  - Native Model Context Protocol (MCP) server integration for automated AI agents and workflows.
+  - Interactive onboarding tour, global shortcuts, and custom desktop installer.
+Moniker: chrono
+Tags:
+- issue-tracker
+- mcp
+- productivity
+- project-management
+- rust
+- tauri
+ReleaseNotes: |-
+  Chrono v2.1.0
+  Release ufficiale di Chrono per desktop Windows x64 e web.
+
+  Novita principali
+  - Sincronizzazione unificata web/desktop: allineamento completo tra database SQLite locale e Supabase con supporto realtime.
+  - Archivio portatile (.chrono): esportazione e importazione completa del workspace in formato portatile.
+  - Interfaccia aggiornata: layout floating islands nell'app e nuovo sito editoriale con supporto bilingue EN/IT.
+  - Portale download e documenti legali: aggiunte le pagine /download, /privacy e /terms.
+  - Firma updater Tauri: pacchetti firmati con chiave Minisign per aggiornamenti automatici tramite latest.json.
+
+  Pacchetti di rilascio
+  ──────────────────────────┬──────────┬────────────────────────────────────────────
+  File                      │Dimensione│Descrizione
+  ──────────────────────────┼──────────┼────────────────────────────────────────────
+  Chrono_2.1.0_x64-setup.exe│6.04 MB   │Installer guidato NSIS per Windows 10/11 x64
+  ──────────────────────────┼──────────┼────────────────────────────────────────────
+  chrono_desktop.exe        │17.8 MB   │Versione portatile autonoma
+  ──────────────────────────┼──────────┼────────────────────────────────────────────
+  Chrono_2.1.0_x64_en-US.msi│8.88 MB   │Pacchetto MSI per installazioni gestite
+  ──────────────────────────┼──────────┼────────────────────────────────────────────
+  latest.json               │1 KB      │Manifest per aggiornamenti automatici Tauri
+  ──────────────────────────┼──────────┼────────────────────────────────────────────
+  SHA256SUMS.txt            │1 KB      │Checksum SHA256 di verifica
+  ──────────────────────────┴──────────┴────────────────────────────────────────────
+
+  Checksum SHA256
+  c068f800f45841ac6304e7db8481c58134866ad0788f71e62357a854300d8000 *Chrono_2.1.0_x64-setup.exe
+  23a3a377006f2bfce6e9c65946e7ebfe7863f47dc81a34948b5c809e69fec630 *chrono_desktop.exe
+  a06f65bb71701b43dd3ce707aead29955aec8be2f24e901cc0b844be667f81fb *Chrono_2.1.0_x64_en-US.msi
+ReleaseNotesUrl: https://github.com/cristianobleve/chrono/releases/tag/v2.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
