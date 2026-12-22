@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TERMINATORmdel101.MAUS
+PackageVersion: 0.8.8.1
+PackageLocale: en-US
+Publisher: Projet MAUS (open source)
+PublisherUrl: https://github.com/TERMINATORmdel101
+PublisherSupportUrl: https://sites.google.com/view/maus-help/accueil
+PrivacyUrl: https://github.com/TERMINATORmdel101/MAUS/blob/main/PRIVACY
+Author: TERMINATORmdel101
+PackageName: MAUS
+PackageUrl: https://github.com/TERMINATORmdel101/MAUS
+License: GPL-3.0-only
+LicenseUrl: https://github.com/TERMINATORmdel101/MAUS/blob/main/LICENSE
+Copyright: Contributeurs de MAUS.
+ShortDescription: Free, open-source Windows 11 utility that audits, repairs and optimizes the PC with full transparency.
+Description: |-
+  MAUS (Maintenance · Audit · Updates · Security) first runs a read-only audit of Windows 11 (updates, settings, privacy, power, drivers, hardware health) and explains each finding in plain language: what it does, the realistic benefit, the risk and how to undo it.
+  The user then chooses which fixes to apply; MAUS tries to create a restore point first (recommended option), logs the original values, and a change can be undone unless MAUS says otherwise.
+  It also includes hardware diagnostics (live sensors, CPU, RAM and video memory stability tests) and a visual benchmark of the graphics card and processor (DirectX 11 and 12, with a hardware ray tracing test). No telemetry. Available in French, English, Spanish, German and Brazilian Portuguese.
+  Developed with the help of Claude, an AI by Anthropic, under the direction of its maintainer.
+Tags:
+- audit
+- benchmark
+- diagnostics
+- hardware
+- maintenance
+- open-source
+- optimization
+- privacy
+- windows-11
+ReleaseNotes: |-
+  MAUS (Maintenance · Audit · Updates · Security) is a free, open-source (GPL-3.0) Windows 11 utility: a read-only audit first, then fixes chosen by the user, each one explained, and reversible unless it says otherwise. MAUS is designed and coded with Claude, an AI by Anthropic, under the direction of its author, an IT maintenance technician.
+  This is an alpha version in active development: some features may be incomplete and bugs may occur.
+  Download: MAUS-0.8.8.1-installation.exe (installs to Program Files, .NET included, uninstall from Settings > Apps).
+  SHA-256: 209F82E07AAC7D6A1454C880F6C545B385D1856A4A9720A0330CCF7EC9E5259F
+  Build provenance: this installer was built by GitHub Actions from this repository; anyone can check it with gh attestation verify MAUS-0.8.8.1-installation.exe -R TERMINATORmdel101/MAUS.
+  Program fingerprint: MAUS-0.8.8.1-programme.sha256, attached to this release, holds the SHA-256 of MAUS.dll; after installing from this page, compare it with the one shown in About > "Check my installation".
+  winget and Microsoft Store: 0.8.8.1 is a small wording fix, published here only for now. winget and the Microsoft Store still offer 0.8.8.
+  Not signed: this installer has no code signature yet, so Windows SmartScreen may show a warning ("More info", then "Run anyway"). The Microsoft Store package is signed by Microsoft.
+  What's new since 0.8.8
+  Findings that could be read backwards
+  - A finding's title used to state the goal, for example "Advertising ID turned off". Shown alone under "To optimize", it could be read as the current state, as if MAUS wanted to turn personalized ads back on. MAUS does the opposite: it offers to turn the advertising ID off. Thanks to the person who reported it.
+  - 76 finding titles now have a neutral name, in all five languages: "Advertising ID", "Game Mode", "Windows fast startup", "Vulnerable driver blocklist"… The state is given by the line "Found: on · Expected: off", as before in the full interface and the reports. No identifier and no check changes.
+  - On the simple home screen, each line of the "To repair" and "To optimize" cards says what MAUS will do ("Turn off the advertising ID") once its fixes are prepared. Before you give permission, when MAUS does not know its fixes yet, the line shows the finding's name, then the state found and the state expected.
+  - Three other wordings made clearer: a setting whose registry value is missing shows "Windows default setting" instead of "absent"; the fix "Stop exchanging updates with other PCs (peer-to-peer)" no longer sounds as if MAUS downloaded updates; and the Spectre and Meltdown finding lost its double negative.
+  - The texts of repairs and optimizations were proofread in the five languages by automated reviewers; the German, Spanish, Portuguese and English wordings have still not been proofread by native speakers.
+  No check, fix or threshold changes: only what is written on screen and in the documents. The administrator engine keeps its 31 operations.
+  Tried for real
+  - The 4,009 automated tests pass, and the home card was checked as an off-screen image. Not tried on a real PC.
+  Full details: CHANGELOG.md (in French).
+ReleaseNotesUrl: https://github.com/TERMINATORmdel101/MAUS/releases/tag/0.8.8.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
