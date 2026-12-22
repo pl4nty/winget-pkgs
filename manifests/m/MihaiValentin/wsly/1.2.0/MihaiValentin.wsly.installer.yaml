@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MihaiValentin.wsly
+PackageVersion: 1.2.0
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+ProductCode: '{D407691B-3AC9-40C7-BD7E-5FD321318A4B}_is1'
+ReleaseDate: 2026-09-05
+AppsAndFeaturesEntries:
+- ProductCode: '{D407691B-3AC9-40C7-BD7E-5FD321318A4B}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\wsly\bin'
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/mihai-valentin/wsly/releases/download/1.2.0/wsly-1.2.0-setup.exe
+  InstallerSha256: 2BA2353E5E86D5E037EBDAAD8A877DDC0939C40A6814A5B25E9A74349916310F
+ManifestType: installer
+ManifestVersion: 1.28.0
