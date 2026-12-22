@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AnyStorage.AnyStorage
+PackageVersion: 0.2.33
+PackageLocale: en-US
+Publisher: AnyStorage
+PublisherUrl: https://anystorage.dev/
+PublisherSupportUrl: https://anystorage.featurebase.app/
+PackageName: AnyStorage
+PackageUrl: https://anystorage.dev/
+License: Proprietary
+Copyright: Copyright (c) 2026 AnyStorage. All rights reserved.
+ShortDescription: Browse and mount object storage, cloud drives, WebDAV, FTP and SFTP from one desktop workspace.
+Description: AnyStorage brings local files, object storage, cloud drives and standard file protocols into a single desktop workspace. It connects to 20+ storage types, including Amazon S3, Cloudflare R2, Backblaze B2, Google Cloud Storage, Azure Blob, Alibaba OSS, Tencent COS, OneDrive, Google Drive, Dropbox, WebDAV, FTP and SFTP. A built-in WebDAV server can expose every connection as a local network drive, so connected storage is mountable directly in File Explorer. Tabbed browsing, a Transfer Station that tracks uploads and downloads, presigned upload and download links, prefix search and inline previews for images, text and audio cover everyday file work. Connection credentials stay on the local machine and no account is required; the free tier allows commercial use.
+Moniker: anystorage
+Tags:
+- cloud-storage
+- file-manager
+- file-transfer
+- ftp
+- google-drive
+- minio
+- mount
+- object-storage
+- onedrive
+- r2
+- s3
+- sftp
+- webdav
+ReleaseNotes: |-
+  AnyStorage 0.2.33
+
+  What's New
+  - Fixed: Deleting a folder on SFTP, FTP or WebDAV no longer also deletes neighbouring files and folders whose names start with the same text
+  - Fixed: FTPS connections no longer crash the app, connect with proper certificate checks, upload reliably over TLS 1.3 and fail promptly when a file does not exist; empty files now upload over FTP
+  - Security: Connections only use the credentials entered in AnyStorage and no longer pick up credentials from your computer, such as AWS profiles or Hugging Face tokens; if a connection relied on them, enter its credentials in the connection settings
+  - Security: Updated storage and networking libraries to close known vulnerabilities, including an FTP command injection and an XML parsing denial of service; FTP paths containing line breaks are now rejected
+
+  Platforms
+  - macOS Apple Silicon (ARM64)
+  - macOS Intel (x86_64)
+  - Windows x64
+  - Linux x64 (AppImage, Deb)
+
+  Auto Update
+  This release includes latest.json for Tauri auto-updater support. Installed apps will automatically detect and download updates.
+
+  Download
+  Download the appropriate installer for your platform below.
+  For more information, visit the main repository.
+ReleaseNotesUrl: https://github.com/Kilerd/anystorage-release/releases/tag/v0.2.33
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
