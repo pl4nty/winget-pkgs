@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: XenServer.XenTools
+PackageVersion: 9.6.1
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{FB9530E9-FB9C-42CF-A30A-415A877BBF34}'
+ReleaseDate: 2026-10-14
+AppsAndFeaturesEntries:
+- DisplayName: XenServer VM Tools
+  Publisher: XenServer
+  ProductCode: '{FB9530E9-FB9C-42CF-A30A-415A877BBF34}'
+  UpgradeCode: '{AF9B2559-3E91-4206-98C2-F560009FF7F1}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\XenServer\XenTools'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.xenserver.com/vm-tools-windows/9.6.1.36/managementagentx64-9.6.1.36.msi
+  InstallerSha256: 34FA85A7BEA28667EE75BF7C9C66A6A532E1494579FA4B911230D46A08754C1B
+ManifestType: installer
+ManifestVersion: 1.28.0
