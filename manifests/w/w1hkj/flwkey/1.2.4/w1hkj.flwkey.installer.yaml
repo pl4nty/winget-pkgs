@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: w1hkj.flwkey
+PackageVersion: 1.2.4
+InstallerType: nullsoft
+Scope: machine
+ProductCode: flwkey-1.2.4
+ReleaseDate: 2025-11-03
+AppsAndFeaturesEntries:
+- Publisher: FLWKEY developers
+  ProductCode: flwkey-1.2.4
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\flwkey-1.2.4'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.w1hkj.org/files/flwkey/flwkey-1.2.4_setup.exe
+  InstallerSha256: 8D3FD10A2E3DF56B457E4A6D8C868F8DFCF7C39B9BB580414ECF62E398A24135
+ManifestType: installer
+ManifestVersion: 1.28.0

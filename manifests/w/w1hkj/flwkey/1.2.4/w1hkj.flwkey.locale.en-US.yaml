@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: w1hkj.flwkey
+PackageVersion: 1.2.4
+PackageLocale: en-US
+Publisher: W1HKJ
+PackageName: Flwkey
+License: GNU
+Copyright: flwkey developers
+ShortDescription: Simple interface for Winkeyer CW code generators
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
