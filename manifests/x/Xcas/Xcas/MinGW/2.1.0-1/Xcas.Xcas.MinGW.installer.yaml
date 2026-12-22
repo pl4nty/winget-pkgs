@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Xcas.Xcas.MinGW
+PackageVersion: 2.1.0-1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Xcas for Windows
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- DisplayName: Xcas for Windows 2.1.0 - Computer Algebra System
+  DisplayVersion: 2.1.0
+  ProductCode: Xcas for Windows
+InstallationMetadata:
+  DefaultInstallLocation: c:\xcaswin
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www-fourier.univ-grenoble-alpes.fr/~parisse/giac/xcaswininst.exe
+  InstallerSha256: 568D21E69D9854A44B5C748C9E2D947F9FC00E51D75D83039D2B2A30DB10E034
+ManifestType: installer
+ManifestVersion: 1.28.0
