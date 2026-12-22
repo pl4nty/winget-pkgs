@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Monotype.MonotypeFonts
+PackageVersion: 7.8.2.0
+MinimumOSVersion: 10.0.15063.0
+InstallerType: zip
+NestedInstallerType: appx
+NestedInstallerFiles:
+- RelativeFilePath: MTFInstaller.msix
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+PackageFamilyName: Monotype.MonotypeFonts_nva2cyqsrvg00
+RestrictedCapabilities:
+- allowElevation
+- runFullTrust
+- unvirtualizedResources
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- Publisher: Monotype
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Monotype.MonotypeFonts_7.8.2.0_x64__nva2cyqsrvg00'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://monotypeapp.monotype.com/release/782/win/MTFInstallerWindows.zip
+  InstallerSha256: B04CBAD6F46072608ED7C98AB21C91D6DD21C155FCBA70D52170EF657493E4EF
+  SignatureSha256: 983738498D061D9CCCF3801BEA4CF741632CF8CAA25ED572D59AEB92D5640923
+ManifestType: installer
+ManifestVersion: 1.28.0
