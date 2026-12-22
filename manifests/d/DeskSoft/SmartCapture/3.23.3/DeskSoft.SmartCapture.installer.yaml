@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DeskSoft.SmartCapture
+PackageVersion: 3.23.3
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -SILENT
+  InstallLocation: -INSTALL="<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- BMP
+- GIF
+- JPG
+- PNG
+- TIF
+ReleaseDate: 2026-10-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.desksoft.com/Download/SCSetup.exe
+  InstallerSha256: 347069651CADFE2C6981BACA83DAE800E7992242AA779594775D8E28CF4EC6DF
+ManifestType: installer
+ManifestVersion: 1.28.0
