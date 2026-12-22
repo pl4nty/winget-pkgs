@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LiquidFiles.WindowsAgentOutlookAddin
+PackageVersion: 2.1.19
+PackageLocale: en-US
+Publisher: LiquidFiles
+PackageName: LiquidFiles Windows Agent and Outlook Add-in
+License: Proprietary
+ShortDescription: LiquidFiles is a Virtual Appliance that helps Companies and Organizations Send, Receive & Share Large Files, Fast & Securely
+ReleaseNotesUrl: https://docs.liquidfiles.com/outlook/v2/release_notes.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
