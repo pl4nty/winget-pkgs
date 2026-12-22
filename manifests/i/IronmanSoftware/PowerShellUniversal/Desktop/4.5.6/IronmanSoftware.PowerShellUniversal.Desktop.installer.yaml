@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IronmanSoftware.PowerShellUniversal.Desktop
+PackageVersion: 4.5.6
+InstallerType: inno
+Scope: user
+ProductCode: '{D14E2AFE-71F7-4B9A-A058-EAF77BD89BEF}_is1'
+ReleaseDate: 2026-01-07
+AppsAndFeaturesEntries:
+- DisplayName: PowerShell Universal
+  ProductCode: '{D14E2AFE-71F7-4B9A-A058-EAF77BD89BEF}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\PowerShell Universal'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://imsreleases.blob.core.windows.net/universal/production/4.5.6/PowerShellUniversal.Desktop.4.5.6.exe
+  InstallerSha256: AE0342A4FC07665DA019A10A571D49D748EDD2CB5EB0DB30F04B48CC33684637
+ManifestType: installer
+ManifestVersion: 1.28.0
