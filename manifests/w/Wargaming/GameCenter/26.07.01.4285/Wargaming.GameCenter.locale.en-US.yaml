@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wargaming.GameCenter
+PackageVersion: 26.07.01.4285
+PackageLocale: en-US
+Publisher: Wargaming.net
+PublisherUrl: https://wargaming.net/
+PublisherSupportUrl: https://wargaming.net/support/
+PrivacyUrl: https://legal.eu.wargaming.net/privacy-policy/
+Author: Wargaming Group Limited
+PackageName: Wargaming.net Game Center
+PackageUrl: https://wargaming.net/wgc
+License: Proprietary
+LicenseUrl: https://legal.eu.wargaming.net/eula
+Copyright: © 2009-2026 Wargaming.net
+CopyrightUrl: https://legal.eu.wargaming.net/
+ShortDescription: WGC is a game launcher app that lets you keep all your Wargaming games in one place.
+Description: |-
+  Wargaming.net Game Center is the official game launcher for all Wargaming titles.
+  It provides a unified platform to download, install, update, and manage games like World of Tanks, World of Warships, and World of Warplanes.
+  The launcher features automatic game updates, news feeds, and easy access to your Wargaming account.
+Moniker: wgc
+Tags:
+- game-launcher
+- gamelauncher
+- games-launcher
+- gaming
+- military-games
+- wargaming-came-center
+- wargaminggamecenter
+- world-of-tanks
+- world-of-warplanes
+- world-of-warships
+- worldoftanks
+- worldofwarplanes
+- worldofwarships
+- wot
+- wows
+Documentations:
+- DocumentLabel: FAQ
+  DocumentUrl: https://wargaming.net/support/
+- DocumentLabel: Terms of Service
+  DocumentUrl: https://legal.eu.wargaming.net/eula
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
