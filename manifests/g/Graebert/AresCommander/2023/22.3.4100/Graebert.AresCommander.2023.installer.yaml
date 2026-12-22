@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Graebert.AresCommander.2023
+PackageVersion: 22.3.4100
+InstallerType: nullsoft
+InstallerSwitches:
+  Silent: /silent
+  SilentWithProgress: /silent
+ReleaseDate: 2023-01-11
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files.graebert.com/ares/2022.3.1.4100/ARES_C_2023_SP3_22.3.1.4100_1387_x64.exe
+  InstallerSha256: A4BD7039DC77F471758A498F371BFB849DED3253A77C00D4D8427F4E89A8196B
+ManifestType: installer
+ManifestVersion: 1.28.0
