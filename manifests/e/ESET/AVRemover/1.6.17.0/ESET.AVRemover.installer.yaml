@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ESET.AVRemover
+PackageVersion: 1.6.17.0
+InstallerType: portable
+Commands:
+- avremover
+ReleaseDate: 2026-06-19
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.eset.com/special/avremover/avremover_nt32_enu.exe
+  InstallerSha256: 193717031DAE42583EC442D3E88EAE1DE41567F4D2EA8C7071B29678683306AF
+- Architecture: x64
+  InstallerUrl: https://download.eset.com/special/avremover/avremover_nt64_enu.exe
+  InstallerSha256: 5850ED647A4314B5BD99A4C47E0C21D62A5B547FB26083EE2B119B185363014E
+ManifestType: installer
+ManifestVersion: 1.28.0
