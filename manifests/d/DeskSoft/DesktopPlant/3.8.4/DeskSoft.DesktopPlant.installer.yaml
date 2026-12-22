@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DeskSoft.DesktopPlant
+PackageVersion: 3.8.4
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -SILENT
+  InstallLocation: -INSTALL="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2025-10-25
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.desksoft.com/Download/DPSetup.exe
+  InstallerSha256: 2C2CA77FE609308F11C228589052A059F8B48FC6BA2C8767DF611159E41DE8ED
+ManifestType: installer
+ManifestVersion: 1.28.0
