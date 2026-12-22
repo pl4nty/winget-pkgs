@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NCHSoftware.Crescendo
+PackageVersion: '12.11'
+InstallerType: exe
+Scope: machine
+InstallerSwitches:
+  Silent: -LQUIET
+ReleaseDate: 2026-11-25
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.nch.com.au/components/crescendosetup.exe
+  InstallerSha256: 046ECD08EB0C8C6126DE89F7E6F32FD4E7159B8DAD0C36DA74ED97385973E817
+ManifestType: installer
+ManifestVersion: 1.28.0
