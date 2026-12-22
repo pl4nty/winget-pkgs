@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Chainguard.chainctl
+PackageVersion: 0.2.433
+InstallerType: portable
+Commands:
+- chainctl
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.enforce.dev/chainctl/0.2.433/chainctl_windows_x86_64.exe
+  InstallerSha256: 12068C21B4543488FDEC2402EA9F3EAA16E5382CEEAD2443988A077CB881536D
+- Architecture: arm64
+  InstallerUrl: https://dl.enforce.dev/chainctl/0.2.433/chainctl_windows_arm64.exe
+  InstallerSha256: 63A72D35EDE2EBE1FC1CC76F2CD406973D37082DD02E2B9DC44E4F695915AEAC
+ManifestType: installer
+ManifestVersion: 1.28.0
