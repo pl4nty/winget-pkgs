@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NalleBerg.WinProgramSuite
+PackageVersion: 2026.07.10.16
+InstallerType: msi
+Scope: machine
+ProductCode: '{B84CE0A0-D889-4A68-B448-D275DB5ABB35}'
+ReleaseDate: 2026-09-09
+AppsAndFeaturesEntries:
+- Publisher: prog.nalle.no
+  ProductCode: '{B84CE0A0-D889-4A68-B448-D275DB5ABB35}'
+  UpgradeCode: '{583B608F-836E-4FBC-B7D2-6EF48F8019C8}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\prog.nalle.no\WinProgramSuite'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://prog.nalle.no/user/pages/01.home/apps/WinProgramSuiteSetup2026.07.10.16.msi
+  InstallerSha256: F6AB75270CF911501EFFAA9E2687AF668B4D90A44F0A4A46542821760A6361DB
+ManifestType: installer
+ManifestVersion: 1.28.0
