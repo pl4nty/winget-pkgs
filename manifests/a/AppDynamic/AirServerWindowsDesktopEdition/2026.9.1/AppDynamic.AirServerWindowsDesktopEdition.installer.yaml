@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AppDynamic.AirServerWindowsDesktopEdition
+PackageVersion: 2026.9.1
+ReleaseDate: 2026-09-01
+Installers:
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.18362.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://download.airserver.com/msix/AirServer-2026.9.1-x64.msix
+  InstallerSha256: DBA8B2B7347B76449C0159D8C20B71CCDF79015BFC18EC3BFC3362AA9B33EB24
+  SignatureSha256: 50A83674F045A8C74C1A66DBD885E89CD72FACFEF8F218739A9C811AE15C5703
+  UpgradeBehavior: install
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCLibs.Desktop.14
+  PackageFamilyName: Packaged.AirServer_r1wcd7sb8tzge
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Packaged.AirServer_2026.9.1.0_x64__r1wcd7sb8tzge'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: AirServer.exe
+    PortableCommandAlias: airserver
+  InstallerUrl: https://download.airserver.com/msix/AirServer-2026.9.1-x64.msix?p
+  InstallerSha256: DBA8B2B7347B76449C0159D8C20B71CCDF79015BFC18EC3BFC3362AA9B33EB24
+ManifestType: installer
+ManifestVersion: 1.28.0

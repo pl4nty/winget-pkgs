@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AppDynamic.AirServerWindowsDesktopEdition
+PackageVersion: 2026.9.1
+PackageLocale: en-US
+Publisher: App Dynamic
+PackageName: AirServer Windows Desktop Edition
+PackageUrl: https://www.airserver.com/WindowsDesktop
+License: Proprietary (Trialware)
+ShortDescription: AirServer has been completely redesigned from the ground up to be the most powerful universal mirroring receiver. And as it does not carry the burden of supporting older operating systems, it performs 5× faster than the previous generation.
+Tags:
+- 9nblggh52639
+- air-server-windows-desktop-edition
+- airplay
+- airserverwindowsdesktopedition
+- android
+- aswde
+- casting
+- google-cast
+- ios
+- miracast
+- mirroring
+- mobile-phones
+- recording
+- screen-mirroring
+- screencast
+- video-capture
+PurchaseUrl: https://www.airserver.com/Buy/PC
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
