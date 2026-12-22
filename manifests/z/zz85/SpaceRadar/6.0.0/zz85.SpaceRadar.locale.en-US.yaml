@@ -1,0 +1,80 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: zz85.SpaceRadar
+PackageVersion: 6.0.0
+PackageLocale: en-US
+Publisher: Joshua Koo (zz85)
+PublisherUrl: https://github.com/zz85
+PublisherSupportUrl: https://github.com/zz85/space-radar/issues
+PackageName: Space Radar Electron
+PackageUrl: https://github.com/zz85/space-radar
+License: None stated (Freeware)
+LicenseUrl: https://github.com/zz85/space-radar/blob/HEAD/LICENSE
+ShortDescription: Allows interactive visualization of disk space and memory. It currently supports Sunburst, Treemap, and Flamegraph charts.
+Tags:
+- flamegraph-charts
+- space-radar
+- treemap-charts
+- visualization
+ReleaseNotes: |-
+  (for downloads, scroll all the way down to the bottom of the page...)
+  Major update getting SpaceRadar to work with modern Electron and addressing long-standing issues.
+  Electron & Platform
+  - Electron 28 → 40.1.0 upgrade
+  - Apple Silicon support (arm64/universal builds)
+  - GitHub Actions CI/CD with auto-publishing
+  - Auto-update support via electron-updater
+
+  Performance
+  - Canvas-based sunburst renderer (replaces SVG for much better performance)
+  - 3D mode toggle (experimental)
+
+  Scanning Improvements
+  - Cancel and pause/resume scanning
+  - Free space visualization in sunburst chart
+  - Accurate scanning: skip symlinks, dedupe hardlinks, exclude problematic paths
+  - Real-time scan statistics (files/dirs count, speed, errors)
+  - Prevent scanner hangs on special files (sockets, FIFOs, devices)
+
+  Memory Visualization
+  - Cross-platform support using systeminformation library
+  - Native vm_stat/ps on macOS for accuracy
+
+  UI/UX
+  - Modern IPC architecture with folder picker
+  - Restored color options menu with new Seaborn palettes
+  - Fixed flamegraph view (d3-flame-graph v4 compatibility)
+  - macOS window dragging fix
+  - Disk space info in footer
+
+  Other
+  - MIT LICENSE added
+
+  What's Changed
+  - Colors by @zz85 in #37
+  - Reorganize npm script by @PeterDaveHello in #51
+  - Enable npm cache on Travis CI to speed up build by @PeterDaveHello in #50
+  - Update WineHQ apt repo key in .travis.yml by @PeterDaveHello in #49
+  - Minor proposal on paragraph 54 by @kant in #45
+  - Avoid overflow errors with bigger sizes by @afbjorklund in #44
+  - Update dated node.js version from v6 to v14 by @PeterDaveHello in #52
+  - feat: Apple Silicon build, accurate scanning (skip symlinks/hardlink … by @zz85 in #56
+  - Fix window dragging on macOS with hidden title bar by @Copilot in #57
+  - Add MIT LICENSE file by @Copilot in #62
+  - Fix macOS Finder showing incorrect app version by @Copilot in #61
+  - Bump d3-color, d3-flame-graph, d3-scale and d3-tip in /app by @dependabot[bot] in #58
+  - Bump electron from 28.3.3 to 35.7.5 by @dependabot[bot] in #59
+  - Replace WMIC with systeminformation library for Windows 11 compatibility by @Copilot in #60
+  - Fix sunburst: aggregate sub-threshold files instead of filtering by @Copilot in #64
+  - V6 - 2026 edition bump by @zz85 in #63
+
+  New Contributors
+  - @PeterDaveHello made their first contribution in #51
+  - @kant made their first contribution in #45
+  - @afbjorklund made their first contribution in #44
+  - @Copilot made their first contribution in #57
+  - @dependabot[bot] made their first contribution in #58
+ReleaseNotesUrl: https://github.com/zz85/space-radar/releases/tag/v6.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
