@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Netsdk.RdpGuard
+PackageVersion: 10.5.9
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://rdpguard.com/download/rdpguard-10-5-9.exe
+  InstallerSha256: 371C4A066D71750DBDD71D9BD2879F776CE03EC57226EDE1E2FBFDD4FCB4909A
+  ProductCode: RdpGuard_is1
+  AppsAndFeaturesEntries:
+  - ProductCode: RdpGuard_is1
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\RdpGuard'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://rdpguard.com/download/rdpguard-10-5-9.msi
+  InstallerSha256: B9A26CFB3771BA5E9CDB0D59563676454462DA970D6A618EFE6D51240537C609
+  ProductCode: '{4C33577A-D5AB-401F-89B6-413C27325AA6}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{4C33577A-D5AB-401F-89B6-413C27325AA6}'
+    UpgradeCode: '{38C2A3B7-717C-4948-B5F6-6FC817530181}'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: exe
+  NestedInstallerFiles:
+  - RelativeFilePath: RdpGuard\rdpguard-svc.exe
+  InstallerUrl: https://rdpguard.com/download/rdpguard-10-5-9.zip
+  InstallerSha256: 4414A396FB0218BA1C357DAE4245D440643CC8919C6608F09B7D7423C061ABEF
+  InstallerSwitches:
+    Silent: /install
+    SilentWithProgress: /install
+    Interactive: /install
+ManifestType: installer
+ManifestVersion: 1.28.0
