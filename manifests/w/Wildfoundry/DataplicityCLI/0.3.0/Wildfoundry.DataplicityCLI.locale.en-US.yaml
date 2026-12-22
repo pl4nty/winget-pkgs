@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wildfoundry.DataplicityCLI
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: Wildfoundry Ltd
+PublisherUrl: https://github.com/wildfoundry
+PublisherSupportUrl: https://github.com/wildfoundry/dataplicity-cli/issues
+PrivacyUrl: https://www.dataplicity.com/legal/privacy/
+PackageName: Dataplicity CLI
+PackageUrl: https://github.com/wildfoundry/dataplicity-cli
+License: BSD-3-Clause
+LicenseUrl: https://github.com/wildfoundry/dataplicity-cli/blob/v0.1.7/LICENSE
+Copyright: Copyright (c) 2026, Wildfoundry Ltd
+ShortDescription: Command line interface for Dataplicity OEM and developer workflows.
+Description: Dataplicity CLI provides command line access to Dataplicity setup, authentication, organisation, device, terminal, remote command, port forwarding, fleet job, and logging workflows.
+Moniker: dataplicity
+Tags:
+- cli
+- command-line
+- dataplicity
+- developer-tools
+- oem
+- remote-access
+- terminal
+ReleaseNotes: |-
+  Manage private servers from the CLI
+  Use dataplicity vps permissions SERVER to see which actions your account can perform and why others are unavailable. Browse inventory and history, preview lifecycle changes with --dry-run, and follow an accepted operation with dataplicity vps wait UUID. Credential recovery requires owner consent and fresh verification. Use --browser to review the request with a security key on a supported dashboard.
+
+  Use your signed-in account with MCP
+  Run dataplicity mcp tools to see the available tools or dataplicity mcp serve to connect a local client. The connector starts read-only. Enabling writes still requires the account's permissions.
+  Signed-in MCP, permission reports, operation tracking and browser recovery require matching Gateway support. Availability depends on the server rollout. If a feature is unavailable, check the Gateway before retrying.
+  This release also keeps the private SSH relay open until an in-flight renewal finishes during normal logout.
+  Server commands · MCP setup
+ReleaseNotesUrl: https://github.com/wildfoundry/dataplicity-cli/releases/tag/v0.3.0
+Documentations:
+- DocumentLabel: Repository
+  DocumentUrl: https://github.com/wildfoundry/dataplicity-cli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
