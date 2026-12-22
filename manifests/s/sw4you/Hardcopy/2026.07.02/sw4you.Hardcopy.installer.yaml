@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sw4you.Hardcopy
+PackageVersion: 2026.07.02
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silentWithProgress
+InstallerSwitches:
+  SilentWithProgress: /InstallSilent /InstallCommonGroup
+UpgradeBehavior: install
+ReleaseDate: 2026-07-02
+Installers:
+- Architecture: x86
+  InstallerUrl: https://hardcopy.de/hc.exe
+  InstallerSha256: C6CCC07DDC11439628D17BD1ABE98CABFD02EEFF26B13BF7571785D9D4F76159
+ManifestType: installer
+ManifestVersion: 1.28.0
