@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sodiraSDR.sodiraSDR
+PackageVersion: 0.100.53
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: sodiraSDR.exe
+  PortableCommandAlias: sodiraSDR
+ReleaseDate: 2026-09-16
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.sodirasdr.de/download/sodiraSDR_0_100_53.zip
+  InstallerSha256: F1C73E295DCAB51EE85089EF779BB50F9890E5C62391F0433A0B7DAA61371AB3
+ManifestType: installer
+ManifestVersion: 1.28.0
