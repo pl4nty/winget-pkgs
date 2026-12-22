@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TERMINATORmdel101.MAUS
+PackageVersion: 0.8.8.1
+MinimumOSVersion: 10.0.22631.0
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{6F3D5F82-4668-473E-9693-0114543FC242}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{6F3D5F82-4668-473E-9693-0114543FC242}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MAUS'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TERMINATORmdel101/MAUS/releases/download/0.8.8.1/MAUS-0.8.8.1-installation.exe
+  InstallerSha256: 209F82E07AAC7D6A1454C880F6C545B385D1856A4A9720A0330CCF7EC9E5259F
+ManifestType: installer
+ManifestVersion: 1.28.0
