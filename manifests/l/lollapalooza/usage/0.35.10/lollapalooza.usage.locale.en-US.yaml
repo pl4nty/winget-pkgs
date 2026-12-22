@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.35.10
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Added
+  - Quota bars show how much of the window has passed. A thin line marks the elapsed time. If the bar goes past the line, you are using quota faster than time is passing. There is no line when the reset time is unknown.
+  - The agy card shows quota with only the Antigravity desktop app. You no longer need the agy CLI. usage reads the quota from the desktop app while it runs, and keeps the last reading after you close it.
+  - Antigravity desktop app conversations are counted. Before, only agy CLI conversations showed up in reports. Thanks to Mynoush (#547).
+  - Beginner Mode explains failed commands. When a command fails, a card above the prompt quotes the error, says what it means in one sentence, and lists up to three key English words. Press 0 to close it.
+  - Development: scripts/check_upstream.py reports NEW when a session folder holds files usage does not read, such as a new compressed format.
+
+  Removed
+  - Quota bars no longer have a fixed 80% line. The bar already changes color at 80%.
+
+  Fixed
+  - Codex sessions older than about a week count again. Codex 0.140 started compressing old sessions into *.jsonl.zst, and usage could not read them, so they were missing from reports, the year view and the ledger. Past months may now show much higher Codex totals. The first launch after updating takes about a minute to rebuild saved data.
+  - The Claude card updates again with Claude Desktop on Windows. Recent Desktop versions moved their files to %LOCALAPPDATA%\Claude-Data and switched to a new cache format. usage now reads both, so the card and its reset times update again.
+  - Claude Desktop readings no longer disappear after 2 hours. Desktop only updates its quota while you use it. Readings up to 24 hours old now stay on the card, marked with their age. A 5-hour reading older than 5 hours is hidden.
+  - Claude Desktop reset times show up more often. usage used to ignore a cached quota response more than a minute older than Desktop's latest reading. It now uses one up to 2 hours old when the percentages match.
+  - Gemini Helium shows a short name and a cost. Reports list it as "Helium 4" with an estimated cost. Claude Opus 4.6 thinking in Antigravity is priced too.
+  - Hydrogen no longer appears twice in reports. Model IDs such as gemini-4-hydrogen-tiered-high left a second row cut off as gemini-4-hydrog.
+
+  繁體中文
+
+  新增
+  - 額度條看得出週期過了多少。 條上多一條細線，標出已經過去的時間。長條超過這條線，就是額度用得比時間快。不知道重設時間時不畫線。
+  - 只裝 Antigravity 桌面版，agy 卡片也有額度。 不用再裝 agy CLI。桌面版開著時 usage 會向它讀額度，關掉後卡片留著上次的數字。
+  - Antigravity 桌面版的對話也算進用量。 以前報表只算 agy CLI 的對話。感謝 Mynoush（#547）。
+  - 新手模式會解釋失敗的指令。 指令失敗時，輸入框上方會出現一張卡片：原本的錯誤句子、一句白話意思，加上最多 3 個關鍵英文單字。按 0 收起。
+  - 開發： 對話資料夾裡出現 usage 不讀的檔案（例如新的壓縮格式）時，scripts/check_upstream.py 會回報 NEW。
+
+  移除
+  - 額度條不再有固定的 80% 線。 超過 80% 長條本來就會變色。
+
+  修正
+  - 一週以前的 Codex 對話重新算進來。 Codex 0.140 起會把舊對話壓縮成 *.jsonl.zst，usage 讀不到，報表、年度回顧和帳本都少了這些對話。現在過去幾個月的 Codex 用量可能會變多很多。更新後第一次打開要花大約 1 分鐘重算。
+  - Windows 上用 Claude 桌面版，Claude 卡片恢復更新。 新版桌面版把檔案搬到 %LOCALAPPDATA%\Claude-Data，快取也換了格式。現在兩個都讀得到，卡片和重設時間會照常更新。
+  - Claude 桌面版的數字不再 2 小時就消失。 桌面版只在你使用時更新額度。現在 24 小時內的數字都會留在卡片上，標出是多久前的。超過 5 小時的 5 小時額度不顯示。
+  - Claude 桌面版更常顯示重設時間。 以前桌面版快取的額度回應只要比最新紀錄早超過 1 分鐘，usage 就不用。現在 2 小時內、百分比對得上就會用。
+  - Gemini Helium 有短名稱，也算得出費用。 報表顯示為「Helium 4」並附估算費用。Antigravity 裡的 Claude Opus 4.6 thinking 也有價格了。
+  - 報表裡的 Hydrogen 不再出現兩列。 gemini-4-hydrogen-tiered-high 這類模型 ID 以前會多出一列被截成 gemini-4-hydrog。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.35.10
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
