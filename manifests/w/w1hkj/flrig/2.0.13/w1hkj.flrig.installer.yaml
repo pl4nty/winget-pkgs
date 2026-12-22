@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: w1hkj.flrig
+PackageVersion: 2.0.13
+InstallerType: nullsoft
+Scope: machine
+ProductCode: flrig-2.0.13
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: flrig-2.0.13
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\flrig-2.0.13'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.w1hkj.org/files/flrig/flrig-2.0.13_setup.exe
+  InstallerSha256: D2AED4A7FF421EA794F6FDDE01F0F792985AD788E920654F8726742F69327D77
+ManifestType: installer
+ManifestVersion: 1.28.0
