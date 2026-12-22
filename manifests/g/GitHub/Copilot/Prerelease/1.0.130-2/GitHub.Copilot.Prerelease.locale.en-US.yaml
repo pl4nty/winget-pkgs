@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Copilot.Prerelease
+PackageVersion: 1.0.130-2
+PackageLocale: en-US
+Publisher: GitHub, Inc.
+PublisherUrl: https://github.com/home/
+PublisherSupportUrl: https://support.github.com/
+PrivacyUrl: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+PackageName: Copilot CLI (Preview)
+PackageUrl: https://github.com/github/copilot-cli
+License: Proprietary
+LicenseUrl: https://docs.github.com/en/site-policy/github-terms/github-pre-release-license-terms
+Copyright: Copyright (c) GitHub 2025. All rights reserved.
+CopyrightUrl: https://github.com/github/copilot-cli?tab=License-1-ov-file
+ShortDescription: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
+Description: GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow.
+Moniker: copilot-prerelease
+Tags:
+- cli
+- copilot
+- github
+ReleaseNotes: |-
+  Added
+  - Add support for Claude Opus 5.6 and Claude Sonnet 5.6
+  Improved
+  - Assisted Permissions approves more routine actions faster and prompts less often for manual approval.
+  - Assisted Permissions reviews a script's content when the shell environment can also load startup code it can't show, asks before running scripts outside allowed directories in those sessions, and stops such a command if that environment changes after review.
+  - Assisted Permissions can now review commands up to 48,000 characters long, so Autopilot no longer denies long commands it could have reviewed, and denying one no longer blocks later requests in the session.
+  Fixed
+  - Copilot CLI can recover from a rejected GitHub credential linked to Microsoft Entra without asking you to sign in again when automatic renewal succeeds.
+  - Assisted Permissions no longer reuses one-time approvals. It reviews repeated requests again and asks you if it can't approve them. Session approvals still apply.
+  - Autopilot with Assisted Permissions can retry a blocked action once after you reply to its report by approving the action or asking it to continue. The retry still goes through permission review.
+ReleaseNotesUrl: https://github.com/github/copilot-cli/releases/tag/v1.0.130-2
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/github/copilot-cli/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
