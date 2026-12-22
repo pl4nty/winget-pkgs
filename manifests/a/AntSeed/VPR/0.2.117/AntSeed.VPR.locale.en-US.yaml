@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AntSeed.VPR
+PackageVersion: 0.2.117
+PackageLocale: en-US
+Publisher: The Antseed Foundation
+PublisherUrl: https://antseed.com/
+PublisherSupportUrl: https://github.com/AntSeed/antseed/issues
+PackageName: AntSeed VPR
+PackageUrl: https://antseed.com/
+License: GPL-3.0
+LicenseUrl: https://github.com/AntSeed/antseed/blob/main/LICENSE
+Copyright: Copyright © 2025-2026 AntSeed
+ShortDescription: Desktop app for AntSeed, a peer-to-peer AI services network.
+Description: AntSeed VPR is the desktop app for the AntSeed peer-to-peer AI services network. Chat with AI models served by network peers, route requests to the best available seller, and manage payments and connected apps from one place.
+Moniker: antseed-vpr
+Tags:
+- ai
+- desktop
+- electron
+- p2p
+ReleaseNotes: |-
+  Download Antseed Desktop 0.2.117 for macOS, Windows or Linux from the assets below. Installed apps update themselves.
+  Bundles CLI 0.1.286.
+  Pull requests
+  - fix(web-sdk,protocol): sign WebRTC SDP offers and verify seller SDP answers on signaling (#2126)
+  - feat(contracts): add M005 deploy migration for the AIP-7 stake-backed usage policy (#2155)
+  - fix(buyer-core,api-adapter,cli): coalesce stream slabs, harden buffer caps, and signal mid-stream limits (#2123)
+  - fix(node,relay): block private and loopback addresses in peer dialers and metadata resolver (#2122)
+  - feat(gateway): add a Docker image and Compose setup for the gateway (#2152)
+  - fix(verifier): allow seller.metadataRequestsPerIpPerMinute in a TEE seller config (#2153)
+  - fix(protocol): lower fallback model context window from 280k to 200k (#2147)
+  - fix(api-adapter,buyer-core,cli): return JSON for pre-stream HTTP errors (#2146)
+  - fix(desktop): preserve buyer maxPricing above defaults across restarts (#2098)
+  - feat(tee-seller): pin CLI 0.1.285 (#2141)
+  - fix(cli): pin antseed-verifier 0.1.14 so private inference works in the desktop (#2140)
+  Details of each change are in CHANGELOG.md.
+ReleaseNotesUrl: https://github.com/Antseed/antseed/releases/tag/v0.2.117
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
