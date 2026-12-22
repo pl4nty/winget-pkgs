@@ -1,0 +1,87 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ACDSystems.ACDSeePhotoStudio.Professional
+PackageVersion: 20.0.0.3719
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- 3fr
+- 8bi
+- 8li
+- arw
+- avi
+- bmp
+- cr2
+- cr3
+- crw
+- cs1
+- dcr
+- dcs
+- dng
+- drf
+- dsc
+- dxf
+- emf
+- eps
+- erf
+- fff
+- gif
+- heic
+- heif
+- ico
+- iiq
+- j2k
+- jfi
+- jfif
+- jif
+- jpe
+- jpeg
+- jpg
+- jps
+- mef
+- mov
+- mp4
+- mpo
+- mrw
+- nef
+- nrw
+- orf
+- pef
+- pgm
+- png
+- ppm
+- ps
+- psb
+- psd
+- raf
+- raw
+- rif
+- rle
+- rw2
+- rwl
+- srf
+- srw
+- thm
+- tif
+- tiff
+- webp
+- wmf
+- x3f
+- xmp
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Apple.Bonjour
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-09-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.acdsystems.com/acdsee/en/acdsee-photo-studio-professional-2027-0-0-3719-win-en.exe
+  InstallerSha256: 98A3C1039E7C2CA12A90BA387E64B9E5C17502EF935DC7EAC42583BDE36899F8
+ManifestType: installer
+ManifestVersion: 1.28.0
