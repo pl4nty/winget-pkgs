@@ -1,0 +1,59 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lxorb.Orden
+PackageVersion: 0.23.4
+PackageLocale: en-US
+Publisher: lxorb
+PublisherUrl: https://github.com/lxorb
+PublisherSupportUrl: https://github.com/lxorb/orden/issues
+Author: lxorb
+PackageName: Orden
+PackageUrl: https://orden.so/
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/lxorb/orden/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 lxorb
+CopyrightUrl: https://github.com/lxorb/orden/blob/HEAD/LICENSE
+ShortDescription: Markdown editor with live preview
+Description: |-
+  Orden is a small markdown editor that formats what you write as you write it.
+  There is no split screen and no preview pane: headings, emphasis, lists, tables,
+  code and math take their final shape in the same window you type in, and the
+  markdown underneath stays plain text you can open anywhere. Notes are plain .md
+  files in folders on disk, they sync across devices, and the same editor runs in
+  a browser at orden.so.
+Moniker: orden
+Tags:
+- cross-platform
+- desktop-app
+- knowledge-base
+- live-preview
+- markdown
+- markdown-editor
+- note-taking
+- notes
+- obsidian-alternative
+- rust
+- tauri
+- writing
+- wysiwyg
+- wysiwyg-editor
+ReleaseNotes: |-
+  21 bugs fixed since v0.23.3.
+  Please note
+  - Two-factor authentication is gone. You sign in with the email code alone, and any second factor you had set up has been removed.
+  - Since 0.23.3, Essentials are your own in each space instead of shared by everyone in it.
+  - The Wallpaper theme has one Tint setting that lays the theme's background over the picture on every page, from none to all. Content and Fit are gone.
+  - Every stock theme now comes installed. The GitHub and Pixyll themes are retired, and the Reload themes setting is gone.
+  - A sync stall is fixed: when a rename or delete found its file already gone, that space stopped syncing. It now carries on.
+
+  New
+  - Agents can add pictures to notes (add_picture on the local and cloud MCP), and every picture an agent writes is stored at an orden.so/i address
+  - A locked web page can go anywhere and keeps its saved address; Save as a note and Open in the browser leave its menu
+  - Settings, Recently deleted and Archived spaces use the settings rows and cards; deleted items are grouped by day with search, kinds, a selection bar and who deleted them
+  - The Space wheel has three even sectors, without Chats
+  - On Linux, setup assumes you write code and skips that question
+  Upgrading from a version older than 0.23.0? See the v0.23.0 notes.
+ReleaseNotesUrl: https://github.com/lxorb/orden/releases/tag/v0.23.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
