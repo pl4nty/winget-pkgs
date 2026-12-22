@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: mwo-dk.Coxswain.Terminal
+PackageVersion: 3.0.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-20
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: coxswain-terminal-v3.0.0-x86_64-pc-windows-msvc\cox.exe
+    PortableCommandAlias: cox
+  - RelativeFilePath: coxswain-terminal-v3.0.0-x86_64-pc-windows-msvc\coxswain.exe
+    PortableCommandAlias: coxswain
+  InstallerUrl: https://github.com/mwo-dk/coxswain/releases/download/v3.0.0/coxswain-terminal-v3.0.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: D9A6A30A96B0A9C43AFBD83A900864567307B4FE62F82F91A80CC14A06B1B6D3
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: coxswain-terminal-v2.40.0-x86_64-pc-windows-msvc\cox.exe
+    PortableCommandAlias: cox
+  - RelativeFilePath: coxswain-terminal-v2.40.0-x86_64-pc-windows-msvc\coxswain.exe
+    PortableCommandAlias: coxswain
+  InstallerUrl: https://github.com/mwo-dk/coxswain/releases/download/v3.0.0/coxswain-terminal-v3.0.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 1E4AB3FF4B564BAAF307D6B28DC9FE40B82051FB24F954D7563EAB323021F9F2
+ManifestType: installer
+ManifestVersion: 1.28.0
