@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Earthshine.DashcamViewer
+PackageVersion: 4.0.9
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: dcvSetup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: CodecGuide.K-LiteCodecPack.Basic
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: Dashcam Viewer_is1
+AppsAndFeaturesEntries:
+- DisplayVersion: 4.0.9 (64-bit)
+  ProductCode: Dashcam Viewer_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Dashcam Viewer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://filedn.com/l2s8TAtm4VASBX72ds0zYD8/dcv/DashcamViewerWin_v4.0.9.zip
+  InstallerSha256: 06498111F934F3166A1EB61618C535073265A096CE505DA6ACEC3C1CC0D5E988
+ManifestType: installer
+ManifestVersion: 1.28.0
