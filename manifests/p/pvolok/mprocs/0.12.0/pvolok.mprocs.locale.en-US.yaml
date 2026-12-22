@@ -1,0 +1,87 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pvolok.mprocs
+PackageVersion: 0.12.0
+PackageLocale: en-US
+Publisher: Pavel Volokitin
+PublisherUrl: https://github.com/pvolok
+PublisherSupportUrl: https://github.com/pvolok/dekit/issues
+PackageName: mprocs
+PackageUrl: https://github.com/pvolok/mprocs
+License: MIT
+LicenseUrl: https://github.com/pvolok/mprocs/blob/master/LICENSE
+ShortDescription: Run multiple commands in parallel
+Description: mprocs runs multiple commands in parallel and shows output of each command separately. It allows you to list commands in mprocs.yaml and switch between their outputs interactively.
+Tags:
+- cli
+- command-line
+- multiplexer
+- parallel
+- process-manager
+- terminal
+ReleaseNotes: |-
+  - Windows: a task's program is found on the task's own PATH, with
+    add_path and the PATHEXT extensions, so npm and other .cmd and
+    .bat programs start without cmd /c; a path such as ./bin/x.exe
+    is from the task's cwd (#174)
+  - Windows: SIGINT and SIGTERM stop a task in a terminal with a
+    Ctrl-C (#90, #104); a batch file's cmd does not wait at "Terminate
+    batch job (Y/N)?"
+  - Windows: a program can leave its task's job, and outlive a kill, with
+    CREATE_BREAKAWAY_FROM_JOB
+  - A kill, after the stop timeout or from dekit kill, takes the task's
+    whole process group even with stop: {group: false}, which is now
+    about the stop signal alone
+  - Windows: tasks under a runner see Ctrl-C again, typed or sent by
+    stop: {keys: ["<C-c>"]}
+  - Windows: empty arguments, and arguments with " or a trailing \,
+    reach the program as written
+  - What you change in the console stays in the runner, over what the config
+    says. "Save to dekit.yaml" in the menus, or the show-save action,
+    writes to the file the tasks you added, removed, moved, or reordered,
+    and changed settings where the file has them as plain values. It
+    replaces the show-write-back and save-to-config actions
+  - dekit tasks-diff shows how the tasks differ from the config, and
+    with --agent prints it for an agent that edits the files. The console
+    counts the tasks changed here in its header, and lists them with the
+    changes in the config
+  - dekit tasks-dump [target] prints the tasks as they are now, as a
+    config
+  - dekit reload keeps what you set on a task and takes the rest from the
+    config, with no conflicts to resolve
+  - env combines key by key with defaults (NAME: null unsets a
+    variable, env: null clears all from defaults), and null on any
+    task setting clears what defaults set
+  - Environment variable values are hidden in the console and CLI (ls,
+    reload, tasks-diff, tasks-dump) unless asked for (--env, or
+    <Space> / e in the console)
+  - std.env.get(name) in !js config expressions reads the runner's
+    environment
+  - The update command, as in a hook, takes changes, the keys to set
+    over what the config says, instead of spec, the whole entry
+  - Tasks and edits saved by an older version are not read: the first
+    dekit up after updating starts from the config. A runner still running
+    an older version can't be upgraded in place; restart it with dekit down and dekit up
+  - Letting go of a mouse drag in a task's terminal copies the selection
+    (#258); after any copy, copied N chars to clipboard shows for a moment
+    where the COPY badge was
+  - The console marks a task that failed, rang the bell, or sent a
+    notification, and passes bells and notifications on to your terminal, as
+    dekit attach does. Progress a task reports shows in the console and in
+    dekit ls
+  - tui.on in the user config runs console actions when a task exits,
+    rings the bell, or sends a notification
+  - The task dialog scrolls without a collapsible section, and text inputs
+    support Alt/Option word movement and deletion
+  - dekit runner stop and dekit down now wait through brief stalls
+    past two seconds, so the runner can stop its tasks gracefully and
+    dekit down can save them (#259)
+  - RPC: defaults, tasks_diff, and tasks_save methods in place of
+    write_back; update and duplicate take changes; changes,
+    base, progress, run, and last in task-info; task-start,
+    task-ready, task-exit, task-bell, task-notify, and
+    task-progress watch events; notify attach event
+ReleaseNotesUrl: https://github.com/pvolok/dekit/releases/tag/v0.12.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
