@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Wargaming.GameCenter
+PackageVersion: 26.07.01.4285
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Silent: /silent
+  SilentWithProgress: /silent
+ProductCode: Wargaming.net Game Center_is1
+ReleaseDate: 2026-12-03
+AppsAndFeaturesEntries:
+- ProductCode: Wargaming.net Game Center_is1
+InstallationMetadata:
+  DefaultInstallLocation: ?ERROR?
+Installers:
+- Architecture: x86
+  InstallerUrl: https://wds.wargaming.net/wgc/releases_tTrHgLCKHBRiaL/wgc_26.07.01.4285_eu/wargaming_game_center_install_eu.exe
+  InstallerSha256: 6E5C03ACED71041FFBBC93A6D37A739A1B76A59D7A2B97345637E30D982A3DF9
+ManifestType: installer
+ManifestVersion: 1.28.0
