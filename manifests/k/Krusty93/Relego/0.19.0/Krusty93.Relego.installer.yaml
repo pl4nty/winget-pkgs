@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Krusty93.Relego
+PackageVersion: 0.19.0
+InstallerType: portable
+Commands:
+- relego
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/krusty93/relego/releases/download/cli/v0.19.0/relego-0.19.0-win-x64.exe
+  InstallerSha256: D0FB888569D10571F224CA8F627B8B0EF1D6FEA8D0493BD19CD010443C92062D
+- Architecture: arm64
+  InstallerUrl: https://github.com/krusty93/relego/releases/download/cli/v0.19.0/relego-0.19.0-win-arm64.exe
+  InstallerSha256: 60F434A7AD0752565228529F4758529E49ED73DB2C2E070D9CABAF0957E09E8C
+ManifestType: installer
+ManifestVersion: 1.28.0
