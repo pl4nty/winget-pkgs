@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ChemTableSoftware.SoftOrganizer
+PackageVersion: '11.01'
+InstallerType: inno
+Scope: machine
+ProductCode: Soft Organizer_is1
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: Soft Organizer_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Soft Organizer'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://files.chemtable.com/older/SO/SO1101.exe
+  InstallerSha256: 0268EB37EFE5CDDC7E0FC48FFE7087764A097E8BCD068EC67EAA23C60F29EE0D
+ManifestType: installer
+ManifestVersion: 1.28.0
