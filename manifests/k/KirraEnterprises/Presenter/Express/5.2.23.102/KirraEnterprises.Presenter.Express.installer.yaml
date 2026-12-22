@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KirraEnterprises.Presenter.Express
+PackageVersion: 5.2.23.102
+InstallerType: inno
+Scope: machine
+ProductCode: '{5B4E7B29-36D7-41E9-AACA-27474DA98DBC}_is1'
+ReleaseDate: 2023-03-03
+AppsAndFeaturesEntries:
+- DisplayName: Presenter 5 Express
+  ProductCode: '{5B4E7B29-36D7-41E9-AACA-27474DA98DBC}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Presenter Express'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://presenter.software/dl/Presenter_Express_Setup_5-2-23-102.exe
+  InstallerSha256: 5675AE4D3084E718C190A53042B4F0E8A537E2810ED466F015CA39C0F0727BED
+ManifestType: installer
+ManifestVersion: 1.28.0
