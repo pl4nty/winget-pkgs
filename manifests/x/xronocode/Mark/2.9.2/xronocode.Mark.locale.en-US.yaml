@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: xronocode.Mark
+PackageVersion: 2.9.2
+PackageLocale: en-US
+Publisher: xronocode
+PublisherUrl: https://github.com/xronocode/mark
+PublisherSupportUrl: https://github.com/xronocode/mark/issues
+PrivacyUrl: https://github.com/xronocode/mark/blob/main/PRIVACY.md
+Author: xronocode
+PackageName: Mark
+PackageUrl: https://xronocode.com/
+License: MIT
+LicenseUrl: https://github.com/xronocode/mark/blob/main/LICENSE
+Copyright: Copyright (c) 2017+ Jocs and the Mark Text contributors; Copyright (c) 2025 Teo Kai Xiang; Copyright (c) 2026+ xronocode
+ShortDescription: Lightweight native WYSIWYG Markdown editor built with Tauri and Rust.
+Description: |-
+  Mark is a fast, lightweight (~30 MB) native WYSIWYG Markdown editor for Windows built with Tauri and Rust, continuing the legacy of MarkText.
+  Designed to read and edit documents alongside AI coding agents, it features live disk reload that preserves your scroll position, inline diff view, Split View, folder sidebar, inline Mermaid diagrams, KaTeX math formulas, themes, PDF and Word export, and a built-in updater.
+Moniker: mark
+Tags:
+- ai-agents
+- editor
+- katex
+- markdown
+- marktext
+- mermaid
+- notes
+- tauri
+- writing
+- wysiwyg
+ReleaseNotes: |-
+  What's new
+  - Two editor windows. File › New Window opens a second editor in the same app. Each window keeps its own tabs, and unsaved drafts survive closing a window and quitting.
+  - Safer saves. Saving replaces the whole file in one step, and a failed save leaves the previous file intact. Finder tags and extended attributes are kept, new files work on exFAT and FAT32, and a destination that cannot keep a file's owner is refused with a clear message.
+  - Files, Recent and Pinned. The sidebar has three views. The file tree stays in place while documents open and close, and open documents stay reachable when the tab bar is hidden.
+  - Restart waits for your drafts. On macOS, Restart, Log Out and Shut Down wait for your answer about unsaved documents.
+  Also in 2.9.2: Windows paths without the \\?\ prefix, complete German and Russian translations, local PNG images that are still being written load once they are complete, and a tab closed while it is still opening stays in Recently Closed.
+  Known issue: on macOS, closing a saved window while a second window is open can rarely crash Mark. The document is saved before the crash.
+  Automated release from ee4c44a6055a0137193637f5ea0c87ce478b66e2.
+  Verification:
+  Build provenance (SLSA-3):
+  gh attestation verify Mark_2.9.2_aarch64.dmg --owner xronocode
+  Cosign keyless signature:
+  cosign verify-blob --bundle Mark_2.9.2_aarch64.dmg.bundle Mark_2.9.2_aarch64.dmg
+  DMG SHA-256, CycloneDX SBOMs, attribution notices, and the ed25519-signed updater feed are published as release assets.
+  brew upgrade --cask mark
+  Windows (x64): NSIS installer Mark_2.9.2_x64-setup.exe is included in the updater feed.
+ReleaseNotesUrl: https://github.com/xronocode/mark/releases/tag/v2.9.2
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://xronocode.com/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
