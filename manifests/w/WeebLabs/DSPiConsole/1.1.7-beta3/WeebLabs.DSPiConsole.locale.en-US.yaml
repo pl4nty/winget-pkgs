@@ -1,0 +1,61 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WeebLabs.DSPiConsole
+PackageVersion: 1.1.7-beta3
+PackageLocale: en-US
+Publisher: WeebLabs
+PublisherUrl: https://github.com/WeebLabs
+PublisherSupportUrl: https://github.com/WeebLabs/DSPi-Console-Windows/issues
+Author: WeebLabs
+PackageName: DSPiConsole
+PackageUrl: https://github.com/WeebLabs/DSPi-Console-Windows
+License: GPL-3.0
+Copyright: Copyright (c) WeebLabs
+ShortDescription: A WinUI 3 control application for the DSPi audio processor. Supports both RP2040 and RP2350 platforms.
+Moniker: dspiconsole
+ReleaseNotes: |-
+  This is the third beta of version 1.1.7 and the first Windows release of the version 1.1.7 series, so everything below is new relative to version 1.1.6. It adds control over Wi-Fi, Bluetooth audio input, PWM outputs, AC-3 and DTS decoding and the Stereo Spatializer, and it carries DSPi firmware v1.1.7-beta3.
+  The application must be updated before the firmware. Firmware 1.1.7 changes how the application and the board communicate. An earlier version of DSPi Console cannot see a board running firmware 1.1.7, and a DSPi Link hub running an earlier version does not list one. The application should therefore be updated on every computer that controls the board before the new firmware is installed. This release still recognises a board running firmware 1.1.6 and can update it to 1.1.7 from File > Update Firmware, with the board connected by USB to the computer that runs the update.
+  This release was updated in place on 10 December 2026. It now includes device backup and restore, and it carries the updated DSPi firmware v1.1.7-beta3 images. In the updated firmware, a Pico 2 W whose radio was not detected is now recognised as having one, and Open Mode for Wi-Fi control is on by default for a board whose radio settings are new or have been forgotten. A board that already runs firmware v1.1.7-beta3 may be updated to the new image from File > Update Firmware.
+  What's new
+  - Control over Wi-Fi: A DSPi on a Pico W or Pico 2 W may be controlled over Wi-Fi. With the board connected by USB, it is joined to a network and Wi-Fi Control is switched on under Settings > Connectivity > Wi-Fi. From then on, it appears in the device list over Wi-Fi, marked with a Wi-Fi symbol.
+  - Seamless change of connection: When the USB cable is unplugged, the application continues over Wi-Fi without disconnecting, and it returns to USB when the cable is reconnected.
+  - One controller at a time: Only one computer controls a board over Wi-Fi at any moment. When another computer holds it, the application names that computer and offers Take Control.
+  - Settings available over Wi-Fi: Every setting may be changed over Wi-Fi except Control Interfaces, the Wi-Fi and Bluetooth pages, and firmware installation, which require the USB cable and are unavailable until it is connected. A factory reset keeps the board's Wi-Fi and Bluetooth settings, so a reset sent over Wi-Fi does not end the connection.
+  - Bluetooth audio input: A board with a radio may receive audio from a phone, tablet or computer as a Bluetooth speaker. Bluetooth is switched on under Settings > Connectivity > Bluetooth, the playing device is paired, and Bluetooth is then chosen as the input source. The same page shows whether audio is playing, controls whether the board may be found and connected to, and can forget every pairing.
+  - PWM outputs: An output may play its stereo pair as PWM on two adjacent pins, with no S/PDIF or I2S hardware. Under Settings > System > Main Outputs, PWM (Low), PWM (Med) or PWM (High) is chosen as the output's type. PWM requires a latency target of 3 ms or more.
+  - AC-3 and DTS decoding: On an RP2350 board, the S/PDIF input decodes AC-3 and DTS to six channels (L, R, C, LFE, Ls and Rs) on inputs 1 to 6. Decoding is switched on under Settings > System > S/PDIF, which also offers Dynamic Range Control and Dialogue Normalisation. Decoding adds 32 ms of delay for AC-3 and 16 ms for DTS. An RP2040 board detects these streams and mutes them, so that they are never played as noise. The Statistics window shows the format of the incoming stream and the decoding load.
+  - Stereo Spatializer: A new Stereo Spatializer is available under Effects in the menu (Ctrl+Shift+R). Width widens or narrows the stereo image, and Crosstalk Cancellation allows a pair of speakers to place sound beyond their own positions.
+  - Stereo Upmixer profiles: The Stereo Upmixer has two profiles, each with its own source pair and input channel counts. A layout from 3.0 to Vocal Cut may be chosen, or a speaker in the room clicked to set its outputs. The upmixer no longer takes over rows of the matrix mixer.
+  - Input switches: Each input has its own switch on its page under Settings > System, and S/PDIF can run up to four inputs. The source menu offers only the inputs that are switched on.
+  - Pins chosen by the board: Pin menus are supplied by the board itself, so they offer only the pins it accepts. A pin held by another function is unavailable and names that function. The Pin Overview lists stored pins as well as the pins in use, and a function that is switched off keeps its pin without holding it, so that another function may use the pin meanwhile. Switching an output or an input to I2S checks the pins it requires first, and importing a configuration, Revert and Reset Pins apply pins in an order that the board accepts.
+  - Refused changes are explained: When the board refuses a change, the status bar states the reason and the controls return to the board's actual settings.
+  - Control Surfaces: A display page may show the Bluetooth track that is playing, and controls may select Bluetooth as the input and operate playback. Long text on a display scrolls at a chosen speed.
+  - DSPi Link: Switching pairing on, or changing how it works, asks every client to pair again. A board shared by another hub is updated on the computer to which it is connected, and a board with older firmware is reported as such instead of reconnecting repeatedly. A command that the board turns away while busy is sent again, and any other refusal appears in the status bar.
+  - Device backup and restore: Everything that a board stores may be saved to a single file from Export > Device Backup and restored from Import > Device Backup. A backup holds every stored preset, the startup preset and preset modes, any unsaved changes, the device and input names, the output latency setting, Control Surfaces, the UART and I2C control interfaces and the wireless settings. The parts to restore may be chosen individually. A backup made on newer firmware may be restored onto older firmware: every setting that the installed firmware provides is applied, and the remainder is listed when the restore finishes. The board switches through its stored presets briefly while a backup is made, so playback should be paused first. The Wi-Fi password and Bluetooth pairings cannot be read from the board and are not part of a backup.
+  - Beta releases: Software Update may offer beta releases. The option, Include beta releases, is under Settings > Software Update and is on by default.
+  - Settings reorganised: A new Connectivity group holds Wi-Fi, Bluetooth and DSPi Link. Globals is now General > Device, Background is now General > App and also holds the preset save button option, and External Mute Control has moved to System.
+  - PDM subwoofer output removed: Firmware 1.1.7 no longer provides the PDM subwoofer output, so a board has eight outputs on RP2350 and four on RP2040. Existing presets load without it.
+
+  Fixes
+  The following problems were present in version 1.1.6.
+  - DSPi Link pairings are retained: A pairing was discarded, and the hub's code requested again, whenever a hub briefly turned a connection away or sent a reply that could not be read. A pairing is now removed only when the hub refuses it.
+  - A pairing is offered only to the hub that issued it: When another hub answered at the address of a saved hub, the saved hub's pairing was sent to it and could be replaced by that hub's own, so that the original hub later required pairing again.
+  - Requiring pairing takes effect for every client: A client that connected at the moment the hub began to require pairing could remain connected without pairing.
+  - Pairing prompts: Cancelling a hub's pairing prompt now returns to the device that was in use before, rather than leaving the application on a device that it could not reach. A hub chosen automatically no longer raises a pairing prompt that was not requested.
+  - Firmware updates with two boards connected: The result of an update could be judged from the version of the other board, which produced a false success or a false version mismatch. Only the board that was updated is now checked.
+  - Firmware updates while another console holds the board: Update Firmware waited indefinitely, without explanation, when another console held the board's lock. The refusal is now reported.
+  - Statistics: With the ADAT input selected, the Statistics window reported the active source as USB.
+  - Getting Started: The wizard referred to a Hardware group in Settings that does not exist. It now names Settings > System > Main Outputs.
+
+  Known issues
+  - Output channel pairs cannot yet be linked.
+  - The routing section of an output channel's page lists only the first two input channels.
+  - Choosing Discard when closing the Settings window removes the pending entries but does not revert changes that were already applied to the device, which remain in effect until the device restarts. The Discard button within Settings reverts them correctly.
+  - A board controlled over Wi-Fi is not shared by this computer's DSPi Link hub.
+  - Firmware cannot be installed over DSPi Link or over Wi-Fi. A board is updated from a computer to which it is connected by USB.
+  > Requires DSPi firmware v1.1.7-beta3, which is included with this release and may be installed from File > Update Firmware. A board running firmware 1.1.6 is recognised so that it may be updated, but it is not otherwise controlled until the update is installed. Every feature that the installed firmware does not provide is hidden.
+ReleaseNotesUrl: https://github.com/WeebLabs/DSPi-Console-Windows/releases/tag/v1.1.7-beta3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
