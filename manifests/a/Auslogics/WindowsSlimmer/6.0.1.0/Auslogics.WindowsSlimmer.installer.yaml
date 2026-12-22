@@ -1,9 +1,8 @@
-# Created with komac v2.16.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.WindowsSlimmer
-PackageVersion: 5.2.0.6
-InstallerLocale: en-US
+PackageVersion: 6.0.1.0
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -12,7 +11,7 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: '{86650065-31B6-49E0-A179-559DF1EBAB26}_is1'
-ReleaseDate: 2026-04-29
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
 - Publisher: Auslogics Labs Pty Ltd
   ProductCode: '{86650065-31B6-49E0-A179-559DF1EBAB26}_is1'
@@ -22,6 +21,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloads.auslogics.com/en/windows-slimmer/auslogics-windows-slimmer-setup.exe
-  InstallerSha256: 7D272E536DFB41F0619A3702863560C69468C4AD53C418F81D320D22C5AC18DD
+  InstallerSha256: DD0B52F60ED028850883B1C7714C680B7F860E0825B3684318F5BE5E73BD2B13
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
