@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Graebert.AresMechanical.2022
+PackageVersion: 21.1.3470
+InstallerType: nullsoft
+InstallerSwitches:
+  Silent: /silent
+  SilentWithProgress: /silent
+ReleaseDate: 2022-02-07
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files.graebert.com/aresmechanical/2021.1.6.3470/ARES_M_2022_SP5_2021.1.6.3470_2301_x64.exe
+  InstallerSha256: 53C7E8CBED99236ECF0DB049A948E1FA2B9F1EC95B62E370C8EC3216D3D412D8
+ManifestType: installer
+ManifestVersion: 1.28.0
