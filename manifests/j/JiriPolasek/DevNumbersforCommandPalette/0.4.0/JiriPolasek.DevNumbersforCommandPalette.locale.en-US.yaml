@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JiriPolasek.DevNumbersforCommandPalette
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: Jiri Polasek
+PublisherUrl: https://jiripolasek.com/
+PublisherSupportUrl: https://github.com/jiripolasek/DevNumbersExtension/issues
+PrivacyUrl: https://www.termsfeed.com/live/366b06ac-f787-427b-b2cf-a0d2525ad79f
+Author: Jiri Polasek
+PackageName: Dev Numbers for Command Palette
+PackageUrl: https://github.com/jiripolasek/DevNumbersExtension
+License: Apache-2.0
+LicenseUrl: https://github.com/jiripolasek/DevNumbersExtension/blob/HEAD/LICENSE.txt
+ShortDescription: Dev Numbers for Command Palette
+Description: This extension allows you to display and calculate various numerical values using PowerToys Command Palette.
+Moniker: convert
+Tags:
+- base converter
+- binary
+- decimal
+- hexadecimal
+- number base converter
+- number conversion
+- octal
+- unicode
+- windows-commandpalette-extension
+ReleaseNotes: |-
+  What's Changed
+  - Add 16-bit byte-swapped number output by @CtrlLogicDev in #2
+  - Reject malformed number input by @jiripolasek in #8
+  - Fix character display and clipboard values by @jiripolasek in #9
+  - Fix C++ digit separator placement by @jiripolasek in #10
+  - Preserve quoted character literals when parsing switches by @jiripolasek in #11
+  - Unify fallback and conversion page query handling by @jiripolasek in #12
+  - Reconcile repo history by @jiripolasek in #14
+  - Upgrade to .NET 10 + packages + AOT by @jiripolasek in #16
+  - Add sections to list of results and a filter for the bit length selection by @jiripolasek in #18
+  - Remove Start menu entry by @jiripolasek in #20
+
+  Microsoft Store installation (recommended)
+ReleaseNotesUrl: https://github.com/jiripolasek/DevNumbersExtension/releases/tag/v0.4.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/jiripolasek/DevNumbersExtension/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
