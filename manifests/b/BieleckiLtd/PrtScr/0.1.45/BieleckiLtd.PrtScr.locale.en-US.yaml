@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BieleckiLtd.PrtScr
+PackageVersion: 0.1.45
+PackageLocale: en-US
+Publisher: PrtScr
+PublisherUrl: https://github.com/BieleckiLtd
+PublisherSupportUrl: https://github.com/BieleckiLtd/PrtScr-releases/issues
+PackageName: PrtScr
+PackageUrl: https://github.com/BieleckiLtd/PrtScr-releases
+License: MIT
+ShortDescription: Screenshots and screen recordings, with an editor to mark them up and a library of everything you take.
+Description: |-
+  Press Print Screen to capture a region, a window or a screen, or record one. Captures open in an editor
+  with arrows, shapes, text, highlights, blur and crop, and are kept in a library on your disk. Recordings
+  can be cut and annotated on a timeline. PrtScr keeps itself up to date.
+Moniker: prtscr
+Tags:
+- annotation
+- print-screen
+- screen-capture
+- screen-recorder
+- screenshot
+ReleaseNotes: |-
+  PrtScr 0.1.45. On Windows, run PrtScr-0.1.45-win-x64-setup.exe to install it; a copy that is already installed updates to it by itself.
+  To use PrtScr on Windows without installing it, run PrtScr-0.1.45-win-x64.exe. It unpacks itself the first time it starts, and does not update itself.
+  On a Mac, open PrtScr-0.1.45-macos.dmg and double-click Install PrtScr, which installs the version for your Mac.
+  On Linux, run bash PrtScr-0.1.45-linux-x64.run to install it; a copy that is already installed updates to it by itself.
+  What is new:
+  - Copy a screenshot as a PNG file from the More menu, with all edits baked in, ready to paste into folders or apps as if copied from your file manager.
+ReleaseNotesUrl: https://github.com/BieleckiLtd/PrtScr-releases/releases/tag/v0.1.45
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
