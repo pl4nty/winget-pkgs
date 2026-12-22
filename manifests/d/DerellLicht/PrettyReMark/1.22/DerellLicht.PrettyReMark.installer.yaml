@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DerellLicht.PrettyReMark
+PackageVersion: '1.22'
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: PrettyReMarkV1.22.setup.exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ProductCode: '{CFBE2C4D-7CAB-4E26-A6A2-321BBBB32455}_is1'
+ReleaseDate: 2026-10-14
+AppsAndFeaturesEntries:
+- ProductCode: '{CFBE2C4D-7CAB-4E26-A6A2-321BBBB32455}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\PrettyReMark'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gitlab.com/DerellLicht/pretty-mark/-/releases/v1.22/downloads/PrettyReMarkV1.22.setup.zip
+  InstallerSha256: 5CCDD7F304ED30A7560E03A53C111F54FB77F39CADB9A172ADE5503369AE4A79
+ManifestType: installer
+ManifestVersion: 1.28.0
