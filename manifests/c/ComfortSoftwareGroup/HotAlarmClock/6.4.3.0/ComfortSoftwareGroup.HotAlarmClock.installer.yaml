@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ComfortSoftwareGroup.HotAlarmClock
+PackageVersion: 6.4.3.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{672C1EE5-D13F-4EDB-A8CA-26711696C040}_is1'
+ReleaseDate: 2025-06-23
+AppsAndFeaturesEntries:
+- ProductCode: '{672C1EE5-D13F-4EDB-A8CA-26711696C040}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\HotAlarmClock'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://hotalarmclock.com/files/6430/HotAlarmClockSetup.exe
+  InstallerSha256: 0B3BBB368120BB4BC3E55FFCE4420AC60DA4E494C86100A1C391149D772D3A5D
+ManifestType: installer
+ManifestVersion: 1.28.0
