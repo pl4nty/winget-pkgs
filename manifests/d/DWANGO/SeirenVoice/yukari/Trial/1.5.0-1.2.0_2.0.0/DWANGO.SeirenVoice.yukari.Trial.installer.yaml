@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DWANGO.SeirenVoice.yukari.Trial
+PackageVersion: 1.5.0-1.2.0_2.0.0
+InstallerType: zip
+NestedInstallerType: nullsoft
+NestedInstallerFiles:
+- RelativeFilePath: Seiren Voice yuzuki_yukari trial a1.5.0 l1.2.0_2.0.0\Seiren Voice Setup 1.5.0.exe
+ProductCode: f68cb81d-86ac-5380-a7cb-e1af09a32613
+ReleaseDate: 2026-11-05
+AppsAndFeaturesEntries:
+- DisplayName: Seiren Voice 1.5.0
+  DisplayVersion: 1.5.0
+  ProductCode: f68cb81d-86ac-5380-a7cb-e1af09a32613
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://sv-packed-release.s3.ap-northeast-1.amazonaws.com/Seiren%20Voice%20yuzuki_yukari%20trial%20a1.5.0%20l1.2.0_2.0.0.zip
+  InstallerSha256: CBF20382C2B2E2EFC3D8A4757E67AE84C6586FCF1D22BF62F383495F821C5B58
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Seiren Voice'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://sv-packed-release.s3.ap-northeast-1.amazonaws.com/Seiren%20Voice%20yuzuki_yukari%20trial%20a1.5.0%20l1.2.0_2.0.0.zip
+  InstallerSha256: CBF20382C2B2E2EFC3D8A4757E67AE84C6586FCF1D22BF62F383495F821C5B58
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
