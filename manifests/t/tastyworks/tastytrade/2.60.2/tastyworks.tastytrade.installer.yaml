@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tastyworks.tastytrade
+PackageVersion: 2.60.2
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{0292D2A8-44FA-36FD-A103-475648CFC8F3}'
+ReleaseDate: 2026-08-28
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- ProductCode: '{0292D2A8-44FA-36FD-A103-475648CFC8F3}'
+  UpgradeCode: '{DAFAD874-ECFC-4870-8467-8215508C171D}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\tastytrade'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.tastytrade.com/desktop-2.x.x/2.60.2/tastytrade-2.60.2.msi
+  InstallerSha256: CE91C3436E7B40FCAE35528DDBD3A17F61E196BDCFB43558671FC75B6400189A
+ManifestType: installer
+ManifestVersion: 1.28.0
