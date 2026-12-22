@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WinFlexBison.win_flex_bison
+PackageVersion: 2.5.26
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: win_bison.exe
+- RelativeFilePath: win_flex.exe
+ReleaseDate: 2026-11-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/lexxmark/winflexbison/releases/download/v2.5.26/win_flex_bison-2.5.26.zip
+  InstallerSha256: D6B348E63EF2A1101298ACE92F70DB4CE917AF9AC85AFD4E822BEA9AA7F9E18A
+ManifestType: installer
+ManifestVersion: 1.28.0
