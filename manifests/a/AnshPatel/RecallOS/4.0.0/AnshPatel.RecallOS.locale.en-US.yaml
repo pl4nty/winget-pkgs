@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AnshPatel.RecallOS
+PackageVersion: 4.0.0
+PackageLocale: en-US
+Publisher: Ansh Patel
+PublisherUrl: https://www.recallosai.com/
+PublisherSupportUrl: https://www.recallosai.com/founders
+PrivacyUrl: https://www.recallosai.com/privacy
+PackageName: RecallOS
+PackageUrl: https://www.recallosai.com/
+License: Proprietary
+LicenseUrl: https://www.recallosai.com/terms
+Copyright: Copyright (c) 2026 RecallOS
+ShortDescription: A private, searchable memory of everything you see on your PC, with a local AI.
+Description: |-
+  RecallOS records what is on your screen, reads the text on it, and makes every moment
+  searchable by the words that were on screen or by meaning. Ask questions in plain words
+  and a local AI model, included in the installer, answers with every claim linked to the
+  moment it came from.
+
+  Everything is stored on your PC. There is no cloud, no sync and no telemetry, and the AI
+  runs on your own computer. Passwords, card numbers, API keys and other secrets are removed
+  before anything is saved, apps can be excluded from recording, and anything recorded can
+  be deleted for good.
+
+  It also fills in timesheets from your screen time, drafts pull request descriptions and
+  status updates from what you worked on, and restores the windows you had open.
+Moniker: recallos
+Tags:
+- ai
+- memory
+- ocr
+- privacy
+- productivity
+- screen-capture
+- search
+- timeline
+ReleaseNotes: |-
+  Promises, proof of work, team memory, and your phone
+
+  New
+  - Promises. What you said you'd do, and what others said they'd do for you, with reminders.
+  - Proof of work. A signed record of time on a project that your client can check for themselves.
+  - Team memory. Ask a question of a teammate's memory on your network. They approve the answer, and no screen is shared.
+  - Your phone. Your PC's memory on your phone, end-to-end encrypted.
+  - A catch-up when you've been away, errors you've seen before, context for AI chats, repeated work turned into a script, and "what changed?" for pages.
+  - History import on day one, simple mode, text read straight from apps, and a calmer new look.
+
+  Privacy
+  - Explicit pictures are thrown away before they're saved. A small AI model on your PC checks each capture. If it looks explicit, the whole capture is dropped: not saved, not indexed, not sent. No such check is perfect, and you can see its count in Settings.
+  - A glass box for every capture, holds for sensitive conversations, forget the last 15 minutes, and projects that delete themselves.
+
+  Removed
+  - The graph, most export formats, and sending to Slack, GitHub and Stripe. Your recordings aren't affected.
+  - Models, MCP and Team Vaults moved under Advanced.
+  Every Pro and Team feature is free until January 31, 2027.
+
+  Verify your download
+  The installer isn't code-signed yet, so Windows SmartScreen may warn you. These are the SHA-256 checksums of what we built:
+  ───────────────────────┬────────────────────────────────────────────────────────────────
+  File                   │SHA-256
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Setup.exe     │908d823eb20e791b32e61532a013779e6e279e9e2b185340073ea73ae92aef5e
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Lite-Setup.exe│b17b92a8d6d4b891739bf81cb237b16d7c4f03bc87f0ec562f2efad0e066ab4d
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Setup.msi     │446784e9d176dc5478a85104e2315eaf7e3936342b60e872a3a3509ca42527aa
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Portable.zip  │9cc953d6f53f487393a6727793926d45e4ed6666db42e6c57936274894416daa
+  ───────────────────────┴────────────────────────────────────────────────────────────────
+  Installed copies from 3.0 update themselves, with a download of about 85 MB.
+ReleaseNotesUrl: https://github.com/anshppatel4-crypto/recallos/releases/tag/v4.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
