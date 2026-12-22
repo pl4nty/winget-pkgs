@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ghdl.ghdl.ucrt64.mcode
+PackageVersion: 6.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bin\ghdl.exe
+  PortableCommandAlias: ghdl
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+Commands:
+- ghdl
+ReleaseDate: 2026-11-28
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/ghdl/ghdl/releases/download/v6.1.0/ghdl-mcode-6.1.0-ucrt64.zip
+  InstallerSha256: EE092493CA1BB9C2B1B87FE125F181670E45BCEEDE0ED557851E587952258C43
+ManifestType: installer
+ManifestVersion: 1.28.0
