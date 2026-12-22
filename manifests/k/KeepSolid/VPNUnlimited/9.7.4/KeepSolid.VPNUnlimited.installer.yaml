@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KeepSolid.VPNUnlimited
+PackageVersion: 9.7.4
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{DC24521E-872B-41AF-93EA-FE477902D6FB}}_is1'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: '{DC24521E-872B-41AF-93EA-FE477902D6FB}}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\VPN Unlimited'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://geo.keepsolidcdn.com/soft/vpn/Win/VPN_Unlimited_9_7_4.exe
+  InstallerSha256: 5E8E2FF8B9962771945D6EA8B7E04826ECE5E140AA33C7AF5AB82DFCACC34BF3
+ManifestType: installer
+ManifestVersion: 1.28.0
