@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EclipseFoundation.Eclipse.Inst
+PackageVersion: '2026.12'
+PackageLocale: en-US
+Publisher: Eclipse.org Foundation, Inc.
+PackageName: Eclipse Installer
+License: Freeware
+ShortDescription: Eclipse Installer
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
