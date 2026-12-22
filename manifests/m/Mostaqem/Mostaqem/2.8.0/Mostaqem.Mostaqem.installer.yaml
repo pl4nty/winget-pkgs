@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mostaqem.Mostaqem
+PackageVersion: 2.8.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{ECB1E8DB-2FB8-4610-BD2B-0ABEBF2E1C26}_is1'
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: '{ECB1E8DB-2FB8-4610-BD2B-0ABEBF2E1C26}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Mostaqem'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Mostaqem/mostaqem_desktop/releases/download/v2.8.0/mostaqem-windows-setup.exe
+  InstallerSha256: D7E53E417878C6C2C26FDC0AAC7C66B7152A0CD63C60F234AB39B22A9C3849DF
+ManifestType: installer
+ManifestVersion: 1.28.0
