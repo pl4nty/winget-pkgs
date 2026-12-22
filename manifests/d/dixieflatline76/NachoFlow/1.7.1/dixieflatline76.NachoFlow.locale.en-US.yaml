@@ -1,0 +1,105 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dixieflatline76.NachoFlow
+PackageVersion: 1.7.1
+PackageLocale: en-US
+Publisher: dixieflatline76
+PublisherUrl: https://spicebox.dev/
+PublisherSupportUrl: https://github.com/dixieflatline76/nacho-flow/issues
+PackageName: Nacho Flow
+PackageUrl: https://spicebox.dev/nacho-flow/
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/dixieflatline76/nacho-flow/blob/main/LICENSE
+Copyright: Copyright (c) 2026 dixieflatline76
+ShortDescription: Agent Supervisor & Model Dispatcher for coding agents (spicebox.dev/nacho-flow).
+Description: High-performance, zero-dependency agent supervisor and model dispatcher in Go. Sits locally between autonomous coding agents (Cline, Zoo Code, OpenCode, Aider) and LLMs to route routine turns to local GPUs for $0.00, kill runaway loops, and escalate complex reasoning to cloud APIs.
+Moniker: nacho-flow
+Tags:
+- agents
+- ai
+- gateway
+- llm
+- local-llm
+- ollama
+- openrouter
+- proxy
+ReleaseNotes: |-
+  > 🛠️ v1.7.1 Fixes & Stability:
+  >
+  > This patch resolves critical runtime issues and language-service desynchronizations identified immediately following the v1.7.0 release:
+  > - Daemon Startup Hang & Error Visibility: Fixed a fatal hang where configuration errors caused the engine to deadlock on startup. The daemon now flushes router.log, outputs structured [FATAL:CONFIG_ERROR] traces to stderr, and exits cleanly with code 1.
+  > - Multi-Line YAML Error Surfacing: The VS Code extension's startup error modal now preserves multi-line yaml.v3 unmarshal errors (including exact line numbers and offending field names) without single-line truncation, while wiring live engine output to the Nacho Flow Output Channel.
+  > - Config Autosave & Debounce Desync: Automatically saves dirty editor buffers prior to engine start or restart, and cancels pending debounced save-restart timers to prevent duplicate restarts and desynchronized runtime states.
+  > - Schema & Go Contract Parity: Audited nacho-config.schema.json against Go contracts, purging 12+ non-existent phantom keys (admin_port, bind_address, telemetry, root normalizers, provider timeout_ms/max_retries/wire_format, tier temperature/max_tokens, thought_slap.enabled, prompt_override) and adding missing Go fields (auth_token, headers, max_failures, pricing_sync_interval, write_only, custom_write_tools, and full default_tier parity).
+  > - Rich Tooltips & Context-Aware Autocomplete: Expanded CONFIG_KEY_DOCS to cover all YAML configuration keys, prioritized user-defined provider/tier symbols over generic key hovers, prevented duplicate-colon insertions (key:: ), and restricted completions to valid keys within the active YAML section.
+  > - YAML Validator & Block Scalar Protection: Added Rule 8 UNKNOWN_CONFIG_KEY validation with Levenshtein-distance "Did you mean?" suggestions and quick-fixes. Implemented computeMultilineBlockLines() to protect multiline block scalars (> and |) and multiline quoted strings from false-positive key diagnostics and autocomplete triggers. Allowed when conditions on default_tier.
+  Nacho Flow v1.7.0 brings interactive config editing to VS Code, provider-aware route tuning, and reliable multi-turn thinking preservation for Anthropic Claude models.
+  Highlights:
+  - Interactive YAML Config Assist: Live model autocomplete, inline endpoint ping checks, and instant error validation right inside VS Code.
+  - Provider-Aware Route Tuning: nacho-flow tune now checks which models your configured providers actually support—no more recommending models your provider can't run.
+  - Claude Extended Thinking Preservation: Automatically saves and re-sends Claude's signed thinking blocks on multi-turn tool loops so agent sessions don't get rejected with HTTP 400.
+  - Smarter Auto-Tuner: Dynamically tunes reasoning effort (low, medium, high) and filters out common coding and IDE boilerplate words from keyword rules.
+  - Profile Studio & Shell Detection: 1-click clone and diff profiles in VS Code, and improved write detection for Bash and PowerShell commands.
+
+  🧠 1. Interactive YAML Config Assist for VS Code
+  Editing config.yaml is now backed by live validation and endpoint checks right inside the editor:
+  - Live Model Autocomplete: As you type under any provider or routing tier, Nacho Flow queries your configured endpoints (OpenRouter, Ollama, OpenAI-compatible backends) to offer live autocomplete of available model IDs, backed by a 60-second cache and offline fallback.
+  - Inline Action Buttons (CodeLenses):
+    - ⚡ Ping Endpoint: Test connection health and latency with one click before sending traffic.
+    - 🔍 Pick Model / 🛡️ Pick Rescue Tier: Search and select verified models from a quick dropdown.
+    - 📋 Find References: Jump instantly between provider definitions and where they are used across tiers.
+    - 🔎 Peek Definition: View provider settings in an inline peek window without losing your place.
+  - Catch Errors Before Saving: Checks for missing models, unconfigured rescue tiers, or circular fallback loops. If your YAML is invalid, it warns you and prevents the proxy from restarting with a broken configuration.
+  - Smooth Hot-Reloads: Rapid saves in VS Code are debounced by 250ms with restart locks, so the engine reloads smoothly without crashing or dropping connections.
+
+  🌐 2. Provider-Aware Route Tuning
+  Previously, the auto-tuner treated model names as generic strings without knowing which provider was configured on each tier. If you had an Anthropic API key on Tier 3, the tuner might suggest switching to DeepSeek or Qwen because of their cost score—breaking your setup on the next request.
+  - Provider-Bound Models: Models in the catalog are now mapped to the providers that actually host them (including direct Anthropic, OpenRouter, and local engines).
+  - Accurate Tuning Recommendations: The route tuner (nacho-flow tune) inspects your active providers and only suggests models your backends can actually run.
+  - Correct Wire IDs: Automatically uses the exact model ID required by each provider (e.g. claude-sonnet-5 on direct Anthropic vs. anthropic/claude-sonnet-5 on OpenRouter).
+
+  💭 3. Claude Extended Thinking Preservation
+  When using Claude with extended thinking (reasoning) on the native Anthropic API, Claude signs its thinking blocks. In multi-turn coding sessions with tool calls (Cline, Cursor, Kilo), Anthropic requires those signatures to be sent back verbatim on subsequent turns, or it rejects the request with HTTP 400.
+  - Automatic Thinking Cache: Nacho Flow intercepts and caches signed thinking blocks across both streaming and standard request modes.
+  - Multi-Turn Reliability: As your coding agent loops through file edits and test runs, thinking signatures are transparently preserved and restored, keeping multi-turn sessions running without errors.
+
+  🎛️ 4. Auto-Tuner: Reasoning Effort & Stopword Guardrails
+  The autonomous tuner (nacho-flow tune) has been upgraded for modern reasoning models and cleaner rule generation:
+  - Tuning Reasoning Effort: The tuner now configures thinking effort (low, medium, high) alongside model tiers, keeping quick edits fast on low reasoning while reserving high reasoning for tough problems.
+  - Protects Kickoff & Workhorse Tiers: Starting sessions on a smart model for architecture planning won't cause the tuner to mistakenly remove your cheaper workhorse models (like Haiku 5.5).
+  - Safe Keyword Rules: Added a stopword catalog (data/stopwords.json) to ignore common English words and IDE metadata (reminders, environment, workspace, vscode, todo), and restricted keyword-based model exclusions strictly to local GPU tiers.
+
+  🛡️ 5. Profile Studio & Shell Detection
+  - Profile Studio in VS Code:
+    - 1-Click Actions: Clone, rename, delete, or reset profiles directly from the sidebar.
+    - Side-by-Side Diff: Review custom profile tweaks against factory defaults directly in vscode.diff.
+  - Accurate Shell Detection: Improved detection of file writes vs. read commands in Bash and PowerShell (data/shell.json), preventing safe read operations from being mistakenly treated as writes.
+
+  🧪 6. Testing & Performance
+  - 491 Extension Tests Passing across 19 suites with 97.2% line coverage.
+  - 95.2% Global Go Statement Coverage with zero data races (go test -race ./...).
+  - Zero Security Issues: Clean audit across 116 files with gosec.
+  - Ultra-Fast Replay Engine: Replays 1,000,000 session turns at 24.5M turns/sec in memory for instant tuning suggestions with zero heap allocations.
+  - Core Throughput: Maintained 30,000+ req/s peak throughput on local benchmarks.
+
+  📦 Installation & Quickstart
+
+  VS Code Extension (Recommended)
+  Install directly from the VS Code Marketplace or via CLI:
+  code --install-extension dixieflatline76.nacho-flow
+
+  Windows (WinGet)
+  winget install dixieflatline76.NachoFlow
+
+  Universal Shell Installer (Linux & macOS)
+  curl -fsSL https://raw.githubusercontent.com/dixieflatline76/nacho-flow/main/scripts/install.sh | bash
+
+  Standalone Go Daemon (Build from Source)
+  git clone https://github.com/dixieflatline76/nacho-flow.git
+  cd nacho-flow
+  make build
+  ./bin/nacho-flow
+ReleaseNotesUrl: https://github.com/dixieflatline76/nacho-flow/releases/tag/v1.7.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
