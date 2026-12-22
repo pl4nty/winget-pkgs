@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Ironship.WordHunter
+PackageVersion: 1.2.6
+PackageLocale: en-US
+Publisher: Ironship
+PublisherUrl: https://github.com/Ironship
+PublisherSupportUrl: https://github.com/Ironship/WordHunter/issues
+Author: Ironship
+PackageName: Word Hunter
+PackageUrl: https://github.com/Ironship/WordHunter
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/Ironship/WordHunter/blob/WordHunter1.2.0/LICENSE
+ShortDescription: Local-first reader and spaced repetition tool for language learning
+Description: |-
+  Word Hunter is a desktop reader and vocabulary-learning workspace. It can
+  import texts, ebooks, subtitles and PDFs, save words with their context, and
+  review them with flashcards and spaced repetition. Data is stored locally.
+Moniker: wordhunter
+Tags:
+- ebook
+- flashcard
+- language-learning
+- ocr
+- reader
+- spaced-repetition
+- vocabulary
+ReleaseNotes: |-
+  Word Hunter 1.2.6
+  Word Hunter 1.2.6 adds character-accurate mouse-drag text selection in the
+  desktop Reader so you can highlight and copy full sentences or multiple
+  paragraphs directly to the clipboard.
+
+  New
+  - Mouse-drag text selection & sentence copy in the Reader — Drag across
+    words, full sentences, or multiple paragraphs on desktop to select exact text
+    (preserving punctuation and paragraph breaks) without affecting single-click
+    word lookup or Android touch gestures. Copy via Ctrl+C / Cmd+C, the
+    floating Copy pill near the selection, or right-click Copy (Ctrl+C).
+    Drag near the top or bottom viewport edge to auto-scroll while selecting, and
+    press Esc or click anywhere to clear.
+
+  Fixes
+  - Unintentional panning during text selection — Suppressed Reader
+    drag-scrolling and horizontal page-swipe gestures during desktop mouse text
+    selection so selecting sentences never pans or flips pages unintentionally.
+
+  Known issues
+  - None reported.
+
+  Upgrade notes
+  - Existing books, vocabulary, settings, and progress stay untouched in
+    %APPDATA%\WordHunter (and equivalent macOS/Linux/Android locations).
+  - On Windows, the installer upgrades %LOCALAPPDATA%\Word Hunter in place.
+ReleaseNotesUrl: https://github.com/Ironship/WordHunter/releases/tag/WordHunter1.2.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
