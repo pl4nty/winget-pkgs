@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Agisoft.Metashape.Standard
+PackageVersion: 2.3.2
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- psx
+- psz
+ReleaseDate: 2026-08-23
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.agisoft.com/metashape_2_3_2_x86.msi
+  InstallerSha256: A0BD2BA765FD98906F85096511CCB30C4581559E553FF82861F5187C96B708D2
+  ProductCode: '{33BB8658-7579-4B36-BB40-CA64A095D976}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Agisoft Metashape Standard
+    ProductCode: '{33BB8658-7579-4B36-BB40-CA64A095D976}'
+    UpgradeCode: '{1E3D2794-8BF9-4075-9C2A-E8DE81889B6A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Agisoft\Metashape'
+- Architecture: x64
+  InstallerUrl: https://download.agisoft.com/metashape_2_3_2_x64.msi
+  InstallerSha256: D2A66CE0C8DA4DD72476B4B0F261CFD78308DB08BC2D638519BD853DE42CA886
+  ProductCode: '{722E4E41-0F2F-42A8-AA06-65A29DB3563A}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Agisoft Metashape Standard
+    ProductCode: '{722E4E41-0F2F-42A8-AA06-65A29DB3563A}'
+    UpgradeCode: '{AE696986-17E8-42B2-AB84-0AD9B65A77B9}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Agisoft\Metashape'
+ManifestType: installer
+ManifestVersion: 1.28.0
