@@ -1,0 +1,119 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mingo.Mingo
+PackageVersion: 2027.1.0
+PackageLocale: en-US
+Publisher: Mingo
+PublisherUrl: https://github.com/mingo-app/mingo
+PublisherSupportUrl: https://github.com/mingo-app/mingo/issues
+Author: Mingo
+PackageName: Mingo
+PackageUrl: https://www.mingo.io/
+License: Proprietary
+Copyright: Copyright © 2021 Mingo
+ShortDescription: Manage your MongoDB databases with Mingo - a fast, reliable, safe and intuitive MongoDB admin
+Moniker: mingo
+ReleaseNotes: |-
+  Mingo 2027.1.0 — Release Notes
+
+  Highlights
+  - Mongo Shell — talk to your server with the Mongo Shell right inside Mingo (#658)
+  - AI integration — generate schemas from sample documents, get query, NodeShell and aggregation suggestions from a plain description (#642)
+  - Schema Validation — create and manage validation rules in a friendly editor, by hand, from the current data structure, or with AI (#643). Mingo now shows why a document failed validation (#403)
+  - NodeShell upgrades — autocomplete (#507), code formatting with Prettier (#582), and opening scripts from a folder on disk (#506)
+  - Error log — errors are now collected in a log you can open later and copy from, instead of only a short popup (#381)
+
+  New features & improvements
+
+  Documents & data
+  - Support for Binary subtype 3 (Legacy UUID / LUUID): query, edit and insert (#767)
+  - Timestamps shown in a readable format (#572)
+  - Clickable foreign keys now work with any type, not only ObjectId (#457)
+  - Async functions supported in Custom Columns (#757)
+  - Option to hide "not authorized" errors for relations pointing to collections you can't access (#766)
+
+  Aggregator
+  - Autocomplete in aggregation stages (#599)
+  - Export aggregation to BSON for Go (Golang) (#587)
+  - No empty aggregation is run when you just open the Aggregator tab (#645)
+  - Wider _id and other columns in results (#752)
+  - Execution time shown in minutes when long (#621)
+
+  Indexes
+  - Index sizes shown in human-readable form (#600, #583)
+  - Sort indexes by size, number of uses and name (#644)
+
+  Import / Export
+  - Export multiple selected collections to JSON at once (#769)
+  - Integer types kept as numbers in CSV export (#601)
+
+  Connections & UI
+  - Passwordless authentication via AWS (#598)
+  - "Edit connection" link in the sidebar (#763)
+  - Fuzzy search for collection names in a new tab (#646)
+  - First-connection setup can now be skipped (#688)
+
+  Bug fixes
+
+  Dates
+  - Fixed problems updating Date fields (#764)
+  - Fixed wrong Date values when editing in non-UTC timezones (#750)
+  - Date editor no longer opens below the next row (#765)
+  - "Edit value" on an object no longer turns dates into strings (#608)
+  - Fixed a dummy date shown instead of the real value (#630)
+  - Fixed aggregation date comparisons using Extended JSON (#624)
+
+  Queries & documents
+  - Fixed querying directly by ObjectId (#610, #612)
+  - Pasting a 24-character id converts it to an ObjectId again (#689)
+  - An error in a query no longer hides the whole collection view (#695)
+  - Fixed binary data display (#629)
+  - Inline edit no longer keeps the change after pressing Cancel (#613)
+  - Fixed "Show document in new tab" (#614) and document preview (#639)
+  - Expanding large fields in aggregation sample results is easier to work with (#637)
+  - Fixed data that would not load on large databases (#564)
+  - Fixed Conditional Formatting in Customize Column (#702)
+  - Fixed Custom Actions (#626)
+
+  Saved items & relations
+  - Saved aggregation pipelines no longer disappear after restart (#768)
+  - Relations and default saved queries are kept after upgrading from v1 (#690, #691)
+  - Fixed creating new relations (#618)
+  - Fixed deleting an undefined project (#593)
+
+  Snippets & NodeShell
+  - Fixed Update snippets for collection names with dots or special characters (#747, #615)
+
+  Compare & Sync, Dump & Restore
+  - Compare & Sync works more reliably, also with remote connections and repeated runs (#604, #607, #584)
+  - Fixed restore from archive errors (#588)
+  - Fixed --nsFrom/--nsTo mongorestore error (#579)
+  - Dump & Restore from a saved action works when the target database was recreated (#585)
+
+  Indexes
+  - Hide/unhide an index without rebuilding it (#603)
+
+  Connections
+  - Fixed SSH connections (#594), including mongodb+srv URIs with a port (#602)
+  - Fixed connecting to self-hosted MongoDB over VPN (#482)
+  - appName in the connection string is respected (#581)
+  - Connection timeout uses the value from Settings (#580)
+  - Mingo no longer asks for the database password after every restart (#620)
+
+  App & UI
+  - Fixed Mingo being unresponsive after being in the background (#758)
+  - Fixed a crash when clicking View in the menu bar (#725)
+  - Fixed a crash on Ubuntu (#616)
+  - Fixed auto-update error ("ZIP file not provided") (#760)
+  - Finder no longer breaks when a recently viewed collection was dropped (#654)
+  - Fixed dark mode in Import (#761)
+  - "Analyzing data relations" no longer covers the Import button (#636)
+  - Fixed "Explain Filter" typo (#632)
+  - .deb package now includes app logos (#528)
+
+  Under the hood
+  - Electron updated to 45, MongoDB driver to 6.22, and all other dependencies refreshed
+ReleaseNotesUrl: https://github.com/mingo-app/mingo/releases/tag/v2027.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
