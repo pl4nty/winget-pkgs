@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GeoD.CLI
+PackageVersion: 0.3.4
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART /SP-
+  InstallLocation: /DIR="<INSTALLPATH>"
+  Log: /LOG="<LOGPATH>"
+UpgradeBehavior: uninstallPrevious
+Commands:
+- geod
+ProductCode: '{692CB25C-EC2D-446A-BB70-972F89073D63}_is1'
+ReleaseDate: 2026-10-23
+AppsAndFeaturesEntries:
+- ProductCode: '{692CB25C-EC2D-446A-BB70-972F89073D63}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\GeoD CLI'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/gaopengbin/geo-downloader/releases/download/geod-cli-v0.3.4/geod-cli-0.3.4-windows-x64-setup.exe
+  InstallerSha256: AB6CA0182383577C7229F9F31CBB8579A4C1ADFD7C2D4509324F9A433DFD5B63
+ManifestType: installer
+ManifestVersion: 1.28.0
