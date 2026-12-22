@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Hotdogee.ToggleAudio
+PackageVersion: 0.1.1
+PackageLocale: en-US
+Publisher: Han Lin
+PublisherUrl: https://github.com/hotdogee
+PublisherSupportUrl: https://github.com/hotdogee/toggle-audio/issues
+Author: Han Lin
+PackageName: Toggle Audio
+PackageUrl: https://github.com/hotdogee/toggle-audio
+License: MIT
+LicenseUrl: https://github.com/hotdogee/toggle-audio/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Han Lin
+CopyrightUrl: https://github.com/hotdogee/toggle-audio/blob/main/LICENSE
+ShortDescription: Flip the Windows default audio output between two devices in milliseconds.
+Description: |-
+  Toggle Audio switches the Windows default playback device between two outputs you choose
+  (for example monitor speakers and a Bluetooth headphone transmitter), then exits. It is a
+  native x64 executable with no runtime dependencies and no background process, made to sit
+  behind a macro key in Logitech G HUB, Stream Deck, AutoHotkey or a Windows shortcut.
+  A full toggle takes about 40 ms. It includes a small settings dialog to pick the two devices,
+  a command line (list, get, set) with documented exit codes, and a console-free launcher
+  executable for hotkeys.
+Moniker: toggle-audio
+Tags:
+- audio
+- audio-device
+- audio-switcher
+- default-audio-device
+- headphones
+- hotkey
+- logitech-g-hub
+- sound
+- speakers
+- stream-deck
+- windows
+ReleaseNotes: |-
+  Fixed
+  - A Windows or audio driver update that replaced a device's endpoint id broke the toggle with "nothing to switch to: neither ... is connected and enabled", although both devices were connected. Toggle Audio now also saves each device's stable id (Windows 11 24H2 and later). When a saved id stops working it finds the device by stable id, or by its exact name if exactly one connected device has that name, and updates the configuration itself. Existing configurations repair themselves on the next press. The normal toggle path makes no additional calls.
+  - A device that really cannot be found is no longer reported as disconnected: the message says that Windows no longer has it and to choose a replacement in Settings.
+  - The settings dialog opens with such a device selected at its new endpoint instead of listing it as "(not connected)".
+
+  Added
+  - winget manifests for Hotdogee.ToggleAudio under installer/winget/ and a winget workflow that submits each new release to microsoft/winget-pkgs.
+  - Code signing through SignPath Foundation, ready but not yet active: the release workflow submits the MSI to SignPath, which signs both executables inside it and the MSI, then builds the portable zip, SHA256SUMS.txt and the attestation from the signed files and checks every signature. It stays off until the SignPath secret and variables are set, so releases remain unsigned until then. A manual run of the workflow is a dry run that signs with SignPath's test certificate only and publishes nothing.
+  - Code signing policy in the README, docs/signing.md (policy, release signing procedure, SignPath set-up) and the SignPath artifact configuration in installer/signpath/.
+  - Release notes now state whether a release is signed ("Signed with SignPath Foundation certificate" or "Unsigned release") and link the code signing policy.
+
+  Changed
+  - The release workflow is split into a read-only build-and-sign job and a publish job that alone holds write permissions, and its third-party actions are pinned to commit SHAs.
+  Unsigned release. Verify the downloads against SHA256SUMS.txt. See the Code signing policy.
+
+  What's Changed
+  - build(deps): Bump embed-resource from 3.0.11 to 3.0.12 by @dependabot[bot] in #1
+  - fix(winget): move the 0.1.0 manifests to schema 1.28.0 by @hotdogee in #4
+  - build(deps): Bump serde_json from 1.0.151 to 1.0.154 by @dependabot[bot] in #3
+  - ci: regenerate THIRD-PARTY-NOTICES.txt on Dependabot pull requests by @hotdogee in #5
+  - ci: approve the held runs instead of dispatching CI by @hotdogee in #7
+  - fix(audio): find devices again when Windows replaces their endpoint ids by @hotdogee in #8
+
+  New Contributors
+  - @dependabot[bot] made their first contribution in #1
+  - @hotdogee made their first contribution in #4
+ReleaseNotesUrl: https://github.com/hotdogee/toggle-audio/releases/tag/v0.1.1
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/hotdogee/toggle-audio#readme
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
