@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Greatis.UnHackMe.Stable
+PackageVersion: 19.0.2026.1216
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: unhackme_setup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: UnHackMe_is1
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- DisplayVersion: '19.0'
+  ProductCode: UnHackMe_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\UnHackMe'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.greatissoftware.com/unhackme.zip
+  InstallerSha256: DFF653559CC77A47DAC4EFF29B7D2A619FE101CC470A022463667375BC557A79
+ManifestType: installer
+ManifestVersion: 1.28.0
