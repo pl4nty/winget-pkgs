@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HP.HPImageDiags.ReportViewer
+PackageVersion: 1.5.1.0
+InstallerType: portable
+Commands:
+- IDRViewer
+FileExtensions:
+- idr
+ReleaseDate: 2026-11-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://ftp.hp.com/pub/idr/IDRViewer/IDRViewer.exe
+  InstallerSha256: 793C042BB9177F1A487E39C42154A3280E46832FE744604953C7D216854F05E9
+ManifestType: installer
+ManifestVersion: 1.28.0
