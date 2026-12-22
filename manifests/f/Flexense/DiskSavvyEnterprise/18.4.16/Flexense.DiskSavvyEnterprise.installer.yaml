@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DiskSavvyEnterprise
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Disk Savvy Enterprise
+ReleaseDate: 2026-11-12
+AppsAndFeaturesEntries:
+- ProductCode: Disk Savvy Enterprise
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.disksavvy.com/setups/disksavvyent_setup_v18.4.16.exe
+  InstallerSha256: 55047E47DC8FD15059DF7FFE08BB1596BDCDE607612C955CDBF36D08F3338753
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Disk Savvy Enterprise'
+- Architecture: x64
+  InstallerUrl: https://www.disksavvy.com/setups_x64/disksavvyent_setup_v18.4.16_x64.exe
+  InstallerSha256: FDDE0D1621ABF1DACC5B61D751A048FD5526F84D9EB83BA9C798183D772229CA
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Disk Savvy Enterprise'
+ManifestType: installer
+ManifestVersion: 1.28.0
