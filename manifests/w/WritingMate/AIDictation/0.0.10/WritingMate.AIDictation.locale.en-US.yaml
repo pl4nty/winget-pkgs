@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WritingMate.AIDictation
+PackageVersion: 0.0.10
+PackageLocale: en-US
+Publisher: WritingMate
+PublisherUrl: https://writingmate.ai/
+PublisherSupportUrl: https://github.com/writingmate/aidictation/issues
+PrivacyUrl: https://aidictation.com/privacy
+Author: WritingMate
+PackageName: AIDictation
+PackageUrl: https://aidictation.com/
+License: MIT
+LicenseUrl: https://github.com/writingmate/aidictation/blob/main/LICENSE
+ShortDescription: Open-source speech-to-text and dictation app for Windows.
+Description: AIDictation lets you start voice-to-text dictation with a configurable global shortcut and insert the result into supported Windows apps.
+Moniker: aidictation
+Tags:
+- dictation
+- speech-recognition
+- speech-to-text
+- transcription
+- voice
+- voice-typing
+ReleaseNotes: |-
+  Classic Windows installer and portable ZIP for AIDictation Windows v0.0.10.
+  Built automatically from release tag windows-v0.0.10.
+ReleaseNotesUrl: https://github.com/writingmate/aidictation/releases/tag/windows-v0.0.10
+Documentations:
+- DocumentLabel: Source code
+  DocumentUrl: https://github.com/writingmate/aidictation
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
