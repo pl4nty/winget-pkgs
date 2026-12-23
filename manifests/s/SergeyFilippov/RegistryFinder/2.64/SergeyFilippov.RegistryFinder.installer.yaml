@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SergeyFilippov.RegistryFinder
+PackageVersion: '2.64'
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: RegistryFinder.exe
+    PortableCommandAlias: RegistryFinder
+  InstallerUrl: https://registry-finder.com/bin/2.64.0.0/RegistryFinder.zip
+  InstallerSha256: 0CEF52AE8B769790E1F88D6C8B8810602D1F19A28E5107169701F775F48698DA
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://registry-finder.com/bin/2.64.0.0/RegistryFinderSetup2.64.exe
+  InstallerSha256: 7BAB3F2A892055BAD7913A9B593EDABDECBE0F1F092245DAE48A80A765333655
+  ProductCode: '{CC3C7E59-8611-4542-8BFD-FFC6759AD0FB}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{CC3C7E59-8611-4542-8BFD-FFC6759AD0FB}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Registry Finder'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: RegistryFinder.exe
+    PortableCommandAlias: RegistryFinder
+  InstallerUrl: https://registry-finder.com/bin/2.64.0.0/RegistryFinder64.zip
+  InstallerSha256: D2297D34626CC8C7DD17831D1863FFE72FD3EF01E6E5BC3CCD00B1C7D3C78017
+ManifestType: installer
+ManifestVersion: 1.28.0
