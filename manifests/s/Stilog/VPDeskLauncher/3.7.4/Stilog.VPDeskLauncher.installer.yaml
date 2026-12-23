@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stilog.VPDeskLauncher
+PackageVersion: 3.7.4
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: VPDESKLAUNCHER="<INSTALLPATH>"
+ProductCode: '{4AC06664-6FA8-4750-B253-1FF5BBA119B8}'
+ReleaseDate: 2026-10-30
+AppsAndFeaturesEntries:
+- ProductCode: '{4AC06664-6FA8-4750-B253-1FF5BBA119B8}'
+  UpgradeCode: '{798437BD-F45E-44F5-B452-D2866DA10E6D}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\VPDeskLauncher\runtime'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.visual-planning.com/mediavp/VPDeskLauncher-3.7.4.msi
+  InstallerSha256: 891DB3B152BF4941BA815E6CEEBAE7CD77BC8CD60ACB4E8DC450A68F93E17E84
+ManifestType: installer
+ManifestVersion: 1.28.0
