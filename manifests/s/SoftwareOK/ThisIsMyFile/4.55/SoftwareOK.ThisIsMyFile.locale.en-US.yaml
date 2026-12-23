@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SoftwareOK.ThisIsMyFile
+PackageVersion: '4.55'
+PackageLocale: en-US
+Publisher: SoftwareOK
+PackageName: This Is My File
+PackageUrl: https://www.softwareok.com/?seite=Freeware/ThisIsMyFile
+License: Proprietary
+ShortDescription: A small and effective program for unlocking and/or deleting locked or protected files.
+Tags:
+- forcedelete
+- nenadhrg
+- uninstaller
+- uninstalltool
+- unlocker
+- unlocking
+ReleaseNotesUrl: https://www.softwareok.com/?seite=Freeware/ThisIsMyFile/History
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
