@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftwareCompanions.ViewCompanionPremium
+PackageVersion: 17.30.0.1215
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-09-02
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Software Companions\ViewCompanion Premium'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.softwarecompanions.no/vc17/vcpremium1730.exe
+  InstallerSha256: 8AE27700B6F634E7C450D23BDE1C84B90F3BB847E035C8F37BBC3B715035857F
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  ProductCode: ViewCompanion Premium 32_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: ViewCompanion Premium 17
+    ProductCode: ViewCompanion Premium 32_is1
+- Architecture: x64
+  InstallerUrl: https://www.softwarecompanions.no/vc17/vcpremium1730x64.exe
+  InstallerSha256: 8C052123E31AC21766E193F543036B473DD4386BFE2F4F4DA838BCB41AF5EA6C
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  ProductCode: ViewCompanion Premium 64_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: ViewCompanion Premium 17
+    ProductCode: ViewCompanion Premium 64_is1
+ManifestType: installer
+ManifestVersion: 1.28.0
