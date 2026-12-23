@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Prog.ProgMediaServer.Small
+PackageVersion: '4.38'
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Prog.ProgDVB.Professional
+ProductCode: ProgMediaServer
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- DisplayName: Prog Server Pro
+  Publisher: ProgDVB
+  DisplayVersion: 1.0.0
+  ProductCode: ProgMediaServer
+InstallationMetadata:
+  DefaultInstallLocation: c:\ProgServer
+Installers:
+- Architecture: x86
+  InstallerUrl: https://files.progdvb.com/server/pms_small.4.38.exe
+  InstallerSha256: ABCF4EF47FD9A94BECE5407A0F963E0159541EAE7C2EF8881071B8DF6B5277A7
+- Architecture: x64
+  InstallerUrl: https://files.progdvb.com/server/pms_small.4.38.x64.exe
+  InstallerSha256: 738595140D185618478BDAA3E95950216E5F6AF994BDC973820996A190D8FEB2
+ManifestType: installer
+ManifestVersion: 1.28.0
