@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RichWhitehouse.Noesis
+PackageVersion: '4474'
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2024-07-16
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: Noesis.exe
+    PortableCommandAlias: noesis
+  InstallerUrl: https://www.richwhitehouse.com/filemirror/noesisv4474.zip
+  InstallerSha256: 4A2F8F47ABA7C6C277E7A197B6386A997D579E1BB29C332E995DBA58CC8C3846
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: Noesis64.exe
+    PortableCommandAlias: noesis64
+  InstallerUrl: https://www.richwhitehouse.com/filemirror/noesisv4474.zip
+  InstallerSha256: 4A2F8F47ABA7C6C277E7A197B6386A997D579E1BB29C332E995DBA58CC8C3846
+ManifestType: installer
+ManifestVersion: 1.28.0
