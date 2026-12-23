@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: earubioc.MDK
+PackageVersion: 3.1.1
+InstallerType: nullsoft
+ProductCode: 0d213ae4-35e0-5cec-a036-0da96fa9973e
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- Publisher: Edgar A. Rubio C. / VDC Process Lab
+  ProductCode: 0d213ae4-35e0-5cec-a036-0da96fa9973e
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/earubioc/mdk/releases/download/v3.1.1/MDK-Setup-3.1.1.exe
+  InstallerSha256: 63AC67DBBEF51029B3B9D934C0B536A8383003A55415CCD50AA54957349F07EE
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\MDK'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/earubioc/mdk/releases/download/v3.1.1/MDK-Setup-3.1.1.exe
+  InstallerSha256: 63AC67DBBEF51029B3B9D934C0B536A8383003A55415CCD50AA54957349F07EE
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
