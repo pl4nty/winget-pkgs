@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RossCarlson.VATSpy
+PackageVersion: 1.4.2
+PackageLocale: en-US
+Publisher: Ross Alan Carlson
+PublisherSupportUrl: https://forums.vatsim.net/forum/273-vat-spy/
+Author: Ross Alan Carlson
+PackageName: VAT-Spy
+PackageUrl: https://vatspy.rosscarlson.dev/
+License: Freeware
+Copyright: Copyright (c) Ross Alan Carlson
+ShortDescription: VAT-Spy is a simple application that allows you to view current ATC staffing and traffic levels on VATSIM.
+Moniker: vatspy
+Tags:
+- atc
+- servinfo
+- vat
+- vatsim
+ReleaseNotesUrl: https://vatspy.rosscarlson.dev/#history
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
