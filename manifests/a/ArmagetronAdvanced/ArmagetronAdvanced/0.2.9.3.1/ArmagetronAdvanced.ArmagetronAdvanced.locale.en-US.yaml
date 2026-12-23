@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ArmagetronAdvanced.ArmagetronAdvanced
+PackageVersion: 0.2.9.3.1
+PackageLocale: en-US
+Publisher: Armagetron Advanced Team
+PackageName: Armagetron Advanced
+PackageUrl: https://www.armagetronad.org/
+License: GPL-2.0
+ShortDescription: Armagetron is a multiplayer game in 3D that attempts to emulate and expand on the lightcycle sequence from the movie Tron. It's an old school arcade game slung into the 21st century.
+Moniker: armagetronad
+Tags:
+- games
+- racing
+- retrocycles
+- videogame
+ReleaseNotesUrl: https://launchpad.net/armagetronad/0.2.9/0.2.9.3.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
