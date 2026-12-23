@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Ven4ru.Ven4Tools
+PackageVersion: 4.0.0
+PackageLocale: en-US
+Publisher: Ven4ru
+PublisherUrl: https://github.com/Ven4ru
+PublisherSupportUrl: https://github.com/Ven4ru/Ven4Tools/issues
+Author: Ven4ru
+PackageName: Ven4Tools
+PackageUrl: https://ven4tools.ru/
+License: MIT
+LicenseUrl: https://github.com/Ven4ru/Ven4Tools/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Ven4ru
+ShortDescription: App installer and Windows setup toolkit - install a whole set of programs in one go.
+Description: |-
+  Ven4Tools installs a chosen set of programs in one go from a curated, signed catalog: winget first, then a direct download verified by SHA256, then Chocolatey.
+  It also keeps installed programs up to date, manages Windows Update, removes built-in apps and runs basic diagnostics.
+  This package installs the Ven4Tools Launcher, which downloads, verifies and updates the Ven4Tools client.
+Moniker: ven4tools
+Tags:
+- app-installer
+- bulk-install
+- catalog
+- setup
+- utilities
+- winget
+ReleaseNotes: |-
+  Launcher 4.0.0
+  Лаунчер показывает состояние клиента и позволяет открыть нужный раздел, запустить установленную версию без обновления или обновить обе программы. После перезапуска лаунчер сверяет версии и контрольную сумму клиента с подтверждённым планом. При изменении плана потребуется новая проверка.
+  Для полной загрузки доступны скорость, оценка времени, пауза и продолжение в том же сеансе. Добавлены зеркало GitVerse, проверка компонентов, поиск и перенос клиента, диагностика запуска и команды в трее. Общую тему с клиентом и анимацию можно настроить отдельно.
+  Для Windows 10 без необходимых системных обновлений предусмотрена отдельная редакция win10legacy. Клиент Windows 7 распространяется отдельно.
+  В установщике можно добровольно включить статистику успешных установок. По умолчанию передача выключена. Отозвать согласие можно в настройках клиента.
+  Установщик Legacy для старых сборок Windows 10
+ReleaseNotesUrl: https://github.com/Ven4ru/Ven4Tools/releases/tag/launcher-v4.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
