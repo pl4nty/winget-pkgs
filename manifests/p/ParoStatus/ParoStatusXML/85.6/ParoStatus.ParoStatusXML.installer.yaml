@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ParoStatus.ParoStatusXML
+PackageVersion: '85.6'
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+ExpectedReturnCodes:
+- InstallerReturnCode: 32
+  ReturnResponse: fileInUse
+UpgradeBehavior: install
+ProductCode: ParoStatusDEXML
+ReleaseDate: 2026-11-07
+AppsAndFeaturesEntries:
+- ProductCode: ParoStatusDEXML
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\ParoStatus'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.parostatus.de/releases/85.6/Setup_x.85.6.exe
+  InstallerSha256: F82546C3EC6ED625957A49E142B4959E300BDC2D5F01C3507817BA1A76FBEA9B
+ManifestType: installer
+ManifestVersion: 1.28.0
