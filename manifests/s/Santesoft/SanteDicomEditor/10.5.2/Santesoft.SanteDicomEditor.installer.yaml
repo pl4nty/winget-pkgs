@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Santesoft.SanteDicomEditor
+PackageVersion: 10.5.2
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: sante_dicom_editor.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- dcm
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2013.x64
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{FB062804-1AF8-44DE-B094-47A142A5E423}_is1'
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: '{FB062804-1AF8-44DE-B094-47A142A5E423}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Santesoft\Sante DICOM Editor'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.santesoft.com/files/win/sante_dicom_editor.zip
+  InstallerSha256: 195FDAE6C9FD11ED7C3C6241EA5194D7CAF4386B9F5FB35AA1AE2DF1F2C160FC
+ManifestType: installer
+ManifestVersion: 1.28.0
