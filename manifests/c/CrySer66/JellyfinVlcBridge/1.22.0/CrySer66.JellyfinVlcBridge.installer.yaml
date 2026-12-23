@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CrySer66.JellyfinVlcBridge
+PackageVersion: 1.22.0
+InstallerType: exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /quiet
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: VideoLAN.VLC
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/releases/download/v1.22.0/JellyfinVlcBridge-1.22.0-Setup.exe
+  InstallerSha256: BD209A90FE0EF93206ADC5FA9949873DD8259DD3D039504D7ABBA8F82FAE2D6A
+ManifestType: installer
+ManifestVersion: 1.28.0

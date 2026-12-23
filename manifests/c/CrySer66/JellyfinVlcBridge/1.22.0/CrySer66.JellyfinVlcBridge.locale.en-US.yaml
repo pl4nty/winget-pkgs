@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CrySer66.JellyfinVlcBridge
+PackageVersion: 1.22.0
+PackageLocale: en-US
+Publisher: Jellyfin VLC Bridge Project
+PublisherUrl: https://github.com/CrySer66
+PublisherSupportUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/issues
+PrivacyUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/blob/main/PRIVACY.md
+Author: CrySer66
+PackageName: Jellyfin VLC Bridge
+PackageUrl: https://github.com/CrySer66/jellyfin-vlc-bridge
+License: MIT
+LicenseUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/blob/main/LICENSE
+ShortDescription: Play Jellyfin movies, episodes, series and collections in VLC.
+Description: Jellyfin VLC Bridge connects the Jellyfin Web interface to VLC on the same Windows computer, with Direct Play or SMB playback, resume support and progress synchronization.
+Moniker: jellyfin-vlc-bridge
+Tags:
+- jellyfin
+- media
+- vlc
+ReleaseNotes: |-
+  Jellyfin VLC Bridge 1.22.0
+  - Le Bridge intègre les correctifs de sécurité de .NET 10.0.16. Installez le nouveau Setup pour en bénéficier. La connexion et les réglages sont conservés.
+  - L’accueil guide la première lecture et propose un test de connexion. Il distingue une extension au repos d’une liaison Windows à réparer.
+  - Le diagnostic indique les versions de Jellyfin et de VLC et signale les versions anciennes. Une notification discrète indique les nouvelles versions du Bridge.
+  - Le projet utilise le SDK 10.0.405 et vérifie chaque semaine les correctifs .NET disponibles.
+  L’extension 1.9.0 reste compatible. La version 1.10.0 est distribuée séparément via le Chrome Web Store après validation par Google.
+
+  Téléchargements
+  - JellyfinVlcBridge-1.22.0-Setup.exe : installateur Windows recommandé.
+  - JellyfinVlcBridge-1.22.0-win-x64.zip : archive Windows pour installation manuelle.
+  - SHA256SUMS.txt : empreintes SHA-256 des deux téléchargements.
+ReleaseNotesUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/releases/tag/v1.22.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
