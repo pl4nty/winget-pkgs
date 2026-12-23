@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WorldHealthOrganization.DORIS
+PackageVersion: 1.2.6
+PackageLocale: en-US
+Publisher: World Health Organization Classifications and Terminologies Team
+PublisherUrl: https://www.who.int/
+PackageName: DORIS (Digital Open Rule Integrated cause of death Selection tool)
+PackageUrl: https://icd.who.int/docs/doris/en/
+License: Proprietary (Freeware)
+ShortDescription: A software that assists in finding the underlying cause of death from death certificates using a rule base.
+Tags:
+- cause-of-death-selection-tool
+- digital-open-rule-integrated-cause-of
+- digitalopenruleintegratedcauseofdeath
+- doris-desktop
+- dorisdesktop
+- icd-11
+- icd11
+- international-classification-of-diseases
+- internationalclassificationofdiseases
+- ruleintegratedcauseofdeathselectiontool
+- united-nations
+- unitednations
+- who-doris
+- world-health-organization
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
