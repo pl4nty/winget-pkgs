@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: plogue.alterego
+PackageVersion: v1.981
+PackageLocale: en-US
+Publisher: Plogue
+PublisherUrl: https://www.plogue.com/
+Author: Plogue
+PackageName: Plogue AlterEgo
+PackageUrl: https://www.plogue.com/products/alter-ego.html
+License: Copyright (c) Plogue
+Copyright: Copyright (c) Plogue
+ShortDescription: real-time singing synthesizer vsti
+Tags:
+- midi
+- music
+- music-production
+- singing-synthesis
+- vst
+- vsti
+ReleaseNotesUrl: https://www.plogue.com/products/alter-ego.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

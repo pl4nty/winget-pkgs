@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: plogue.alterego
+PackageVersion: v1.981
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+ProductCode: __ARIA_1019___is1
+ReleaseDate: 2025-07-08
+AppsAndFeaturesEntries:
+- ProductCode: __ARIA_1019___is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://s3.amazonaws.com/palterego/WIN_AlterEgo_v1.981.exe
+  InstallerSha256: 970FE85F2257DB530AAA09861D5B650A1063D069C5E7ABEEF1AB147BC0E4D30E
+ManifestType: installer
+ManifestVersion: 1.28.0
