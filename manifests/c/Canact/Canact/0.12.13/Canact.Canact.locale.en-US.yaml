@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Canact.Canact
+PackageVersion: 0.12.13
+PackageLocale: en-US
+Publisher: canact
+PublisherUrl: https://github.com/canact
+PublisherSupportUrl: https://github.com/canact/canact/issues
+Author: canact
+PackageName: canact
+PackageUrl: https://github.com/canact/canact
+License: Apache-2.0
+LicenseUrl: https://github.com/canact/canact/blob/HEAD/LICENSE
+Copyright: Copyright (c) canact contributors
+ShortDescription: Probe an LLM and return host policy
+Description: |-
+  canact probes an LLM against this host's tools and returns a capability
+  card: how many tools to send, which edit format to pick, whether to enable
+  XML fallback, and whether to wrap JSON in a repair layer.
+Moniker: canact
+Tags:
+- agents
+- cli
+- llm
+- probe
+- rust
+ReleaseNotes: |-
+  canact 0.12.13
+
+  Highlights
+  A cached probe past 30 days is described as old, not missing. An edit ladder that was not measured is no longer reported as whole-file.
+
+  Bug fixes
+  - done.proto-9.2.11 counted as the protocol fact proto-9.2.11. The dot is glued to the token, so it does not count. Done. proto-9.2.11 and e.g. proto-9.2.11 still do. proto-1.9.2.11 and 1.2840 ms still do not (#472).
+  - A stored context-ladder score stayed on the previous grader. A cached faithfulness result from that grader is cleared, including its token window. A result that is already on the current grader stays, including a ladder that still passes. The suite version stays 97 (#472).
+  - A skipped probe became "Not probed" when its grader moved. The skip reason stays, such as vision not requested or a diagnostic suite. A completed score is still cleared so it can be probed again (#473).
+  - canact matrix said there were no cached probes when every row was past 30 days. The message now says the probes are older than 30 days. An empty cache still says there are no cached probes (#473).
+  - canact export said the model had never been probed when its only row was past 30 days. Export names the 30-day age and does not write overlay files. A different model on that provider still says there is no probe (#474).
+  - The plumbing table marked an unmeasured context floor as fail. When faithfulness was skipped, never run, or failed before a score, and both token fields are empty, the cell is skipped. A finished probe with no floor is still fail (#474).
+  - The human table said Overall included instruction following after that row was not probed. The note names only the rows that finished, then says which were not probed or which probe failed. The Overall level is unchanged (#474).
+  - canact probe --json reported probeLadderEditFormat as whole_file when neither edit rung was measured. The field is null, and the key stays. A finished weak pair is still whole_file. Aider export still writes edit_format: whole, because that file needs a format (#475).
+
+  Upgrading
+  No new fields on public structs or enum variants. CapabilityProfile::measured_probe_ladder_edit_format is new and returns None when neither edit rung finished. best_edit_format still returns whole file in that case.
+  probe --json can now contain "probeLadderEditFormat": null. Callers that assumed a string should treat null as not measured.
+  Suite version stays 97. Loading a cache clears a faithfulness score from the previous grader, including its context window. Run canact probe again for a current ladder. A card past 30 days is not used for matrix or export until you probe again.
+  The openai feature uses wiremux 0.11.21. Probe requests this crate sends are unchanged.
+  cargo install canact --locked --features cli
+
+  Full changelog
+ReleaseNotesUrl: https://github.com/canact/canact/releases/tag/v0.12.13
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
