@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: StudioXID.ProtoPie
+PackageVersion: 10.7.0
+InstallerType: inno
+Scope: user
+ProductCode: '{74652C8A-186D-4EF6-90E3-EC60507959A3}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{74652C8A-186D-4EF6-90E3-EC60507959A3}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\ProtoPie'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://release.protopie.io/ProtoPie-10.7.0-x64-Setup.exe
+  InstallerSha256: 6F7E9C03BC7D9E5B785737EDAD2A816361CDB9F5F941529BE2A10C457A65424F
+ManifestType: installer
+ManifestVersion: 1.28.0
