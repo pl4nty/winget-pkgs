@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OEClassic.OEClassic
+PackageVersion: 5.5.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: OEClassic
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: OEClassic
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\OEClassic'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.oeclassic.com/ws/download/oec-5.5.0.exe
+  InstallerSha256: A34BA1C5E090C776A28DF266FAB5BA10869A91E26953F38279897BED9C85FDC6
+ManifestType: installer
+ManifestVersion: 1.28.0
