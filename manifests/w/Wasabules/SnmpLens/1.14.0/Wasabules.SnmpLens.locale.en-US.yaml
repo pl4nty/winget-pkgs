@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.14.0
+PackageLocale: en-US
+Publisher: Wasabules
+PublisherUrl: https://snmplens.com/
+PublisherSupportUrl: https://github.com/SnmpLens/SnmpLens/issues
+Author: Geoffrey Lecoq
+PackageName: SnmpLens
+PackageUrl: https://snmplens.com/
+License: MIT
+LicenseUrl: https://github.com/SnmpLens/SnmpLens/blob/main/LICENSE
+ShortDescription: Free SNMP MIB browser, trap receiver and alert router. Walk devices over v1, v2c and v3, edit MIBs with diagnostics, chart OIDs and route alerts to syslog, a webhook or email.
+Description: SnmpLens is an open-source SNMP MIB browser for Windows, macOS and Linux, in a single native binary with no runtime and no agent. It walks and sets OIDs over SNMPv1, v2c and v3, renders conceptual tables as tables by splitting the INDEX per RFC 2578, receives traps and INFORMs, charts polled OIDs over time, and routes alerts to syslog over UDP, TCP or TLS, to a webhook, or to email. It also finds and fetches the vendor MIBs a library lacks from public collections, and runs simulated SNMP devices to practise and test against.
+Moniker: snmplens
+Tags:
+- mib
+- mib-browser
+- mib-editor
+- network-monitoring
+- snmp
+- snmp-simulator
+- snmpv3
+- trap-receiver
+ReleaseNotes: |-
+  What's new in v1.14.0
+
+  Features
+  - SnmpLens answers your AI agent. An agent you already use (Claude Code, Claude Desktop, Codex, Gemini CLI, opencode, or any client of the Model Context Protocol) can query your devices through SnmpLens and answer from them: which ports are down, where a machine is plugged in, what a trap means.
+    - Off by default. In Settings › Agent you switch it on and tick the targets it may query. Any other address is refused, and one you untick is refused from the next question.
+    - The agents found on the computer are connected with a button. For the others, the command and the configuration to copy are in the same section.
+    - It reads objects, subtrees and whole tables, asks several devices at once, reads the port map and the topology, the traps and events, the monitoring sessions and their history, and the MIBs.
+    - An agent connected this way only reads. No community, passphrase or SNMPv3 user name is ever given to it, no network port is opened, and Settings › Agent shows its latest calls.
+  - The Assistant, a panel beside the page (Ctrl+I), where Claude Code is installed. It runs your own Claude Code, signed in with your own account, with SnmpLens's tools and none of its own: it cannot run commands or read your files.
+    - Ask the assistant is on a trap, an event, a result, a monitoring session, an object of the MIB tree and a word of the MIB editor.
+    - It can propose a correction of a MIB, a dashboard, or values to write to a device. Each is a card, and nothing happens until you press its button.
+    - Writing has a switch of its own, off by default. The card shows each object with its current value and the new one, as SnmpLens itself reads them.
+  - Both are in the native window; the classic window has neither. What your devices answer is sent to the agent and to the service of the model behind it: grant only the targets whose data may go there. Read more.
+
+  Fixes
+  - The native window's update banner shows the release notes formatted, instead of raw Markdown.
+  - When a host answers but its SNMP port is closed, the error says so in plain words, instead of the system's message about a socket.
+
+  Under the hood
+  - The site's demo, SnmpLens compiled to WebAssembly, is rebuilt with this release.
+  - Three tests that failed now and then in CI are corrected.
+ReleaseNotesUrl: https://github.com/SnmpLens/SnmpLens/releases/tag/v1.14.0
+Documentations:
+- {}
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
