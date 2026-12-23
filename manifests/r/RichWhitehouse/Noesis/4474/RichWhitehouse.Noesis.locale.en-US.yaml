@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RichWhitehouse.Noesis
+PackageVersion: '4474'
+PackageLocale: en-US
+Publisher: Rich Whitehouse
+PackageName: Noesis
+License: Freeware
+ShortDescription: Noesis is a tool for previewing and converting between hundreds of model, image, and animation formats.
+ReleaseNotesUrl: https://www.richwhitehouse.com/index.php?content=inc_projects.php
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
