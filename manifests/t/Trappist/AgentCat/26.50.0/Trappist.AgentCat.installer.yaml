@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Trappist.AgentCat
+PackageVersion: 26.50.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: Agent Cat
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- ProductCode: Agent Cat
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Agent Cat'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/yong076/agent-cat-releases/releases/download/v26.50.0/AgentCat-26.50.0-windows-x64-setup.exe
+  InstallerSha256: F0284B428BDFBA41B3FE16FB33EA868F67F1E8D9F46C755EE32C0FCB876E5B9E
+ManifestType: installer
+ManifestVersion: 1.28.0
