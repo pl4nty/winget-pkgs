@@ -1,0 +1,8 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
+
+PackageIdentifier: Compuphase.Pawn
+PackageVersion: 4.2.7707
+DefaultLocale: en-US
+ManifestType: version
+ManifestVersion: 1.28.0
