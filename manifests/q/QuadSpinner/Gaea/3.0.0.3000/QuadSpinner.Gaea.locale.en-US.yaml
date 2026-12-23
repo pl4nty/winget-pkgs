@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuadSpinner.Gaea
+PackageVersion: 3.0.0.3000
+PackageLocale: en-US
+Publisher: QuadSpinner
+PublisherUrl: https://quadspinner.com/
+PublisherSupportUrl: https://quadspinner.com/Support
+PrivacyUrl: https://quadspinner.com/Legal/#Privacy
+PackageName: QuadSpinner Gaea 2.0
+PackageUrl: https://quadspinner.com/Download
+License: Proprietary
+LicenseUrl: https://quadspinner.com/Legal/#EULA
+Copyright: Copyright © 2008-2026 QuadSpinner. All rights reserved.
+CopyrightUrl: https://quadspinner.com/Legal/#TOS
+ShortDescription: QuadSpinner Gaea is a procedural, graph-based, non-destructive terrain generator and simulator used in major AAA VFX, Games, and Virtual Production projects.
+Tags:
+- terrain
+ReleaseNotesUrl: https://quadspinner.com/Download#changelog
+PurchaseUrl: https://quadspinner.com/Editions
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://docs.gaea.app/
+- DocumentLabel: FAQ
+  DocumentUrl: https://quadspinner.com/FAQ
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
