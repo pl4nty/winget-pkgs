@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DigitalDevices.DD-TV
+PackageVersion: 1.17.0.0
+InstallerType: inno
+Scope: machine
+ProductCode: DD-TV_is1
+ReleaseDate: 2025-03-25
+AppsAndFeaturesEntries:
+- Publisher: CM&V
+  ProductCode: DD-TV_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\DigitalDevices\DD-TV'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.digital-devices.eu/downloads-www/tools/DD_TV_setup_1.17.0.exe
+  InstallerSha256: 730A9B5CCC199E5CA3DDA967373EF28328EB68C15D1EAEB17D88B9A7DB7C1524
+ManifestType: installer
+ManifestVersion: 1.28.0
