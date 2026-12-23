@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BlastApps.FluentSearch
+PackageVersion: 1.5.0.14
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Fluent Search_is1
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: Fluent Search_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/adirh3/Fluent-Search/releases/download/1.5.0.14/Fluent-Search-x64.exe
+  InstallerSha256: 84988C852176B3E0FDBB0E651FB3BB6C8534CD52D233F4AFA5DA656C4DCFAA6C
+  InstallerSwitches:
+    Custom: /CURRENTUSER /SUPPRESSMSGBOXES
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Fluent Search'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/adirh3/Fluent-Search/releases/download/1.5.0.14/Fluent-Search-x64.exe
+  InstallerSha256: 84988C852176B3E0FDBB0E651FB3BB6C8534CD52D233F4AFA5DA656C4DCFAA6C
+  InstallerSwitches:
+    Custom: /ALLUSERS /SUPPRESSMSGBOXES
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Fluent Search'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/adirh3/Fluent-Search/releases/download/1.5.0.14/Fluent-Search-arm64.exe
+  InstallerSha256: 67D2303B84B742BFF81C7AA77F77396033F91645E190CAA5EAA0E3FA905171DD
+  InstallerSwitches:
+    Custom: /CURRENTUSER /SUPPRESSMSGBOXES
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Fluent Search'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/adirh3/Fluent-Search/releases/download/1.5.0.14/Fluent-Search-arm64.exe
+  InstallerSha256: 67D2303B84B742BFF81C7AA77F77396033F91645E190CAA5EAA0E3FA905171DD
+  InstallerSwitches:
+    Custom: /ALLUSERS /SUPPRESSMSGBOXES
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Fluent Search'
+ManifestType: installer
+ManifestVersion: 1.28.0
