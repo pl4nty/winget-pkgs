@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CuteCutPro.CuteCutPro
+PackageVersion: 2.6.6
+InstallerType: nullsoft
+ProductCode: f599367f-7055-54ec-8cc0-377ad779c5b9
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: f599367f-7055-54ec-8cc0-377ad779c5b9
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/MDIsmatullah/CuteCut-Pro/releases/download/v2.6.6/CuteCut.Pro.Setup.2.6.6.exe
+  InstallerSha256: A0816348FB7DD6A287E1AC21907664626977DE8412749F1C6369AEEA3CC6A5BF
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\cutecut-pro'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/MDIsmatullah/CuteCut-Pro/releases/download/v2.6.6/CuteCut.Pro.Setup.2.6.6.exe
+  InstallerSha256: A0816348FB7DD6A287E1AC21907664626977DE8412749F1C6369AEEA3CC6A5BF
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
