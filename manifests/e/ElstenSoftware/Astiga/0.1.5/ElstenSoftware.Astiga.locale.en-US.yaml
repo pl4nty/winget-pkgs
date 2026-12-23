@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ElstenSoftware.Astiga
+PackageVersion: 0.1.5
+PackageLocale: en-US
+Publisher: elsten software limited
+PublisherUrl: http://www.elstensoftware.com/
+PublisherSupportUrl: https://community.asti.ga/
+PrivacyUrl: https://play.asti.ga/privacy.html
+Author: elsten software limited
+PackageName: astiga
+PackageUrl: https://asti.ga/
+License: Proprietary
+Copyright: Copyright (c) 2021 elsten software limited
+ShortDescription: Play your own music, directly from the cloud.
+Description: Play your own music, directly from the cloud.
+Moniker: astiga
+Tags:
+- album
+- albums
+- artist
+- artists
+- cloud
+- genre
+- genres
+- library
+- music
+- musics
+- play
+- playlist
+- playlists
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
