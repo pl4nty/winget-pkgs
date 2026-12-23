@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VoyagerX.Vrew
+PackageVersion: 5.1.2
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- avi
+- flv
+- m2ts
+- m4a
+- m4v
+- mkv
+- mov
+- mp3
+- mp4
+- mpeg
+- mts
+- vrew
+- wav
+- webm
+- wmv
+ProductCode: 7cf6401b-17e5-5671-ba49-9d9ba596ab4c
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: 7cf6401b-17e5-5671-ba49-9d9ba596ab4c
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\vrew'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://vrew-files.voyagerx.com/Vrew-Installer-5.1.2.exe
+  InstallerSha256: 4F259E183F3F54277B235E6E3570255B693EBB9AE237F3EBCAE8521E1992D98D
+ManifestType: installer
+ManifestVersion: 1.28.0
