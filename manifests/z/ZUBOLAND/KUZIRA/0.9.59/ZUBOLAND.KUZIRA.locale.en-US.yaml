@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ZUBOLAND.KUZIRA
+PackageVersion: 0.9.59
+PackageLocale: en-US
+Publisher: ZUBOLAND Inc.
+PublisherUrl: https://zuboland.jp/
+PublisherSupportUrl: https://kuzira.uni-core.jp/tokushoho
+PrivacyUrl: https://hub.uni-core.jp/privacy
+Author: ZUBOLAND Inc.
+PackageName: KUZIRA
+PackageUrl: https://kuzira.uni-core.jp/
+License: Proprietary
+LicenseUrl: https://hub.uni-core.jp/terms
+Copyright: Copyright (c) 2026 ZUBOLAND Inc.
+CopyrightUrl: https://hub.uni-core.jp/terms
+ShortDescription: A Chromium-based browser designed to be operated by AI agents over MCP.
+Description: |-
+  KUZIRA is a desktop browser built on Electron and Chromium, designed so that AI coding
+  agents can drive it. It exposes an MCP (Model Context Protocol) server, so agents such as
+  Claude Code, Codex CLI and Gemini CLI can open tabs, read pages, fill forms and take
+  screenshots on the user's behalf.
+  Pages you visit can be saved as Markdown notes together with an AI summary, and sites can
+  be put on a watch list so that changes are reported. It is intended as a second browser
+  used alongside your main one for research and marketing work, not as a replacement.
+  Free to use. Windows and macOS.
+Tags:
+- ai
+- automation
+- browser
+- chromium
+- electron
+- mcp
+- research
+- web
+ReleaseNotes: |-
+  v0.9.59（2026-12-01）
+  - AIに 1Password でのログインを任せたとき（login_fill）、欄に入れてから送信ボタンが押せるようになるまで最大3秒待ってから送るようにしました（入力を確かめてからボタンが有効になるサイトで、早すぎる送信が無視されていました）
+  - Enter で送れない画面では、3秒待ってから、入れた欄と同じフォームの送信ボタンを1回だけ押します。関係のない名前のボタンは押しません
+  ※ Windows 版は ZUBOLAND株式会社 の名前で署名しています。Mac 版は準備ができしだい、この版に追加します。
+ReleaseNotesUrl: https://github.com/takayukiyukii-commits/kuzira/releases/tag/v0.9.59
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
