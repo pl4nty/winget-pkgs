@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Twistedst.scale-serial-reader
+PackageVersion: 1.0.8
+InstallerType: nullsoft
+Scope: user
+ProductCode: fb936e4c-64d8-5fcd-89c3-9048c8ef36a6
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- ProductCode: fb936e4c-64d8-5fcd-89c3-9048c8ef36a6
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\scale-serialreader'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Twistedst/scale-serial-reader/releases/download/v1.0.8/Weigh-Station-Setup-1.0.8.exe
+  InstallerSha256: 3FF9BA622D887BCA83D07C518AA0E967F856ACEDCAFA65E8E95FCD7000967387
+ManifestType: installer
+ManifestVersion: 1.28.0
