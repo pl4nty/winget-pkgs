@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftwareCompanions.ViewCompanionStandard
+PackageVersion: 17.30.0.1215
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- plt
+ReleaseDate: 2026-09-02
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Software Companions\ViewCompanion Standard'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.softwarecompanions.no/vc17/vc1730.exe
+  InstallerSha256: 3DEB3A67BF687BA56B95120CF968CFE43DB2F9F0D4BAF40179384D6A72EF1E85
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  ProductCode: ViewCompanion Standard 32_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: ViewCompanion Standard 17
+    ProductCode: ViewCompanion Standard 32_is1
+- Architecture: x64
+  InstallerUrl: https://www.softwarecompanions.no/vc17/vc1730x64.exe
+  InstallerSha256: 8AEAC4E017467415131D8D5D4CA5B92EC86F877E43CCF7A049537C3D97FE1F80
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  ProductCode: ViewCompanion Standard 64_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: ViewCompanion Standard 17
+    ProductCode: ViewCompanion Standard 64_is1
+ManifestType: installer
+ManifestVersion: 1.28.0
