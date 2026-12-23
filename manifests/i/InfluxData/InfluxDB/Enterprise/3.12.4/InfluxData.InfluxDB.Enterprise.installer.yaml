@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: InfluxData.InfluxDB.Enterprise
+PackageVersion: 3.12.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: influxdb3.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-12-17
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.influxdata.com/influxdb/releases/influxdb3-enterprise-3.12.4-windows_amd64.zip
+  InstallerSha256: 9AF4C3C35FD767A58E031231A8750D129CE87C4D99D75F60865BDB8077D0EEAE
+ManifestType: installer
+ManifestVersion: 1.28.0
