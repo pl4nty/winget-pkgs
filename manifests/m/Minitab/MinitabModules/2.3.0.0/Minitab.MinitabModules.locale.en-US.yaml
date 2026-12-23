@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Minitab.MinitabModules
+PackageVersion: 2.3.0.0
+PackageLocale: en-US
+Publisher: Minitab, LLC
+PublisherUrl: https://www.minitab.com/
+PublisherSupportUrl: https://www.minitab.com/en-us/support/
+PrivacyUrl: https://www.minitab.com/en-us/legal/privacy-policy/
+PackageName: Minitab Modules
+License: Propriatary
+LicenseUrl: https://www.minitab.com/en-us/legal/terms-of-use/
+Copyright: © 2025 Minitab, LLC. All Rights Reserved.
+ShortDescription: Modules for Minitab Statistical Software
+ReleaseNotesUrl: https://www.minitab.com/en-us/support/minitab-modules/modules-software-updates/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
