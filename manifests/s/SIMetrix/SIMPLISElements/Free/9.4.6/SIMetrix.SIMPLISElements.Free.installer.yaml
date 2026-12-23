@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SIMetrix.SIMPLISElements.Free
+PackageVersion: 9.4.6
+InstallerType: burn
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /exenoui /quiet
+UpgradeBehavior: install
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{4F0A1EB1-FE4E-433E-A2B0-61E396D76458}'
+  UpgradeCode: '{5F7E2203-F941-4BC9-BEDD-EC3357DCF219}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\SIMetrix-SIMPLIS-Elements_940'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.simetrix.co.uk/0/94/release/6/Elements-setup.exe
+  InstallerSha256: 5BF6163755DBC99A0281F3C62317F0F0A4F5B1AD849A134E928BD5F07494FDA6
+ManifestType: installer
+ManifestVersion: 1.28.0
