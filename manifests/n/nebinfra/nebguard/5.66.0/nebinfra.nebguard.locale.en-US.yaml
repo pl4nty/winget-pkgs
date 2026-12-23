@@ -1,0 +1,62 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebguard
+PackageVersion: 5.66.0
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebguard-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebGuard
+PackageUrl: https://docs.nebcore.ai/nebguard
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebguard-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebguard-dist/blob/main/LICENSE
+ShortDescription: Policy-driven guardrails for AI coding agents and autonomous agents.
+Description: NebGuard sits between an AI coding agent and the actions it takes, such as running shell commands, editing files, pushing to git, and applying infrastructure changes. It checks each action against a library of rules at the moments that matter and responds in one of four ways. It allows the action, adds a guiding note, blocks the action before it runs, or injects context that keeps the agent on task. Rules are organized into six domains covering security, development, devops, itsm, ai-governance, and business. The same engine and the same rules run on a developer laptop and inside an agent pod in a cluster, and every decision is recorded so teams get an audit trail for compliance and security review.
+Moniker: nebguard
+Tags:
+- ai-agents
+- ai-governance
+- cli
+- coding-assistant
+- guardrails
+- nebcore
+- policy-engine
+- security
+ReleaseNotes: |-
+  Features
+  - A block rule can now ask for an alert, and your organization's admins are told when it refuses a call.
+  - NebGuard rules can now judge a kubectl, helm or k9s command that names no context by the context it would use.
+  - A cluster command in a script handed to a shell on its input, or run from a file too large to read ahead, is judged the same way.
+  - Such a check refuses a script the command writes before running it, since what it runs is not known until then.
+  - A KUBECONFIG value set for one command is judged like its --kubeconfig flag.
+  - While a repository's merge queue is paused or its main branch is failing, an administrator of your organization can now merge, push or start checks to repair main when the command's reason marker names a repair of main.
+  - While NebGuard cannot read whether the merge queue is paused or main is failing, only the emergency kinds the refusal lists go around the merge queue.
+
+  Bug Fixes
+  - A command that runs a named pipe or a device as a script no longer stalls the check before the command runs.
+  - A report that a folder was listed as private is no longer lost when another NebGuard process keeps the tenant's usage store busy; it is sent once the store is free.
+  - Starting a session or updating NebGuard now also updates the other copies of NebGuard on your machine that come from an older published release, instead of leaving them behind.
+  - NebGuard reads a release pull request and its commits at the same time, so a verified release merge no longer runs out of time on a busy machine.
+  - A tool call is no longer refused because background recovery removed its audit record while the record was being written, and a refusal over an audit record now names the fault it met.
+  - A session that goes idle sends its latest guard records at once instead of holding them until its next turn or its end.
+  - nebguard setup shows the whole reason a host's NebCore memory was not registered, with the file and the step that fixes it, instead of cutting it short.
+  - The merge queue guard judges the commands of a script that echo, printf or a heredoc pipes to a shell.
+  - A command that pipes a heredoc onward no longer runs the guard into its time limit.
+  - The merge queue guard finds the repository of a negated gh pr merge and of one whose heredoc output is piped on.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebguard-dist/releases/tag/v5.66.0
+Documentations:
+- DocumentLabel: Concepts
+  DocumentUrl: https://docs.nebcore.ai/nebguard/concepts
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebguard
+- DocumentLabel: Setup
+  DocumentUrl: https://docs.nebcore.ai/nebguard/setup
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
