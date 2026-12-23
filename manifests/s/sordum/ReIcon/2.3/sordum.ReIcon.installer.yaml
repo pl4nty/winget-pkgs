@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sordum.ReIcon
+PackageVersion: '2.3'
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- ReIcon
+ReleaseDate: 2026-09-30
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: ReIcon\ReIcon.exe
+  InstallerUrl: https://www.sordum.org/files/download/restore-desktop-icon-layouts/ReIcon.zip
+  InstallerSha256: FD84D819F29C67C68FB37338508F6491B84746651252D72C102D2099DEAA0BD5
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: ReIcon\ReIcon_x64.exe
+    PortableCommandAlias: ReIcon
+  InstallerUrl: https://www.sordum.org/files/download/restore-desktop-icon-layouts/ReIcon.zip
+  InstallerSha256: FD84D819F29C67C68FB37338508F6491B84746651252D72C102D2099DEAA0BD5
+ManifestType: installer
+ManifestVersion: 1.28.0
