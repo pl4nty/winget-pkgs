@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Z-DBackup.Z-Cron
+PackageVersion: 6.7.0.3
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: zcron.exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /Silent /Languageid 1033
+UpgradeBehavior: install
+ReleaseDate: 2026-12-10
+Installers:
+- Architecture: x86
+  InstallerUrl: https://z-download.de/down4711/zcron.zip
+  InstallerSha256: 02E90C0234CA64D0BC1864516EA9798F7A578A17D6AAAB477DD22F7D08D1DFAF
+ManifestType: installer
+ManifestVersion: 1.28.0
