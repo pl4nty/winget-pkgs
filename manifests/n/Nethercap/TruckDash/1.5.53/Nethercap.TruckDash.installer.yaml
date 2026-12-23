@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nethercap.TruckDash
+PackageVersion: 1.5.53
+MinimumOSVersion: 10.0.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: TruckDash.exe
+  PortableCommandAlias: truckdash
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Nethercap/truck-companion/releases/download/v1.5.53/TruckDash-windows.zip
+  InstallerSha256: 2FB929708F39A36FC571F58FF9675A56CD3B6CE09F706FF99E7C5D88E2AD4C37
+ManifestType: installer
+ManifestVersion: 1.28.0
