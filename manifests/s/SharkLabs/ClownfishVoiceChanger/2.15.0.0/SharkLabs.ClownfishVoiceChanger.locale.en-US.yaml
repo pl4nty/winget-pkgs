@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SharkLabs.ClownfishVoiceChanger
+PackageVersion: 2.15.0.0
+PackageLocale: en-US
+Publisher: Shark Labs
+PublisherUrl: https://clownfish-translator.com/
+PackageName: Clownfish Voice Changer
+PackageUrl: https://clownfish-translator.com/voicechanger/download.html
+License: Copyright Shark Labs
+Copyright: Copyright Shark Labs
+ShortDescription: Clownfish Voice Changer
+ReleaseNotesUrl: https://clownfish-translator.com/voicechanger/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
