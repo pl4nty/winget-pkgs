@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TritiumLegal.Tritium
+PackageVersion: 6.0.1
+PackageLocale: en-US
+Publisher: Tritium Legal Technologies Limited
+PackageName: Tritium
+License: Proprietary
+ShortDescription: Tritium is the integrated drafting environment for legal professionals.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
