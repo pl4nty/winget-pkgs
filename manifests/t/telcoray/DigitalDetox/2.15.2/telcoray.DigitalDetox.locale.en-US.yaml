@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: telcoray.DigitalDetox
+PackageVersion: 2.15.2
+PackageLocale: en-US
+Publisher: telcoray
+PublisherUrl: https://github.com/telcoray
+PublisherSupportUrl: https://github.com/telcoray/DigitalDetox/issues
+Author: telcoray
+PackageName: Digital Detox
+PackageUrl: https://github.com/telcoray/DigitalDetox
+License: MIT
+LicenseUrl: https://github.com/telcoray/DigitalDetox/blob/HEAD/LICENSE
+ShortDescription: Locks your screen for a set amount of time, so you actually take that break.
+Description: |-
+  Digital Detox is a small Windows app that locks the screen for a chosen duration, from 1 to 999 minutes.
+  The lock screen covers every monitor and shows a countdown; common shortcuts such as the Windows key and Alt+Tab are blocked, and the screen switches off gradually.
+  It unlocks by itself when the time is up, lives in the system tray and can start with Windows.
+Moniker: digitaldetox
+Tags:
+- break
+- digital-detox
+- focus
+- lock-screen
+- productivity
+- timer
+- wellbeing
+ReleaseNotes: |-
+  Windows
+  - Fixed: on Windows 11, the Pomodoro didn't pause when you locked Windows. It now pauses, and resumes when you unlock.
+  - Fixed: the monitors no longer wake up when a break starts while Windows is locked.
+  - Fixed: the small reminder in the corner no longer interrupts your typing or adds a button to the taskbar.
+  Android
+  - The app asks to send notifications the first time you open it, so you don't miss reminders.
+  - You can swipe away the status notification when no detox or Pomodoro is running.
+  Both
+  - "Break after 90 minutes" is now on by default in new installations. If you're updating, your setting stays as it is.
+ReleaseNotesUrl: https://github.com/telcoray/DigitalDetox/releases/tag/v2.15.2
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/telcoray/DigitalDetox/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
