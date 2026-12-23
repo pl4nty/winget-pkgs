@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VCVRack.VCVRack
+PackageVersion: 2.6.6
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: VCVRack2Free
+AppsAndFeaturesEntries:
+- DisplayName: VCV Rack 2 Free
+  ProductCode: VCVRack2Free
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\VCV\Rack2Free'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://vcvrack.com/downloads/RackFree-2.6.6-win-x64.exe
+  InstallerSha256: 2852C52C052155AF8FA8690AE763F78778EEBF1DCACFCEA2743C0D4E1C76111C
+ManifestType: installer
+ManifestVersion: 1.28.0
