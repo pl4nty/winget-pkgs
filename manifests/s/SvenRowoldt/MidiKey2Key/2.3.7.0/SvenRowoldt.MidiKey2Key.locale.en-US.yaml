@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SvenRowoldt.MidiKey2Key
+PackageVersion: 2.3.7.0
+PackageLocale: en-US
+Publisher: zero Sound & Equipment, Sven Rowoldt
+PackageName: MidiKey2Key
+License: Freeware
+ShortDescription: Translates MIDI events to keystrokes
+ReleaseNotesUrl: https://midikey2key.de/download.php?lang=en
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
