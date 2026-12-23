@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftwareOK.ThisIsMyFile
+PackageVersion: '4.55'
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-11-18
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: ThisIsMyFile.exe
+    PortableCommandAlias: thisismyfile
+  InstallerUrl: https://www.softwareok.com/Download/ThisIsMyFile.zip
+  InstallerSha256: 71EC80FC52A46787484430DFF50EF698DB789B82246CA22FF031DB2FB5E9B96D
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: ThisIsMyFile_x64.exe
+    PortableCommandAlias: thisismyfile
+  InstallerUrl: https://www.softwareok.com/Download/ThisIsMyFile_x64.zip
+  InstallerSha256: 1228698AACAB39DD4FF9AE278023909ADCC7D0B70E935DB55A43271FE6957136
+ManifestType: installer
+ManifestVersion: 1.28.0
