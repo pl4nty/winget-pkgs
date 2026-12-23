@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DiodeEditor.Diode
+PackageVersion: 0.23.1
+InstallerType: portable
+Commands:
+- diode
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/diode-editor/diode/releases/download/v0.23.1/diode-windows-x64.exe
+  InstallerSha256: 6ACA4607D8FFCA4C5495D7D3D53270440FC2F9FEAB26D369524C79F99801C287
+ManifestType: installer
+ManifestVersion: 1.28.0
