@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GitHub.Copilot.Prerelease
+PackageVersion: 1.0.130-6
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.PowerShell
+    MinimumVersion: 7.0.0
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/github/copilot-cli/releases/download/v1.0.130-6/copilot-x64.msi
+  InstallerSha256: 0945441015F26873DAE506862C71CA2151FBC218B2ACCAE56293963C683DB54E
+  ProductCode: '{2D4E85BF-BFEC-48EB-87A9-4768B0B8C66A}'
+  AppsAndFeaturesEntries:
+  - DisplayName: GitHub Copilot CLI
+    ProductCode: '{2D4E85BF-BFEC-48EB-87A9-4768B0B8C66A}'
+    UpgradeCode: '{E2C3A7F6-1D3A-4E8F-9E5F-8E9D4F9C1234}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\GitHubCopilotCLI'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: copilot.exe
+  InstallerUrl: https://github.com/github/copilot-cli/releases/download/v1.0.130-6/copilot-win32-x64.zip
+  InstallerSha256: EFA7630D7EA0FA54DFCB5C6767841274D939ED52375D0700A28F2CC99F5FEBAE
+- Architecture: arm64
+  InstallerType: wix
+  InstallerUrl: https://github.com/github/copilot-cli/releases/download/v1.0.130-6/copilot-arm64.msi
+  InstallerSha256: 3BCD121954F484ED4F99A3AD44535D1C975DE68C4A436F0A61E4071FD9CD1015
+  ProductCode: '{96506D30-7878-4110-BB48-1818FF3D3165}'
+  AppsAndFeaturesEntries:
+  - DisplayName: GitHub Copilot CLI
+    ProductCode: '{96506D30-7878-4110-BB48-1818FF3D3165}'
+    UpgradeCode: '{E2C3A7F6-1D3A-4E8F-9E5F-8E9D4F9C1234}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\GitHubCopilotCLI'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: copilot.exe
+  InstallerUrl: https://github.com/github/copilot-cli/releases/download/v1.0.130-6/copilot-win32-arm64.zip
+  InstallerSha256: C36C4628063EA02CE20CFCF60FC63A53803D820723A690EDCD4DC20BFE926B2E
+ManifestType: installer
+ManifestVersion: 1.28.0
