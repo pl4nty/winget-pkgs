@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Latias94.MermanCLI
+PackageVersion: 0.13.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: merman-cli.exe
+  PortableCommandAlias: merman-cli
+Commands:
+- merman-cli
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Latias94/merman/releases/download/v0.13.1/merman-cli-x86_64-pc-windows-msvc.zip
+  InstallerSha256: ADE3DD022667BA97AB9FAB764F230AC47ED9815E5516FB740711C0C45AF6AB38
+ManifestType: installer
+ManifestVersion: 1.28.0
