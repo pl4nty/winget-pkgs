@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AMSSoftware.Clipify
+PackageVersion: '26.0'
+InstallerType: inno
+Scope: machine
+ProductCode: '{4BCD7D3F-FC86-4C31-9801-8EC976547FCF}_is1'
+ReleaseDate: 2026-07-16
+AppsAndFeaturesEntries:
+- ProductCode: '{4BCD7D3F-FC86-4C31-9801-8EC976547FCF}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Clipify'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://ams-photo-software.com/install/ClipifyAMS.exe
+  InstallerSha256: B41FF2367B688BD7223992D3E6AEBC3292564E16745877BCA47B5C1D0BED436A
+ManifestType: installer
+ManifestVersion: 1.28.0
