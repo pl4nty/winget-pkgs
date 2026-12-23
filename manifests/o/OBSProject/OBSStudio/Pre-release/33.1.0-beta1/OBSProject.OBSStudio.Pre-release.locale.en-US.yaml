@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OBSProject.OBSStudio.Pre-release
+PackageVersion: 33.1.0-beta1
+PackageLocale: en-US
+Publisher: OBS Project
+PublisherUrl: https://obsproject.com/
+PublisherSupportUrl: https://obsproject.com/help
+Author: OBS Project
+PackageName: OBS Studio Beta
+PackageUrl: https://obsproject.com/
+License: GPL-2.0
+LicenseUrl: https://github.com/obsproject/obs-studio/blob/master/COPYING
+CopyrightUrl: https://github.com/obsproject/obs-studio/blob/master/COPYING
+ShortDescription: Free and open source software for video recording and live streaming.
+Moniker: obs-beta
+Tags:
+- foss
+- live
+- recording
+- screen-capture
+- streaming
+- video-recording
+ReleaseNotes: |-
+  33.1 New Features
+  - Added support for VST3 filters [pkv] (#12752)
+  - Added support for ASIO devices on Windows [pkv] (#12733)
+
+  Checksums
+  OBS-Studio-33.1.0-beta1-Sources.tar.gz: 61919cfcc5866bda225aa756ab3f75585a719538f19a1bbd0ccb9b287073d588
+  OBS-Studio-33.1.0-beta1-Ubuntu-26.04-x86_64-dbsym.ddeb: 5e24eaa4b2f3ad5fc86a73af2bd0b30011c5f00dc08ea35f567403fa32aceedf
+  OBS-Studio-33.1.0-beta1-Ubuntu-26.04-x86_64.deb: 8c38714574bb1eaae2fe72f72bc0448b923b38a3e310d0e323e464b452da6db2
+  OBS-Studio-33.1.0-beta1-Windows-arm64-PDBs.zip: 6058e517a866269632e5127d159bf627733c1826e5fd16b89eaff4b6c1a889ec
+  OBS-Studio-33.1.0-beta1-Windows-arm64.zip: d33cfc97907b7616a02f08d398006636a346ddcf7be1266cfc9e0345c9f5c3c3
+  OBS-Studio-33.1.0-beta1-Windows-x64-Installer.exe: 757b9cc1ad061d645b30c6bcd783624cf4fa04b2eacdf7ef950b48b6da825639
+  OBS-Studio-33.1.0-beta1-Windows-x64-PDBs.zip: ce16237953ed261074c47f4257c8525963f92b21644bcb09ba1e9ecf362c1189
+  OBS-Studio-33.1.0-beta1-Windows-x64.zip: f06470ee69742eac4f88a5f47f11c2a285d8bc143da7169bd213cc311f5984ea
+  OBS-Studio-33.1.0-beta1-macOS-Apple-dSYMs.tar.xz: 9fbf416d3f93b1d69dfff23efbb25465b3782536e94573b1552f39668010b632
+  OBS-Studio-33.1.0-beta1-macOS-Apple.dmg: b68eb9b886cd220b766ef24ee1321601e41993d22e012ccd113cb6fc38e88c14
+  OBS-Studio-33.1.0-beta1-macOS-Intel-dSYMs.tar.xz: aec4328eb5a3c64af66851395da322f4765c9b8329f61b26dc7662c26ee681d0
+  OBS-Studio-33.1.0-beta1-macOS-Intel.dmg: eb48e14884c510fdc642df8606266e7c00bc376fda1e3e0ae980d071932d9194
+ReleaseNotesUrl: https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/obsproject/obs-studio/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
