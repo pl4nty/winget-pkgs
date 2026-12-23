@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: InTheLoop.LoopEmail.Beta
+PackageVersion: 10.0.2
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: c4f32257-64b6-5008-a0f9-c3f0b2c3fbc2
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: c4f32257-64b6-5008-a0f9-c3f0b2c3fbc2
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/4thOffice/loopinupdater/releases/download/v10.0.2/Loop-Email-Setup-10.0.2.exe
+  InstallerSha256: 7FBC852A91C9A96421DA67BB01732DF0BD8BAE7E9D5A9DF6C493E75BCD069E3F
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Loop Email'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/4thOffice/loopinupdater/releases/download/v10.0.2/Loop-Email-Setup-10.0.2.exe
+  InstallerSha256: 7FBC852A91C9A96421DA67BB01732DF0BD8BAE7E9D5A9DF6C493E75BCD069E3F
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
