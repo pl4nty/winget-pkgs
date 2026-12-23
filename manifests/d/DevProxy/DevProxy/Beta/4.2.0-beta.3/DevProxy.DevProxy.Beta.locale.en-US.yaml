@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevProxy.DevProxy.Beta
+PackageVersion: 4.2.0-beta.3
+PackageLocale: en-US
+Publisher: .NET Foundation
+PublisherUrl: https://github.com/dotnet
+PublisherSupportUrl: https://github.com/dotnet/dev-proxy/issues
+PackageName: Dev Proxy Beta
+PackageUrl: https://github.com/dotnet/dev-proxy
+License: MIT License
+LicenseUrl: https://github.com/dotnet/dev-proxy/blob/HEAD/LICENSE
+ShortDescription: Dev Proxy Beta is a preview build of the command line tool for simulating APIs for testing apps
+Tags:
+- api-mocking
+- api-testing
+- chaos-engineering
+- dev-proxy
+- developer-tools
+- fault-injection
+- http
+- llm
+- mcp
+- microsoft-365
+- microsoft-graph
+- mock-server
+- openapi
+- proxy
+- resilience
+- rest
+ReleaseNotes: |-
+  What's Changed
+  - Use schema versions to warn about Dev Proxy compatibility by @waldekmastykarz in #2282
+  - Run required CI checks once and streamline PR reviews by @waldekmastykarz in #2284
+  - Compose API-specific configs in one project config by @waldekmastykarz in #2242
+  - Group CodeQL action updates by @waldekmastykarz in #2308
+  👉 Get started
+  👇 Download
+ReleaseNotesUrl: https://github.com/dotnet/dev-proxy/releases/tag/v4.2.0-beta.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
