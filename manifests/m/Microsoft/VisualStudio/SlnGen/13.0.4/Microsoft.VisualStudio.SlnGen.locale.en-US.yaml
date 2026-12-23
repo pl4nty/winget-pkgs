@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.VisualStudio.SlnGen
+PackageVersion: 13.0.4
+PackageLocale: en-US
+Publisher: Microsft Corporation
+PackageName: SlnGen
+PackageUrl: https://microsoft.github.io/slngen/
+License: MIT
+ShortDescription: A Visual Studio solution file generator.
+Description: |-
+  A Visual Studio solution file generator.
+
+  In this Winget package, the x64 installer mode is designed with .NET 10.0 and .NET Framework in mind, while the x86 installer mode is designed with only .NET Framework in mind. The executables for .NET 8.0 and 9.0 are also in the package, but they and their dependencies would need to be handled client-side.
+Tags:
+- Microsoft.VisualStudio.SlnGen.Tool
+- requirescmd
+- singen
+- sln-generator
+- slngenerator
+- visual-studio-solution-file-generator
+- visualstudiosolutionfilegenerator
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
