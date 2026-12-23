@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TheServer-lab.Fly
+PackageVersion: 0.1.6
+InstallerType: nullsoft
+Scope: user
+ProductCode: Fly
+ReleaseDate: 2026-09-22
+AppsAndFeaturesEntries:
+- ProductCode: Fly
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Fly'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TheServer-lab/fly/releases/download/v0.1.6/fly-installer-0.1.6.exe
+  InstallerSha256: 0F034F759A91B3BE4DE0A0FEDA7E4794013B74C30C4446C90200917C49959332
+ManifestType: installer
+ManifestVersion: 1.28.0
