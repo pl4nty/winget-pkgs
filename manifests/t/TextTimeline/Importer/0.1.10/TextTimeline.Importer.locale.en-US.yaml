@@ -1,0 +1,127 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TextTimeline.Importer
+PackageVersion: 0.1.10
+PackageLocale: en-US
+Publisher: EVANPARRA.AI LLC
+PublisherUrl: https://texttimeline.com/
+PublisherSupportUrl: https://texttimeline.com/download
+PrivacyUrl: https://texttimeline.com/privacy
+Author: EVANPARRA.AI LLC
+PackageName: TextTimeline Importer
+PackageUrl: https://texttimeline.com/download
+License: Proprietary
+LicenseUrl: https://texttimeline.com/terms
+Copyright: Copyright (c) 2026 EVANPARRA.AI LLC
+CopyrightUrl: https://texttimeline.com/terms
+ShortDescription: Copies the text messages off an iPhone into a CSV file you keep, on your own PC. Free, no upload.
+Description: |-
+  TextTimeline Importer copies your text messages off your iPhone into one CSV file you keep, with every date, time, and sender intact. Connect the iPhone by cable. The app makes a local backup of the phone, reads the SMS, MMS, and iMessage conversations from it, and writes texttimeline-messages.csv plus a custody manifest to your Documents folder. The manifest records what was read, when, by which version of the tool, and a checksum of the file it produced. The working copy of the backup is deleted when the export finishes.
+  Everything runs on your own PC. Nothing uploads unless you decide to upload the file afterward. The app has no sign-in, no accounts, no analytics, and no crash reporting. It cannot read a phone that is not in your hand and unlocked.
+  Requirements: Windows 10 or newer, the free Apple Devices app from the Microsoft Store (it carries Apple's USB driver), and your iPhone with its cable. The export needs about as much free disk space as the iPhone has used, because the phone sends a full backup. If the WebView2 runtime is missing, the installer downloads it from Microsoft.
+  Optional next step: upload the CSV to texttimeline.com to search years of messages and build a court-ready transcript for a custody, divorce, or harassment matter, or keep it for your own records. The app itself is free, with no cap on how much you export. Also available for Apple Silicon Macs, and as an Android app on Google Play.
+Moniker: texttimeline-importer
+Tags:
+- backup
+- court
+- csv
+- custody
+- evidence
+- export
+- family-law
+- imessage
+- iphone
+- messages
+- sms
+- text-messages
+- texttimeline
+- transcript
+ReleaseNotes: |-
+  The TextTimeline Importer copies your text messages off your phone into one
+  file you keep, with every date, time, and sender intact. The export runs on
+  your own device. Nothing uploads unless you decide to upload it afterward.
+  Most people should not download from this page. Go to
+  https://texttimeline.com/download, which picks the right build for your
+  device and walks you through it.
+  What changed in 0.1.10
+  - New app icon. The app now carries the TextTimeline brand: a white T with
+    two message bubbles, on a blue tile. Nothing else changed. The export works
+    exactly as it did in 0.1.9, so you do not need to update if 0.1.9 works for you.
+
+  On an iPhone, read this first
+  Apple does not let any app read your messages on the phone itself, ours
+  included. So the export happens once on a Mac or a Windows PC, with your
+  iPhone plugged in by cable. You cannot do this step on the phone.
+  After the export is done, everything else works from your phone again.
+
+  Files
+  ──────────────────────────────────────────┬───────────────────────────────────────────────────────┬─────
+  File                                      │Platform                                               │Size
+  ──────────────────────────────────────────┼───────────────────────────────────────────────────────┼─────
+  TextTimeline-Importer_0.1.10_aarch64.dmg  │Apple Silicon Mac only (M1 or later), macOS 12 or newer│27 MB
+  ──────────────────────────────────────────┼───────────────────────────────────────────────────────┼─────
+  TextTimeline-Importer_0.1.10_x64-setup.exe│Windows 10 or newer                                    │27 MB
+  ──────────────────────────────────────────┼───────────────────────────────────────────────────────┼─────
+  TextTimeline-Importer_0.1.10_x64_en-US.msi│Windows, for managed installs                          │28 MB
+  ──────────────────────────────────────────┴───────────────────────────────────────────────────────┴─────
+  The Mac build runs on Apple Silicon only. If your Mac has an Intel
+  processor, this will not open, and macOS cannot translate in that direction.
+  To check: Apple menu, then About This Mac. If it says Intel, use the Windows
+  app on any Windows PC instead, or write to evan@texttimeline.com and we will
+  tell you when an Intel build exists.
+  On Windows the .exe is what almost everyone wants; the .msi exists for
+  deploying across managed machines. Windows also needs Apple Devices, free
+  from the Microsoft Store, because that is what reads the iPhone backup.
+
+  Windows may warn you on first open. Here is why, and what to do.
+  Both installers are code signed as EVANPARRA.AI LLC.
+  macOS opens with no warning. This build is notarized by Apple and the
+  ticket is stapled to the file, so Gatekeeper accepts it whether or not you are
+  online.
+  Windows SmartScreen may say "Windows protected your PC". That is
+  reputation, which a brand new signing certificate has to earn over time, and no
+  signature skips it. It does not mean anything is wrong with the download. You
+  can confirm the publisher in the file's Properties under Digital Signatures.
+  Choose More info, then Run anyway.
+
+  Verify what you downloaded
+  TextTimeline-Importer_0.1.10_aarch64.dmg
+  57e23f49ba7026f4b44537d2cc2ec03640ff355304e4b4e09139baeeb538c67f
+  TextTimeline-Importer_0.1.10_x64-setup.exe
+  7dc2c83154bbba50915d6b8d4918ea111dbbb45dbc5824692d752a873a03292f
+  TextTimeline-Importer_0.1.10_x64_en-US.msi
+  ddaeeb0ca514ac8d8f5cc681cd3873adee69eccaa1444164b7354c151ebc7b09
+  The same values are published on https://texttimeline.com/download. If your
+  file does not match both places, do not run it, and email
+  evan@texttimeline.com.
+  Signing details, if you want to check them yourself:
+  - macOS: Developer ID Application, EVANPARRA.AI LLC (Team 785N7MRA2Z),
+    hardened runtime enabled, notarized by Apple with the ticket stapled, and the
+    bundled sidecar is signed too. spctl reports source=Notarized Developer ID.
+  - Windows: Authenticode, CN=EVANPARRA.AI LLC, O=EVANPARRA.AI LLC, L=Saint Augustine, ST=Florida, C=US, through Microsoft ID Verified Code
+    Signing, RFC 3161 timestamped.
+
+  Android is not in this release, because it ships elsewhere
+  Android is live on Google Play:
+  https://play.google.com/store/apps/details?id=com.texttimeline.importer
+  The Android app runs entirely on the phone and needs no computer. We publish
+  no APK, because Play is the only Android channel we distribute through. Play
+  also re-signs and repackages the app for each device, so a checksum from us
+  would not match what you install, and we do not publish one.
+
+  What it does not do
+  It does not upload your messages, and it contains no analytics or crash
+  reporting. It cannot read anything on someone else's phone: it needs the
+  device in your hand, unlocked. It does not claim to be tamper proof or to
+  guarantee admissibility. It makes a metadata-preserving copy of your own
+  message store, which is a different and more honest claim.
+  Keep your phone and its original backup until your case is over. The export is
+  a copy, and the original is what an expert would examine if anyone challenges
+  it.
+ReleaseNotesUrl: https://github.com/DevDizzle/texttimeline-downloads/releases/tag/v0.1.10
+Documentations:
+- DocumentLabel: How it works
+  DocumentUrl: https://texttimeline.com/download
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
