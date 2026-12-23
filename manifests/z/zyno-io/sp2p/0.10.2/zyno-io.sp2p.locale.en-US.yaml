@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: zyno-io.sp2p
+PackageVersion: 0.10.2
+PackageLocale: en-US
+Publisher: Zyno Consulting
+PublisherUrl: https://github.com/zyno-io
+PublisherSupportUrl: https://github.com/zyno-io/sp2p/issues
+PackageName: SP2P
+PackageUrl: https://github.com/zyno-io/sp2p
+License: MIT
+LicenseUrl: https://github.com/zyno-io/sp2p/blob/HEAD/LICENSE
+ShortDescription: Secure peer-to-peer data transfer. End-to-end encrypted. Send files, folders, and streams seamlessly - even between CLI and browser.
+ReleaseNotes: |-
+  Changed
+  - The receive page links to Google Play only when the server runs with the new -android-play-listing flag (SP2P_ANDROID_PLAY_LISTING). Before, setting -android-package for App Links was enough, which showed a dead link while the app was not public.
+  Full changelog: https://github.com/zyno-io/sp2p/blob/v0.10.2/CHANGELOG.md
+ReleaseNotesUrl: https://github.com/zyno-io/sp2p/releases/tag/v0.10.2
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/zyno-io/sp2p/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
