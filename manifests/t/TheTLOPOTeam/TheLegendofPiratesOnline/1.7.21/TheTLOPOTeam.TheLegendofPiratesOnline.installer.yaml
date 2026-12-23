@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TheTLOPOTeam.TheLegendofPiratesOnline
+PackageVersion: 1.7.21
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Dependencies:
+  WindowsFeatures:
+  - NetFx3
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DirectX
+  - PackageIdentifier: Microsoft.VCRedist.2013.x64
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: The Legend of Pirates Online
+ReleaseDate: 2026-11-13
+AppsAndFeaturesEntries:
+- ProductCode: The Legend of Pirates Online
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\TLOPO'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.tlopo.com/TLOPO_win64_setup_1.7.21.exe
+  InstallerSha256: DFBDDF08CE17D83C67DD0B28DE88AA9BEAF1C4BD766B2E2865930B6A718F5C3A
+ManifestType: installer
+ManifestVersion: 1.28.0
