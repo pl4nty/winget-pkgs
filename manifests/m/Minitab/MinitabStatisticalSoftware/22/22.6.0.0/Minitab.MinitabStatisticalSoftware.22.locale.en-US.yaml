@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Minitab.MinitabStatisticalSoftware.22
+PackageVersion: 22.6.0.0
+PackageLocale: en-US
+Publisher: Minitab, LLC
+PublisherUrl: https://www.minitab.com/
+PublisherSupportUrl: https://www.minitab.com/en-us/support/
+PrivacyUrl: https://www.minitab.com/en-us/legal/privacy-policy/
+PackageName: Minitab Statistical Software 22
+PackageUrl: https://www.minitab.com/en-us/products/minitab/
+License: Propriatary
+LicenseUrl: https://www.minitab.com/en-us/legal/terms-of-use/
+Copyright: © 2025 Minitab, LLC. All Rights Reserved.
+ShortDescription: Powerful statistical software for everyone, helping you tackle even the most complex business challenges. Best-in-class statistical platform in the cloud, accessible anywhere, anytime.
+ReleaseNotesUrl: https://www.minitab.com/en-us/support/downloads/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
