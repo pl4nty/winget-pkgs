@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Couchbase.ServerEnterprise
+PackageVersion: 8.0.6414
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{C57A5DFE-0160-4DBC-A924-9A387FA3BE98}'
+ReleaseDate: 2026-11-19
+AppsAndFeaturesEntries:
+- ProductCode: '{C57A5DFE-0160-4DBC-A924-9A387FA3BE98}'
+  UpgradeCode: '{01510917-D2BC-91D4-FD65-4743E498A007}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Couchbase\Server'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://packages.couchbase.com/releases/8.0.4/couchbase-server-enterprise_8.0.4-windows_amd64.msi
+  InstallerSha256: FC692CE0C630FE0F358DD8BBF8E6331E1374C340E892BB116B31883840E3DF3D
+ManifestType: installer
+ManifestVersion: 1.28.0
