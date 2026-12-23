@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ekvedaras.redis-gui
+PackageVersion: 2.4.0
+PackageLocale: en-US
+Publisher: Ernestas Kvedaras
+PublisherUrl: https://github.com/ekvedaras/redis-gui
+PublisherSupportUrl: https://github.com/ekvedaras/redis-gui/issues
+Author: Ernestas Kvedaras
+PackageName: redis-gui
+PackageUrl: https://github.com/ekvedaras/redis-gui
+License: MIT
+LicenseUrl: https://raw.githubusercontent.com/ekvedaras/redis-gui/master/LICENSE
+Copyright: Copyright (c) 2020 Ernestas Kvedaras
+CopyrightUrl: https://raw.githubusercontent.com/ekvedaras/redis-gui/master/LICENSE
+ShortDescription: Graphical UI for managing Redis databases
+Tags:
+- redis
+ReleaseNotes: |-
+  Build System
+  - Dependency updates
+    - bump source-map-js from 1.2.1 to 1.2.2. (3b1f317)
+      Bumps source-map-js from 1.2.1 to 1.2.2.
+      - Release notes
+      - Changelog
+      - Commits
+      updated-dependencies:
+      - dependency-name: source-map-js
+        dependency-version: 1.2.2
+        dependency-type: indirect
+        ...
+        Signed-off-by: dependabot[bot] support@github.com
+  - deps-dev
+    - bump vite from 8.2.2 to 8.2.4. (770f169)
+      Bumps vite from 8.2.2 to 8.2.4.
+      - Release notes
+      - Changelog
+      - Commits
+      updated-dependencies:
+      - dependency-name: vite
+        dependency-version: 8.2.4
+        dependency-type: direct:development
+        ...
+        Signed-off-by: dependabot[bot] support@github.com
+
+  Other Changes
+  - Update README.md. (4b276e1)
+    Remove maintainers note
+  - Merge pull request #139 from ekvedaras/dependabot/npm_and_yarn/source-map-js-1.2.2. (589caef)
+    build(deps): bump source-map-js from 1.2.1 to 1.2.2
+  - Merge pull request #140 from ekvedaras/dependabot/npm_and_yarn/vite-8.2.4. (c86d7a3)
+    build(deps-dev): bump vite from 8.2.2 to 8.2.4
+ReleaseNotesUrl: https://github.com/ekvedaras/redis-gui/releases/tag/v2.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
