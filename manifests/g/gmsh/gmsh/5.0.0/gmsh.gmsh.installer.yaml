@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gmsh.gmsh
+PackageVersion: 5.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: gmsh-5.0.0-Windows64\gmsh.exe
+  PortableCommandAlias: gmsh
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gmsh.info/bin/Windows/gmsh-5.0.0-Windows64.zip
+  InstallerSha256: 4E6736340F574497F443704A580425A03613108F22ED5AD2649DECB360D9044C
+ManifestType: installer
+ManifestVersion: 1.28.0
