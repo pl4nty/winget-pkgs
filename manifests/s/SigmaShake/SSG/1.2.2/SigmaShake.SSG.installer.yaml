@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SigmaShake.SSG
+PackageVersion: 1.2.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ssg.exe
+  PortableCommandAlias: ssg
+Commands:
+- ssg
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.sigmashake.com/cli/1.2.2/ssg-win32-x64.zip
+  InstallerSha256: BA82035743BE4D5319C1B195A4F2A21480B880BEA5AEAA9B458AD8CD7CB5DC86
+ManifestType: installer
+ManifestVersion: 1.28.0

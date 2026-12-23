@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SigmaShake.SSG
+PackageVersion: 1.2.2
+PackageLocale: en-US
+Publisher: SigmaShake
+PublisherUrl: https://sigmashake.com/
+PublisherSupportUrl: https://sigmashake.com/
+PackageName: ssg
+PackageUrl: https://sigmashake.com/pricing
+License: Proprietary
+LicenseUrl: https://sigmashake.com/
+ShortDescription: SigmaShake SSG — AI agent governance CLI. Free to install; $5/mo unlocks the value.
+Description: |-
+  SigmaShake SSG (the AI agent governance CLI) is free to download and install.
+  As of 2026-07-01 winget distribution is reopened (the 2026-06-17 open-channel
+  discontinuation is reversed). A $5/month subscription unlocks the value surfaces
+  (rule bodies, the eval API, the dashboard, fleet). Subscribe via
+  https://sigmashake.com/pricing and sign in at https://accounts.sigmashake.com.
+Moniker: ssg
+Tags:
+- agent
+- ai
+- cli
+- governance
+- rules
+- safety
+ReleaseNotesUrl: https://sigmashake.com/pricing
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
