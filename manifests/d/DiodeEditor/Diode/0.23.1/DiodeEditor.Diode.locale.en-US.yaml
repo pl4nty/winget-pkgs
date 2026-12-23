@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DiodeEditor.Diode
+PackageVersion: 0.23.1
+PackageLocale: en-US
+Publisher: Diode
+PublisherUrl: https://diode-editor.github.io/
+PublisherSupportUrl: https://github.com/diode-editor/diode/issues
+PackageName: Diode
+PackageUrl: https://diode-editor.github.io/
+License: GPL-3.0-or-later
+LicenseUrl: https://www.gnu.org/licenses/gpl-3.0.html
+ShortDescription: Terminal text editor with VS Code keys, VS Code extensions and LSP
+Description: |-
+  Diode is a non-modal terminal text editor that keeps the VS Code keyboard layout and runs
+  VS Code language extensions outside Electron: over ssh, in containers, anywhere VS Code
+  itself does not reach. Single-file binary with the TypeScript language server and ripgrep bundled.
+Moniker: diode
+Tags:
+- editor
+- lsp
+- terminal
+- tui
+- vscode
+ReleaseNotes: |-
+  🚀 Features
+  - ShowQuickPick honors matchOnDescription, matchOnDetail, prompt and alwaysShow (#1443)
+  - LogOutputChannel formats arguments as VS Code and follows the window log level (#1442)
+  - Workspace.saveAs runs Save As on the resource's open editor (#1444)
+  - Env.sessionId survives extension host restarts; env.isNewAppInstall and env.isAppPortable (#1446)
+  - OutputChannel clear, replace and hide work as in VS Code (#1445)
+  - Deprecated TextEditor.show and TextEditor.hide work as in VS Code (#1447)
+  - Plain OutputChannel shows the text as written, as in VS Code (#1448)
+  - Format Selection formats every selection; provideDocumentRangesFormattingEdits (#1449)
+  - StatusBarItem.backgroundColor paints error and warning items as in VS Code (#1450)
+  - Workspace.fs on a scheme without a provider activates onFileSystem: (#1452)
+  - Cap items at 40% of the terminal and hide overflow whole, as in VS Code (#1451)
+ReleaseNotesUrl: https://github.com/diode-editor/diode/releases/tag/v0.23.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
