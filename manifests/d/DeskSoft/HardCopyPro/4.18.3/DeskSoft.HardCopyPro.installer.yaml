@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DeskSoft.HardCopyPro
+PackageVersion: 4.18.3
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -SILENT
+  InstallLocation: -INSTALL="<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- BMP
+- GIF
+- JPG
+- PNG
+- TIF
+ReleaseDate: 2026-05-05
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.desksoft.com/Download/HCSetup.exe
+  InstallerSha256: C72F6CC6C3BA74A882F1F98961C9AE33465FEA177C89D6A3650CD841F4587DFA
+ManifestType: installer
+ManifestVersion: 1.28.0
