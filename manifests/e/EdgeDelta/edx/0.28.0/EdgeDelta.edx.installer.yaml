@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EdgeDelta.edx
+PackageVersion: 0.28.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: edx.exe
+  PortableCommandAlias: edx
+ReleaseDate: 2026-11-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/edgedelta/edx/releases/download/v0.28.0/edx_0.28.0_Windows_x86_64.zip
+  InstallerSha256: 29A835F138857FAE8517D967B9F9971A66B50860F1668176023F25699B9B3694
+- Architecture: arm64
+  InstallerUrl: https://github.com/edgedelta/edx/releases/download/v0.28.0/edx_0.28.0_Windows_arm64.zip
+  InstallerSha256: 8E70677538B1B7C64FAFDF7269F11E73339D216C30FAB5E6AB2AB95C09F49BE0
+ManifestType: installer
+ManifestVersion: 1.28.0
