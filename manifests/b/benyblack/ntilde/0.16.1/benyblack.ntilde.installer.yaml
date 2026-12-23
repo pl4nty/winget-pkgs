@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: benyblack.ntilde
+PackageVersion: 0.16.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Ntilde.exe
+  PortableCommandAlias: ntilde
+ReleaseDate: 2026-12-13
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/benyblack/ntilde/releases/download/v0.16.1/ntilde-win-x64-v0.16.1.zip
+  InstallerSha256: 12DFE58E67AB6EBEB555F73C52523E755281BF0D0C1602608F3973443A17CC28
+ManifestType: installer
+ManifestVersion: 1.28.0
