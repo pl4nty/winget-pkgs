@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Octonove.PDFLocal
+PackageVersion: 1.1.2
+PackageLocale: en-US
+Publisher: Octonove
+PublisherUrl: https://simplificaconia.com/
+PublisherSupportUrl: https://simplificaconia.com/contacto/
+PackageName: PDFLocal
+PackageUrl: https://simplificaconia.com/unir-comprimir-pdf-gratis/
+License: MIT
+LicenseUrl: https://github.com/Octonove/pdflocal/blob/HEAD/LICENSE
+Copyright: Copyright (c) Octonove
+ShortDescription: Free PDF toolbox for Windows to merge, split, compress, digitally sign and OCR documents. Nothing is uploaded, 100% local. UI in Spanish.
+Moniker: pdflocal
+Tags:
+- digital-signature
+- pdf
+- pdf-compressor
+- pdf-merger
+- spanish
+ReleaseNotes: |-
+  Preserve previous exports with numbered filenames and folders.
+  Al repetir una exportación, PDFLocal numera los resultados para conservar los anteriores. Puedes abrir la carpeta de destino al terminar.
+ReleaseNotesUrl: https://github.com/Octonove/pdflocal/releases/tag/v1.1.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
