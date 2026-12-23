@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sumetio.Sumetio
+PackageVersion: 1.14.2
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6E1D4C2B-8F3A-4B7E-9C5D-2A1F0E3B7C94}_is1'
+ReleaseDate: 2026-10-14
+AppsAndFeaturesEntries:
+- ProductCode: '{6E1D4C2B-8F3A-4B7E-9C5D-2A1F0E3B7C94}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Sumetio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://pobierz.sumetio.pl/Sumetio-1.14.2-setup.exe
+  InstallerSha256: 684727166C4D912F8EDB551A115C84D4FCC35D1330FB65B968624AC63848C6D1
+ManifestType: installer
+ManifestVersion: 1.28.0
