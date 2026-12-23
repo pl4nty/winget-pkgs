@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RejminetGroupInc.PDFShow
+PackageVersion: 1.1.4
+PackageLocale: en-US
+Publisher: Rejminet Group Inc.
+PublisherUrl: https://github.com/IanDarwin
+PublisherSupportUrl: https://github.com/IanDarwin/pdfshow/issues
+PackageName: PDFShow
+PackageUrl: https://github.com/IanDarwin/pdfshow
+License: BSD License
+LicenseUrl: https://github.com/IanDarwin/pdfshow/blob/HEAD/LICENSE.txt
+ShortDescription: Present slide shows from a PDF of the slide deck
+ReleaseNotes: |-
+  Improved macOS integration:
+  - The app menu no longer calls it Launcher, but PDFShow;
+  - The About and Settings dialogs now work from the App menu as well as from the regular menus.
+  - Settings can be invoked by , like regular Mac apps.
+  Settings revamped and work more consistently.
+  Saving annotations/graphics: they are now saved in ~/.pdfshow, with the full path hashed to avoid conflicts between like-named files in different directories.
+  This is a breaking change in that existing .ser files will not be found.
+  (As a workaround: Open the document, add one annotation, File->Save Annotations; Note the filename.
+  Close the file. Move the old .ser file to the filename it used in ~/.pdfshow.
+  Cross your fingers and Reopen the file).
+  Remembering page number on restart: debugged; saves even for files with long name or non-UTF8 filename characters.
+ReleaseNotesUrl: https://github.com/IanDarwin/pdfshow/releases/tag/v1.1.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
