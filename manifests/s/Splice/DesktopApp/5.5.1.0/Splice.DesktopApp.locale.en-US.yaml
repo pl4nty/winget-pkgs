@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Splice.DesktopApp
+PackageVersion: 5.5.1.0
+PackageLocale: en-US
+Publisher: Distributed Creation Inc.
+PackageName: Splice
+PackageUrl: https://splice.com/tools/desktop
+License: Proprietary (Requires account creation)
+ShortDescription: Browse and preview sounds from Splice’s entire catalog.
+Tags:
+- sound-library
+- soundlibrary
+- splice-desktop-app
+- splice-sounds
+- splicedesktopapp
+- splicesounds
+- virtual-instruments
+- virtualinstruments
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
