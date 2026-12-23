@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Myshic.Savy
+PackageVersion: 1.0.12
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+Commands:
+- savy
+Protocols:
+- savy
+ProductCode: Savy
+ReleaseDate: 2026-11-27
+AppsAndFeaturesEntries:
+- ProductCode: Savy
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Savy'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://lxzsgvrqwpnsuizlvzbc.supabase.co/storage/v1/object/public/desktop-releases/Savy_1.0.12_x64-setup.exe
+  InstallerSha256: 913378FBF70B6E0F1D73C836897B84984EF30348F4372D4E12EE61E5C86D787C
+ManifestType: installer
+ManifestVersion: 1.28.0
