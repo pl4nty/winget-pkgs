@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ReceitaFederaldoBrasil.IRPF2023
+PackageVersion: '1.9'
+InstallerType: exe
+InstallerSwitches:
+  Silent: -q
+  SilentWithProgress: -q -splash "Instalação do IRPF 2023"
+ReleaseDate: 2026-05-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloadirpf.receita.fazenda.gov.br/irpf/2023/irpf/arquivos/IRPF2023Win64v1.9.exe
+  InstallerSha256: 69C9A60F05AEFA3B9E1B03A10DD2D5ADC869595BD8A8A497CCD61BB0B892C8DA
+ManifestType: installer
+ManifestVersion: 1.28.0
