@@ -1,0 +1,93 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SensorsINI.jAER
+PackageVersion: 3.9.0
+PackageLocale: en-US
+Publisher: Tobias Delbruck
+PublisherUrl: https://sensors.ini.ch/
+PublisherSupportUrl: https://github.com/SensorsINI/jaer/issues
+Author: Sensors Group, Inst. of Neuroinformatics, UZH-ETH Zurich
+PackageName: jAER
+PackageUrl: https://jaerproject.org/
+License: LGPL-2.1-or-later
+LicenseUrl: https://github.com/SensorsINI/jaer/blob/master/COPYING
+Copyright: Sensors Group, Inst. of Neuroinformatics, UZH-ETH Zurich
+ShortDescription: Desktop Java application for event cameras and silicon cochleas
+Description: Cross-platform desktop Java application for Address-Event Representation (AER) neuromorphic event cameras and silicon cochleas. Captures, displays, records, and processes event streams in real time.
+Moniker: jaer
+Tags:
+- aedat
+- dvs
+- event-camera
+- neuromorphic
+ReleaseNotes: |-
+  jAER 3.9.0 follows 3.8.3. There is no public 3.8.4. pyjaer (PyPI) launches jAER from Python, sends its remote-control commands, and reads the events jAER publishes as NumPy arrays or constant-time or activity-driven frames. File → Measure clock drift… can measure and correct device clock drift to allow long term synchronized recordings. The Sensor menu shows manufacturer and model rather than cryptic internal class. Century Arks SilkyEvCam HD and HD Lite open as Prophesee/SilkyCam:EVK4 HD. NAS128Stereo captures a stereo cochlea from an OKAERTool. The experimental SciDVSFX10 camera is supported in master. Right-click the playback histogram to choose the raw rate or the high-pass rise. The README now has comparison tables for the cameras and for event-camera software. On Linux the recording overlay is readable, and stopping a recording leaves the other live cameras running. Tobi's experimental PersistentView keeps walking and then stopped fruit fly on screen.
+  Download
+  ───────────────┬─────────────────────┬───────────────────────────────────────
+  You have       │CPU                  │Download
+  ───────────────┼─────────────────────┼───────────────────────────────────────
+  Windows 10 / 11│x64                  │jAER_windows-x64_3_9_0.exe
+  ───────────────┼─────────────────────┼───────────────────────────────────────
+  macOS          │Apple Silicon (M1–M4)│jAER_macos_aarch64_3_9_0.dmg
+  ───────────────┼─────────────────────┼───────────────────────────────────────
+  macOS          │Intel                │jAER_macos_3_9_0.dmg
+  ───────────────┼─────────────────────┼───────────────────────────────────────
+  Linux          │x64                  │jAER_unix_3_9_0.sh
+  ───────────────┼─────────────────────┼───────────────────────────────────────
+  Linux          │x64 .deb             │jAER_linux-amd64_3_9_0.deb
+  ───────────────┼─────────────────────┼───────────────────────────────────────
+  Any OS         │Sample data (~995 MB)│jaer-sample-data.zip (README)
+  ───────────────┴─────────────────────┴───────────────────────────────────────
+  Each installer includes a bundled Eclipse Temurin JDK 25. You do not install Java yourself. GitHub lists the same files again under Assets. These links work after the 3.9.0 Release is published.
+  Install, update, and uninstall steps are in the Install Guide.
+  On Windows, winget install SensorsINI.jAER installs jAER from the Microsoft catalog. The catalog moves to 3.9.0 after this release is published.
+
+  New features
+  1. pyjaer
+  2. Live clock drift
+  3. Sensor menu
+  4. SilkyEvCam HD
+  5. OKAERTool and NAS128Stereo
+  6. PersistentView
+  7. Cameras and event-camera software
+
+  pyjaer
+  pyjaer 0.1.0 launches jAER, sends its UDP remote-control commands, and reads the events jAER publishes through File → Remote → DNN shared memory. jAER stays the desktop app. The package does not import PyTorch. The only dependency is NumPy. Python 3.11 or newer. Install from PyPI:
+  uv pip install pyjaer
+  A checkout of this repository can use uv pip install -e pyjaer instead.
+  import pyjaer
+  jaer = pyjaer.launch()     # starts the installed jAER if it is not already running
+  events = jaer.events()     # NumPy array, fields t, x, y, p
+  frame = jaer.frames()      # uint8 event-count image
+  jaer.quit()
+  launch finds the installed launcher (jaer.exe, jaer, or jaer.app) and passes -Djaer.remoteControl=true, so that process opens the control sockets without changing the saved preference. It stops if the launcher or jar is missing, if the version is older than 3.8.3, or if that jar has no remote-control discovery. If a jAER on this machine is already answering discovery, launch uses that process and does not start a second one.
+  events() and frames() each return the next window. The first call turns that output mode on. A live camera has to be open, or a recording has to be playing. Viewer commands cover recording, playback, open file, pause, and quit. Chip commands are the bias names that camera registered. Remote control listens on every interface and has no password. The shared-memory TCP server stays on 127.0.0.1. (e1052e12e)
+  The figure is the raw-events example on a live NRV DELTA10. Each point is the event rate of one window.
+  The full guide, including the virtual-environment steps and the command list, is in pyjaer/README.md.
+
+  Live clock drift
+  File → Measure clock drift… on a live camera still fits device time against computer time and allows storing a clock drift calibration value. This feature targets users who make long recordings from multiple devices and want to keep the recordings as synchronized as possible over the entire recording.
+  A signed 32-bit timestamp overflows after about 36 minutes, and the new samples are negative. The fit used to keep the largest positive timestamp, so a long DAVIS run stepped at that overflow. Samples now follow the counter through the wrap. NRV time is already a full-width count and is left as the camera sent it. (3f8aa554d)
+  On a DAVIS, the measurement turns the IMU on so the plot can record board temperature. The IMU overlay stays off. The drift plot adds that temperature on its own axis, in green. Sensors without an IMU have no temperature trace.
+  Export CSV… writes every stored sample. Comment lines start with #. The suggested file name starts with the device model and the date and time. Columns are time, device time, computer time, raw drift, residual drift, and board temperature when the sensor has one.
+  Erase calibration removes the stored scale for this device model and returns it to the factory value of 1. It asks first. The current run and the plot stay. The next packets are uncorrected. You do not restart jAER or the camera. Events already on screen or already recorded keep the timestamps they have.
+  The figure is a DAVIS346 run of about 15 minutes, shorter than the wrap. The fit is +2.30 ppm (device faster). The residual after the stored scale is −0.04 ppm. The green trace is board temperature.
+
+  Sensor menu
+  To make it easier for users to identify the particular sensor in the Sensors menu, product cameras and cochleas in the Sensor menu are now labeled manufacturer:model, rather than the former possibly cryptic software AEChip class. For example, a DAVIS346 blue is SensorsINI:DAVIS346 blue. An NRV camera is NRV:DELTA01/DELTA10. A Prophesee or SilkyEvCam HD camera is Prophesee/SilkyCam:EVK4 HD (one chip for EVK4 HD, SilkyEvCam HD, and SilkyEvCam HD Lite). Composite viewers and playback-only chips keep the class name (FlyEye, OpenCvFrameCamera, FlyBox2Cam). The tooltip still carries the description, and for a product label it adds the Java class. (e4c1c8221)
+
+  SilkyEvCam HD
+  Thanks to (cryptically-named) contributor xaz3da, Century Arks SilkyEvCam HD (31f7:0003, Sony IMX636) and SilkyEvCam HD Lite (31f7:0004, Sony IMX646) use the same Treuzell board protocol and EVT3 stream as Prophesee EVK4 HD (04b4:00f5, Sony IMX636). nakago-centuryarks notes that HD Lite shares the HD resolution, register map, and core specs. It differs in device latency and in the allowable bias ranges. A bias value outside the IMX646 range does not cause a problem; it has little or no effect, so jAER reuses the IMX636 bias settings. There is no second chip class. Sensor lists Prophesee/SilkyCam:EVK4 HD once, and the tooltip names all three cameras and the two sensors. The Linux udev rule and the Windows WinUSB hint cover the new IDs. SilkyEvCam VGA (31f7:0002) is a Gen3.1 VGA sensor and is not opened. (6a07e53df, d5fa41539)
+  A SilkyEvCam running live in jAER. Gray level is white for ON and black for OFF. The hand is the SilkyEvCam logo.
+
+  OKAERTool and NAS128Stereo
+  From the Seville guys: NAS128Stereo is a stereo silicon cochlea, 64 channels per ear. Each event is an ear, a channel, and a spike polarity. The view menu adds CochleaGramNAS, SonoGram, and PhaseLock. Capture is from an Opal Kelly OKAERTool on an XEM6310 or XEM7310. Windows needs okFrontPanel.dll and okjFrontPanel.dll beside the other jars. Linux needs libokjFrontPanel.so. If that library does not load, the Interface menu does not list the board.
+  Open asks for a .bit file that matches the board. That FPGA file is not shipped with jAER. HW Configuration starts in IDLE with no inputs selected. Check port A, B, and/or C, choose MONITOR or PASS, and press Apply. MONITOR needs at least one port. One port strips the port bits from the address. Several ports keep the top two bits so the display can tell the ports apart (0 is A, 1 is B, 2 is C). Load Cascade NAS configuration… sends a Cascade NAS JSON file to the chosen CONF port and leaves the tool in IDLE. A USB block-size change during MONITOR waits for the next MONITOR start. (98ab07bdb)
+  The FPGA timestamp is a free-running 100.8 MHz counter. A full-scale word pair marks the wrap, and the microsecond timestamp wraps instead of sticking at the top of the range. The NAS address decode is ear, channel, and polarity. (fc3aa41f3)
+
+  PersistentView
+  Tobi's PersistentView is an experimental filter for walking fruit flies. They stop walking and disappear. An event camera goes blank where nothing is changing, so a fly seen from above disappears when it stops moving. The filter encloses a RectangularClusterTracker that follows moving flies and, by default, draws no boxes of its own. When a cluster that had been tracking is dropped, and its last events are still inside the image, those pixels stay on screen in the same polarity colors as View → Rendering. Gray level is white for ON and black for OFF. Red/green is green and red. Red/blue is light blue and red.
+ReleaseNotesUrl: https://github.com/SensorsINI/jaer/releases/tag/3.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
