@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Splice.DesktopApp
+PackageVersion: 5.5.1.0
+ReleaseDate: 2026-12-17
+Installers:
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://desktop.splice.com/conveyor/stable/splice-5.5.1.x64.msix
+  InstallerSha256: BED24DED413B7061EA92ABB228193A1786D926E5EE9DE6F5FC4F543D05D789E8
+  SignatureSha256: 71E571DC6B3CF7BD65C7BC542F9145961164341E2B26EE292EE89B4A0C67B76A
+  UpgradeBehavior: install
+  PackageFamilyName: Splice_xpwcknj9p1bc6
+  RestrictedCapabilities:
+  - runFullTrust
+  - unvirtualizedResources
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Splice_5.5.1.0_x64__xpwcknj9p1bc6'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Splice.exe
+    PortableCommandAlias: splice
+  InstallerUrl: https://desktop.splice.com/conveyor/stable/splice-5.5.1-windows-amd64.zip
+  InstallerSha256: CFCF2886776B7F9963B3B6454054FBEA2071E583C420C337FB2B4F5F19E2DA56
+ManifestType: installer
+ManifestVersion: 1.28.0
