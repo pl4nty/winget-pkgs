@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Excelsis.ExcelsisView
+PackageVersion: 1.1.59
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: 9542c8ef-f59a-55a8-bf9f-0ca14a456236
+ReleaseDate: 2026-12-12
+AppsAndFeaturesEntries:
+- ProductCode: 9542c8ef-f59a-55a8-bf9f-0ca14a456236
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ExcelsisView'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/simonsystem609/ExcelsisViewer/releases/download/excelsis-view-v1.1.59/ExcelsisView-Setup-1.1.59.exe
+  InstallerSha256: 69BB92E722A8F56090890F14D27C98917A735B2A281F391CEA95D9F0DF4C8603
+ManifestType: installer
+ManifestVersion: 1.28.0
