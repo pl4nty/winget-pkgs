@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.14.1
+PackageLocale: en-US
+Publisher: Wasabules
+PublisherUrl: https://snmplens.com/
+PublisherSupportUrl: https://github.com/SnmpLens/SnmpLens/issues
+Author: Geoffrey Lecoq
+PackageName: SnmpLens
+PackageUrl: https://snmplens.com/
+License: MIT
+LicenseUrl: https://github.com/SnmpLens/SnmpLens/blob/main/LICENSE
+ShortDescription: Free SNMP MIB browser, trap receiver and alert router. Walk devices over v1, v2c and v3, edit MIBs with diagnostics, chart OIDs and route alerts to syslog, a webhook or email.
+Description: SnmpLens is an open-source SNMP MIB browser for Windows, macOS and Linux, in a single native binary with no runtime and no agent. It walks and sets OIDs over SNMPv1, v2c and v3, renders conceptual tables as tables by splitting the INDEX per RFC 2578, receives traps and INFORMs, charts polled OIDs over time, and routes alerts to syslog over UDP, TCP or TLS, to a webhook, or to email. It also finds and fetches the vendor MIBs a library lacks from public collections, and runs simulated SNMP devices to practise and test against.
+Moniker: snmplens
+Tags:
+- mib
+- mib-browser
+- mib-editor
+- network-monitoring
+- snmp
+- snmp-simulator
+- snmpv3
+- trap-receiver
+ReleaseNotes: |-
+  What's new in v1.14.1
+
+  Fixes
+  - Chinese in the native window. On macOS, more than 200 of the 799 characters the Chinese interface is written in were blank wherever the text is medium or bold, and on Windows a word could come out in two typefaces. The window now carries these characters itself. (#345)
+    - Text in other scripts, from a device, a MIB or a person, is drawn in one typeface of the system's at every weight: Korean, Japanese, traditional Chinese, Cyrillic, Greek, Thai, Hebrew, Arabic, Devanagari. Emoji are still not drawn.
+  - A MIB folder is read with every folder under it. Of a folder added in Settings › MIBs, only the files at its top were read, so a collection sorted by vendor loaded nothing. (#343)
+    - The folder stays where it is: nothing is copied, and what is not a MIB is left out.
+    - A folder you have already added is read with its subfolders from the first start of this version, so more MIBs may load. Each can be switched off in the MIB Library, and what you had switched off stays off.
+    - A very large collection takes time and memory. The 4 887 MIBs of netdisco-mibs load in about 20 seconds and take about 3 GB of memory in the native window, more than 5 GB in the classic one. If you need only some vendors, add their folders instead.
+    - A folder holding more than 50 000 files and folders is read in part, from its top down, and the settings say so.
+  - MIBs with a long introduction load. A module that starts more than 8 KB into its file was imported, then refused by every load. That was the case of APC's PowerNet-MIB, which opens with its revision history, and of 29 other MIBs of netdisco-mibs.
+  - The MIB Library no longer says that a module is switched off when another file declaring it is loaded in its place.
+  - A file left out because another file declaring the same module was loaded is no longer counted as one that failed.
+
+  Under the hood
+  - Libraries of thousands of MIBs are read faster: the whole of netdisco-mibs loads in 19 seconds instead of about 50, and the first check of its files ends in 39 seconds, where it had not ended after five minutes.
+  - The site's demo, SnmpLens compiled to WebAssembly, is rebuilt with this release, and now draws Chinese.
+ReleaseNotesUrl: https://github.com/SnmpLens/SnmpLens/releases/tag/v1.14.1
+Documentations:
+- {}
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
