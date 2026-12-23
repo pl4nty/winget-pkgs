@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Picorims.wav2bar
+PackageVersion: 0.3.5
+InstallerType: wix
+Scope: machine
+ProductCode: '{E817E70D-02A0-4337-B025-FC7731C9BE66}'
+ReleaseDate: 2026-08-19
+AppsAndFeaturesEntries:
+- ProductCode: '{E817E70D-02A0-4337-B025-FC7731C9BE66}'
+  UpgradeCode: '{9538B6F8-1F40-4050-BC7A-3DB58B76A1EF}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Wav2Bar\app-0.3.5-beta'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Picorims/wav2bar/releases/download/v0.3.5-beta/Wav2Bar-win32-x64-0.3.5-beta.msi
+  InstallerSha256: D9526E3B022D6E8C60E6983B5EC9722E3B981C8385504AA553F788342FB30054
+ManifestType: installer
+ManifestVersion: 1.28.0
