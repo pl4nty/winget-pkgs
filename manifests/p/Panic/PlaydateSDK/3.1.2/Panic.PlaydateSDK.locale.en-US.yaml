@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Panic.PlaydateSDK
+PackageVersion: 3.1.2
+PackageLocale: en-US
+Publisher: Panic, Inc.
+PublisherSupportUrl: https://panic.com/sync
+PrivacyUrl: https://panic.com/privacy
+PackageName: Playdate SDK
+License: PLAYDATE SDK LICENSE 1.0
+ShortDescription: Lua and C APIs, docs, as well as a Simulator for local development, with profiling and more
+ReleaseNotesUrl: https://sdk.play.date/changelog/#_3_1_2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
