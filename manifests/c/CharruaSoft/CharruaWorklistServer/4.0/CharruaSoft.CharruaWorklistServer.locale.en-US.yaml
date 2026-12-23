@@ -1,8 +1,8 @@
-# Created with komac v2.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: CharruaSoft.CharruaWorklistServer
-PackageVersion: '3.0'
+PackageVersion: '4.0'
 PackageLocale: en-US
 Publisher: CharruaSoft
 PublisherUrl: https://charruasoft.com/
@@ -24,9 +24,9 @@ Tags:
 - HL7
 - PACS
 Documentations:
-- DocumentLabel: Worklist User Manual
-  DocumentUrl: https://charruasoft.com/products/manuals/worklist.pdf
 - DocumentLabel: DICOM Conformance Statement
   DocumentUrl: https://charruasoft.com/products/conformances/worklist_conformance.pdf
+- DocumentLabel: Worklist User Manual
+  DocumentUrl: https://charruasoft.com/products/manuals/worklist.pdf
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
