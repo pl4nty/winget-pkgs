@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Softanics.ArmDot
+PackageVersion: 2026.9.0.0
+InstallerType: inno
+Scope: machine
+ProductCode: ArmDot_is1
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: ArmDot_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ArmDot'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.softanics.com/download/armdot/windows/armdot-2026.9.0.0-setup.exe
+  InstallerSha256: F470FB559CE1A20B4A710D6DD096F23EEBADE4A8DFDEADB1E9519504609FE99D
+ManifestType: installer
+ManifestVersion: 1.28.0
