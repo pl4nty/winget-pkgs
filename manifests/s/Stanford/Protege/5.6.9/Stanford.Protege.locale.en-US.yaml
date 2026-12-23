@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Stanford.Protege
+PackageVersion: 5.6.9
+PackageLocale: en-US
+Publisher: Stanford University
+PublisherUrl: https://protege.stanford.edu/
+PublisherSupportUrl: https://protege.stanford.edu/support.php
+PackageName: Protégé
+PackageUrl: https://protege.stanford.edu/
+License: BSD-2-Clause
+LicenseUrl: https://github.com/protegeproject/protege-distribution/blob/HEAD/LICENSE
+ShortDescription: Protege is a free, open-source ontology editor that supports the latest OWL 2.0 standard.
+Description: Protégé is supported by a strong community of academic, government, and corporate users, who use Protégé to build knowledge-based solutions in areas as diverse as biomedicine, e-commerce, and organizational modeling.
+Moniker: protege
+Tags:
+- data
+- otl
+- owl
+- rdf
+- semantic
+- ttl
+ReleaseNotes: |-
+  This is Protégé 5.6.9, a point release of the Protégé ontology editor.
+  Changes from Protégé 5.6.8
+  - Protégé should now work with any Java version ≥ 11, up to and including Java 25.
+    - This is mostly of interest for users of the platform-independent version. The platform-specific versions for GNU/Linux, macOS, and Windows are still provided with Java 11.
+    - For people wishing to build Protégé themselves, note that building with Java 25 is not supported.
+  - Minor improvements:
+    - Ontologies are now sorted by their display name (in the ontology selector menu at the top of the main window), rather than by their IRI.
+    - The View > Render by label entity renderer now uses available prefix declarations in the ontology when it has to render an entity by its identifier because a label is not available).
+    - New option View > Display from ontology roots to hide all classes above the ontology’s self-declared root(s).
+  - Bug fixes:
+    - Do not inject a bogus empty xml:base="" attribute in XML catalogs (protegeproject/protege#1319).
+
+  Verifying the release archives
+  All release archives available below are signed with the maintainer’s personal OpenPGP key:
+  pub   rsa4096 2014-03-14 [SC] 4FA2 0823 62FE 73AD 03B8 8830 A8DC 7067 E25F BABB
+  You can find that key at several locations, including:
+  - Right here on GitHub: https://github.com/gouttegd.gpg
+  - On the maintainer’s personal site: https://incenp.org/dgouttegattat.asc
+  - On the keys.openpgp.org key server: https://keys.openpgp.org/search?q=dgouttegattat%40incenp.org
+  - Using GnuPG’s --locate-keys command, with either the DANE or WKD mechanisms: gpg --auto-key-locate dane,wkd --locate-keys dgouttegattat@incenp.org
+ReleaseNotesUrl: https://github.com/protegeproject/protege-distribution/releases/tag/protege-5.6.9
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
