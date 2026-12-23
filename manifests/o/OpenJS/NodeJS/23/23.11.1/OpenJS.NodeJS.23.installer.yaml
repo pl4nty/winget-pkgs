@@ -1,0 +1,68 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenJS.NodeJS.23
+PackageVersion: 23.11.1
+Commands:
+- corepack
+- node
+- npm
+- npx
+FileExtensions:
+- cjs
+- js
+- mjs
+ReleaseDate: 2025-05-14
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://nodejs.org/dist/v23.11.1/node-v23.11.1-x64.msi
+  InstallerSha256: 5D096E1405E07E995F0DD017DD3575B4E16C8D3E1F583F67B945F55997BAF5AD
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: '{16F7E883-DB98-45BB-864C-66CA388DA498}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Node.js
+    ProductCode: '{16F7E883-DB98-45BB-864C-66CA388DA498}'
+    UpgradeCode: '{47C07A3A-42EF-4213-A85D-8F5A59077C28}'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\nodejs'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: node-v23.11.1-win-x64\node.exe
+    PortableCommandAlias: node
+  InstallerUrl: https://nodejs.org/dist/v23.11.1/node-v23.11.1-win-x64.zip
+  InstallerSha256: D22640060E1911EFAEDE4ECC5820F94B613BC196868289CD34F56D46E4709B71
+  ArchiveBinariesDependOnPath: true
+- Architecture: arm64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://nodejs.org/dist/v23.11.1/node-v23.11.1-arm64.msi
+  InstallerSha256: E6C7A1E4749173876EE72B06E28EF16D5E5C6271BDE3DD1A80EF01DB30C8F607
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: '{CFAD89F0-61ED-4764-9FE1-E20034FB37B0}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Node.js
+    ProductCode: '{CFAD89F0-61ED-4764-9FE1-E20034FB37B0}'
+    UpgradeCode: '{47C07A3A-42EF-4213-A85D-8F5A59077C28}'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\nodejs'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: node-v23.11.1-win-arm64\node.exe
+    PortableCommandAlias: node
+  InstallerUrl: https://nodejs.org/dist/v23.11.1/node-v23.11.1-win-arm64.zip
+  InstallerSha256: 5A8E3026657A6BB08156E9205F5F0B5A501DF53B62804AD72B8352CA62EA5C4F
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0
