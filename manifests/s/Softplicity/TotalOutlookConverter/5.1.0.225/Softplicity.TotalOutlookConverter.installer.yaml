@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Dec/18
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.TotalOutlookConverter
-PackageVersion: 5.1.0.223
+PackageVersion: 5.1.0.225
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,13 +11,13 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: Total Outlook Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-22
 AppsAndFeaturesEntries:
 - ProductCode: Total Outlook Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/TotalOutlookConverter.exe
-  InstallerSha256: AA96616CF4F83CEA7AEA6E94DDED783BC2CCEDB766BC583455AAC1DFFD79433D
+  InstallerSha256: 63543040F77DDD6E5796C434E7B9AD51807C26C07A0C335C9EB7E7B27B43DA66
 ManifestType: installer
 ManifestVersion: 1.28.0
