@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tegrona.TegronaLite
+PackageVersion: 1.0.18
+MinimumOSVersion: 10.0.14393.0
+InstallerType: inno
+UpgradeBehavior: install
+FileExtensions:
+- solar
+ProductCode: '{06D2AF9E-F574-4984-AF1A-EE3A8B247250}_is1'
+AppsAndFeaturesEntries:
+- ProductCode: '{06D2AF9E-F574-4984-AF1A-EE3A8B247250}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://tegrona.com/Tegrona-Lite-1.0.18-win-x64-setup.exe
+  InstallerSha256: E1719730353A12246813979DAAFE728A9798288630BFBBEA3483054B78B8FA44
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Tegrona Lite'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://tegrona.com/Tegrona-Lite-1.0.18-win-x64-setup.exe
+  InstallerSha256: E1719730353A12246813979DAAFE728A9798288630BFBBEA3483054B78B8FA44
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Tegrona Lite'
+ManifestType: installer
+ManifestVersion: 1.28.0
