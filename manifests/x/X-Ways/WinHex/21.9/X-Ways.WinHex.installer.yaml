@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: X-Ways.WinHex
+PackageVersion: '21.9'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: winhex.exe
+Commands:
+- winhex
+ReleaseDate: 2026-09-14
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://www.x-ways.net/winhex.zip
+  InstallerSha256: 3A157CD957309FF89087AA8FD0C7B3D16F1B249A0AAA96A4434499722190B707
+ManifestType: installer
+ManifestVersion: 1.28.0
