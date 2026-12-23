@@ -1,0 +1,105 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sidero.talosctl
+PackageVersion: 1.14.9
+PackageLocale: en-US
+Publisher: Sidero Labs
+PublisherUrl: https://www.talos.dev/
+PublisherSupportUrl: https://github.com/siderolabs/talos/issues
+PrivacyUrl: https://www.siderolabs.com/privacy-policy/
+Author: Sidero Labs
+PackageName: talosctl
+PackageUrl: https://www.talos.dev/
+License: Mozilla Public License 2.0
+LicenseUrl: https://github.com/siderolabs/talos/blob/main/LICENSE
+ShortDescription: A command line tool for communicating with a Talos cluster
+Tags:
+- k8s
+- kubernetes
+- talos
+ReleaseNotes: |-
+  Talos 1.14.9 (2026-12-22)
+  Welcome to the v1.14.9 release of Talos!
+  Please try out the release binaries and report any issues at
+  https://github.com/siderolabs/talos/issues.
+
+  CRI Waits for the TPM Lock
+  The container runtime (CRI), and with it the kubelet and all pods, now starts only after the TPM is locked (PCR 11 is extended with the start-the-world phase).
+  The TPM is locked once STATE, EPHEMERAL and every volume encrypted with a TPM key are ready; this also applies to nodes without a TPM.
+  For STATE, Talos also waits until its key slots are synced with the machine configuration.
+  If such a volume never becomes ready (e.g. its disk selector matches no disk), the kubelet doesn't start: Talos logs a warning every 5 minutes listing the volumes it is waiting for,
+  and talosctl service cri shows that it is waiting for the TPM to be locked.
+  Fix or remove the volume configuration to let the node proceed.
+  The new PCRLockStatus resource (talosctl get pcrlockstatus) is present once the TPM is locked.
+
+  Component Updates
+  Linux: 6.18.70
+  runc: 1.5.4
+  etcd: 3.7.5
+  Talos is built with Go 1.26.12.
+
+  Contributors
+  - Andrey Smirnov
+  - Kendall Tauser
+  - imusmanmalik
+
+  Changes
+  11 commits
+  - 94a941e8d release(v1.14.9): prepare release
+  - 0c6e5cd5c fix: use META hint about STATE encryption in read-only mode only
+  - 1cf02df47 fix: harden the LUKS header validation
+  - 688eb6a34 fix: don't include secrets in error messages
+  - 320c6459c fix: start CRI only after the TPM is locked
+  - 65dcd9e28 fix: don't wait for node addresses to issue maintenance API cert
+  - 0860bc6fd feat: update etcd to 3.7.5
+  - 0eff641a9 fix: verify the key of an already open encrypted volume
+  - 6bc6c3ee1 test: fail OpenEBS test early on missing hugepages, keep node labels
+  - 798e8071e fix: retry interrupted hugepages pool allocations
+  - d049b5ecb feat: update Linux to 6.18.70
+
+  Changes from siderolabs/pkgs
+  4 commits
+  - 0d77e64 feat: update Linux to 6.18.70
+  - a360efd feat: update Linux to 6.18.69
+  - 4ea4ce9 feat: update Linux to 6.18.68
+  - 96130a9 feat: update runc to 1.5.4
+
+  Dependency Changes
+  - github.com/klauspost/compress v1.20.2 -> v1.21.0
+  - github.com/klauspost/cpuid/v2 v2.4.0 -> v2.4.2
+  - github.com/siderolabs/go-blockdevice/v2 v2.0.32 -> v2.0.38
+  - github.com/siderolabs/pkgs v1.14.0-70-g192ef25 -> v1.14.0-74-g0d77e64
+  - github.com/siderolabs/talos/pkg/machinery v1.14.8 -> v1.14.9
+  - go.etcd.io/etcd/api/v3 v3.7.4 -> v3.7.5
+  - go.etcd.io/etcd/client/pkg/v3 v3.7.4 -> v3.7.5
+  - go.etcd.io/etcd/client/v3 v3.7.4 -> v3.7.5
+  - go.etcd.io/etcd/etcdutl/v3 v3.7.4 -> v3.7.5
+  - golang.org/x/net v0.62.0 -> v0.64.0
+  - golang.org/x/sync v0.24.0 -> v0.25.0
+  - golang.org/x/sys v0.49.0 -> v0.51.0
+  - golang.org/x/term v0.47.0 -> v0.48.0
+  - golang.org/x/text v0.43.0 -> v0.45.0
+  - golang.org/x/time v0.15.0 -> v0.16.0
+  Previous release can be found at v1.14.8
+
+  Images
+  ghcr.io/siderolabs/flannel:v0.28.11
+  registry.k8s.io/coredns/coredns:v1.14.7
+  registry.k8s.io/etcd:v3.7.5
+  registry.k8s.io/pause:3.10.2
+  registry.k8s.io/kube-apiserver:v1.37.1
+  registry.k8s.io/kube-controller-manager:v1.37.1
+  registry.k8s.io/kube-scheduler:v1.37.1
+  registry.k8s.io/kube-proxy:v1.37.1
+  ghcr.io/siderolabs/kubelet:v1.37.1
+  registry.k8s.io/networking/kube-network-policies:v1.1.2
+  ghcr.io/siderolabs/installer-base:v1.14.9
+  ghcr.io/siderolabs/imager:v1.14.9
+  ghcr.io/siderolabs/talos:v1.14.9
+  ghcr.io/siderolabs/talosctl-all:v1.14.9
+  ghcr.io/siderolabs/overlays:v1.14.9
+  ghcr.io/siderolabs/extensions:v1.14.9
+ReleaseNotesUrl: https://github.com/siderolabs/talos/releases/tag/v1.14.9
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
