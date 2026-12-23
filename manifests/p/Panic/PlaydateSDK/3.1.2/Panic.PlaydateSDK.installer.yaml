@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Panic.PlaydateSDK
+PackageVersion: 3.1.2
+InstallerType: nullsoft
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: PlaydateSDK
+ReleaseDate: 2026-09-16
+AppsAndFeaturesEntries:
+- ProductCode: PlaydateSDK
+InstallationMetadata:
+  DefaultInstallLocation: '%UserProfile%\Documents\PlaydateSDK'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.panic.com/playdate_sdk/Windows/PlaydateSDK-3.1.2.exe
+  InstallerSha256: BC3D49A2C6072B41C6C4500850887735D96636BD7B97D69116AF84598B94A96F
+ManifestType: installer
+ManifestVersion: 1.28.0
