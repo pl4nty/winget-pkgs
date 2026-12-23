@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.VXSearchEnterprise
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: VX Search Enterprise
+ReleaseDate: 2026-11-18
+AppsAndFeaturesEntries:
+- ProductCode: VX Search Enterprise
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.vxsearch.com/setups/vxsearchent_setup_v18.4.16.exe
+  InstallerSha256: CDD0E156556601D3FBD0DA6D255CBCFBD0499D051D53B7199C8A713145B23675
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\VX Search Enterprise'
+- Architecture: x64
+  InstallerUrl: https://www.vxsearch.com/setups_x64/vxsearchent_setup_v18.4.16_x64.exe
+  InstallerSha256: 1483A53AD18CF50A0FAA4073B063FDC9414C382D082B3C39F32AB3A558977C10
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\VX Search Enterprise'
+ManifestType: installer
+ManifestVersion: 1.28.0
