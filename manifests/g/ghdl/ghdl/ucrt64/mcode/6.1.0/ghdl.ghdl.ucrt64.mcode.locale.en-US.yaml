@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ghdl.ghdl.ucrt64.mcode
+PackageVersion: 6.1.0
+PackageLocale: en-US
+Publisher: ghdl
+PublisherUrl: https://github.com/ghdl
+PublisherSupportUrl: https://github.com/ghdl/ghdl/issues
+Author: Tristan Gingold
+PackageName: GHDL
+PackageUrl: https://github.com/ghdl/ghdl
+License: GPL-2.0
+LicenseUrl: https://github.com/ghdl/ghdl/blob/master/COPYING.md
+Copyright: Copyright (C) 2003 - 2025 Tristan Gingold.
+ShortDescription: VHDL 2019/2008/93/87 simulator
+Tags:
+- compiler
+- gcc
+- ghdl
+- hacktoberfest
+- hardware
+- llvm
+- simulator
+- testbench
+- vhdl
+ReleaseNotes: |-
+  GHDL 6.1.0
+  GHDL offers the simulator and synthesis tool for VHDL. GHDL can be built for various backends:
+  - gcc - using the GCC compiler framework
+  - mcode - in memory code generation
+  - llvm - using the LLVM compiler framework
+  - llvm-jit - using the LLVM compiler framework, but in memory
+  The following asset categories are provided for GHDL:
+  - macOS aarch64 builds as TAR/GZ file
+  - Ubuntu 24.04 LTS builds as TAR/GZ file
+  - Ubuntu 26.04 LTS builds as TAR/GZ file
+  - Windows builds for standalone usage (without MSYS2) as ZIP file
+  - MSYS2/UCRT64 packages as TAR/ZST file
+
+  Docker Images
+  Latest docker images at pushed to Docker Hub - ghdl/ghdl:latest.
+  ────────┬────────────────────────────────┬────────────────────────────────┬────────────────────────────────
+  Backend │Ubuntu 22.04                    │Ubuntu 24.04                    │Ubuntu 26.04
+  ────────┼────────────────────────────────┼────────────────────────────────┼────────────────────────────────
+  mcode   │ghdl:6.1.0-mcode-ubuntu-22.04   │ghdl:6.1.0-mcode-ubuntu-24.04   │ghdl:6.1.0-mcode-ubuntu-26.04
+  ────────┼────────────────────────────────┼────────────────────────────────┼────────────────────────────────
+  llvm    │ghdl:6.1.0-llvm-ubuntu-22.04    │ghdl:6.1.0-llvm-ubuntu-24.04    │ghdl:6.1.0-llvm-ubuntu-26.04
+  ────────┼────────────────────────────────┼────────────────────────────────┼────────────────────────────────
+  llvm-jit│ghdl:6.1.0-llvm-jit-ubuntu-22.04│ghdl:6.1.0-llvm-jit-ubuntu-24.04│ghdl:6.1.0-llvm-jit-ubuntu-26.04
+  ────────┼────────────────────────────────┼────────────────────────────────┼────────────────────────────────
+  gcc     │ghdl:6.1.0-gcc-ubuntu-22.04     │ghdl:6.1.0-gcc-ubuntu-24.04     │ghdl:6.1.0-gcc-ubuntu-26.04
+  ────────┴────────────────────────────────┴────────────────────────────────┴────────────────────────────────
+
+  pyGHDL 6.1.0
+  The Python package pyGHDL offers Python binding (pyGHDL.libghdl) to a libghdl shared library (*.so/*.dll).
+  In addition to the low-level binding layer, pyGHDL offers:
+  - a Language Server Protocol (LSP) instance for e.g. live code checking by editors
+  - a Code Document Object Model (CodeDOM) based on pyVHDLModel
+  The following asset categories are provided for pyGHDL:
+ReleaseNotesUrl: https://github.com/ghdl/ghdl/releases/tag/v6.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
