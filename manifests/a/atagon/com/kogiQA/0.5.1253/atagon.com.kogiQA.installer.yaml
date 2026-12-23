@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: atagon.com.kogiQA
+PackageVersion: 0.5.1253
+InstallerType: nullsoft
+Scope: user
+ProductCode: d003cb57-7a61-5651-90f2-164b270e849b
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- Publisher: atagon.com
+  ProductCode: d003cb57-7a61-5651-90f2-164b270e849b
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\kogi-qa'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://updater.kogiqa.com/release/kogi-qa-0.5.1253-setup.exe
+  InstallerSha256: BA6A094609EB4B3787DC5AF277751E2A084B3BC73D26776CDE35E45FA2421239
+ManifestType: installer
+ManifestVersion: 1.28.0
