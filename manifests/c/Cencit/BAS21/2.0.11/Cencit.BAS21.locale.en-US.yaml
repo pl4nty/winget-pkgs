@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Cencit.BAS21
+PackageVersion: 2.0.11
+PackageLocale: en-US
+PackageName: BAS21
+License: Proprietary (Freeware)
+ShortDescription: Invoice and accounting software.
+Tags:
+- accounting
+- invoices
+- norway
+ManifestType: locale
+ManifestVersion: 1.28.0
