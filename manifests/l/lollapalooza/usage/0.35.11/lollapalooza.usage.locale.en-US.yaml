@@ -1,0 +1,105 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.35.11
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Heads-up
+  - Claude is giving you one free usage reset, but only until December 24. Go to Settings > Usage in Claude (or clau.de/reset) and use it. Your 5-hour and weekly usage go back to zero, and your usual reset times stay the same. It expires at 11:59pm PT. You get one if your Pro, Max, Ultra, Team or seat-based Enterprise plan started before December 21, 10am PT, with some exceptions. Usage on these plans also counts half until January 3, 4pm PT. The team wrote a holiday letter too: type /letter in Claude Code to read it.
+
+  Added
+  - Quota bars pulse while that AI is working. You'll see it on the Claude Code, Codex and Antigravity cards when the panel is open. It stops when the task ends.
+
+  Changed
+  - The panel tells you what time a quota resets. There's now a time such as 13:40 next to the countdown, with the date if it isn't today. With four or more cards there may be no room for it, so it's left out.
+  - The long-chat reminder waits until Claude Code is actually about to compact. 1M models compact at around 400K tokens by default, but the status line turned red at 280K, which was far too early. You now get a yellow "Auto-compact soon" at about 320K. If you've set compaction to 1M, the reminder comes at 500K; it used to be 700K.
+  - The Rate label looks at your last 15 minutes. It compares them with your own past 30 days. Normal means less than you usually use, Active means more, and Heavy is your busiest 10%. After 15 minutes without usage it says Idle. Every tool counts. Before, it only looked at Claude Code and tended to jump to Heavy as soon as you started.
+  - You can see more of the lake in the Sun Moon Lake panel. The island and pagoda moved below the Claude Code card, and the cards are see-through. The weather depends on your quota: clear below 50%, then clouds and light rain, and heavy rain from 90% as before.
+  - The Windows taskbar label uses about a third of the CPU when idle. usage checks the taskbar buttons every 8 seconds instead of every 2 while nothing moves, and stops during fullscreen. When a new button needs the space, the label can take up to 8 seconds to move.
+
+  Fixed
+  - Codex quota includes what you used on other computers and on the web. The card only read this computer's logs, so it could be hours behind, and Refresh Now didn't help. usage now asks the Codex CLI directly (#558).
+  - Codex tokens are counted under the right model. If one entry in a conversation didn't name its model, Astra usage could end up under Sol. usage recounts everything the first time you open it after updating, so that launch is a bit slower.
+  - When your Codex quota runs out, the card says so. It could still show 88% after Codex had started refusing requests. The quota also disappeared for a moment while Codex compressed a session, and that's fixed too.
+  - Opus 5.6 and Sonnet 5.6 have a cost. Without an up-to-date price table, both were counted as $0. usage now has built-in prices for them, and tables use their short names.
+  - Several Antigravity quota and notification errors are fixed. If Google doesn't say how much is left, the card shows -- instead of a full quota. The last minute before a reset shows your real usage. Switching accounts doesn't send a false notice, and an early reset sends one notice, not two. The quota group you pick stays picked.
+  - Report numbers stay the same after the page loads. The 7-day report lost its comparison with the previous period, and became a 6-day report if you hadn't used anything on the first day. The 30-day report could lose its weekly change. "Other projects" flashed $0.00, and a 5.5% drop turned into "flat". The chart scale could also jump from 1.2M to 1.3M.
+  - Reports include days that were skipped. If one tool's saved total for a day was outdated, usage left out every other tool's total for that day as well. You get those tokens back, but without a cost.
+  - "Resume work" only lists what was definitely finished. If a commit or push failed in the middle of a long command, it was still listed as done. usage now leaves out anything it isn't sure about, so the list is a little shorter.
+  - Turning the status line on or off leaves your own Codex setup alone. People who only use Codex could lose the items they had picked, and a Codex server of your own could be deleted if it had the same name. If you're on an older Codex and couldn't turn the switch off, you can now. usage also puts the status line script back if it goes missing.
+  - Every thinking level in the status line is translated. medium, max, ultra and persistent were shown in English. In Japanese, high and xhigh no longer look the same.
+  - You can save the output of usage report to a file on Windows. On a Traditional Chinese system it stopped at the "✓" and never wrote the report.
+
+  Small fixes
+  - The Beginner Mode quiz skips broken questions, such as ones with a cut-off explanation or two identical options.
+  - Beginner Mode checks twice that a new term was saved, so two conversations saving at the same moment don't lose one.
+  - Clear Replies leaves automated runs such as codex exec and claude -p alone.
+  - When Claude Code sends no usage details, the status line doesn't show 0% or warn about compacting at "0 / 0".
+  - One bad record doesn't stop usage from reading the rest. This covers half-written Codex logs, broken model prices and empty quota replies.
+  - The Rate label doesn't get stuck on Heavy after you set the clock back.
+  - You get one update window, even if you leave it open for a day.
+  - On Windows, hiding Claude hides its Install button too.
+  - The side pane has a space after "(here)" in English and Korean.
+  - Terminal tables show names with brackets, such as demo[lab], in full.
+
+  繁體中文
+
+  提醒
+  - Claude 送了一次額度重置，12/24 前要用掉。 到 Claude 的「設定 > 用量」（或 clau.de/reset）按下重置，5 小時和每週用量都會歸零，原本的重置時間不變。台灣時間 12/25 下午 3:59 截止。太平洋時間 12/21 上午 10 點前就開始的 Pro、Max、Ultra、Team 和按席次計費的 Enterprise 才有，例外情況看官方說明。這些方案的用量在台灣時間 1/4 上午 8 點前也只算一半。官方還寫了一封節日信，在 Claude Code 輸入 /letter 就能看。
+
+  新增
+  - AI 在工作時，額度條會一明一暗。 面板開著就看得到，Claude Code、Codex、Antigravity 都有，做完就停。
+
+  變更
+  - 面板會寫出額度幾點重置。 倒數旁邊多了 13:40 這樣的時間，不是今天就連日期一起寫。卡片開到 4 張以上、放不下的時候會省略。
+  - 對話太長的提醒，等到真的快壓縮了才跳。 1M 模型預設大約 40 萬 token 才自動壓縮，狀態列卻在 28 萬就亮紅字，太早了。現在是 32 萬左右用黃字提醒「快自動壓縮了」。如果你設定成 1M 才壓縮，提醒會在 50 萬出現，原本是 70 萬。
+  - 速率標籤改看你最近 15 分鐘的用量。 拿來比的是你自己過去 30 天：比平常少是正常，比平常多是活躍，最忙的那 10% 才是高負載，15 分鐘沒用就是閒置。所有工具都算進去。原本只看 Claude Code，而且一開工就容易跳到高負載。
+  - 日月潭面板看得到更多湖了。 島和塔移到 Claude Code 卡片下面，卡片也改成透明。天氣會看額度：用不到一半是晴天，過了 50% 開始轉陰、下小雨，90% 以上照舊下大雨。
+  - Windows 工作列標籤更省電。 電腦閒著時，usage 用的 CPU 降到約三分之一。按鈕沒變動就改成每 8 秒看一次，原本是 2 秒，全螢幕時不看。工作列快滿時多開一個視窗，標籤最慢要 8 秒才讓開。
+
+  修正
+  - Codex 額度會算進你在其他電腦和網頁上的用量。 卡片原本只讀這台電腦的紀錄，有時慢了好幾個小時，按「立即更新」也沒用。現在會直接問 Codex CLI（#558）。
+  - Codex 用量會算在對的模型上。 一段對話裡只要有一筆沒寫模型，Astra 的用量就可能被算成 Sol。更新後第一次打開要重算一遍，會慢一點。
+  - Codex 額度用完了，卡片就會寫用完。 之前 Codex 都已經拒絕請求了，卡片還可能停在 88%。Codex 壓縮對話檔時，額度也會消失一下，這個也修好了。
+  - Opus 5.6 和 Sonnet 5.6 的花費算得出來了。 沒有最新價目表的時候，兩個模型都被算成 $0。現在會用內建價格，表格裡也改用短名稱。
+  - 修好 Antigravity 額度和通知的幾個錯。 Google 沒說剩多少時，卡片顯示 --，不當成全滿。重置前最後一分鐘照樣顯示真正的用量。換帳號不會誤發通知，提早重置只通知一次。你選的額度群組也不會自己跳回去。
+  - 報表打開後，數字不會再變。 7 天報表一載入，跟前期的比較就不見；第一天沒用量的話，還會變成 6 天。30 天報表可能少掉每週漲跌。「其他專案」會先閃過 $0.00，下降 5.5% 會變成「持平」。圖表的刻度也會從 1.2M 跳成 1.3M。
+  - 報表補回漏掉的日子。 某一天只要有一個工具的存檔太舊，那天其他工具的用量也沒算進去。補回來的只有 token，沒有金額。
+  - 「接續工作」只列確定做完的事。 一長串指令中間的 commit 或推送失敗了，原本也會寫成已完成。現在沒把握的就不列，所以清單會短一點。
+  - 開關狀態列，不會動到你自己的 Codex 設定。 只用 Codex 的人，自訂的欄位可能會不見；你自己的 Codex 服務如果剛好同名，也可能被刪掉。用舊版 Codex 而關不掉開關的人，現在關得掉了。狀態列的腳本不見時，usage 會補回來。
+  - 狀態列的思考程度都有中文了。 medium、max、ultra、persistent 原本直接顯示英文。日文的 high 和 xhigh 也分得出來了。
+  - Windows 上可以把 usage report 的輸出存成檔案。 繁體中文系統會卡在「✓」，報表做不出來。
+
+  小修正
+  - 新手模式的小測驗會跳過有問題的題目，例如解釋被截斷，或選項重複。
+  - 兩個對話同時存生詞時，新手模式會檢查兩次，少了就補回去。
+  - 好懂模式只管你看得到的回覆，codex exec 和 claude -p 這類自動工作照原樣執行。
+  - Claude Code 沒給用量細項時，狀態列不顯示 0%，也不跳「0 / 0」的壓縮提醒。
+  - 一筆資料壞掉，其他的照樣讀得到。沒寫完的 Codex 紀錄、壞掉的模型價格、空的額度回應都算。
+  - 把電腦時鐘往回調，速率標籤不會卡在高負載。
+  - 更新視窗放著一天沒關，也只會有一個。
+  - 在 Windows 隱藏 Claude，安裝按鈕會一起消失。
+  - 英文和韓文的側邊面板，「(here)」和標題之間補了空格。
+  - 終端機表格會完整顯示 demo[lab] 這種有中括號的名稱。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.35.11
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
