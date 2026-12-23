@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Seewo.EasiCare
+PackageVersion: 2.1.0.3825
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2026-09-20
+Installers:
+- Architecture: x86
+  InstallerUrl: https://imlizhi-store-https.seewo.com/EasiCare_PC_2.1.0.3825(20260920143000).exe
+  InstallerSha256: E68BE750C54F80F1C8D6D752538564B9991D33ACFA7A9CB2B0BE949BC66342A9
+ManifestType: installer
+ManifestVersion: 1.28.0
