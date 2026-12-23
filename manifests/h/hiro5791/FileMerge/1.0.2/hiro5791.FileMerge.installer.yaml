@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: hiro5791.FileMerge
+PackageVersion: 1.0.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{7C1E6B52-9F0A-4D8E-B3A1-5E2C4D6F8A90}_is1'
+ReleaseDate: 2026-10-29
+AppsAndFeaturesEntries:
+- ProductCode: '{7C1E6B52-9F0A-4D8E-B3A1-5E2C4D6F8A90}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/hiro5791/FileMerge/releases/download/v1.0.2/FileMerge-1.0.2-setup-x64.exe
+  InstallerSha256: DDFB0A188B723E4306317FB3B41D3EF9C5925703E5A7ABAB70D73B8D2373BE93
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\TekuTeku File Merge'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/hiro5791/FileMerge/releases/download/v1.0.2/FileMerge-1.0.2-setup-x64.exe
+  InstallerSha256: DDFB0A188B723E4306317FB3B41D3EF9C5925703E5A7ABAB70D73B8D2373BE93
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\TekuTeku File Merge'
+ManifestType: installer
+ManifestVersion: 1.28.0
