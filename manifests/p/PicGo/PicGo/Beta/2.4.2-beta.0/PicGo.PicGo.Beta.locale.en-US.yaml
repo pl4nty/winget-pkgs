@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PicGo.PicGo.Beta
+PackageVersion: 2.4.2-beta.0
+PackageLocale: en-US
+Publisher: PicGo
+PublisherUrl: https://github.com/Molunerfinn/PicGo
+PublisherSupportUrl: https://github.com/Molunerfinn/PicGo/issues
+Author: Molunerfinn
+PackageName: PicGo Beta
+PackageUrl: https://molunerfinn.com/PicGo
+License: MIT
+LicenseUrl: https://github.com/Molunerfinn/PicGo/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2017-present, Molunerfinn
+CopyrightUrl: https://raw.githubusercontent.com/Molunerfinn/PicGo/dev/LICENSE
+ShortDescription: A simple & beautiful tool for pictures uploading built by vue-cli-electron-builder
+Description: A simple & beautiful tool for pictures uploading built by vue-cli-electron-builder
+Moniker: picgo-beta
+Tags:
+- electron
+- pictureuploader
+ReleaseNotes: |-
+  Features
+  Happy New Year!
+  - New: macOS version with signature && notarization. No more manual handling.
+  - Add duplicate button for image host config item. And add a double confirm dialog for duplicate and delete config item action.
+
+  Bug fixes
+  - Fix: An issue that the app icon will be too big under macOS 26. See #1367 for more details.
+
+  Features
+  新年快乐！
+  - 新增：macOS 版本签名+公证，现在不再需要手动放行，可以直接下载安装使用。
+  - 新增：图床配置界面新增复制按钮，可以一键复制已有配置，方便进行多样化操作。同时复制和删除均增加二次确认弹窗。
+
+  Bug fixes
+  - 修复：在 macOS 26 版本下 app 图标过大的问题。参考 #1367
+ReleaseNotesUrl: https://github.com/Molunerfinn/PicGo/releases/tag/v2.4.2-beta.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
