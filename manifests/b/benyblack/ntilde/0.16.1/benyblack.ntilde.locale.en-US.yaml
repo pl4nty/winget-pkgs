@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: benyblack.ntilde
+PackageVersion: 0.16.1
+PackageLocale: en-US
+Publisher: Behnam Yousefi
+PublisherUrl: https://github.com/benyblack
+PublisherSupportUrl: https://github.com/benyblack/ntilde/issues
+Author: Behnam Yousefi
+PackageName: Ntilde
+PackageUrl: https://github.com/benyblack/ntilde
+License: MIT
+LicenseUrl: https://github.com/benyblack/ntilde/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Behnam Yousefi
+CopyrightUrl: https://github.com/benyblack/ntilde/blob/main/LICENSE
+ShortDescription: A correct, deterministic, cross-platform terminal emulator with a cell-based VT engine, deterministic session replay, and native SSH.
+Description: |-
+  Ntilde is a cross-platform terminal emulator built on a cell-based virtual-terminal
+  engine with strong VT/ANSI conformance, deterministic session recording and replay, and a
+  native SSH client (profiles, jump hosts, port forwarding). It is self-contained: this package
+  is a portable build extracted from the official release archive and runs without an installer.
+Moniker: ntilde
+Tags:
+- ansi
+- avalonia
+- console
+- developer-tools
+- ssh
+- terminal
+- terminal-emulator
+- vt
+ReleaseNotes: |-
+  Ntilde 0.16.1 fixes Persian rendering in OpenCode when it sends characters with explicit cell widths (OSC 66). Persian letters now join and read right to left, and emoji and wide characters keep their cell widths. #1200
+  In Ntilde, turn on Automatic right-to-left layout under Settings → Terminal. If you used OPENTUI_FORCE_EXPLICIT_WIDTH=0 as a workaround, you can launch OpenCode normally after updating.
+  The Windows installer, macOS package, and Linux AppImage support in-app updates. Installers and portable builds for Windows x64, macOS Apple Silicon, and Linux x64 and ARM64 are attached below.
+  Full changelog
+ReleaseNotesUrl: https://github.com/benyblack/ntilde/releases/tag/v0.16.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
