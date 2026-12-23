@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TraceCommons.Contributor
+PackageVersion: 1.0.9
+MinimumOSVersion: 10.0.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: trace-commons-contributor.exe
+  PortableCommandAlias: trace-commons-contributor
+Commands:
+- trace-commons-contributor
+ReleaseDate: 2026-11-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TraceCommons/trace-commons/releases/download/contributor-v1.0.9/trace-commons-contributor-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 42FD05CA9C0536F899BC1735FD5B209403BFCD8CCCE7DEE804270C27D1881D83
+ManifestType: installer
+ManifestVersion: 1.28.0
