@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tixati.Tixati.Portable
+PackageVersion: 3.46-1
+PackageLocale: en-US
+Publisher: Tixati
+PublisherUrl: https://tixati.com/
+PublisherSupportUrl: https://support.tixati.com/
+PackageName: Tixati
+PackageUrl: https://www.tixati.com/
+License: Proprietary
+LicenseUrl: https://www.tixati.com/tixati_eula.txt
+Copyright: Copyright 2024 Tixati Software Inc.
+ShortDescription: Tixati is a proprietary Linux and Windows BitTorrent client written in C++.
+Description: |
+  Tixati is a New and Powerful P2P System, 100% Free, Simple and Easy to Use Bittorrent Client Contains NO Spyware and NO Ads, and it has Windows and Linux Native Versions Available.
+Moniker: tixati
+Tags:
+- p2p-file-sharing
+- torrent
+- torrenting
+ReleaseNotesUrl: https://www.tixati.com/news/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
