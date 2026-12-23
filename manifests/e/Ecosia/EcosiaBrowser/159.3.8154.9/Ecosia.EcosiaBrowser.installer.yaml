@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ecosia.EcosiaBrowser
+PackageVersion: 159.3.8154.9
+InstallerType: exe
+Scope: user
+InstallModes:
+- silent
+InstallerSwitches:
+  Log: --verbose-logging --log-file="<LOGPATH>"
+  Custom: --do-not-launch-chrome
+ExpectedReturnCodes:
+- InstallerReturnCode: 3
+  ReturnResponse: alreadyInstalled
+- InstallerReturnCode: 4
+  ReturnResponse: downgrade
+- InstallerReturnCode: 22
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 60
+  ReturnResponse: installInProgress
+UpgradeBehavior: install
+Protocols:
+- http
+- https
+- mailto
+- tel
+FileExtensions:
+- htm
+- html
+- pdf
+- shtml
+- svg
+- webp
+- xht
+- xhtml
+ProductCode: EcosiaBrowser
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x86
+  InstallerUrl: https://app-cms-repo.ecosia-browser.net/0aac13df-2a94-4570-8229-285102897d3d/build/159.3.8154.9/mini_installer_159.3.8154.9_x86.exe
+  InstallerSha256: 0F9D8E0976DB4EA9869DC60FAC7F878CBC12B772BFDF93A28A584A9C292C7A46
+- Architecture: x64
+  InstallerUrl: https://app-cms-repo.ecosia-browser.net/0aac13df-2a94-4570-8229-285102897d3d/build/159.3.8154.9/mini_installer_159.3.8154.9_x64.exe
+  InstallerSha256: 7415A0419340DC131D8B598F21082C840D6265E8F3108899A1F32CD73E1DA215
+ManifestType: installer
+ManifestVersion: 1.28.0
