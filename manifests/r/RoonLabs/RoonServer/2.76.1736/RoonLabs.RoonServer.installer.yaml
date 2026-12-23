@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RoonLabs.RoonServer
+PackageVersion: 2.76.1736
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Roon
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- DisplayVersion: 2.76 (build 1736) production
+  ProductCode: Roon
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.roonlabs.net/builds/RoonInstaller64.exe
+  InstallerSha256: 38009C3BA193FF662D6A0FD3B824CDF084A6F18A8F930327DA13CA64E2A6214F
+ManifestType: installer
+ManifestVersion: 1.28.0
