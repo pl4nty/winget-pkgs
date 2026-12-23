@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.DuplicateFileFinder
-PackageVersion: 11.2.0.6
+PackageVersion: 12.0.1.1
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,7 +11,7 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: '{6845255F-15CC-4DD1-94D5-D38F370118B3}_is1'
-ReleaseDate: 2026-04-29
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
 - Publisher: Auslogics Labs Pty Ltd
   ProductCode: '{6845255F-15CC-4DD1-94D5-D38F370118B3}_is1'
@@ -21,6 +21,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloads.auslogics.com/en/duplicate-file-finder/auslogics-duplicate-file-finder-setup.exe
-  InstallerSha256: 06974E6B71790BDF09B9D5ACD23FFEB98BB4EF5CD516FC4B96C0AF2EE82425CC
+  InstallerSha256: 23E3EEB9AFDDA01E70685F6968CADF346D2B5DFA564EC25EAE6E7A78E555404A
 ManifestType: installer
 ManifestVersion: 1.28.0
