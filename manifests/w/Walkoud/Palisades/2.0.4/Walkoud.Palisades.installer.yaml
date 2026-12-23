@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Walkoud.Palisades
+PackageVersion: 2.0.4
+InstallerType: inno
+ProductCode: '{D1A39BA2-9D3E-4B07-BD71-EDF57F26E2A4}_is1'
+ReleaseDate: 2026-12-13
+AppsAndFeaturesEntries:
+- ProductCode: '{D1A39BA2-9D3E-4B07-BD71-EDF57F26E2A4}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Walkoud/Palisades/releases/download/v2.0.4/Palisades_setup.exe
+  InstallerSha256: 9F87C8367870E016D9FFD12D697985B607101B16EB49CD53F4CB4B766A441075
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Palisades'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Walkoud/Palisades/releases/download/v2.0.4/Palisades_setup.exe
+  InstallerSha256: 9F87C8367870E016D9FFD12D697985B607101B16EB49CD53F4CB4B766A441075
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Palisades'
+ManifestType: installer
+ManifestVersion: 1.28.0
