@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: VolodymyrKuksynok.MarkPad++
+PackageVersion: 1.0.4
+PackageLocale: en-US
+Publisher: Volodymyr Kuksynok
+PublisherUrl: https://openmdfiles.download/
+PublisherSupportUrl: https://github.com/vkuksynok/MarkPadPP/issues
+PackageName: MarkPad++
+PackageUrl: https://openmdfiles.download/
+License: Proprietary
+LicenseUrl: https://github.com/vkuksynok/MarkPadPP/blob/main/EULA.md
+Copyright: Copyright (c) Volodymyr Kuksynok
+ShortDescription: A lightweight Markdown editor with syntax highlighting and a reader mode.
+Description: MarkPad++ is a lightweight desktop Markdown editor for Windows. It pairs a syntax-highlighting source view with a live reader mode, and adds tabbed editing, find-in-document, theming with light and dark modes, and export to DOCX and ODT.
+Moniker: markpadpp
+Tags:
+- editor
+- markdown
+- markdown-editor
+- notepad
+- reader
+- text-editor
+- writing
+ReleaseNotes: |-
+  MarkPad++ 1.0.4 adds a live preview beside your Markdown and a set of editor settings.
+  New in 1.0.4
+  - Split Screen (Ctrl+Shift+E, or View › Split Screen): source and rendered Markdown side by side, a resizable divider, a live preview after a short typing pause, and synchronized scrolling in both directions.
+  - Document minimap with syntax colors and click/drag navigation. Choose classic scrolling or the minimap in Editor Settings › Layout & Editing.
+  - Markdown syntax colors in Appearance — headings, bold, italic, code, links and backgrounds — each with its own reset to the theme.
+  - Editor Settings (Ctrl+,) with a live preview: font and color preferences, word wrapping, line numbers, text padding, tab width, and separate guides for tabs, spaces and line endings.
+  - Optional spaces for Tab, automatic indentation, Tab / Shift+Tab for selected lines, and switches for syntax and current-line highlighting.
+
+  Install
+  Download MarkPadPP-1.0.4-x64-setup.exe below and run it. It installs for the current user without administrator rights, and installs over an existing 1.0.3 in place. Updates are manual with this installer; the Microsoft Store version updates automatically.
+  The installer is not code-signed, so Windows SmartScreen may ask for confirmation (More info › Run anyway).
+  Requirements: Windows 10 version 1809 (build 17763) or newer, or Windows 11, x64.
+  SHA-256 MarkPadPP-1.0.4-x64-setup.exe:
+  D2FA254C4CF8A1A0AD81B74DB34EC8F7FE29583841E3697C2F4E8C2172033B6F
+  Full notes: CHANGELOG.md · Docs: https://openmdfiles.download/Docs.dc
+ReleaseNotesUrl: https://github.com/vkuksynok/MarkPadPP/releases/tag/v1.0.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
