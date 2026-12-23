@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Routebase.Routebase
+PackageVersion: 1.16.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /P
+UpgradeBehavior: install
+ProductCode: Routebase
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: Routebase
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Routebase'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://releases.routebase.dev/desktop/1.16.1/Routebase_1.16.1_x64-setup.exe
+  InstallerSha256: 5FDF6AEB1DCEAA6F15EAD61126B3FB46E4779CE2D403803F08A5B4ABDB3294C1
+ManifestType: installer
+ManifestVersion: 1.28.0
