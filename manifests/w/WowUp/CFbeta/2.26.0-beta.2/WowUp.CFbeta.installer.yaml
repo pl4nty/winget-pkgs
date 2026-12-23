@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WowUp.CFbeta
+PackageVersion: 2.26.0-beta.2
+InstallerType: nullsoft
+Scope: user
+ProductCode: 6f2f419c-215d-59e3-b8a5-5843bec040af
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- DisplayName: WowUp-CF 2.26.0-beta.2
+  ProductCode: 6f2f419c-215d-59e3-b8a5-5843bec040af
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\wowup-cf'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/WowUp/WowUp.CF/releases/download/v2.26.0-beta.2/WowUp-CF-Setup-2.26.0-beta.2.exe
+  InstallerSha256: B17A90D8C14D003A61B57C7D5E6FFC108CF5A728648FC15C52E48524ACD9170A
+ManifestType: installer
+ManifestVersion: 1.28.0
