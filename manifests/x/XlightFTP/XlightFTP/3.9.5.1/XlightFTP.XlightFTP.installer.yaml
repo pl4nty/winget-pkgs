@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: XlightFTP.XlightFTP
+PackageVersion: 3.9.5.1
+ReleaseDate: 2026-10-29
+Installers:
+- Architecture: x86
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://www.xlightftpd.com/download/setup.exe
+  InstallerSha256: 142E427320E0EEA174E444898CD96E29DB9A8267CBBDD37F59756ACCAC33021E
+  ProductCode: Xlight FTP Server_is1
+  AppsAndFeaturesEntries:
+  - ProductCode: Xlight FTP Server_is1
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Xlight'
+- Architecture: x86
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://www.xlightftpd.com/download/setup32.msi
+  InstallerSha256: 55F6C979B0DCE745E67DE90038D3440957C4EAE8E5F427D929C3D4FF0C780374
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{5E04D858-A8C6-3CFD-D744-3754111BC0B7}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{5E04D858-A8C6-3CFD-D744-3754111BC0B7}'
+    UpgradeCode: '{6F7A5691-C06F-0BDF-9CB3-96B9EEC2F535}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Xlight'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: xlight.exe
+  InstallerUrl: https://www.xlightftpd.com/download/xlight.zip
+  InstallerSha256: DF6C6D75003556AA2FBA5EE9A5CEE5733940ECA93E5A0A8C91A39DF76CE51639
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://www.xlightftpd.com/download/setup-x64.exe
+  InstallerSha256: 4AD858AF84716F30B8B2CB201C26541966B1B4FA9AD833CC98FC5D46EC256BFC
+  ProductCode: Xlight FTP Server_is1
+  AppsAndFeaturesEntries:
+  - ProductCode: Xlight FTP Server_is1
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Xlight'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://www.xlightftpd.com/download/setup64.msi
+  InstallerSha256: CFB38EEE86CD93DCAE1A35F54E50F9AFC2380FB5F3A5CEADCE0B7641FE4C3779
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{5E04D858-A8C6-3CFD-D744-3754111BC0B7}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{5E04D858-A8C6-3CFD-D744-3754111BC0B7}'
+    UpgradeCode: '{6F7A5691-C06F-0BDF-9CB3-96B9EEC2F535}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Xlight'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: xlight.exe
+  InstallerUrl: https://www.xlightftpd.com/download/xlight-x64.zip
+  InstallerSha256: F1187264BBB6B6001A4159424523042C1153FB82B37E0A4BC666193A8B8F101D
+ManifestType: installer
+ManifestVersion: 1.28.0
