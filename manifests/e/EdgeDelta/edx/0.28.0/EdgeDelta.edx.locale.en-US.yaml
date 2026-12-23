@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EdgeDelta.edx
+PackageVersion: 0.28.0
+PackageLocale: en-US
+Publisher: Edge Delta
+PublisherUrl: https://edgedelta.com/
+PublisherSupportUrl: https://github.com/edgedelta/edx/issues
+PackageName: edx
+PackageUrl: https://github.com/edgedelta/edx
+License: Apache-2.0
+LicenseUrl: https://github.com/edgedelta/edx/blob/main/LICENSE
+ShortDescription: Edge Delta command-line interface
+Moniker: edx
+Tags:
+- cli
+- logs
+- metrics
+- observability
+- traces
+ReleaseNotes: |-
+  Changelog
+  - 4dc5cad: feat(skills): add ed-intelligent-pipeline-migration (#57) (@onrylmz)
+  - c322958: feat(skills): translate legacy Go nodes for RED in ed-intelligent-pipeline-migration (#59) (@onrylmz)
+  - 0ac709d: fix(skills): use OTTL paths for log_to_pattern_metric field_path in ed-pipeline-tuning (#58) (@onrylmz)
+ReleaseNotesUrl: https://github.com/edgedelta/edx/releases/tag/v0.28.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
