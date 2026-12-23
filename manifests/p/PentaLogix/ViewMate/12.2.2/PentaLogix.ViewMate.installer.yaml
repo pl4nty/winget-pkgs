@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PentaLogix.ViewMate
+PackageVersion: 12.2.2
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: ViewMate_Win32_Setup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /s
+  SilentWithProgress: /s
+  Custom: /clone_wait
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1150
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1201
+  ReturnResponse: diskFull
+- InstallerReturnCode: 1203
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+UpgradeBehavior: install
+ProductCode: '{5F9FED48-67A4-3192-B752-5AFA789FE5E9}'
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: '{5F9FED48-67A4-3192-B752-5AFA789FE5E9}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.pentalogix.com/ViewMate_Setup.zip
+  InstallerSha256: C0A5A5C5D4C0C3E594955232B2DA273280D4A052C5FA713A9C0A30ABF446AEB7
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+- Architecture: x64
+  InstallerUrl: https://downloads.pentalogix.com/ViewMate_Setup.zip
+  InstallerSha256: C0A5A5C5D4C0C3E594955232B2DA273280D4A052C5FA713A9C0A30ABF446AEB7
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ManifestType: installer
+ManifestVersion: 1.28.0
