@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TheCodeSaiyan.Loadout
+PackageVersion: 0.136.0
+PackageLocale: en-US
+Publisher: TheCodeSaiyan Ltd
+PublisherUrl: https://github.com/ntatschner
+PublisherSupportUrl: https://github.com/ntatschner/loadout-cli/issues
+PackageName: Loadout
+PackageUrl: https://github.com/ntatschner/loadout-cli
+License: MIT
+LicenseUrl: https://github.com/ntatschner/loadout-cli/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 TheCodeSaiyan Ltd
+CopyrightUrl: https://github.com/ntatschner/loadout-cli/blob/HEAD/LICENSE
+ShortDescription: A launcher for your coding agents
+Description: Loadout picks a project, asks what you are doing, and shows what the agent will be told before it starts. It composes an instruction set from specialists, project memory and rules, then launches the agent with that context.
+Moniker: loadout
+Tags:
+- agent
+- ai
+- cli
+- developer-tools
+- launcher
+- terminal
+ReleaseNotes: |-
+  Team runs now share a plain-language summary and story across the command line, terminal, and Studio. Catch up with --since; notices interrupt only for questions, unresponsive runs, or a run ending after spending its budget. This release also updates YamlDotNet to 18.1.2 to address a high-severity security advisory.
+  Pull requests in this release: #358
+  Install
+  Linux and macOS
+  curl -fsSL https://github.com/ntatschner/loadout-cli/releases/latest/download/install.sh | sh
+  loadout setup
+  Windows
+  irm https://github.com/ntatschner/loadout-cli/releases/latest/download/install.ps1 | iex
+  loadout setup
+  Each picks the build for your machine, checks it against SHA256SUMS
+  before installing anything, and needs no root or elevation. The Windows
+  one checks the MSI's signature too. To install this version rather than
+  the latest, add -s -- --version 0.136.0 after sh.
+  Or take the files below yourself: an MSI and a zip for Windows,
+  archives for Linux and macOS, and a .deb and an .rpm.
+
+  The small print
+  Self-contained builds — no .NET installation required. Verify any
+  download against SHA256SUMS.
+  Built for Windows, Linux and macOS on x64 and arm64. Each binary was
+  built once and tested on its own platform before release (macOS x64
+  under Rosetta), and these are those same bytes: PROVENANCE.txt
+  names the run that tested them. macOS packages are not signed or
+  notarised.
+ReleaseNotesUrl: https://github.com/ntatschner/loadout-cli/releases/tag/v0.136.0
+Documentations:
+- DocumentLabel: Repository
+  DocumentUrl: https://github.com/ntatschner/loadout-cli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
