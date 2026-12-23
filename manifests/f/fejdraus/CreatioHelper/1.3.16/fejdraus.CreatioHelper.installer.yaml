@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: fejdraus.CreatioHelper
+PackageVersion: 1.3.16
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: CreatioHelper.exe
+  PortableCommandAlias: creatio-helper
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/fejdraus/CreatioHelper/releases/download/desktop-v1.3.16/CreatioHelper-Desktop-win-x64-1.3.16.zip
+  InstallerSha256: BB09FFAF99E8925E476B1ACE67FE4B9AB61BD266DF1A63934133D5609D0E6672
+ManifestType: installer
+ManifestVersion: 1.28.0
