@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TheCodeSaiyan.Loadout
+PackageVersion: 0.136.0
+InstallerType: wix
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-22
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\loadout'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ntatschner/loadout-cli/releases/download/v0.136.0/loadout-0.136.0-win-x64.msi
+  InstallerSha256: A3B81E0B2A9A9EC7DAE1D05CEAB90E5D26C006318B6ACFE6CAD9737E8BFCAF65
+  ProductCode: '{2C770BAE-1117-40B9-8A88-16E5356DA968}'
+  AppsAndFeaturesEntries:
+  - Publisher: Loadout
+    ProductCode: '{2C770BAE-1117-40B9-8A88-16E5356DA968}'
+    UpgradeCode: '{B3CB085D-BC14-5901-AD7D-A4F6E3BAE121}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/ntatschner/loadout-cli/releases/download/v0.136.0/loadout-0.136.0-win-arm64.msi
+  InstallerSha256: C05C3B80876F1A1C003D8FC008B54A317B94FEE98DF5AC0373F743CC68B9E565
+  ProductCode: '{81777D14-11FA-463E-89D6-DF370F084BEC}'
+  AppsAndFeaturesEntries:
+  - Publisher: Loadout
+    ProductCode: '{81777D14-11FA-463E-89D6-DF370F084BEC}'
+    UpgradeCode: '{B3CB085D-BC14-5901-AD7D-A4F6E3BAE121}'
+ManifestType: installer
+ManifestVersion: 1.28.0
