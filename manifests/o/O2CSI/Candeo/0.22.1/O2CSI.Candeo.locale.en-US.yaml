@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: O2CSI.Candeo
+PackageVersion: 0.22.1
+PackageLocale: en-US
+Publisher: O2CSI
+PublisherUrl: https://github.com/o2csi
+PublisherSupportUrl: https://github.com/o2csi/candeo/issues
+PrivacyUrl: https://o2csi.github.io/candeo/privacy.html
+Author: O2CSI
+PackageName: Candeo
+PackageUrl: https://o2csi.github.io/candeo/
+License: GPL-3.0-only
+LicenseUrl: https://github.com/o2csi/candeo/blob/main/LICENSE
+Copyright: Copyright (c) O2CSI
+CopyrightUrl: https://github.com/o2csi/candeo/blob/main/LICENSE
+ShortDescription: Lighting control, through direct HID access.
+Description: |-
+  Candeo controls a device's lighting by talking to the hardware itself: no vendor runtime, no third-party service, no abstraction layer.
+  Effects are written in TypeScript and run in the application, on the Rust side, so they keep running with the window closed.
+  The supported devices are listed at https://o2csi.github.io/candeo/devices.html.
+Moniker: candeo
+Tags:
+- alienware
+- hid
+- keyboard
+- lighting
+- razer
+- rgb
+ReleaseNotes: |-
+  0.22.1 (2026-11-05)
+
+  Bug Fixes
+  - keep the settings a newer version wrote (533ce3c)
+
+  Documentation
+  - refresh the Store listing, the site's counts and its gallery (df115ed)
+  - site: regions, devices not supported yet, and more to try (f9ff3be)
+
+  CI/CD
+  - send the Store listing alone, and flag a stale one before release (ef4e791)
+  - send the Store listing and its screenshots through the API (600c84f)
+  - write the winget manifests in version 1.28.0 (3f355af)
+ReleaseNotesUrl: https://github.com/o2csi/candeo/releases/tag/v0.22.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
