@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SvenRowoldt.MidiKey2Key
+PackageVersion: 2.3.7.0
+InstallerType: msi
+Scope: machine
+ProductCode: '{6DEE4599-6C3F-446E-ABAB-C0E9741E53BC}'
+AppsAndFeaturesEntries:
+- ProductCode: '{6DEE4599-6C3F-446E-ABAB-C0E9741E53BC}'
+  UpgradeCode: '{7CC8EA86-0A2D-4796-99BF-BE36BDCD8BC1}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MidiKey2Key'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://midikey2key.de/getfile.php?file=31
+  InstallerSha256: 1AE1ECDED68DD2EF925E92CCB78117A2CFFDFF6F1BE4DF8906DFB3CBAFD0FDF0
+ManifestType: installer
+ManifestVersion: 1.28.0
