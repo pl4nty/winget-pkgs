@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TraceCommons.Contributor
+PackageVersion: 1.0.9
+PackageLocale: en-US
+Publisher: Iqlusion Inc
+PublisherUrl: https://tracecommons.ai/
+PublisherSupportUrl: https://github.com/TraceCommons/trace-commons/issues
+PackageName: Trace Commons Contributor
+PackageUrl: https://tracecommons.ai/install/
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/TraceCommons/trace-commons/blob/main/LICENSE
+ShortDescription: Share the traces your coding agents produce, on your terms, and earn credits.
+Description: |-
+  The Trace Commons contributor CLI finds the sessions your local coding agents
+  have already written, shows you exactly what would be sent before anything is,
+  and submits only what you approve. Discovery, parsing and redaction all happen
+  on your own machine; nothing leaves it until you run submit.
+Moniker: trace-commons
+Tags:
+- agent
+- ai
+- cli
+- developer-tools
+- llm
+- traces
+ReleaseNotes: |-
+  Contributor CLI binaries.
+  The macOS binaries are signed with Iqlusion Inc's Developer ID and
+  notarized by Apple; the Windows binaries are Authenticode-signed and
+  timestamped. Verify any download against the published .sha256
+  beside it -- that checks integrity, while the signature is what
+  establishes who built it.
+  The Linux binary is not signed. Verify it against the published
+  checksum.
+  Nothing leaves your machine until you run submit. Run
+  submit --dry-run first to see exactly what would be sent.
+ReleaseNotesUrl: https://github.com/TraceCommons/trace-commons/releases/tag/contributor-v1.0.9
+Documentations:
+- DocumentLabel: Quickstart
+  DocumentUrl: https://docs.tracecommons.ai/cli/quickstart/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
