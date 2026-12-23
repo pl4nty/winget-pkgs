@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatSQLite
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat 18 for SQLite_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat 18 for SQLite_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat 17 for SQLite'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_de_x64.exe
+  InstallerSha256: 795E7E225E29C5A32EABC39F674B1F4B4F17D3CB71698471EA968E12429A1E52
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_de_x64.exe
+  InstallerSha256: 795E7E225E29C5A32EABC39F674B1F4B4F17D3CB71698471EA968E12429A1E52
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_en_x64.exe
+  InstallerSha256: 97B7B3D6902B8DA0717A25ED0B5FA31C5EDF30995B2FA225E638B50D4B8F7CBC
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_en_x64.exe
+  InstallerSha256: 97B7B3D6902B8DA0717A25ED0B5FA31C5EDF30995B2FA225E638B50D4B8F7CBC
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_es_x64.exe
+  InstallerSha256: 2E891F8BCDA4F6404BC5826AF8BB164AC40B60392B5EF2816E6CD886913D0CCA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_es_x64.exe
+  InstallerSha256: 2E891F8BCDA4F6404BC5826AF8BB164AC40B60392B5EF2816E6CD886913D0CCA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_fr_x64.exe
+  InstallerSha256: 0476A9D8A6A770A5DFF7AD42FA8C8F4EF081098553B67ACE86DA1F92B7DCD85E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_fr_x64.exe
+  InstallerSha256: 0476A9D8A6A770A5DFF7AD42FA8C8F4EF081098553B67ACE86DA1F92B7DCD85E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_id_x64.exe
+  InstallerSha256: 0FF02B7F76A3DD02CCD15420BEA5D081A6824B3DFBFEB3BB60966D8CF3D2CD94
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_id_x64.exe
+  InstallerSha256: 0FF02B7F76A3DD02CCD15420BEA5D081A6824B3DFBFEB3BB60966D8CF3D2CD94
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_jp_x64.exe
+  InstallerSha256: 834410AB0ACB742D5AD6C6AA1982623C0B1F96BE9F67D758142E0B01E3B1BCB3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_jp_x64.exe
+  InstallerSha256: 834410AB0ACB742D5AD6C6AA1982623C0B1F96BE9F67D758142E0B01E3B1BCB3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_kr_x64.exe
+  InstallerSha256: FA008A4D48464AB6DD83A077BB5F80E5F5DE81C965CB09D3415846D33011CF81
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_kr_x64.exe
+  InstallerSha256: FA008A4D48464AB6DD83A077BB5F80E5F5DE81C965CB09D3415846D33011CF81
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_pl_x64.exe
+  InstallerSha256: B24BBCA953445000B2F75D36F2744437E1C0D093F12D576914B31FC536281592
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_pl_x64.exe
+  InstallerSha256: B24BBCA953445000B2F75D36F2744437E1C0D093F12D576914B31FC536281592
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_ru_x64.exe
+  InstallerSha256: C18AB473290A87514267B08506208C5CB75B6BD5CB654AC81743CFD019E3FF50
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_ru_x64.exe
+  InstallerSha256: C18AB473290A87514267B08506208C5CB75B6BD5CB654AC81743CFD019E3FF50
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_th_x64.exe
+  InstallerSha256: 99DAEFE9432E3910E436D05DD48CE32450DFE25E9CDB0985DEB0972B98F80C82
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_th_x64.exe
+  InstallerSha256: 99DAEFE9432E3910E436D05DD48CE32450DFE25E9CDB0985DEB0972B98F80C82
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_cs_x64.exe
+  InstallerSha256: 123CE17284056F34D8C0A5A86039E1411CD62B0251CFD4D6C1E81BB6DADD7D0A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_cs_x64.exe
+  InstallerSha256: 123CE17284056F34D8C0A5A86039E1411CD62B0251CFD4D6C1E81BB6DADD7D0A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_ct_x64.exe
+  InstallerSha256: 4485B62353E029734EBF7502DE05AD4207C44B0DCD04A1E1B9B27D5D44285676
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_sqlite_ct_x64.exe
+  InstallerSha256: 4485B62353E029734EBF7502DE05AD4207C44B0DCD04A1E1B9B27D5D44285676
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
