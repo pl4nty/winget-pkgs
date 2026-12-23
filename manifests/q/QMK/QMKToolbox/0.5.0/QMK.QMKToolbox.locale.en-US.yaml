@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QMK.QMKToolbox
+PackageVersion: 0.5.0
+PackageLocale: en-US
+Publisher: QMK
+PublisherUrl: https://github.com/qmk/qmk_toolbox
+PublisherSupportUrl: https://github.com/qmk/qmk_toolbox/issues
+Author: QMK
+PackageName: QMK Toolbox
+PackageUrl: https://github.com/qmk/qmk_toolbox
+License: MIT
+LicenseUrl: https://github.com/qmk/qmk_toolbox/blob/HEAD/LICENSE.md
+Copyright: Copyright (c) 2017 Jack Humbert
+CopyrightUrl: https://raw.githubusercontent.com/qmk/qmk_toolbox/master/LICENSE.md
+ShortDescription: A collection of keyboard flashing tools
+Moniker: qmk-toolbox
+Tags:
+- flashing
+- keyboard
+- qmk
+- toolbox
+ReleaseNotes: |-
+  Release 0.5.0
+  New:
+  - The macOS app and its flashing tools run natively on Apple Silicon, so flashing no longer needs Rosetta.
+  - Linux builds for x86_64 and arm64. Each is a single executable, and it offers to install the udev rules the first time it runs.
+  - Light and dark themes under Tools > Theme. The default follows the system theme.
+  - RP2040 and RP2350 boards are now flashable through the included picotool.
+  - Typical UF2 mass storage bootloaders are supported, and Toolbox now recognises .uf2 files.
+  - AT32 boards in DFU mode are detected and flashable.
+  Changed:
+  - The Windows installer for QMK Toolbox upgrades an existing 0.3.x install in place.
+  - macOS downloads are a .dmg or a zipped app. The .pkg installer is gone.
+  - Minimum versions are Windows 10 22H2 and macOS 13 (Ventura).
+  - Settings from 0.3.x do not carry over. Auto-Flash, the selected MCU, and the recent files list start fresh, and Windows offers the driver install again.
+
+  PRs
+  - bump actions/setup-dotnet from 5 to 6 by @dependabot[bot] in #512
+  - Avalonia/.NET 10 Port: Consolidated Windows/macOS/Linux support by @tzarc in #508
+  - Bump the avalonia group with 1 update by @dependabot[bot] in #518
+ReleaseNotesUrl: https://github.com/qmk/qmk_toolbox/releases/tag/0.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
