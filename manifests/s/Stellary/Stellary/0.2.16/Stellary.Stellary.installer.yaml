@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stellary.Stellary
+PackageVersion: 0.2.16
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: f8c9ba69-66a7-5f88-b6c3-39dc713b149b
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: f8c9ba69-66a7-5f88-b6c3-39dc713b149b
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://stellary.co/downloads/desktop/Stellary-0.2.16-x64.exe
+  InstallerSha256: 3BDF381839CFF4EFAD91345E604AA803552E1FBE82AE157C50E53AC159138D8C
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Stellary'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://stellary.co/downloads/desktop/Stellary-0.2.16-x64.exe
+  InstallerSha256: 3BDF381839CFF4EFAD91345E604AA803552E1FBE82AE157C50E53AC159138D8C
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
