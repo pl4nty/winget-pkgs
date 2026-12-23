@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nevercenter.Milo
+PackageVersion: 2026.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Milo
+ReleaseDate: 2026-02-03
+AppsAndFeaturesEntries:
+- ProductCode: Milo
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Nevercenter Milo'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://nevercenter.com/silo/download/filearchive/Install_Milo_2026_0_0_win.exe
+  InstallerSha256: 48A4B6FB81D9350ED112BA7F5AA05B0B9704C6F6A4EDFA1471677A7A30372388
+ManifestType: installer
+ManifestVersion: 1.28.0
