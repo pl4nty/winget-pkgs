@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ovital.OmapRevitPlugin
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: 北京元生华网软件有限公司
+PublisherUrl: https://www.ovital.com/
+Author: Ovital
+PackageName: SetupOmapRevitPlugint1
+PackageUrl: https://www.ovital.com/135217-2/
+License: Copyright (c) Ovital
+LicenseUrl: https://www.ovital.com/agreement/
+Copyright: Copyright (c) Ovital
+CopyrightUrl: https://www.ovital.com/agreement/
+ShortDescription: export your Autodesk Revit 3D model to Omap
+Tags:
+- 3d
+- gis
+- map
+- revit
+ReleaseNotesUrl: https://www.ovital.com/135217-2/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
