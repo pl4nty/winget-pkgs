@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: makeev.alphai-tui
+PackageVersion: 0.47.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: alphai-tui.exe
+  PortableCommandAlias: alphai-tui
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip
+  InstallerSha256: B57134E39D5BCB13DB5AC3CDE00F068BA03138A8463350040F58CB9BEF6D5E63
+ManifestType: installer
+ManifestVersion: 1.28.0
