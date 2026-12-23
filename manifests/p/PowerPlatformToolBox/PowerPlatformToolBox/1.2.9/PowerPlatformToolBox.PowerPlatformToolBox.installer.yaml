@@ -1,0 +1,83 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PowerPlatformToolBox.PowerPlatformToolBox
+PackageVersion: 1.2.9
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/PowerPlatformToolBox/desktop-app/releases/download/v1.2.9/Power-Platform-ToolBox-1.2.9-x64-win.exe
+  InstallerSha256: 1934EF4964040DDD76415B7F0A0EA2D9C7DA0F307E6C1871884552326AB5303A
+  InstallerSwitches:
+    Custom: /currentuser
+  ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+  AppsAndFeaturesEntries:
+  - ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Power Platform ToolBox'
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://github.com/PowerPlatformToolBox/desktop-app/releases/download/v1.2.9/Power-Platform-ToolBox-1.2.9-x64-win.exe
+  InstallerSha256: 1934EF4964040DDD76415B7F0A0EA2D9C7DA0F307E6C1871884552326AB5303A
+  InstallerSwitches:
+    Custom: /allusers
+  ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+  AppsAndFeaturesEntries:
+  - ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/PowerPlatformToolBox/desktop-app/releases/download/v1.2.9/Power-Platform-ToolBox-1.2.9-x64-win.msi
+  InstallerSha256: 59F0FD2EA89B691E7D948ACD358CE53F1C1240D8CBD32F0074B9824A273553EA
+  InstallerSwitches:
+    InstallLocation: APPLICATIONFOLDER="<INSTALLPATH>"
+  ProductCode: '{CCF8B65D-29C6-4D02-AFA7-04D54214E448}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{CCF8B65D-29C6-4D02-AFA7-04D54214E448}'
+    UpgradeCode: '{BAEA0BB2-06F5-570E-B1FE-610451B3B08A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\powerplatform-toolbox'
+- Architecture: arm64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/PowerPlatformToolBox/desktop-app/releases/download/v1.2.9/Power-Platform-ToolBox-1.2.9-arm64-win.exe
+  InstallerSha256: A8EAA22CD174C53C7A1654FAB491417F31D1679A74953C0D1979D18D4F561BFC
+  InstallerSwitches:
+    Custom: /currentuser
+  ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.2.8
+    ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Power Platform ToolBox'
+- Architecture: arm64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://github.com/PowerPlatformToolBox/desktop-app/releases/download/v1.2.9/Power-Platform-ToolBox-1.2.9-arm64-win.exe
+  InstallerSha256: A8EAA22CD174C53C7A1654FAB491417F31D1679A74953C0D1979D18D4F561BFC
+  InstallerSwitches:
+    Custom: /allusers
+  ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.2.8
+    ProductCode: 3fd9544a-2275-5d56-8ad2-4ec68b1021d1
+- Architecture: arm64
+  InstallerType: wix
+  InstallerUrl: https://github.com/PowerPlatformToolBox/desktop-app/releases/download/v1.2.9/Power-Platform-ToolBox-1.2.9-arm64-win.msi
+  InstallerSha256: 2693ADF8565B04B4D64CCBDFCAE9729447C49C9294C5902F3E928378E0C4FFA8
+  InstallerSwitches:
+    InstallLocation: APPLICATIONFOLDER="<INSTALLPATH>"
+  ProductCode: '{533EA46B-129F-4064-8771-67CA2E000BD3}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{533EA46B-129F-4064-8771-67CA2E000BD3}'
+    UpgradeCode: '{BAEA0BB2-06F5-570E-B1FE-610451B3B08A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\powerplatform-toolbox'
+ManifestType: installer
+ManifestVersion: 1.28.0
