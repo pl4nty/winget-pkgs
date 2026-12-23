@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Foursquare.FSQ-Spatial-Desktop
+PackageVersion: 0.7.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 5a9f5950-9876-5114-9966-e94a775eacb5
+ReleaseDate: 2026-08-24
+AppsAndFeaturesEntries:
+- ProductCode: 5a9f5950-9876-5114-9966-e94a775eacb5
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://spatial-desktop.foursquare.com/releases/win-x64/FSQ-Spatial-0.7.0-x64-setup.exe
+  InstallerSha256: ADB8D9F60AA3EDAA45A27FE0BD0D9A81D8BAA864AB2DA61216FE6B14F62E96F0
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\fsq-spatial-desktop'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://spatial-desktop.foursquare.com/releases/win-x64/FSQ-Spatial-0.7.0-x64-setup.exe
+  InstallerSha256: ADB8D9F60AA3EDAA45A27FE0BD0D9A81D8BAA864AB2DA61216FE6B14F62E96F0
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
