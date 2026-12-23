@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Wolicheng.WOMic
+PackageVersion: '6.4'
+InstallerType: nullsoft
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+ProductCode: WOMic
+ReleaseDate: 2026-11-14
+AppsAndFeaturesEntries:
+- DisplayName: WO Mic Client
+  ProductCode: WOMic
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\WOMic'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://wolicheng.com/womic/downloads/WOMicClientSetup6.4.exe
+  InstallerSha256: 3E246A963E247F07C0C6AC01C2EB3989715F8A15F93491886107AACF89497F32
+ManifestType: installer
+ManifestVersion: 1.28.0
