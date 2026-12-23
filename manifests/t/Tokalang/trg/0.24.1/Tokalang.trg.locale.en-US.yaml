@@ -1,0 +1,69 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tokalang.trg
+PackageVersion: 0.24.1
+PackageLocale: en-US
+Publisher: Tokalang
+PublisherUrl: https://tokalang.dev/
+PublisherSupportUrl: https://github.com/tokalang/trg/issues
+PackageName: trg
+PackageUrl: https://github.com/tokalang/trg
+License: Apache-2.0
+LicenseUrl: https://github.com/tokalang/trg/blob/main/LICENSE
+ShortDescription: Fast, agent-friendly, symlink-safe code search and hydration tool.
+Description: Fast, agent-friendly, symlink-safe code search and hydration tool with centered KWIC snippets, stateless point hydration, edit-ready block boundaries, and native Model Context Protocol (MCP) support.
+Tags:
+- agentic
+- cli
+- code-search
+- mcp
+- ripgrep
+- search
+ReleaseNotes: |-
+  trg v0.24.1 Release Notes
+  Release: v0.24.1
+  Release Date: 2026-12-21
+  Target Platforms: linux-x64, macos-arm64, windows-x64, windows-arm64
+  Toolchain: Toka SDK 1.0.0-rc.13, Clang/LLVM, MSYS2 MinGW-w64 / CLANGARM64
+
+  1. Overview
+  trg v0.24.1 eliminates the remaining 5 / 74,904 Java declaration start-line mismatches against JDK 17 (100.00% start/end range agreement across all 74,904 named Java declarations) through a single bounded, lexical-scanner-backed Java annotation boundary oracle shared consistently across all four entry points (trg symbols, trg view --symbol, trg view --block, and trg --scope / trg --block):
+  1. Unified Java Annotation Start-Line Snapping:
+     - Multi-Line Annotation Closer + Trailing Annotation: Snaps cleanly to the opening annotation when a multi-line annotation closes and another annotation follows on the same line (e.g., @Handles({...}) @Reply).
+     - Javadoc & Blank-Line Gaps After Annotations: Bridges intervening block comments / Javadocs and empty lines between an annotation and its target declaration (e.g., @Override followed by /** ... */, or @Deprecated followed by blank lines), without absorbing preceding Javadocs before the first annotation or previous fields/methods/types.
+     - Four-Entry Consistency: Implemented via snap_java_annotation_start_slice in src/syntax.tk and wired into src/symbols.tk, src/view.tk, src/context.tk, and src/scanner.tk with zero behavior change for non-Java languages.
+  2. Verification & Regression Coverage:
+     - Expanded tests/test_java_symbols.py (Test 190) with test_java_annotation_start_snapping_boundaries covering all annotation snap cases and negative controls across symbols, view --symbol, view --block, --scope, and --block --json (10/10 suites passing), alongside full 190/190 qualification tests, installer verification, and manifest unit tests.
+
+  2. Example: Exact Boundary Agreement Across All Entry Points
+  class AnnotationCases {
+      @Override
+      /** example */
+      public String toString() { return "ok"; }
+      @Handles({
+          NullPointerException.class
+      }) @Reply
+      void secondHandler() {}
+  }
+  $ trg symbols AnnotationCases.java
+  AnnotationCases.java:
+    2:4           method      AnnotationCases::toString [VERIFIED]
+    6:9           method      AnnotationCases::secondHandler [VERIFIED]
+
+  3. Quick Installation
+
+  macOS & Linux
+  curl -fsSL https://raw.githubusercontent.com/tokalang/trg/main/install.sh | sh
+
+  Homebrew (macOS & Linux)
+  brew install tokalang/tap/trg
+
+  Windows (PowerShell)
+  irm https://raw.githubusercontent.com/tokalang/trg/main/install.ps1 | iex
+
+  Windows (WinGet)
+  winget install --id Tokalang.trg -e
+ReleaseNotesUrl: https://github.com/tokalang/trg/releases/tag/v0.24.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
