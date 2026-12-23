@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Feridoun.MeetingRecorder
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: Feridoun
+PublisherUrl: https://github.com/Feridoun
+PublisherSupportUrl: https://github.com/Feridoun/MeetingRecorder/issues
+PrivacyUrl: https://github.com/Feridoun/MeetingRecorder/blob/main/PRIVACY.md
+Author: Feridoun
+PackageName: MeetingRecorder
+PackageUrl: https://github.com/Feridoun/MeetingRecorder
+License: MIT
+LicenseUrl: https://github.com/Feridoun/MeetingRecorder/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Feridoun
+ShortDescription: A Speakr companion that records both sides of your meetings and calls and sends them to your Speakr server for transcripts and summaries.
+Description: |-
+  A small Windows tray app for people who use Speakr, the self-hosted transcription server. It records meetings and calls (Teams, Zoom, Google Meet, WhatsApp, softphones) and uploads them to your Speakr server for transcripts and summaries.
+  It records your microphone mixed with your PC's playback audio, so both sides are captured without a virtual audio cable. It notices when a meeting starts and offers to record it, or one hotkey (Ctrl+Alt+R) starts and stops recording. Recordings are written to disk as they're made, uploads are retried while offline, and Sensitive mode keeps a recording on the PC only.
+Moniker: meetingrecorder
+Tags:
+- call-recorder
+- meeting-recorder
+- recording
+- speakr
+- teams
+- transcription
+- zoom
+ReleaseNotes: |-
+  Changed
+  - Questions and warnings use modern Windows dialogs, with a clear heading and buttons that say what they do (Upload, Delete, Save anyway) instead of Yes and No.
+  - The Recordings list highlights rows the way File Explorer does.
+  - Follows Windows dark mode: the tray menu, title bars, Settings and Recordings turn dark when your apps are set to dark.
+  - The tray menu has icons next to its items.
+  - Settings has section headings in place of the boxed groups.
+  SHA-256 checksums are in SHA256SUMS.txt.
+ReleaseNotesUrl: https://github.com/Feridoun/MeetingRecorder/releases/tag/v1.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
