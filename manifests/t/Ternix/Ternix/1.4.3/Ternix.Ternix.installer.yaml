@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ternix.Ternix
+PackageVersion: 1.4.3
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: 611d10e7-e909-568b-97e1-be3a8dfd4f95
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: 611d10e7-e909-568b-97e1-be3a8dfd4f95
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/PraneethReddy-github/ternix/releases/download/v1.4.3/Ternix-Setup-1.4.3.exe
+  InstallerSha256: 117E98690471390D576D5EB4A5FE952C38E7C29D49E52342DB24D36782B3A1A2
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Ternix'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/PraneethReddy-github/ternix/releases/download/v1.4.3/Ternix-Setup-1.4.3.exe
+  InstallerSha256: 117E98690471390D576D5EB4A5FE952C38E7C29D49E52342DB24D36782B3A1A2
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
