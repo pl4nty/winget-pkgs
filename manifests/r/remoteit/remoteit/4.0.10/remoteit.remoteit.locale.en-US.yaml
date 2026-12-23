@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: remoteit.remoteit
+PackageVersion: 4.0.10
+PackageLocale: en-US
+Publisher: remote.it
+PackageName: remoteit
+PackageUrl: https://remote.it/
+License: © remot3.it, Inc. All rights reserved.
+LicenseUrl: https://remote.it/terms
+ShortDescription: Enable secure remote connections to a PC through Windows Remote Desktop, Mac Screen Sharing, Virtual Network Console, and other tools without opening communication ports that can be exploited by intruders.
+Moniker: remote.it
+ReleaseNotesUrl: https://github.com/remoteit/desktop/releases/tag/v4.0.10
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
