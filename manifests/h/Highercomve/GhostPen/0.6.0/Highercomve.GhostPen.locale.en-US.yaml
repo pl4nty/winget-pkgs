@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Highercomve.GhostPen
+PackageVersion: 0.6.0
+PackageLocale: en-US
+Publisher: Sergio Marin
+PublisherUrl: https://highercomve.github.io/GhostPen/
+PublisherSupportUrl: https://github.com/highercomve/GhostPen/issues
+PackageName: GhostPen
+PackageUrl: https://highercomve.github.io/GhostPen/
+License: MIT
+LicenseUrl: https://github.com/highercomve/GhostPen/blob/main/LICENSE
+ShortDescription: AI text editing anywhere on your desktop
+Description: 'Select text in any app, press a hotkey and pick an action (proofread, rewrite, translate, ...): the result is pasted back in place. Also a Playground, live captions and voice dictation. Works with any OpenAI-compatible endpoint, or runs AI models itself (llama.cpp, whisper.cpp) on the GPU.'
+Moniker: ghostpen
+Tags:
+- ai
+- captions
+- dictation
+- llm
+- productivity
+- proofreading
+- whisper
+- writing
+ReleaseNotes: |-
+  GhostPen 0.6.0
+  Research: a local library of sources you can search, read, cite and ask
+  about.
+  - Save public web pages, local HTML, Markdown and text files, and videos
+    from a file or a YouTube link. Videos become a transcript with speakers
+    and times, and described frames. Videos need ffmpeg; YouTube also needs
+    your own yt-dlp with deno or node.
+  - Search by keyword and by meaning, open a match in its place, and copy a
+    citation.
+  - Ask about one source or the whole library. Answers cite the passages
+    they use and are saved.
+  - ghostpen research works from a terminal, and ghostpen research mcp
+    is a read-only MCP server that sees only the collections you grant.
+  Also in this release:
+  - ghostpen-cli transcribe writes a file's words with their times as JSON.
+  - Meetings have a Stop transcription button.
+  - Summaries of web pages leave out the site's menus and link lists.
+  - The programs GhostPen starts end when it quits or dies, or when you stop
+    the work they do.
+  - Fixed: stopping an answer midway, or losing its connection, could crash
+    GhostPen.
+  - Built on Oriel 0.20.21 (llama.cpp b12870).
+ReleaseNotesUrl: https://github.com/highercomve/GhostPen/releases/tag/v0.6.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
