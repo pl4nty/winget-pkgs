@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Santesoft.SanteDicomViewerPro
+PackageVersion: 14.5.2
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: sante_dicom_viewer_pro.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- dcm
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2013.x64
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{37AF9BDB-81A4-4AD3-BE04-64BE930AA2F7}_is1'
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: '{37AF9BDB-81A4-4AD3-BE04-64BE930AA2F7}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Santesoft\Sante DICOM Viewer Pro'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.santesoft.com/files/win/sante_dicom_viewer_pro.zip
+  InstallerSha256: 3F33D3923A0335A871C5B0F6FE050B8121F44E121E354790FDE13C6C566648E8
+ManifestType: installer
+ManifestVersion: 1.28.0
