@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gotson.Komga
+PackageVersion: 1.30.3
+InstallerType: portable
+InstallModes:
+- silentWithProgress
+FileExtensions:
+- cbl
+- cbz
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.komga.org/KomgaInstaller.exe
+  InstallerSha256: CC03C01C936E7C88143FBFCD62E5F31841FB85B222BB83A9D3484DE961133DAA
+ManifestType: installer
+ManifestVersion: 1.28.0
