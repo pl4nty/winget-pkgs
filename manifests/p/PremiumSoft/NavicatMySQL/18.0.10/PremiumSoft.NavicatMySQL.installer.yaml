@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatMySQL
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat 18 for MySQL_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat 18 for MySQL_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat 17 for MySQL'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_de_x64.exe
+  InstallerSha256: E250246360993D2BA4D532BB27ED11C12C2E896DD6DAEE62AD06993D4773586F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_de_x64.exe
+  InstallerSha256: E250246360993D2BA4D532BB27ED11C12C2E896DD6DAEE62AD06993D4773586F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_en_x64.exe
+  InstallerSha256: 8F9B1AB65EE7B1964659EE6939F15B2878829C30BE4B35E4A3B8B491C0C1CF11
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_en_x64.exe
+  InstallerSha256: 8F9B1AB65EE7B1964659EE6939F15B2878829C30BE4B35E4A3B8B491C0C1CF11
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_es_x64.exe
+  InstallerSha256: 8CEB4572B2D5E8D9F6C90F87353CCF05841C4D0C4F4288E6786A34D2D9AA4949
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_es_x64.exe
+  InstallerSha256: 8CEB4572B2D5E8D9F6C90F87353CCF05841C4D0C4F4288E6786A34D2D9AA4949
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_fr_x64.exe
+  InstallerSha256: 4474E526A25F3063C1920FF5F70AD855BE02A07B7797AC8102CD3CDFD21C9F05
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_fr_x64.exe
+  InstallerSha256: 4474E526A25F3063C1920FF5F70AD855BE02A07B7797AC8102CD3CDFD21C9F05
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_id_x64.exe
+  InstallerSha256: 97DD272B46C7CF0FCD3E125E6A7A427D486270B6AC0BE94C46229DF269323DE7
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_id_x64.exe
+  InstallerSha256: 97DD272B46C7CF0FCD3E125E6A7A427D486270B6AC0BE94C46229DF269323DE7
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_jp_x64.exe
+  InstallerSha256: 9481164C1A734CBA7EAA7F195D5B806A789FA39DAAE7DEFF7329022CD91614B1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_jp_x64.exe
+  InstallerSha256: 9481164C1A734CBA7EAA7F195D5B806A789FA39DAAE7DEFF7329022CD91614B1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_kr_x64.exe
+  InstallerSha256: 065D8AC00F822E024BB2C3C4FF9C993D7575D207D1A7A41820E15C4E9D92D4ED
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_kr_x64.exe
+  InstallerSha256: 065D8AC00F822E024BB2C3C4FF9C993D7575D207D1A7A41820E15C4E9D92D4ED
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_pl_x64.exe
+  InstallerSha256: 999390AC59261710F4A48771529A84B7406065B3CAF080115149CE42DD5D5117
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_pl_x64.exe
+  InstallerSha256: 999390AC59261710F4A48771529A84B7406065B3CAF080115149CE42DD5D5117
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_ru_x64.exe
+  InstallerSha256: 038E286D7B87390CC5D4B6F12FD9B2B3E16131887F25AF9ABBEE47B347867D93
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_ru_x64.exe
+  InstallerSha256: 038E286D7B87390CC5D4B6F12FD9B2B3E16131887F25AF9ABBEE47B347867D93
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_th_x64.exe
+  InstallerSha256: E820BC16D7A4ACD41CA97F31C2B416C7FDBAE299AFF72B782EB4358E65CDC44F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_th_x64.exe
+  InstallerSha256: E820BC16D7A4ACD41CA97F31C2B416C7FDBAE299AFF72B782EB4358E65CDC44F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_cs_x64.exe
+  InstallerSha256: 995BC58969CB69E92539A98511A72D62786257DE563D481A66C8F01D703763C1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_cs_x64.exe
+  InstallerSha256: 995BC58969CB69E92539A98511A72D62786257DE563D481A66C8F01D703763C1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_ct_x64.exe
+  InstallerSha256: 267D59DC2F6768D2346C32D642083CB4507D4B57CF29B67AA1BBA24F9CE45E32
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mysql_ct_x64.exe
+  InstallerSha256: 267D59DC2F6768D2346C32D642083CB4507D4B57CF29B67AA1BBA24F9CE45E32
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
