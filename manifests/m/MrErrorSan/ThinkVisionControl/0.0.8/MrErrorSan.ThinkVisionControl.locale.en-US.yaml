@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MrErrorSan.ThinkVisionControl
+PackageVersion: 0.0.8
+PackageLocale: en-US
+Publisher: MrErrorSan
+PublisherUrl: https://github.com/MrErrorSan
+PublisherSupportUrl: https://github.com/MrErrorSan/thinkvision-control/issues
+Author: MrErrorSan
+PackageName: ThinkVision Control
+PackageUrl: https://github.com/MrErrorSan/thinkvision-control
+License: GPL-2.0-or-later
+LicenseUrl: https://github.com/MrErrorSan/thinkvision-control/blob/main/LICENSE
+ShortDescription: Control a Lenovo ThinkVision P32p-20 monitor from Windows over DDC/CI - brightness, contrast, input, colour modes, presets and hotkeys. Unofficial.
+Description: |-
+  ThinkVision Control is an unofficial app that controls a Lenovo ThinkVision P32p-20 from the computer instead of its buttons, over DDC/CI.
+  It puts the whole on-screen menu in one small window: input switching (HDMI, DisplayPort, USB-C), brightness and contrast, Day and Night presets, colour mode, Over Drive, Dynamic Contrast, aspect ratio, USB charging, menu language and resets.
+  It adds global keyboard shortcuts with an on-screen indicator, a tray menu, automatic Day/Night at set times or at sunrise and sunset, a "Switch to this PC" action for monitors shared between two computers, a command line (--preset, --input, --step, --get) and thinkvision:// links.
+  Not affiliated with Lenovo. Lenovo and ThinkVision are trademarks of Lenovo.
+Moniker: thinkvision-control
+Tags:
+- brightness
+- contrast
+- ddc
+- ddc-ci
+- display
+- lenovo
+- monitor
+- thinkvision
+ReleaseNotes: |-
+  ThinkVision Control 0.0.8 makes updating painless: the setup can now replace the app while it runs. It's an unofficial app that controls a Lenovo ThinkVision P32p-20 over DDC/CI.
+  What's changed
+  - Fixed: updating while the app runs. A silent update (for example winget upgrade) gave up if ThinkVision Control was running in the tray. Now the setup closes it, installs, and starts it again in the tray. Uninstalling closes it first, too.
+  - A clean exit when Windows asks. When you sign out, shut down, or an installer needs the app's files, it now finishes what it's doing with the monitor and exits properly instead of being cut off.
+  Everything else is as in 0.0.7.
+
+  Upgrading
+  Run the setup over 0.0.7 (or older); your settings carry over. You don't need to close the app first: the setup closes it and starts it again. On Linux nothing changed except the version number; install.sh updates in place.
+
+  Downloads
+  ──────────────────────────────────────────┬──────────────────────┬───────────────────────────────────────────────────────────────────────────────────
+  File                                      │For                   │Status
+  ──────────────────────────────────────────┼──────────────────────┼───────────────────────────────────────────────────────────────────────────────────
+  ThinkVisionControl-Setup-0.0.8.exe        │Windows 10/11 (x64)   │Main platform
+  ──────────────────────────────────────────┼──────────────────────┼───────────────────────────────────────────────────────────────────────────────────
+  thinkvision-control-0.0.8-linux-x64.tar.gz│Linux x64 (GNOME, KDE)│Preview. Not yet tested with a monitor on real Linux hardware. Run install.sh
+                                            │                      │inside
+  ──────────────────────────────────────────┼──────────────────────┼───────────────────────────────────────────────────────────────────────────────────
+  SHA256SUMS.txt                            │Checksums             │
+  ──────────────────────────────────────────┴──────────────────────┴───────────────────────────────────────────────────────────────────────────────────
+  macOS (Apple Silicon): no download yet; three commands build and install it (see Install).
+  Licence: GPL-2.0-or-later. The program is built with Slint under its GPLv3 option, so the binaries are distributed under GPLv3.
+ReleaseNotesUrl: https://github.com/MrErrorSan/thinkvision-control/releases/tag/v0.0.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
