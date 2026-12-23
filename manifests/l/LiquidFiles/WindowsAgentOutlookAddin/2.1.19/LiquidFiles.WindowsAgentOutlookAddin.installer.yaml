@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LiquidFiles.WindowsAgentOutlookAddin
+PackageVersion: 2.1.19
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{E77B0695-3802-429B-9E4F-5D78A4710383}'
+ReleaseDate: 2026-09-27
+AppsAndFeaturesEntries:
+- ProductCode: '{E77B0695-3802-429B-9E4F-5D78A4710383}'
+  UpgradeCode: '{BF0E661A-0C69-48E2-A17B-C09E303FB247}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\LiquidFiles Windows Agent'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://updates.liquidfiles.com/clients/outlook/admin_msi/LiquidFiles_Admin_2.1.19.msi
+  InstallerSha256: 71FFDB7A1A0064009E756BDAF2A818945F94F8CFC07B1A5519794D68EB9514D7
+ManifestType: installer
+ManifestVersion: 1.28.0
