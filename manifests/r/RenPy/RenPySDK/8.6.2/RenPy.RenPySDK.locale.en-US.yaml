@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RenPy.RenPySDK
+PackageVersion: 8.6.2
+PackageLocale: en-US
+Publisher: Tom Rothamel
+PackageName: Ren'Py SDK
+License: MIT License
+ShortDescription: A visual novel engine
+ReleaseNotesUrl: https://www.renpy.org/doc/html/changelog.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
