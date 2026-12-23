@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Lima.Lima
+PackageVersion: 2.3.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bin\limactl.exe
+  PortableCommandAlias: limactl
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: SoftwareFreedomConservancy.QEMU
+ReleaseDate: 2026-12-07
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-AMD64.zip
+  InstallerSha256: BB57E0EF6951796FFA0E49ADF5309877D9325F9AD4A02BF585737653FDF5529F
+- Architecture: arm64
+  InstallerUrl: https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Windows-ARM64.zip
+  InstallerSha256: 3C7C9C27C3A7464B2A97DF1862A40FEC7D8C7EEC51EF6F61EAFE22306059B01D
+ManifestType: installer
+ManifestVersion: 1.28.0
