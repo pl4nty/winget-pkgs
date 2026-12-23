@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hotdogee.ToggleAudio
+PackageVersion: 0.1.1
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Commands:
+- toggle-audio
+- toggle-audiow
+ProductCode: '{8D333AE8-F466-41CD-A935-A81A44372C3C}'
+ReleaseDate: 2026-11-01
+AppsAndFeaturesEntries:
+- ProductCode: '{8D333AE8-F466-41CD-A935-A81A44372C3C}'
+  UpgradeCode: '{C82A4013-F2FF-448E-A4AE-63CD73760A63}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Toggle Audio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hotdogee/toggle-audio/releases/download/v0.1.1/toggle-audio-0.1.1-x64.msi
+  InstallerSha256: BFE8DF0B80F491E6879B682A6FFE2291501C12E3DD6DC43527E4D434DAA32C9E
+ManifestType: installer
+ManifestVersion: 1.28.0
