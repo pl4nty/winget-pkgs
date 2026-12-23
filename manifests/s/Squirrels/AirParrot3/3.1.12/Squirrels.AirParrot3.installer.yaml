@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Squirrels.AirParrot3
+PackageVersion: 3.1.12
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.airsquirrels.com/AirParrot3/Windows/AirParrot-3.1.12-32.msi
+  InstallerSha256: D903889EFED485BE05C3222EFE968C57FE12D2A6719A60580FC79FFA9C53ECF7
+  ProductCode: '{205D0A1A-FFE1-4BBA-8C13-61F1340624F6}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{205D0A1A-FFE1-4BBA-8C13-61F1340624F6}'
+    UpgradeCode: '{E42EB5E5-CA73-4530-9961-01A9E58256E2}'
+- Architecture: x64
+  InstallerUrl: https://download.airsquirrels.com/AirParrot3/Windows/AirParrot-3.1.12-64.msi
+  InstallerSha256: E3890ABF9288B886B58C45B0C1D9526007986833EA776A398517EFC9A22A1B61
+  ProductCode: '{05737CCE-71F7-4F22-8873-99EBF26336B4}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{05737CCE-71F7-4F22-8873-99EBF26336B4}'
+    UpgradeCode: '{E42EB5E5-CA73-4530-9961-01A9E58256E2}'
+ManifestType: installer
+ManifestVersion: 1.28.0
