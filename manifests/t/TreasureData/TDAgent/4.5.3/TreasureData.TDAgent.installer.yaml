@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TreasureData.TDAgent
+PackageVersion: 4.5.3
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: OPTLOCATION="<INSTALLPATH>"
+  Custom: /NORESTART
+UpgradeBehavior: install
+ProductCode: '{AF157A2D-97F4-43B7-8A0E-81C80C8DAD00}'
+ReleaseDate: 2024-02-29
+AppsAndFeaturesEntries:
+- ProductCode: '{AF157A2D-97F4-43B7-8A0E-81C80C8DAD00}'
+  UpgradeCode: '{76DCB0B2-81AD-4A07-BF3B-1DB567594171}'
+InstallationMetadata:
+  DefaultInstallLocation: opt
+Installers:
+- Architecture: x64
+  InstallerUrl: https://s3.amazonaws.com/packages.treasuredata.com/4/windows/td-agent-4.5.3-x64.msi
+  InstallerSha256: B54D1E5ABB1EF2A11FCE39388988383A931374BD7345A80D1F37A9A54BEA94E3
+ManifestType: installer
+ManifestVersion: 1.28.0
