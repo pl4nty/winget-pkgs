@@ -1,28 +1,27 @@
-# Created with komac v2.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: CharruaSoft.CharruaPACS.Basic
-PackageVersion: '6.34'
-InstallerLocale: en-US
+PackageVersion: '6.35'
 InstallerType: zip
 NestedInstallerType: nullsoft
 NestedInstallerFiles:
-- RelativeFilePath: charruapacs_install_6.34_lic.exe
+- RelativeFilePath: charruapacs_install_6.35_lic.exe
+Scope: machine
 InstallModes:
 - interactive
 - silent
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: CharruaPACS Basic Edition
-ReleaseDate: 2025-09-04
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
-- DisplayName: CharruaPACS Basic Edition 6.34
-  ProductCode: CharruaPACS Basic Edition
+- ProductCode: CharruaPACS Basic Edition
 InstallationMetadata:
   DefaultInstallLocation: C:\CharruaSoft\CP_Basic
 Installers:
 - Architecture: x86
   InstallerUrl: https://charruasoft.com/products/downloads/charruapacs.zip
-  InstallerSha256: 8509B9F3DF9E6733DD334E87EAC5830A3E4F8ABDD7C8C0C9DD628EC2A06545A5
+  InstallerSha256: DD24AFBEC74DC55A9E085036F15421326B420DB2E46C5A878C1B35A971F49CB4
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
