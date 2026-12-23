@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: UniversalDsc.User
+PackageVersion: 0.1.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: windows-user.exe
+  PortableCommandAlias: windows-user
+Dependencies:
+  ExternalDependencies:
+  - Microsoft.DotNet.Runtime.9
+ReleaseDate: 2025-08-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources/releases/download/resources/UniversalDsc.Resource.Windows.User/0.1.3/windows-user-0.1.3-x86.zip
+  InstallerSha256: 0EC815FF820CCF56957B9EB4C14BF6E861A302EE0475BA1D3C9B4B304E0FF806
+- Architecture: x64
+  InstallerUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources/releases/download/resources/UniversalDsc.Resource.Windows.User/0.1.3/windows-user-0.1.3-x64.zip
+  InstallerSha256: A235F0410D6B7F5CCD2FA49E2A80DD176BC2AA4B1F44EF0A26EC105F830047F2
+ManifestType: installer
+ManifestVersion: 1.28.0
