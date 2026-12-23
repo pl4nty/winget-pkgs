@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RichardsonSoftware.RazorSQL
+PackageVersion: 11.1.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: RazorSQL_is1
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: RazorSQL_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://s3.dualstack.us-east-1.amazonaws.com/downloads.razorsql.com/downloads/11_1_0/razorsql11_1_0_setup.exe
+  InstallerSha256: FF4712706E1E60315659EAD881E9D35D6C06FF79B55C7862726C5679AFA5DA84
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\RazorSQL'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://s3.dualstack.us-east-1.amazonaws.com/downloads.razorsql.com/downloads/11_1_0/razorsql11_1_0_setup.exe
+  InstallerSha256: FF4712706E1E60315659EAD881E9D35D6C06FF79B55C7862726C5679AFA5DA84
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\RazorSQL'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://s3.dualstack.us-east-1.amazonaws.com/downloads.razorsql.com/downloads/11_1_0/razorsql11_1_0_setup_x64.exe
+  InstallerSha256: D379BFBF083F1CF1C9C7E6AAF85D0A791336C3B3A85FB00EB1D3B029AD8818BA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\RazorSQL'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://s3.dualstack.us-east-1.amazonaws.com/downloads.razorsql.com/downloads/11_1_0/razorsql11_1_0_setup_x64.exe
+  InstallerSha256: D379BFBF083F1CF1C9C7E6AAF85D0A791336C3B3A85FB00EB1D3B029AD8818BA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\RazorSQL'
+ManifestType: installer
+ManifestVersion: 1.28.0
