@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatRedis
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat 18 for Redis_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat 18 for Redis_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat 17 for Redis'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_de_x64.exe
+  InstallerSha256: A6C69CADBD5BA60F01B1811A8A76D036A56B4C7F454F797F97D0D18F154B094F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_de_x64.exe
+  InstallerSha256: A6C69CADBD5BA60F01B1811A8A76D036A56B4C7F454F797F97D0D18F154B094F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_en_x64.exe
+  InstallerSha256: AF7BF4352640FA71C40C6B33BC30DD6512CA54FAF02A6D8E0E14FF9A549D47CC
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_en_x64.exe
+  InstallerSha256: AF7BF4352640FA71C40C6B33BC30DD6512CA54FAF02A6D8E0E14FF9A549D47CC
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_es_x64.exe
+  InstallerSha256: C6F53B2672BF739E8B4A39A5DB4F24F6B4F78DDC04368F9573CECF9DFF8BEC0E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_es_x64.exe
+  InstallerSha256: C6F53B2672BF739E8B4A39A5DB4F24F6B4F78DDC04368F9573CECF9DFF8BEC0E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_fr_x64.exe
+  InstallerSha256: 338B911143967CF7AA7F3508469A03D07C288E4FD8989DA9C003A45A084C8116
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_fr_x64.exe
+  InstallerSha256: 338B911143967CF7AA7F3508469A03D07C288E4FD8989DA9C003A45A084C8116
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_id_x64.exe
+  InstallerSha256: 76B3906B34D536919EEFAFCD2396D6CA26CAE471F554CD0E35664ED4B425D399
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_id_x64.exe
+  InstallerSha256: 76B3906B34D536919EEFAFCD2396D6CA26CAE471F554CD0E35664ED4B425D399
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_jp_x64.exe
+  InstallerSha256: F58A29370D2908EC51891599D0FF8DFDD7A2F08461B7556722F137628F608227
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_jp_x64.exe
+  InstallerSha256: F58A29370D2908EC51891599D0FF8DFDD7A2F08461B7556722F137628F608227
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_kr_x64.exe
+  InstallerSha256: 9AE2BA3226205BCE93B149A822C407231911825143B1A6083F5FC45527370349
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_kr_x64.exe
+  InstallerSha256: 9AE2BA3226205BCE93B149A822C407231911825143B1A6083F5FC45527370349
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_pl_x64.exe
+  InstallerSha256: 0B8478E6BCE999360511354F888A39209389F1EA6932465995009DFBC5570F7A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_pl_x64.exe
+  InstallerSha256: 0B8478E6BCE999360511354F888A39209389F1EA6932465995009DFBC5570F7A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_ru_x64.exe
+  InstallerSha256: 5DFB0E3F9B60A7E1C0A3908155E662F99811ADDE52A526A4DAED7F257F06BB8C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_ru_x64.exe
+  InstallerSha256: 5DFB0E3F9B60A7E1C0A3908155E662F99811ADDE52A526A4DAED7F257F06BB8C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_th_x64.exe
+  InstallerSha256: BEE73E08CBCE83FBDB612F43D81233EF6CA4D42376399F6A85C00C5F30535068
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_th_x64.exe
+  InstallerSha256: BEE73E08CBCE83FBDB612F43D81233EF6CA4D42376399F6A85C00C5F30535068
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_cs_x64.exe
+  InstallerSha256: CE75734550F6671EA7F209AACF25844E2EB73FA07CB49B943EAB4D832664CE82
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_cs_x64.exe
+  InstallerSha256: CE75734550F6671EA7F209AACF25844E2EB73FA07CB49B943EAB4D832664CE82
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_ct_x64.exe
+  InstallerSha256: FCDA9BAB560DF504901B16C236B1FB18C9724C5DB813E2970907B8DB532AA06D
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_redis_ct_x64.exe
+  InstallerSha256: FCDA9BAB560DF504901B16C236B1FB18C9724C5DB813E2970907B8DB532AA06D
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
