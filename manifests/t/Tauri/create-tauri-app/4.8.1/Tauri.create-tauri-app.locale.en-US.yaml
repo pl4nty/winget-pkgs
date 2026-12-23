@@ -1,0 +1,129 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tauri.create-tauri-app
+PackageVersion: 4.8.1
+PackageLocale: en-US
+Publisher: Tauri
+PublisherUrl: https://tauri.app/
+PublisherSupportUrl: https://github.com/tauri-apps/create-tauri-app/issues
+Author: Tauri
+PackageName: create-tauri-app
+PackageUrl: https://github.com/tauri-apps/create-tauri-app
+License: MIT or Apache-2.0
+LicenseUrl: https://github.com/tauri-apps/create-tauri-app/blob/dev/LICENSE.spdx
+Copyright: Copyright (c) 2019 - 2024 Tauri Programme within The Commons Conservancy
+ShortDescription: Rapidly scaffold out a new tauri app project.
+Tags:
+- tauri
+ReleaseNotes: |-
+  [4.8.1]
+  - 54f6a1e (#1030 by @vasfvitor) Update svelte and svelte-ts templates to SvelteKit 3.
+  - 58ee616 (#1031 by @vasfvitor) Use Rust 2021 edition for Tauri v1 templates
+
+  Cargo Publish
+  Updating crates.io index
+     Packaging create-tauri-app v4.8.1 (/home/runner/work/create-tauri-app/create-tauri-app)
+      Updating crates.io index
+      Packaged 273 files, 591.5KiB (289.3KiB compressed)
+     Verifying create-tauri-app v4.8.1 (/home/runner/work/create-tauri-app/create-tauri-app)
+   Downloading crates ...
+    Downloaded block-buffer v0.12.1
+    Downloaded cfg-if v1.0.4
+    Downloaded console v0.16.3
+    Downloaded const-oid v0.10.3
+    Downloaded cfg_aliases v0.2.1
+    Downloaded cpufeatures v0.3.1
+    Downloaded crypto-common v0.2.2
+    Downloaded anyhow v1.0.104
+    Downloaded ctrlc v3.5.3
+    Downloaded rust-embed-utils v8.14.0
+    Downloaded dirs v6.0.0
+    Downloaded option-ext v0.2.0
+    Downloaded shell-words v1.1.1
+    Downloaded dirs-sys v0.5.0
+    Downloaded rust-embed-impl v8.14.0
+    Downloaded errno v0.3.14
+    Downloaded pico-args v0.5.0
+    Downloaded mime v0.3.18
+    Downloaded digest v0.11.3
+    Downloaded fastrand v2.4.1
+    Downloaded quote v1.0.45
+    Downloaded same-file v1.0.6
+    Downloaded mime_guess v2.0.5
+    Downloaded zeroize v1.8.2
+    Downloaded shellexpand v3.1.2
+    Downloaded dialoguer v0.12.0
+    Downloaded walkdir v2.5.0
+    Downloaded sha2 v0.11.0
+    Downloaded whoami v1.6.1
+    Downloaded hybrid-array v0.4.15
+    Downloaded once_cell v1.21.4
+    Downloaded unicase v2.10.0
+    Downloaded bitflags v2.13.0
+    Downloaded getrandom v0.3.4
+    Downloaded proc-macro2 v1.0.106
+    Downloaded unicode-ident v1.0.24
+    Downloaded tempfile v3.27.0
+    Downloaded typenum v1.20.1
+    Downloaded unicode-width v0.2.2
+    Downloaded syn v2.0.118
+    Downloaded nix v0.30.1
+    Downloaded rustix v1.1.6
+    Downloaded libc v0.2.186
+    Downloaded rust-embed v8.14.0
+    Downloaded linux-raw-sys v0.12.1
+     Compiling cfg-if v1.0.4
+     Compiling typenum v1.20.1
+     Compiling libc v0.2.186
+     Compiling proc-macro2 v1.0.106
+     Compiling hybrid-array v0.4.15
+     Compiling crypto-common v0.2.2
+     Compiling block-buffer v0.12.1
+     Compiling bitflags v2.13.0
+     Compiling quote v1.0.45
+     Compiling unicode-ident v1.0.24
+     Compiling option-ext v0.2.0
+     Compiling unicase v2.10.0
+     Compiling const-oid v0.10.3
+     Compiling digest v0.11.3
+     Compiling mime_guess v2.0.5
+     Compiling getrandom v0.3.4
+     Compiling dirs-sys v0.5.0
+     Compiling same-file v1.0.6
+     Compiling rustix v1.1.6
+     Compiling cfg_aliases v0.2.1
+     Compiling cpufeatures v0.3.1
+     Compiling sha2 v0.11.0
+     Compiling walkdir v2.5.0
+     Compiling dirs v6.0.0
+     Compiling nix v0.30.1
+     Compiling linux-raw-sys v0.12.1
+     Compiling mime v0.3.18
+     Compiling syn v2.0.118
+     Compiling rust-embed-utils v8.14.0
+     Compiling shellexpand v3.1.2
+     Compiling unicode-width v0.2.2
+     Compiling anyhow v1.0.104
+     Compiling once_cell v1.21.4
+     Compiling fastrand v2.4.1
+     Compiling console v0.16.3
+     Compiling zeroize v1.8.2
+     Compiling shell-words v1.1.1
+     Compiling ctrlc v3.5.3
+     Compiling rust-embed-impl v8.14.0
+     Compiling tempfile v3.27.0
+     Compiling dialoguer v0.12.0
+     Compiling whoami v1.6.1
+     Compiling pico-args v0.5.0
+     Compiling rust-embed v8.14.0
+     Compiling create-tauri-app v4.8.1 (/home/runner/work/create-tauri-app/create-tauri-app/target/package/create-tauri-app-4.8.1)
+      Finished `dev` profile [unoptimized + debuginfo] target(s) in 18.02s
+     Uploading create-tauri-app v4.8.1 (/home/runner/work/create-tauri-app/create-tauri-app)
+      Uploaded create-tauri-app v4.8.1 to registry `crates-io`
+  note: waiting for create-tauri-app v4.8.1 to be available at registry `crates-io`
+  help: you may press ctrl-c to skip waiting; the crate should be available shortly
+     Published create-tauri-app v4.8.1 at registry `crates-io`
+ReleaseNotesUrl: https://github.com/tauri-apps/create-tauri-app/releases/tag/create-tauri-app-v4.8.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
