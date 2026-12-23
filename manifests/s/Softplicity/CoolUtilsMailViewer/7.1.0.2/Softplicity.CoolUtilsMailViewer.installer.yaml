@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Dec/18
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.CoolUtilsMailViewer
-PackageVersion: 7.1.9842.25540
+PackageVersion: 7.1.0.2
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -18,13 +18,13 @@ FileExtensions:
 - P7M
 - VCF
 ProductCode: CoolUtils Mail Viewer_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-22
 AppsAndFeaturesEntries:
 - ProductCode: CoolUtils Mail Viewer_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/MailViewer.exe
-  InstallerSha256: EF7E13025E96D5231AD5EE0F90FA43740CC00EC2E09407C3376941D7DE2F0333
+  InstallerSha256: 8A9AE9C5A01AB94D52CD113021C4C15E371538AD6656B47650A3B30FC93E5591
 ManifestType: installer
 ManifestVersion: 1.28.0
