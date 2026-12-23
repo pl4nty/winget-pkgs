@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tricentis.NeoLoad
+PackageVersion: 2026.3.0
+PackageLocale: en-US
+Publisher: Tricentis
+PublisherUrl: https://www.tricentis.com/
+PublisherSupportUrl: https://support-hub.tricentis.com/open
+PrivacyUrl: https://www.tricentis.com/legal-information/privacy-policy/
+PackageName: NeoLoad
+PackageUrl: https://www.tricentis.com/products/performance-testing-neoload/
+License: Proprietary
+LicenseUrl: https://www.tricentis.com/legal-information/terms-of-use/
+Copyright: Copyright (c) 2022 Tricentis. All Rights Reserved.
+ShortDescription: Automate API and Application Performance Testing
+Moniker: neoload
+Tags:
+- load-testing
+- performance-testing
+ReleaseNotesUrl: https://docs.tricentis.com/neoload-2026.3/en-us/content/release_notes.htm
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
