@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: REVRobotics.REVHardwareClient
+PackageVersion: 1.7.7
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 37f21567-4715-527b-922e-14876af8b5e1
+ReleaseDate: 2026-09-12
+AppsAndFeaturesEntries:
+- ProductCode: 37f21567-4715-527b-922e-14876af8b5e1
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\REV Robotics\REV Hardware Client'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/REVrobotics/REV-Software-Binaries/releases/download/rhc-1.7.7/REV-Hardware-Client-Setup-1.7.7.exe
+  InstallerSha256: 02D2F72398B424DFDD8F3B70B539C325350E046A3E7C6D1F3B25E87B293A8B9B
+ManifestType: installer
+ManifestVersion: 1.28.0
