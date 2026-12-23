@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: netless-io.flat
+PackageVersion: 2.3.6
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 8c7bd68f-1778-50c7-b846-d6d09e623ece
+ReleaseDate: 2025-01-21
+AppsAndFeaturesEntries:
+- ProductCode: 8c7bd68f-1778-50c7-b846-d6d09e623ece
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Flat'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://flat-storage.oss-accelerate.aliyuncs.com/versions/latest/stable/win/Flat-x64-2.3.6.exe
+  InstallerSha256: B1170EACC54EB7F16F0E8398CB20F2428C9E655152785102D36582C329AFB9AE
+ManifestType: installer
+ManifestVersion: 1.28.0
