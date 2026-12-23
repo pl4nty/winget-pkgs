@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nevercenter.Pixelmash
+PackageVersion: 2027.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Pixelmash
+ReleaseDate: 2026-10-09
+AppsAndFeaturesEntries:
+- ProductCode: Pixelmash
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Pixelmash'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://nevercenter.com/pixelmash/download/filearchive/Install_Pixelmash_2027_0_0_win.exe
+  InstallerSha256: 28AE36D604B14F6A1BFA0D14217EC9729F3CF37C94A0414EE7354126808E57FF
+ManifestType: installer
+ManifestVersion: 1.28.0
