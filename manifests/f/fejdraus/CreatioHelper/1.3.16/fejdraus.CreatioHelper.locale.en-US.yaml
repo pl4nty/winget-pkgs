@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: fejdraus.CreatioHelper
+PackageVersion: 1.3.16
+PackageLocale: en-US
+Publisher: fejdraus
+PublisherUrl: https://github.com/fejdraus
+PublisherSupportUrl: https://github.com/fejdraus/CreatioHelper/issues
+Author: fejdraus
+PackageName: CreatioHelper
+PackageUrl: https://github.com/fejdraus/CreatioHelper
+License: GPL-3.0
+LicenseUrl: https://github.com/fejdraus/CreatioHelper/blob/main/LICENSE
+ShortDescription: Cross-platform tool for automating Terrasoft Creatio deployments
+Description: |-
+  CreatioHelper automates routine operations on Terrasoft Creatio installations through a desktop application, a headless CLI and an agent service.
+
+  It installs and deletes packages, compiles the configuration through WorkspaceConsole, manages IIS sites and application pools, clears the Redis cache, edits ConnectionStrings.config through a form, handles licenses and synchronises changes across multiple Creatio instances over SFTP or Syncthing.
+
+  Compilation is offered in three depths: Compile, Fast Compile for changed schemas only, and a full Compile All. A configuration rollback restores the state that existed before the last package installation.
+Moniker: creatio-helper
+Tags:
+- automation
+- creatio
+- deployment
+- devops
+- dotnet
+- iis
+- low-code
+- redis
+- terrasoft
+ReleaseNotes: |-
+  What's new in v1.3.16
+
+  ✨ Shrink and rebuild indexes after the cleanup
+  A cleanup frees space inside the database files but does not give it back to the disk, and it leaves indexes fragmented. Options... on the Cleanup tab now chooses what runs once the cleanup has finished:
+  - rebuild indexes — every index of at least 1,000 pages and 10 % fragmentation, smallest first, then the statistics; an index that stays locked for 60 seconds is reported and the rest go on
+  - shrink, then rebuild indexes — gives the freed space back, then rebuilds what the shrink fragmented
+  - shrink, rebuild indexes, shrink again — the smallest files; the last shrink fragments some indexes again, and the window says so
+  The data and log files are both shrunk. When a shrink is chosen, the run removes its own _ch_cleanup_* tables first so their space is given back too. The steps run only after a real run that finished with every check passed. Run after-cleanup steps now runs them alone, and Stop after-cleanup steps stops them. The run report lists the time of each step and the size of every file before and after.
+
+  ✨ Service Broker before a shrink
+  A shrink cannot free Service Broker's conversation tables. The window shows their size per table and the conversations by state, and offers three choices: leave them and warn, close the dead conversations (may take a very long time), or reset Service Broker with NEW_BROKER. A reset removes every conversation, live ones too, and an external consumer loses its unread messages; Service Broker stays enabled or disabled as it was.
+
+  🛡️ No cleanup in FULL recovery
+  A real run is refused when the database is in FULL or BULK_LOGGED recovery, or when its recovery model cannot be read: the log would keep every deleted row. A run that stopped halfway is closed instead of carried on. A dry run is still allowed.
+
+  🔧 Simpler Sections tab
+  The two switches are gone: sections without rows show only while you search, and orphans are always counted before and after the run. The other cleanup switches moved into Options....
+ReleaseNotesUrl: https://github.com/fejdraus/CreatioHelper/releases/tag/desktop-v1.3.16
+Documentations:
+- DocumentLabel: User Guide
+  DocumentUrl: https://github.com/fejdraus/CreatioHelper/blob/main/USER_GUIDE.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
