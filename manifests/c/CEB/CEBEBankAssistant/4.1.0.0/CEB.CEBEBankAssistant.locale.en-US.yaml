@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CEB.CEBEBankAssistant
+PackageVersion: 4.1.0.0
+PackageLocale: en-US
+Publisher: China Everbright Bank Co., Ltd
+PublisherUrl: https://static.cebbank.com/site/ceb_homepage33/about_us33/
+Author: China Everbright Bank Co., Ltd.
+PackageName: CEB EBanking Assistant
+License: Freeware
+Copyright: Copyright (C) 2023 CEB. All rights reserved.
+CopyrightUrl: https://static.cebbank.com/site/wzgl/wzsm/
+ShortDescription: Internet banking assistant for China Everbright Bank
+Tags:
+- bank
+- ceb
+- china-everbright-bank
+- ebank
+ReleaseNotesUrl: https://static.cebbank.com/site/ceb_homepage33/about_us33/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
