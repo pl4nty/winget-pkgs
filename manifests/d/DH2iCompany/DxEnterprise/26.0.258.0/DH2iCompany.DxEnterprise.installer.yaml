@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DH2iCompany.DxEnterprise
+PackageVersion: 26.0.258.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+ProductCode: '{5C1012AF-9911-4F8D-89F5-76A3E4017BCE}'
+AppsAndFeaturesEntries:
+- ProductCode: '{5C1012AF-9911-4F8D-89F5-76A3E4017BCE}'
+  UpgradeCode: '{391F074E-70EA-44F9-9705-7D031E29C25C}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\DH2i'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://clients.dh2i.com/getdxe/
+  InstallerSha256: 3E7C1EB254055A3536ECBE103E97BDEAF24722273090E43EAD1FA8A5094E3F53
+ManifestType: installer
+ManifestVersion: 1.28.0
