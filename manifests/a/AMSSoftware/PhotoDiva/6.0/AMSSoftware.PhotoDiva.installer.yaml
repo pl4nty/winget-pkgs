@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AMSSoftware.PhotoDiva
+PackageVersion: '6.0'
+InstallerType: inno
+Scope: machine
+ProductCode: '{B038D0A4-5C8F-4C91-9020-7523A7CD6CC2}_is1'
+ReleaseDate: 2026-06-24
+AppsAndFeaturesEntries:
+- ProductCode: '{B038D0A4-5C8F-4C91-9020-7523A7CD6CC2}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PhotoDiva'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://photodiva.net/PhotoDiva.exe
+  InstallerSha256: CF4E809A22F930C4A9A8651DADA719D29C9961FBD24C8D4AFD14D29177DD4ADC
+ManifestType: installer
+ManifestVersion: 1.28.0
