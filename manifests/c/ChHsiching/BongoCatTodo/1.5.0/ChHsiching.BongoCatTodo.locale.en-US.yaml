@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ChHsiching.BongoCatTodo
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: ChHsiching
+PublisherUrl: https://github.com/ChHsiching
+PublisherSupportUrl: https://github.com/ChHsiching/bongocat-todo/issues
+PackageName: BongoCat Todo
+PackageUrl: https://github.com/ChHsiching/bongocat-todo
+License: MIT
+LicenseUrl: https://github.com/ChHsiching/bongocat-todo/blob/HEAD/LICENSE
+ShortDescription: Desktop pet cat with a todo list and mail notifier
+Description: |-
+  BongoCat Todo is a fork of BongoCat (Tauri 2 + Vue 3 desktop pet) that adds a
+  hand-drawn style todo list module and a mail notification center. Right-click
+  the cat to manage your todos; bind your mailbox to get bubble notifications
+  for new emails — all without leaving your desktop pet.
+Tags:
+- desktop
+- mail
+- pet
+- tauri
+- todo
+ReleaseNotes: |-
+  待办支持四层嵌套。点击复选框可在未开始、进行中、已完成三种状态之间切换。子待办全部完成后，上一级待办的状态不会自动改变。
+  升级时会保留已有待办的完成状态和到期时间。旧版无法正确识别新版的待办状态，如需回退，请在升级前备份待办数据。
+     🚀 Features
+  - todo: Add nested subtasks and three-state checkboxes  -  by @N0rth5ea and ChHsiching in #20 (20a67)
+
+     🐞 Bug Fixes
+  - mail: Use the UID from the incoming message  -  by @ChHsiching (f5cae)
+  - release: Align app metadata, Linux packaging and update links  -  by @ChHsiching (a29aa)
+  - todo: Respect IME composition and unify draft creation  -  by @ChHsiching (de75d)
+
+      View changes on GitHub
+ReleaseNotesUrl: https://github.com/ChHsiching/bongocat-todo/releases/tag/v1.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
