@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CrySer66.JellyfinVlcBridge
+PackageVersion: 1.24.0
+PackageLocale: en-US
+Publisher: Jellyfin VLC Bridge Project
+PublisherUrl: https://github.com/CrySer66
+PublisherSupportUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/issues
+PrivacyUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/blob/main/PRIVACY.md
+Author: CrySer66
+PackageName: Jellyfin VLC Bridge
+PackageUrl: https://github.com/CrySer66/jellyfin-vlc-bridge
+License: MIT
+LicenseUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/blob/main/LICENSE
+ShortDescription: Play Jellyfin movies, episodes, series and collections in VLC.
+Description: Jellyfin VLC Bridge connects the Jellyfin Web interface to VLC on the same Windows computer, with Direct Play or SMB playback, resume support and progress synchronization.
+Moniker: jellyfin-vlc-bridge
+Tags:
+- jellyfin
+- media
+- vlc
+ReleaseNotes: |-
+  Jellyfin VLC Bridge 1.24.0
+  - Testez votre installation. Dans le centre de contrôle Windows, cliquez sur Tester la lecture. Le Bridge vérifie votre connexion à Jellyfin et fait lire à VLC une vidéo muette de six secondes, sans modifier votre historique.
+  - Retrouvez votre position après un arrêt rapide. Le Bridge relève la position du film chaque seconde sur le PC. Les envois périodiques à Jellyfin restent espacés de dix secondes. Une pause ou une reprise déclenche aussi une synchronisation.
+  - Identifiez les problèmes de lecture. Les messages distinguent les problèmes de connexion, les fichiers indisponibles et les erreurs de démarrage de VLC. Après une réparation, le centre de contrôle vérifie la liaison au navigateur.
+  - Les réglages du panneau Chrome et de la fenêtre de lecture sont conservés même si vous les modifiez en même temps.
+  Pour mettre à jour Windows, lancez JellyfinVlcBridge-1.24.0-Setup.exe. Votre connexion et vos réglages sont conservés.
+  Chrome — L’extension 1.11.0 reste compatible. La lecture en un clic et le test depuis le panneau Chrome nécessitent l’extension 1.12.0, distribuée séparément via le Chrome Web Store. Le test depuis l’application Windows fonctionne dès maintenant.
+
+  Téléchargements
+  - JellyfinVlcBridge-1.24.0-Setup.exe : installateur Windows recommandé.
+  - JellyfinVlcBridge-1.24.0-win-x64.zip : archive Windows pour installation manuelle.
+  - SHA256SUMS.txt : empreintes SHA-256 des deux téléchargements.
+ReleaseNotesUrl: https://github.com/CrySer66/jellyfin-vlc-bridge/releases/tag/v1.24.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
