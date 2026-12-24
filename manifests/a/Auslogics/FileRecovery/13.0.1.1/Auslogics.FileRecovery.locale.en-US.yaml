@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.FileRecovery
-PackageVersion: 12.2.0.6
+PackageVersion: 13.0.1.1
 PackageLocale: en-US
 Publisher: Auslogics
 PublisherUrl: https://www.auslogics.com/en/about/
@@ -26,6 +26,7 @@ Description: |-
   If you can recover deleted files, so can somebody else. The powerful built-in File Shredder tool lets you permanently delete confidential files and prevent their unauthorized recovery. This is especially useful when you share your computer with other people, before you sell or give away your PC, or when you believe your system may be at risk of getting hacked.
 Tags:
 - file-recovery
+ReleaseNotesUrl: https://www.auslogics.com/en/software/file-recovery/ajax/history/
 PurchaseUrl: https://www.auslogics.com/en/software/file-recovery/purchase/?coupon=ACTUAL15
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
