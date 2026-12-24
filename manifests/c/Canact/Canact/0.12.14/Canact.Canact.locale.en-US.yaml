@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Canact.Canact
+PackageVersion: 0.12.14
+PackageLocale: en-US
+Publisher: canact
+PublisherUrl: https://github.com/canact
+PublisherSupportUrl: https://github.com/canact/canact/issues
+Author: canact
+PackageName: canact
+PackageUrl: https://github.com/canact/canact
+License: Apache-2.0
+LicenseUrl: https://github.com/canact/canact/blob/HEAD/LICENSE
+Copyright: Copyright (c) canact contributors
+ShortDescription: Probe an LLM and return host policy
+Description: |-
+  canact probes an LLM against this host's tools and returns a capability
+  card: how many tools to send, which edit format to pick, whether to enable
+  XML fallback, and whether to wrap JSON in a repair layer.
+Moniker: canact
+Tags:
+- agents
+- cli
+- llm
+- probe
+- rust
+ReleaseNotes: |-
+  canact 0.12.14
+
+  Highlights
+  A reply that glues a letter onto the protocol token no longer counts as recalling proto-9.2.11. A cached ladder score from the previous grader is cleared.
+
+  Bug fixes
+  - doneproto-9.2.11 counted as the protocol fact proto-9.2.11. A letter or digit glued onto proto does not count. done.proto-9.2.11 still does not. Done. proto-9.2.11 and a bare 9.2.11 still do (#485).
+  - A stored context-ladder score stayed on grader 10. A cached faithfulness result from that grader is cleared, including its token window. A result that is already on grader 11 stays. The suite version stays 97 (#485).
+
+  Upgrading
+  No new fields on public structs or enum variants.
+  The openai feature uses wiremux 0.12.0 and wiremux-auth 0.12.0. If you depend on those crates yourself, set both to 0.12.0. This crate does not construct IrStreamEvent::AudioDelta.
+  Suite version stays 97. Loading a cache clears a faithfulness score from grader 10, including its context window. Run canact probe again for a current ladder.
+  cargo install canact --locked --features cli
+
+  Full changelog
+ReleaseNotesUrl: https://github.com/canact/canact/releases/tag/v0.12.14
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
