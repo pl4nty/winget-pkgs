@@ -1,0 +1,101 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sharpemu.SharpEmu
+PackageVersion: 0.0.10-obsidian
+PackageLocale: en-US
+Publisher: SharpEmu
+PublisherUrl: https://github.com/sharpemu
+PublisherSupportUrl: https://github.com/sharpemu/sharpemu/issues
+Author: SharpEmu
+PackageName: SharpEmu
+PackageUrl: https://github.com/sharpemu/sharpemu
+License: GPL-2.0
+LicenseUrl: https://github.com/sharpemu/sharpemu/blob/main/LICENSE.txt
+ShortDescription: An experimental PlayStation 5 emulator for Windows, Linux and macOS.
+Tags:
+- csharp
+- emulation
+- emulator
+- linux
+- macos
+- playstation5
+- ps5
+- windows
+ReleaseNotes: |-
+  Automated SharpEmu v0.0.10-obsidian build for commit 5499cad.
+  Changes since v0.0.9-violet
+  - [GPU] Keep small linear image readbacks current (4c7d4b5) by @par274
+  - [GPU] Skip stale graphics prewarm records (c2d5ef1) by @par274
+  - [Loader] Reject ELF images that are not PS5 executables or modules (95df041) by @par274
+  - [Loader] Reject dynamic tables that break PS5 linking rules (bff03f7) by @par274
+  - [Demo] Bundle the PS5 executable demo build (1e74134) by @par274
+  - [Tests] Cover PS5 ELF validation and move fixtures to PS5 images (d394a2e) by @par274
+  - [Demo] Name the bundled demo package after its content ID (3d04f0c) by @par274
+  - [GUI] Remove the old bundled demo package (f1fa1b7) by @par274
+  - [Tests] Cover old bundled demo package removal (5cc4443) by @par274
+  - [Tests] Fix SelfLoaderTests (e1fb724) by @par274
+  - Fix/undertale audio (#1217) (4b70abc) by @foufouadi
+  - [HLE/FileSystem] Run PS4 fake packages and raw exFAT images in place (#1218) (aa3e93c) by @foufouadi
+  - [HLE/FileSystem] Decrypt encrypted PS4 package entries so trophies load (8245c37) by @par274
+  - [Tests] Fix the cache format refresh test (2f889a0) by @par274
+  - [CI] Publish main builds to the nightly repository (b858e15) by @par274
+  - [Logging] Treat release tag builds as official (11c7bbb) by @par274
+  - [Logging] Expose the update channel of official builds (5ffeafe) by @par274
+  - [GUI] Add an update dialog with release and nightly channels (5a1174f) by @par274
+  - [Tests] Cover build channels, update catalog parsing and updater strings (685f0ab) by @par274
+  - [GUI] Regenerate app icons from the current logo (c726603) by @par274
+  - [CI] Credit contributors in release notes (f5d7ef7) by @par274
+  - [CI] Credit contributors in nightly release notes (4c299fe) by @par274
+  - [CI] Publish nightly builds as the nightly GitHub App (ef7390c) by @par274
+  - Gui fixes (#1220) (e1ef196) by @par274
+  - [Docs] Drop the experimental label from the PS5 description (18d276b) by @par274
+  - Resource reuse and native clear (#1223) (6b422f2) by @par274
+  - Fixed build errors and warnings. (0ff8399) by @par274
+  - Fix nightly order in the update dialog (#1224) (bab7b76) by @foufouadi
+  - Fix/ufc6 netlib unresolved (#1215) (c55d120) by @foufouadi
+  - Fix/horizon boot (#1222) (ad3cece) by @foufouadi, @par274
+  - [GUI] Changed the background image order (1119a69) by @par274
+  - Fix black screen in The Binding of Isaac: Repentance (#1226) (b72ec24) by @foufouadi
+  - README: games launch straight from .pkg, .exfat and .zar (#1227) (6c34111) by @foufouadi
+  - fix(tests): wait for thread-pool saturation items before disposing their events (#1229) (fe64116) by @foufouadi
+  - Fix/digging hole boot (#1228) (4ea83bb) by @foufouadi
+  - fix(gpu): keep an image copy inside the smaller of the two images (#1232) (716fc25) by @foufouadi
+  - feat(videoout): add an FPS limit and hold VSync to the screen's refresh rate (#1233) (f6612b3) by @foufouadi
+  - [GUI] Scale the selected library tile on mouse selection too (1051377) by @par274
+  - [GUI] Hide eboot.bin files without sce_sys parameters from the library (5f4bb38) by @par274
+  - Fix/tlou1 boot (#1235) (8b5ac76) by @foufouadi
+  - Fix/death stranding2 boot (#1236) (8ebfb64) by @foufouadi
+  - Subnautica and Below Zero fix (#1238) (fe9c25a) by @foufouadi
+  - [GPU] Accept 256-byte swizzled color targets (#1239) (699925b) by @foufouadi
+  - [Audio] Remove the FMOD setOutput compatibility hook (#1241) (c67e4b9) by @foufouadi
+  - [SaveData] Keep buttonless save data dialogs running until the game closes them (91483c5) by @par274
+  - [Tests] Cover buttonless save data dialogs waiting for close (cfc69be) by @par274
+  - Fix/rayman legends retold boot (#1240) (d06586e) by @foufouadi
+  - Homebrew support (#1242) (936a7a6) by @par274
+  - fix(savedata,cpu): fix SaveDataMemory v1 ABI and mixed libc allocator (#1234) (26b1c0c) by @foufouadi
+  - [Acm] Keep invalid reverb partitions out of the mix (512cce7) by @par274
+  - [Acm] Track reverb history in the input descriptor (90b3445) by @par274
+  - [Acm] Route mono reverb inputs to multichannel filters (3be91db) by @par274
+  - Fix/jwe3 boot (#1243) (bea02b7) by @foufouadi
+  - [GPU] Worker completion order (0f15d44) by @par274
+  - [GUI] Controller mapping (#1244) (9c28192) by @TarkusR
+  - [Docs] Update missing env vars (2ac7ce3) by @par274
+  - Teardown boot (#1245) (ae26198) by @par274
+  - [Acm] Vectorize the reverb partition multiply-accumulate (3c5c17b) by @par274
+  - [Acm] Read reverb filter partitions at their stored sizes (9230539) by @par274
+  - [Acm] Scale reverb filter partitions by their gains (ea854c8) by @par274
+  - [Tests] Cover packed reverb filter partitions and their gains (69cef27) by @par274
+  - [HLE] Report an unloaded system module with the sysmodule error code (#1247) (bc74c08) by @TarkusR
+  - [SaveData] Commit the prepared update when a save is unmounted in commit mode (#1248) (983515a) by @TarkusR
+  - [GPU] Fix stencil plane reuse (#1249) (91d5ea9) by @TarkusR
+  - [GPU] Dispatch chain: buffer overlaps between dispatches the guest left unordered no longer take the hazard barrier (#1246) (1d02158) by @Kuaryn
+  - [Ngs2] Select the waveform block layout by guest generation (17c8055) by @par274
+  - [GPU] Optimize command processing, recording and memory tracking (#1251) (3ed9706) by @Im-Usif
+  - [Acm] Run convolution reverb batches on their own thread (fc4cd87) by @par274
+  - [Acm] Keep float copies of reverb history and filters between blocks (c656f5e) by @par274
+  - [Tests] Cover batched and rewritten convolution reverb filters (4780c06) by @par274
+  - chore: bump version to 0.0.10-obsidian (#1252) (5499cad) by @par274
+ReleaseNotesUrl: https://github.com/sharpemu/sharpemu/releases/tag/v0.0.10-obsidian
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
