@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: kkamegawa.Relaypublisher
+PackageVersion: 1.1.3
+PackageLocale: en-US
+Publisher: Kazushi Kamegawa
+PublisherUrl: https://github.com/kkamegawa
+PublisherSupportUrl: https://github.com/kkamegawa/Relaypublisher/issues
+PrivacyUrl: https://www.clueup.org/privacy/
+Author: Kazushi Kamegawa
+PackageName: Relaypublisher
+PackageUrl: https://github.com/kkamegawa/Relaypublisher
+License: MIT
+LicenseUrl: https://github.com/kkamegawa/Relaypublisher/blob/main/LICENSE
+Copyright: Copyright (c) Kazushi kamegawa
+ShortDescription: Relaypublisher publishes winget-like YAML manifests as Microsoft Intune LOB apps from CI.
+Moniker: relaypublisher
+Tags:
+- intune
+- lob
+- macos
+- winget
+ReleaseNotes: |-
+  What's Changed
+  - build(deps): bump actions/download-artifact from 8.0.1 to 8.0.2 by @dependabot[bot] in #179
+  - build(deps): bump actions/upload-artifact from 7.0.1 to 7.0.2 by @dependabot[bot] in #180
+  - build(deps): bump actions/create-github-app-token from 3.2.0 to 3.3.0 by @dependabot[bot] in #181
+  - update: expose management metadata notes size to operators by @kkamegawa in #182
+  - build(deps): bump actions/setup-dotnet from 6.0.0 to 6.1.0 by @dependabot[bot] in #183
+  - Update NuGet dependencies for .NET 10 by @kkamegawa in #186
+  - Fix repeated GitHub latest-release lookups during packaging by @kkamegawa in #187
+  - Adopt gh-actions-lock for all GitHub Actions workflows by @kkamegawa in #191
+ReleaseNotesUrl: https://github.com/kkamegawa/Relaypublisher/releases/tag/v1.1.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
