@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Axialis.IconGenerator
+PackageVersion: '2.11'
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /q
+  InstallLocation: /f "<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- icns
+- ico
+- png
+- svg
+ReleaseDate: 2026-10-30
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.axialis.com/downloads/IconGenerator-Free-2-11-32-bit-Multi.exe
+  InstallerSha256: BE809D3EE2FAAB2939475FF2FBF30ACFC6E9118199787C96EA3531B6EA0E1B36
+  ProductCode: IconGenerator
+- Architecture: x64
+  InstallerUrl: https://www.axialis.com/downloads/IconGenerator-Free-2-11-64-bit-Multi.exe
+  InstallerSha256: 118A2CDB21C7C6ACF755FEF6BC436E87A4FA61701A35555FDDF372A918364969
+  ProductCode: IconGenerator (64-bit)
+ManifestType: installer
+ManifestVersion: 1.28.0
