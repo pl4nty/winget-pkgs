@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CudaText.CudaText
+PackageVersion: 1.242.1.6
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: cudatext\cudatext.exe
+ReleaseDate: 2026-12-24
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/cudatext/files/release/1.242.1.6/cudatext-windows-i386-1.242.1.6.zip/download
+  InstallerSha256: C3BCC222E673EBE7E902CDC6F7C7FB8871F41B5080306B11C71C85FEE2C62F35
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/cudatext/files/release/1.242.1.6/cudatext-windows-amd64-1.242.1.6.zip/download
+  InstallerSha256: D83A4853DCF60B83F4A56CDBF6E4F9C590CE282B65401C3C51E11FAAA1B864D4
+ManifestType: installer
+ManifestVersion: 1.28.0
