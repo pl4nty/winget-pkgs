@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CryptoTrust.OnlyKeyApp
+PackageVersion: 6.0.0
+PackageLocale: en-US
+Publisher: CryptoTrust
+PublisherUrl: https://github.com/trustcrypto
+PublisherSupportUrl: https://github.com/trustcrypto/OnlyKey-App/issues
+PackageName: OnlyKey App
+PackageUrl: https://github.com/trustcrypto/OnlyKey-App
+License: Copyright (c) 2017, CryptoTrust LLC.
+LicenseUrl: https://github.com/trustcrypto/OnlyKey-App/blob/HEAD/LICENSE.txt
+ShortDescription: The OnlyKey App is used for the initial setup and configuration of OnlyKey.
+ReleaseNotes: |-
+  We are pleased to announce OnlyKey App 6.0.0, for Windows, macOS and Linux. It is a new desktop app (React, TypeScript, NW.js 0.104.1) that replaces the old Chrome-app code. The way it talks to the OnlyKey is unchanged.
+  Why upgrade
+  - A completely new app. Rebuilt from the ground up, with a redesigned interface and light and dark themes, for Windows, macOS (signed and notarized, universal) and Linux.
+  - Set up the firmware 3.1.0 features. Choose how each kind of key is confirmed (challenge code, button press, or no press) and what the browser may use.
+  - Safer updates. Firmware and app updates are checked against a SHA-256 checksum before they are installed.
+  - Quicker everyday use. One-click access to the new Password Vault and to OnlyKey Agent (SSH, OpenPGP, Git signing, age), a clipboard-free password generator, start at login and a tray icon.
+
+  New
+  - Redesigned Setup, Slots, Keys (PGP/SSH), Backup/Restore, Firmware, Preferences, Advanced and Tools pages, with light and dark themes.
+  - Firmware 3.1.0 preferences (config mode):
+    - User Input Modes: challenge code, button press or no press for stored keys, derived keys, and web-and-agent derived keys.
+    - Webcrypt Access: stored and derived keys, derived keys only, or off.
+    - Nothing is preselected, and Save writes only the settings you chose. The 3.1.0-only settings are shown only on firmware 3.1.0 or later.
+  - Firmware updates for OnlyKey and OnlyKey DUO, with SHA-256 checks, in an in-app dialog.
+  - App updates are checked against a SHA-256; a package without one is refused.
+  - Clipboard-free password generator, and a 50-message history.
+  - Session state is wiped when the key locks or is unplugged.
+  - The tray lives in the main window; closing the window hides the app to the tray, and quitting (Cmd+Q, or restarting or shutting down the Mac) quits it. Autostart opens minimized.
+  - Linux: udev rules prompt. macOS: universal DMG.
+  - Setup: a second profile is encrypted with its own PIN.
+  - Option to start the app at login (Windows and macOS).
+  - Tools: a Password Vault button (apps.onlykey.io/app/vault, firmware 3.1.0) and one OnlyKey Agent button for OpenPGP, SSH, Git signing and age. The WebCrypt buttons open apps.onlykey.io; for firmware v3.0.4 or earlier, use apps.crp.to.
+  - Windows: setup closes a running OnlyKey App and removes the previous install first, so files that are still in use no longer stop the installer.
+  - Slot text is Latin-1: a character the key cannot type (such as € or an emoji) is refused with an error instead of being stored as a different character.
+
+  Known issues
+  - If the OnlyKey was already in config mode when the app connected, the app shows it as "Unlocked".
+  - macOS, upgrading from an earlier OnlyKey App that was set to open at login: the old app's entry can stay under System Settings → General → Login Items & Extensions → Open at Login and open the app full screen when you log in. Select the old "OnlyKey App" entry there and click – to remove it. To start the new app at login, turn the option on again in the app.
+
+  Linux Flatpak
+  OnlyKey_6.0.0_x86_64.flatpak runs OnlyKey App 6.0.0 in a Flatpak sandbox on any x86_64 Linux distribution. Install it with flatpak install --user OnlyKey_6.0.0_x86_64.flatpak; the runtime comes from Flathub. A Flatpak cannot install udev rules, so add 49-onlykey.rules on the host first. The in-app updater is off in the Flatpak: to update, install the .flatpak from a newer release.
+  SHA 256 checksums
+  OnlyKey_6.0.0.dmg
+  4a3d6ed88039cc97b7a1b328d1ee3da9ada06832b4b29a69159be29ef7a003f4
+  OnlyKey_6.0.0.exe
+  b746adca98d0fd90e79f40a42159eb504f77bef274c7ff5f5d905a763e7eca6b
+  OnlyKey_6.0.0_amd64.deb
+  e3b0b6ae44c6a05d666e036fb9ee21e0633333865273c8c148f8808ee0a0926f
+  OnlyKey_6.0.0_amd64.deb.sig
+  GPG signature of the .deb by CryptoTrust LLC admin@cryptotrust.net, key A1D6 4A3B 496C B0F3 6E12 B46F 9A9F 520D 44EA 53D1. Verify with gpg --verify OnlyKey_6.0.0_amd64.deb.sig OnlyKey_6.0.0_amd64.deb.
+  OnlyKey_6.0.0_x86_64.flatpak
+  164cf2b629a123a63d05fabcb0c89398ece4217681aca73f3877babfdfe64e12
+ReleaseNotesUrl: https://github.com/trustcrypto/OnlyKey-App/releases/tag/v6.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
