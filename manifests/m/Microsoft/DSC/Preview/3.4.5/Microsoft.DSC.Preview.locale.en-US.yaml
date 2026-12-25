@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.DSC.Preview
+PackageVersion: 3.4.5
+PackageLocale: en-US
+Publisher: Microsoft Corporation
+PublisherUrl: https://github.com/PowerShell
+PublisherSupportUrl: https://github.com/PowerShell/DSC/issues
+PackageName: DSC v3 Preview
+PackageUrl: https://github.com/PowerShell/DSC
+License: MIT
+LicenseUrl: https://github.com/PowerShell/DSC/blob/main/LICENSE
+Copyright: Copyright (c) Microsoft Corporation
+CopyrightUrl: https://github.com/PowerShell/DSC/blob/main/LICENSE
+ShortDescription: DSCv3 is an open source command line application that abstracts the management of software components declaratively and idempotently.
+Description: |-
+  DSCv3 is the latest iteration of Microsoft's Desired State Configuration platform.
+  DSCv3 is an open source command line application that abstracts the management of software components declaratively and idempotently.
+  DSCv3 runs on Linux, macOS, and Windows without any external dependencies.
+
+  With DSCv3, you can:
+
+  - Author resources to manage your systems in any language
+  - Invoke individual resources
+  - Create configuration documents that define the desired state of a system
+Moniker: dscv3-preview
+Tags:
+- config-as-code
+- configuration
+- configuration-as-code
+- desired-state-configuration
+- dsc
+- dscv3
+- idempotent
+ReleaseNotes: |-
+  What's Changed
+  - Allow individual configuration parameters on the command line by Steve Lee (@SteveL-MSFT) in #1841
+  - Preserve single-item array parameters by Steve Lee (@SteveL-MSFT) in #1843
+  - Add configuration documents as reusable DSC resources by Steve Lee (@SteveL-MSFT) in #1838
+  - Enable engine-only dsc config resolve by Steve Lee (@SteveL-MSFT) in #1844
+  - Handle mixed wrapped and simple configuration parameters by Steve Lee (@SteveL-MSFT) in #1846
+  - Update version to 3.4-preview.5 and crate versions by Steve Lee (@SteveL-MSFT) in #1848
+  - Docs file content dsc resource by Michal Machniak (@mimachniak) in #1764
+  - Add OCI registry discovery and RegistryList resource by Steve Lee (@SteveL-MSFT) in #1828
+  - RFC: Add resource packages and OCI resource distribution by Steve Lee (@SteveL-MSFT) in #1826
+  - Add parse_expression MCP tool to dsc server by Shmueli Englard (@shmuelie) in #1849
+  - Add OSC 9;4 terminal progress reporting by Shmueli Englard (@shmuelie) in #1847
+  - Remove use of Windows from PMC publishing pipeline by Steve Lee (@SteveL-MSFT) in #1852
+
+  New Contributors
+  - Shmueli Englard (@shmuelie) made their first contribution in #1849
+ReleaseNotesUrl: https://github.com/PowerShell/DSC/releases/tag/v3.4.0-preview.5
+Documentations:
+- DocumentLabel: Microsoft Learn
+  DocumentUrl: https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
