@@ -1,0 +1,94 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Finesssee.Win-CodexBar
+PackageVersion: 0.88.3
+PackageLocale: en-US
+Publisher: CodexBar Contributors
+PublisherUrl: https://github.com/nesszer
+PublisherSupportUrl: https://github.com/nesszer/Win-CodexBar/issues
+Author: Finesssee
+PackageName: Win-CodexBar
+PackageUrl: https://github.com/nesszer/Win-CodexBar
+License: MIT
+LicenseUrl: https://github.com/nesszer/Win-CodexBar/blob/main/LICENSE
+Copyright: Copyright (c) CodexBar contributors
+ShortDescription: Windows-native menu bar app for OpenAI Codex and Claude Code usage stats.
+Description: Win-CodexBar is a Windows-native desktop app for viewing AI coding-tool usage stats from a small Tauri shell.
+Moniker: win-codexbar
+Tags:
+- claude-code
+- codex
+- desktop
+- tauri
+- usage
+- windows
+ReleaseNotes: |-
+  [Windows] 0.88.3 - 2026-12-25
+  Windows port of upstream CodexBar 0.87.0 → 0.88.3, plus a new native desktop app (GPUI), opt-in error reports, a Minimal Overview layout and much faster Claude history scans. Four upstream items are not ported yet: Muse's Usage source choice (upstream steipete#5714), the plugin secret CLI (upstream steipete#5464), Google AI Ultra (upstream steipete#5514) and the Codex "No cap" credits row (upstream steipete#5550). Six upstream cost-history changes also wait for timings on Windows (upstream steipete#5754, steipete#5737, steipete#5741, steipete#5837, steipete#5843, steipete#5862).
+
+  Added
+  - New desktop app: CodexBar is now a native GPUI app instead of a WebView2 one. It installs as codexbar.exe, reads the same settings and opens the flyout where you left it. The WebView2 app stays for one more release as codexbar-legacy.exe: to go back, quit CodexBar and start "CodexBar (previous version)" from the Start menu. (#1389, #1314)
+  - Error reports: an opt-in switch in Settings > Advanced > Privacy, off by default, sends crashes, errors, the app's info, warning and error log lines, and a sample of operation timings to Sentry. The tray panel asks once, and the privacy policy describes the reports. A change applies on the next launch. (#1364, #1393, #1394)
+  - Overview: a Minimal layout (Settings > Menu > Overview layout) shows one line per provider with its percent, its next reset and a dot for how close that reset is, sorted by the soonest reset. Contributed by @Zakko2. (#1413)
+  - Tray: an opt-in setting, Keep panel height when switching tabs (Settings > Menu), stops the open panel from shrinking when you switch to a shorter tab. (#1395)
+  - CLI: codexbar config set-cookie-source <provider> --source auto|manual moves a provider back to automatic cookies after set-cookie pinned it to manual. (#1390)
+  - Prometheus: Codex subscription start, expiry, renewal and login-period metrics, with an English Grafana dashboard next to the Chinese one. Contributed by @le-shi. (#1068)
+  - Kimi: KIMI_MANUAL_COOKIE and KIMI_AUTH_TOKEN are read when no manual cookie is saved, and the manual Cookie field also accepts a bare token. (upstream steipete#5684, #1424)
+  - MiniMax: MINIMAX_COOKIE or MINIMAX_COOKIE_HEADER is used when the cookie source is Automatic and no other cookie is set. A saved API key now wins over MINIMAX_API_KEY. (upstream steipete#5630, #1424)
+  - Antigravity: with the Auto source, "Login with Google" opens agy login in a terminal; refresh after signing in there. A signed-out agy now says to run that command. (upstream steipete#5595, #1424)
+  - Claude: when claude-swap reports no active account, the current Claude login gets its own "Current" card above the swap accounts. (upstream steipete#5693, #1424)
+  - Gemini: with the web source, choose which Google account slot (/u/0 to /u/9) Gemini app usage is read from. (upstream steipete#5488, #1424)
+  - Qoder: enterprise Teams members with no personal quota see the organization's shared credits instead of 0/0, and the Automatic tray figure uses them. (upstream steipete#5579, steipete#5624, #1424)
+  - Meshy: new provider that shows your API credit balance; add its API key in Settings. (upstream steipete#5473, #1424)
+  - Higgsfield: new provider that reads the Higgsfield CLI's own sign-in and workspace. (upstream steipete#5475, #1424)
+  - Sakana: usage can come from the Sakana API with a saved key or CODEXBAR_SAKANA_API_KEY; choose Auto, API or Web in Settings. (upstream steipete#5588, #1424)
+  - StepFun: choose the China or International site. (upstream steipete#5619, #1424)
+  - Proxy: the proxy setting also accepts SOCKS5 and a plain host:port. (upstream steipete#5472, #1424)
+  - Menu: reset times have a third choice, Countdown + Clock time (Settings > Menu), which shows both in the open menu. (upstream steipete#5604, #1424)
+  - Settings: Ctrl+F opens the sidebar and puts the cursor in Search settings. (upstream steipete#5610, #1424)
+  - Claude: weekly Duet credit and its expiry show as their own row when usage comes from the Web source. (upstream steipete#5470, #1424)
+  - Grok: API-equivalent costs are estimated from local Grok CLI sessions in the menu, Usage & Spend and codexbar cost; nested subagents count once, and a total with unpriced requests is marked as partial. (upstream steipete#5605, steipete#5670, #1424)
+  - Muse: local token spend is estimated at Meta's published API rates, with your custom prices applied and partial histories marked. (upstream steipete#5477, #1424)
+  - Vercel AI Gateway: Token Pass credit, its monthly reset and five-hour usage show beside the team credits. (upstream steipete#5620, steipete#5674, #1424)
+  - Ollama: with an API key, requests, cost and tokens by model for the last 24 hours and 30 days, with a daily chart. (upstream steipete#5667, #1424)
+  - Antigravity: an Orca agy-sessions folder, or one session in it, can be added under the profile folders to count its tokens and costs. (upstream steipete#5599, #1424)
+  - CLI: codexbar dashboard --all-accounts returns a live snapshot for every account and hides identities unless you ask for them. (upstream steipete#5625, #1424)
+  - Mistral: the installed Vibe CLI version is detected. (upstream steipete#5618, #1424)
+  - Proton Lumo: new provider that shows the Lumo API credit balance from the Lumo Code sign-in file or one AUTH cookie. Off by default, and not yet checked with a real login. (upstream steipete#5734, #1459)
+  - Antigravity: gemini-4-helium usage is priced. (upstream steipete#5787, steipete#5792, #1459)
+  - Browser cookies: for each provider that imports cookies automatically, choose which browser they are read from, in Settings or with codexbar config set-browser. Only the chosen browser is read; if it is missing, no other browser is used instead. (upstream steipete#5838, steipete#5844, steipete#5860, #1463)
+  - Czech language. The translation was made by a model and has not been checked by a native speaker. Versions before 0.88.3 can't read settings saved in Czech and reset them, so pick another language before going back to one. (upstream steipete#5801, #1463; #1464)
+  - WorkBuddy: several saved accounts when the cookie source is Manual. (upstream steipete#5842, steipete#5860, #1463)
+  - Vercel AI Gateway: Token Pass shows its monthly credit. (upstream steipete#5835, #1463)
+  - Mistral: a saved API key or MISTRAL_API_KEY shows the plan's allowances. Auto uses it when the web session fails or cookies are Off, never in place of a selected cookie account; choose Auto, API or Browser cookies in Settings. Key-based results show no spend. (upstream steipete#5804, #1470)
+
+  Fixed
+  - Updates: quitting CodexBar after an in-app update no longer opens it again. (#1314)
+  - Tray: the icon and its menu are touched only on the main thread, a likely fix for a background crash in 0.87.0 (#1411). (#1414)
+  - Tray: the panel stays inside its monitor's work area, including at 125% scale and with a side taskbar. (#1391)
+  - Tray: the panel follows the Theme setting instead of always being light. Contributed by @ertunga2004. (#1281)
+  - Muse: the subscription lookup searches page chunks too, so signed-in accounts no longer fail with "Could not find a working muse.ai subscription action". Contributed by @hedge2004. (upstream steipete#5736, #1416)
+  - Ollama: API-key accounts whose balance reports session and weekly percentages show both windows. (#1392)
+  - z.ai: the weekly token window is named Weekly instead of MCP. (#1309)
+  - MiniMax: extreme counts in a response no longer produce a wrong used percent. (#1299)
+  - Vertex AI: a cached token is no longer reused for a different credential account. (#1311)
+  - Codex: guardian reviews and continuation files in paginated local history are counted correctly. Contributed by @11jiang08. (#1361)
+  - Codex: a session file that is still being written is priced per request, so two short requests are no longer billed at the long-context rate. (#1328)
+  - Countdowns: a reset just under a whole hour away shows the right hour; 59 minutes 1 second no longer shows "0m". (#1298)
+  - Settings: overlapping changes no longer undo each other, and a late read no longer overwrites a newer save. (#1359, #1412)
+  - Settings: when saved cookies or API keys can't be read, the file is kept instead of being replaced by an empty one, and temporary copies of browser cookie databases are deleted. (#1315)
+  - Settings: Apply asks before it replaces an HTTP server file that became unreadable. (#1409)
+  - Settings: an old revoke error is cleared on the next reload. (#1324)
+  - Refresh: a provider that fails counts as checked, so one signed-out provider no longer makes every provider refetch. (#1323)
+  - Redaction: JSON passwords, API-key headers, Basic auth, and JSON tokens, keys and passwords escaped inside another string are removed from logs and errors, and redacting twice gives the same text. (#1295, #1301, #1318)
+  - Redaction: secrets that follow another key, repeated API-key headers and escaped Basic auth are removed too. Contributed by @hedge2004. (#1441)
+  - Xiaomi MiMo: balance and Token Plan follow the console's move to mimo.mi.com. Replace a saved manual Cookie header with one from the new console; browser import now takes its cookies from one profile. (upstream steipete#5501, #1424)
+  - Xiaomi MiMo: MIMO_TOKEN_PLAN_REGION accepts quoted, padded and uppercase values. (upstream steipete#5707, #1424)
+  - Helmcode, NaN Builders and Zed: browser sessions send only the cookies their API host would receive. (upstream steipete#5692, #1424)
+  - MiniMax: a selected cookie account reads its own web session even when a Coding Plan key is set. (upstream steipete#5711, #1424)
+  - MiniMax: unlimited five-hour windows stay visible when the console adds start and end times. (upstream steipete#5713, #1424)
+  - DeepSeek: monthly cost and usage are read from the Platform's nested response format, and an empty first currency no longer hides spend in another one. (upstream steipete#5701, #1424)
+ReleaseNotesUrl: https://github.com/nesszer/Win-CodexBar/releases/tag/v0.88.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
