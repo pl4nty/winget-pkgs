@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TritiumLegal.Tritium
+PackageVersion: 6.0.2
+InstallerType: wix
+Scope: user
+ProductCode: '{F9053BD1-00B6-4214-923F-A051A25E23AF}'
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: '{F9053BD1-00B6-4214-923F-A051A25E23AF}'
+  UpgradeCode: '{57754EE4-FE05-4A9A-B185-AD075408009C}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Tritium'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://tritium.legal/static/releases/tritium.6.0.2.msi
+  InstallerSha256: FF5641EF5F943BEF17C082A69915BC5EE350AC4EFC238049F23C83562A76463E
+ManifestType: installer
+ManifestVersion: 1.28.0
