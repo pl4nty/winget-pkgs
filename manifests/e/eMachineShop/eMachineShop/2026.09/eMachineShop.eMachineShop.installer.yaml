@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: eMachineShop.eMachineShop
+PackageVersion: '2026.09'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT
+  SilentWithProgress: /SILENT
+UpgradeBehavior: install
+ProductCode: eMachineShop_is1
+ReleaseDate: 2026-09-16
+AppsAndFeaturesEntries:
+- DisplayVersion: '26.09'
+  ProductCode: eMachineShop_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\eMachineShop'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.emachineshop.com/ftp/eMachineShopCAD-WindowsSetup2609.exe
+  InstallerSha256: 4F016FF41B62781D62C6A83FD06975005804DC8FC8AB2CB0659C5C5CEF0708EF
+ManifestType: installer
+ManifestVersion: 1.28.0
