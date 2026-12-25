@@ -1,9 +1,8 @@
-# Created with komac v2.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Greatis.RegRun.Platinum
-PackageVersion: 17.60.2025.923
-InstallerLocale: en-US
+PackageVersion: 19.0.2026.1216
 InstallerType: zip
 NestedInstallerType: inno
 NestedInstallerFiles:
@@ -14,18 +13,17 @@ InstallModes:
 - silent
 - silentWithProgress
 UpgradeBehavior: install
-ProductCode: RegRun Security Suite_is1
-ReleaseDate: 2025-09-25
+ProductCode: RegRun Security Suite Platinum_is1
+ReleaseDate: 2026-12-17
 AppsAndFeaturesEntries:
-- DisplayName: RegRun Security Suite Platinum
-  DisplayVersion: 17.60 release
-  ProductCode: RegRun Security Suite_is1
+- DisplayVersion: 19.0 release
+  ProductCode: RegRun Security Suite Platinum_is1
 ElevationRequirement: elevatesSelf
 InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\Greatis\RegRunSuite'
 Installers:
 - Architecture: x86
   InstallerUrl: https://greatissoftware.com/regrunplat.zip
-  InstallerSha256: 85D47E915AA32A85F260C3270C9AF0C83AF5C097BD26149AB65F12674DB4CCFF
+  InstallerSha256: C9A065646348AA435B914153F30B93189BFB4721CC6146AD809D80EC51FBD557
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
