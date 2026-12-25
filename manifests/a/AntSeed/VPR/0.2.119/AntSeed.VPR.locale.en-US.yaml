@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AntSeed.VPR
+PackageVersion: 0.2.119
+PackageLocale: en-US
+Publisher: The Antseed Foundation
+PublisherUrl: https://antseed.com/
+PublisherSupportUrl: https://github.com/AntSeed/antseed/issues
+PackageName: AntSeed VPR
+PackageUrl: https://antseed.com/
+License: GPL-3.0
+LicenseUrl: https://github.com/AntSeed/antseed/blob/main/LICENSE
+Copyright: Copyright © 2025-2026 AntSeed
+ShortDescription: Desktop app for AntSeed, a peer-to-peer AI services network.
+Description: AntSeed VPR is the desktop app for the AntSeed peer-to-peer AI services network. Chat with AI models served by network peers, route requests to the best available seller, and manage payments and connected apps from one place.
+Moniker: antseed-vpr
+Tags:
+- ai
+- desktop
+- electron
+- p2p
+ReleaseNotes: |-
+  Download Antseed Desktop 0.2.119 for macOS, Windows or Linux from the assets below. Installed apps update themselves.
+  Bundles CLI 0.1.289.
+  Pull requests
+  - chore(tee-seller): pin CLI 0.1.289 (#2215)
+  - chore(contracts): Record M005 stake-backed usage policy on Base mainnet (#2172)
+  - docs(skills): join-buyer checks where it runs and guides phone-only users (#2211)
+  - feat(gateway): x402 top-up by default, settled through the Antseed network (#2201)
+  - feat(website): new hero headline and savings against OpenRouter in the figures band (#2210)
+  - chore(tee-seller): pin CLI 0.1.288 (#2204)
+  - fix(node): open free usage channels on-chain with the first record (#2202)
+  - fix(api-adapter): keep JSON output formats, strict tools and parallel_tool_calls in translated requests (#2078)
+  - fix(node): keep a channel open after a seller restart until the buyer resends its top-up (#1623)
+  - fix(api-adapter): keep images and tool-result content in translated requests (#2076)
+  - fix(api-adapter): return an error when a 2xx reply says it failed (#2077)
+  - fix(node): send the reserve ceiling as the NeedAuth deposit from every sender (#2166)
+  - fix(cli): don't read sellers' server errors as a buyer outage (#2181)
+  - feat(node,cli): opt-in seller metering retention (#2173)
+  - fix(node): add newer public models to the model registry (#1886)
+  - fix(desktop): keep code formatting when a Telegram reply spans messages (#2188)
+  - fix(cli): keep characters whole in the gateway chat's command output (#2187)
+  - fix(cli): keep image generations out of the adaptive attempt timeout (#2168)
+  - fix(gateway): bind invite sign-ups to their invite and count enabled members as joined (#2182)
+
+  Thanks
+  - @abhiishek-sharma (#2188)
+  Details of each change are in CHANGELOG.md.
+ReleaseNotesUrl: https://github.com/Antseed/antseed/releases/tag/v0.2.119
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
