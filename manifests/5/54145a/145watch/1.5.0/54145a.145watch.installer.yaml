@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: 54145a.145watch
+PackageVersion: 1.5.0
+InstallerType: portable
+Commands:
+- watch
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/54145a/145watch/releases/download/v1.5.0/145watch.exe
+  InstallerSha256: 2C90817DF291309063C9A4B039E134483AAF241D51E67FD8B073B4D2361EC56A
+ManifestType: installer
+ManifestVersion: 1.28.0
