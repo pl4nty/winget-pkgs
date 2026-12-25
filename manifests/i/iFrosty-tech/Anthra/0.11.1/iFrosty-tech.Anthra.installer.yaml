@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: iFrosty-tech.Anthra
+PackageVersion: 0.11.1
+InstallerType: nullsoft
+ProductCode: a5b281db-4f42-5a11-a48b-b62a86d8364d
+ReleaseDate: 2026-09-21
+AppsAndFeaturesEntries:
+- Publisher: MarcoVerri
+  ProductCode: a5b281db-4f42-5a11-a48b-b62a86d8364d
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/iFrosty-tech/anthra/releases/download/v0.11.1/Anthra-Setup-0.11.1-x64.exe
+  InstallerSha256: BC38DB252A1FFBF96A54D9F41A857141B08C1BCFB6075177326E368AB27AAC52
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Anthra'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/iFrosty-tech/anthra/releases/download/v0.11.1/Anthra-Setup-0.11.1-x64.exe
+  InstallerSha256: BC38DB252A1FFBF96A54D9F41A857141B08C1BCFB6075177326E368AB27AAC52
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
