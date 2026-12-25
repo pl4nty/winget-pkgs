@@ -1,8 +1,8 @@
-# Created using wingetcreate 1.6.5.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Atnel.mkclipse
-PackageVersion: 1.1.0.28
+PackageVersion: 1.1.0.32
 PackageLocale: pl-PL
 Publisher: Atnel
 PublisherUrl: https://atnel.pl/
@@ -12,6 +12,6 @@ PackageUrl: https://atnel.pl/mkclipse.html
 License: Freeware
 ShortDescription: MkCLIPSE to prosty program, służący jako alternatywa dla rozbudowanych środowisk programistycznych takich jak ECLIPSE, Atmel Studio, CodeBlocks i innych.
 Moniker: mkclipse
-ReleaseNotes: n
+ReleaseNotesUrl: https://atnel.pl/mkclipse.html
 ManifestType: defaultLocale
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
