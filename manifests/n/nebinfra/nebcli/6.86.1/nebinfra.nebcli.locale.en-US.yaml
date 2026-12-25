@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 6.86.1
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebcli-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebCLI
+PackageUrl: https://docs.nebcore.ai/nebcli
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+ShortDescription: Command-line tool for the NebCore platform that brokers short-lived cloud, cluster, and code-host credentials.
+Description: NebCLI is the single command-line tool for working with the NebCore platform from your terminal. You sign in once, and NebCLI then hands short-lived credentials to the standard tools you already use, including aws, kubectl, helm, and git. It never creates or stores a long-lived secret. When a task needs cloud, cluster, registry, or code-host access, NebCLI requests a short-lived credential, writes it where the matching standard tool already looks, and steps aside. NebCLI also validates Helm charts against platform rules before they merge, sets up and inspects clusters from a written description, and runs a self-check that diagnoses sign-in and connectivity problems.
+Moniker: nebcli
+Tags:
+- aws
+- cli
+- credentials
+- developer-tools
+- devops
+- helm
+- kubernetes
+- nebcore
+ReleaseNotes: |-
+  Bug Fixes
+  - nebcli exits 3 when the platform refuses a request and 4 only when a login is missing or expired; access, elevate, cluster, cloud, sessions and license commands returned 4 or 1 for a refusal, and some printed its raw body.
+  - A bootstrap gitops step whose contents are missing, malformed or name a missing template now fails the run, dry run included, instead of reporting success.
+  - The on-premises host check probes the chart registry the platform names with the task.
+  - nebcli host safeguards now turns containerd's NRI plugin and its socket on, so the runtime security sensor learns of each container before its first process runs on hosts whose containerd config was written by an older version.
+  - A sign-in that was denied, cancelled or expired says so instead of only the HTTP status, and a denied one exits 3.
+  - The hourly disk hygiene now labels each on-prem node whose containerd serves its NRI socket, so the runtime security sensor's start hook runs only on nodes that can start it.
+  - An on-prem Kubernetes upgrade now replaces etcd well within kubeadm's time limit on a node with many volume claims, also soon after an attempt that failed.
+  - The nebcli app submit help now says that the fix of a repository's own red main is its own pull request directly to main, and that --repairs is for the red main of another repository.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebcli-dist/releases/tag/v6.86.1
+Documentations:
+- DocumentLabel: Authentication
+  DocumentUrl: https://docs.nebcore.ai/nebcli/authentication
+- DocumentLabel: Commands
+  DocumentUrl: https://docs.nebcore.ai/nebcli/commands
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebcli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
