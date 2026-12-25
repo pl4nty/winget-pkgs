@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Agisoft.TextureDeLighter
+PackageVersion: 2.3.2
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{42033B9E-8029-41CA-B9F6-C2DE29E98E05}'
+ReleaseDate: 2026-08-23
+AppsAndFeaturesEntries:
+- DisplayName: Agisoft Delighter
+  ProductCode: '{42033B9E-8029-41CA-B9F6-C2DE29E98E05}'
+  UpgradeCode: '{ADB5893A-7694-4D04-A7E1-5699965A09F2}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Agisoft\Delighter'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.agisoft.com/delighter_2_3_2_x64.msi
+  InstallerSha256: 47016006865DF178202078D1C4C4D2DC73138118ADE3B2D02B218C11F6DBBC4A
+ManifestType: installer
+ManifestVersion: 1.28.0
