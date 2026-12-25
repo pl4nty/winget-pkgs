@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DiodeEditor.Diode
+PackageVersion: 0.24.0
+PackageLocale: en-US
+Publisher: Diode
+PublisherUrl: https://diode-editor.github.io/
+PublisherSupportUrl: https://github.com/diode-editor/diode/issues
+PackageName: Diode
+PackageUrl: https://diode-editor.github.io/
+License: GPL-3.0-or-later
+LicenseUrl: https://www.gnu.org/licenses/gpl-3.0.html
+ShortDescription: Terminal text editor with VS Code keys, VS Code extensions and LSP
+Description: |-
+  Diode is a non-modal terminal text editor that keeps the VS Code keyboard layout and runs
+  VS Code language extensions outside Electron: over ssh, in containers, anywhere VS Code
+  itself does not reach. Single-file binary with the TypeScript language server and ripgrep bundled.
+Moniker: diode
+Tags:
+- editor
+- lsp
+- terminal
+- tui
+- vscode
+ReleaseNotes: |-
+  🚀 Features
+  - Workspace folders as root rows in a .code-workspace window (#1472)
+  - Open a .code-workspace with any number of folders (#1473)
+  - Add/Remove Folder in an open workspace, onDidChangeWorkspaceFolders (#1474)
+  - Settings of every workspace folder (#1475)
+  - Untitled workspaces and Save Workspace As (#1476)
+  - Settings of every workspace folder for extensions (#1477)
+  - Ask before an untitled workspace is lost, open several folders from the command line (#1478)
+  - Close Workspace and Open Workspace Configuration File (#1480)
+  - Workspace.updateWorkspaceFolders changes any set of folders (#1479)
+  - Labels name the workspace folder, a folder picker and Open Folder Settings (#1481)
+  - Search in every workspace folder (#1482)
+  - Quick Open finds the files of every workspace folder (#1483)
+  - Tasks of every workspace folder and of the workspace file (#1484)
+  - A new terminal asks for the folder in a multi-folder window (#1485)
+  - Workspace paths, watchers and findFiles of every workspace folder (#1487)
+  - Launch configurations of every workspace folder (#1486)
+  - Source Control takes the first workspace folder with a repository (#1488)
+  - Multi-root acceptance on stock extensions, built-in TypeScript follows the folders (#1489)
+ReleaseNotesUrl: https://github.com/diode-editor/diode/releases/tag/v0.24.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
