@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Audinate.DanteVirtualSoundcard
+PackageVersion: 4.5.2.3
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  Custom: /norestart
+InstallerSuccessCodes:
+- 3010
+ReleaseDate: 2025-09-08
+AppsAndFeaturesEntries:
+- ProductCode: '{D0F5CEEC-EAF8-49D6-BC5A-65E24446602B}'
+  UpgradeCode: '{0B364581-B137-4234-A04B-78F612C422E3}'
+  InstallerType: burn
+- DisplayName: Dante Discovery
+  ProductCode: '{BB809BBB-7F71-402D-B0C0-603008B0BB59}'
+  UpgradeCode: '{F9D7BFA6-1715-4685-9792-23BB857BAEFD}'
+  InstallerType: wix
+Installers:
+- Architecture: x64
+  InstallerUrl: https://audinate-software-updates.sgp1.cdn.digitaloceanspaces.com/DanteVirtualSoundcard/4/4.5/DVS-4.5.2.3_windows.exe
+  InstallerSha256: E578F799973D96E5AE8EFDBD9561EBAF534B3645FF93071CA56100B89217D820
+ManifestType: installer
+ManifestVersion: 1.28.0
