@@ -1,9 +1,8 @@
-# Created with komac v2.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Greatis.RegRun.Gold
-PackageVersion: 17.60.2025.923
-InstallerLocale: en-US
+PackageVersion: 19.0.2026.1216
 InstallerType: zip
 NestedInstallerType: inno
 NestedInstallerFiles:
@@ -14,18 +13,17 @@ InstallModes:
 - silent
 - silentWithProgress
 UpgradeBehavior: install
-ProductCode: RegRun Security Suite_is1
-ReleaseDate: 2025-09-25
+ProductCode: RegRun Security Suite Gold_is1
+ReleaseDate: 2026-12-17
 AppsAndFeaturesEntries:
-- DisplayName: RegRun Security Suite Gold
-  DisplayVersion: 17.60 release
-  ProductCode: RegRun Security Suite_is1
+- DisplayVersion: 19.0 release
+  ProductCode: RegRun Security Suite Gold_is1
 ElevationRequirement: elevatesSelf
 InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\Greatis\RegRunSuite'
 Installers:
 - Architecture: x86
   InstallerUrl: https://greatissoftware.com/regrung.zip
-  InstallerSha256: 91D955EDE200D59FF7E8C9944B7520A92F42DA5B350B35EEB98477D42F6D32C5
+  InstallerSha256: 6BCD3C769467B8430921E717A62055396B3B854F0B5962B7EC1A6C934A88C59E
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
