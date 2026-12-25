@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.Nimbus.CLI
+PackageVersion: 163.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: x86_64-pc-windows-gnu\release\nimbus-cli.exe
+  PortableCommandAlias: nimbuscli
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://archive.mozilla.org/pub/app-services/releases/163.0.1/nimbus-cli-x86_64-pc-windows-gnu.zip
+  InstallerSha256: 0BB4CDB72F86538B6CDBBE4BFF12A07D3D6043006C053C385E8F9FB439CE7132
+ManifestType: installer
+ManifestVersion: 1.28.0
