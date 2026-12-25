@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Nov/29
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.TotalXMLConverter
-PackageVersion: 3.2.0.167
+PackageVersion: 3.2.0.177
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -13,13 +13,13 @@ UpgradeBehavior: install
 FileExtensions:
 - XML
 ProductCode: Total XML Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-25
 AppsAndFeaturesEntries:
 - ProductCode: Total XML Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/TotalXMLConverter.exe
-  InstallerSha256: F41547CE529F9166441CE32D0C0990C0D3493DB3A220457489EDEE562067008E
+  InstallerSha256: 705CD328A073DA3CA46EB66C339D83FC033442B5E496BC18BD2BE06C1FB0BBCE
 ManifestType: installer
 ManifestVersion: 1.28.0
