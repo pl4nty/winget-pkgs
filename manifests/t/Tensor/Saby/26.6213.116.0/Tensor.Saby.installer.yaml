@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tensor.Saby
+PackageVersion: 26.6213.116.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+ProductCode: '{D839C5B0-A236-4540-BCA9-DAC53E2EBA9D}'
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- DisplayVersion: 26.62.13.116
+  ProductCode: '{D839C5B0-A236-4540-BCA9-DAC53E2EBA9D}'
+  UpgradeCode: '{D79FE717-F4B4-4F01-A580-DBA997FB323D}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Tensor\Saby'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://update.saby.ru/SabyDesktop/master/win32/saby-setup-full.msi
+  InstallerSha256: 5BC941ED6C9D1F02F121B94D26878ABB284BB9B7C46E0EE18E163CE7B6AEDC01
+ManifestType: installer
+ManifestVersion: 1.28.0
