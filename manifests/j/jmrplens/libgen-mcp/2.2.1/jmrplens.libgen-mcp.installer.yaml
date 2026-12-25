@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jmrplens.libgen-mcp
+PackageVersion: 2.2.1
+InstallerType: portable
+Commands:
+- libgen-mcp
+ReleaseDate: 2026-10-06
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jmrplens/libgen-mcp/releases/download/v2.2.1/libgen-mcp-windows-amd64.exe
+  InstallerSha256: 1B744AE0D13A7AE5706C3309FC2ACBF3DE5B1FA04EE2F7D475B68C211595C2F1
+- Architecture: arm64
+  InstallerUrl: https://github.com/jmrplens/libgen-mcp/releases/download/v2.2.1/libgen-mcp-windows-arm64.exe
+  InstallerSha256: 79B6C45CB05C67BB94EA4C902FD5F88D477E04048BF5BB6914B5A1A0E06A76F8
+ManifestType: installer
+ManifestVersion: 1.28.0
