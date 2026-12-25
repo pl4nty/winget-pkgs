@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AB0WV.PinPoint
+PackageVersion: 2.3-261206
+InstallerType: msi
+Scope: machine
+ProductCode: '{252F0A76-E401-4135-A4A4-A5AC382A547A}'
+ReleaseDate: 2026-12-06
+AppsAndFeaturesEntries:
+- DisplayName: PinPoint APRS
+  DisplayVersion: 2.3.10
+  ProductCode: '{252F0A76-E401-4135-A4A4-A5AC382A547A}'
+  UpgradeCode: '{EE588800-4F01-425C-9A3C-268A96B7A9E1}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\PinPoint APRS'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.pinpointaprs.com/Pinpoint_v2.3_build_261206.msi
+  InstallerSha256: EDC438CE91C41BDAB8278B12586510AEF2B273B2836CBEDCF0528A691143E7A7
+ManifestType: installer
+ManifestVersion: 1.28.0
