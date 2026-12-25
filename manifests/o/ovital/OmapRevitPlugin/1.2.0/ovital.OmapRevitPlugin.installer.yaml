@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ovital.OmapRevitPlugin
+PackageVersion: 1.2.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: msi
+FileExtensions:
+- ovmod
+ProductCode: '{042197CA-9A2E-4138-B13B-88E042CAE96C}'
+ReleaseDate: 2023-10-13
+AppsAndFeaturesEntries:
+- DisplayName: SetupOmapRevitPlugin
+  ProductCode: '{042197CA-9A2E-4138-B13B-88E042CAE96C}'
+  UpgradeCode: '{F1D56AC0-EEC8-4C10-91C6-2D2A5B358D96}'
+InstallationMetadata:
+  DefaultInstallLocation: OmapRevitPlugin.bundle\Contents\res
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.ovital.com/pub/SetupOmapRevitPluginV120.msi
+  InstallerSha256: 2E7D1A170162057F4B7322BE5509ED69E73E86BD85CF6F2AD027458070AD6029
+ManifestType: installer
+ManifestVersion: 1.28.0
