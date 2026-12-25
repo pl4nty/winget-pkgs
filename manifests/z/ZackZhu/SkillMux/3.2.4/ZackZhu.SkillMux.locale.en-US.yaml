@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ZackZhu.SkillMux
+PackageVersion: 3.2.4
+PackageLocale: en-US
+Publisher: Zack Zhu
+PublisherUrl: https://github.com/zack-zzq
+PublisherSupportUrl: https://github.com/zack-zzq/skillmux/issues
+PackageName: SkillMux
+PackageUrl: https://github.com/zack-zzq/skillmux
+License: MIT
+LicenseUrl: https://github.com/zack-zzq/skillmux/blob/main/LICENSE
+Copyright: Copyright (c) Zack Zhu
+ShortDescription: A fast multi-source, multi-target skill manager.
+Description: SkillMux is a high-performance CLI for managing skills across multiple remote sources and multiple local runtime targets.
+Moniker: skillmux
+Tags:
+- agent
+- automation
+- cli
+- developer-tools
+- skill
+- skills
+ReleaseNotes: |-
+  What's Changed
+  - ci: run Rust checks on pull requests by @Marigold9780 in #18
+  - fix(git): resolve fetched refs and annotated tags by @Marigold9780 in #15
+  - fix(remove): preserve unmanaged paths by @Marigold9780 in #17
+  - fix(update): preserve GitHub install options by @Marigold9780 in #16
+
+  New Contributors
+  - @Marigold9780 made their first contribution in #18
+ReleaseNotesUrl: https://github.com/zack-zzq/skillmux/releases/tag/v3.2.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
