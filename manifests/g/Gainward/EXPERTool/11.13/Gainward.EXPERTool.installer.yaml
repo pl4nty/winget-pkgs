@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gainward.EXPERTool
+PackageVersion: '11.13'
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: Setup_EXPERTool_NV_11_13\Setup_EXPERTool_v11.13.exe
+Scope: machine
+ProductCode: '{660D3DDC-C82C-49B9-9511-284043713699}_is1'
+ReleaseDate: 2025-09-24
+AppsAndFeaturesEntries:
+- DisplayVersion: 11.13.0.1
+  ProductCode: '{660D3DDC-C82C-49B9-9511-284043713699}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EXPERTool'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.gainward.com/support/vga/Setup_EXPERTool_NV_11_13.zip
+  InstallerSha256: 0FD30A92F96EC9630A99B9FD858F19766989AA8E79DCFA9A195E38C337E1F76F
+ManifestType: installer
+ManifestVersion: 1.28.0
