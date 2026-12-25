@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WACUP.WACUP
+PackageVersion: 1.99.60.25892
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: WACUP
+AppsAndFeaturesEntries:
+- DisplayName: WACUP 1.99.36.22278 32-bit (x86)
+  ProductCode: WACUP
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\WACUP'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://getwacup.com/preview/WACUP_Preview_v1_99_60_25892_x86.exe
+  InstallerSha256: B8B7B3AE1DE0AEA1DEC219769FE7C5DFC3EEB6ACF5EE6A2A14E42F676D0BA537
+ManifestType: installer
+ManifestVersion: 1.28.0
