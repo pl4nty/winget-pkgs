@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.RegistryCleaner
-PackageVersion: 11.2.0.6
+PackageVersion: 12.0.1.1
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,7 +11,7 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: '{8D8024F1-2945-49A5-9B78-5AB7B11D7942}_is1'
-ReleaseDate: 2026-04-29
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
 - Publisher: Auslogics Labs Pty Ltd
   ProductCode: '{8D8024F1-2945-49A5-9B78-5AB7B11D7942}_is1'
@@ -21,6 +21,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloads.auslogics.com/en/registry-cleaner/auslogics-registry-cleaner-setup.exe
-  InstallerSha256: 1CF328E611BED67C32672FB40FFC7EB52AF893AC4D28102B018B7625300E3455
+  InstallerSha256: BD708DE75C67EDBB528DB19C737EB96CCEDE3C6264BF1DCC6311277CBDF0C31B
 ManifestType: installer
 ManifestVersion: 1.28.0
