@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YaCy.YaCy
+PackageVersion: '1.942'
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+ProductCode: YaCy
+ReleaseDate: 2026-08-15
+AppsAndFeaturesEntries:
+- ProductCode: YaCy
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\YaCy'
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://download.yacy.net/yacy_v1.942_202608150808_f9c4b9700.exe
+  InstallerSha256: B417B9C24B343A09EA728277CE53A1727158C583F9180F9FEF733C1C0C70CA52
+ManifestType: installer
+ManifestVersion: 1.28.0
