@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SylvainRougeaux.Echosync
+PackageVersion: 9.1.0.1
+InstallerType: wix
+Scope: machine
+ProductCode: '{45AA1D9F-A20E-45FA-84DE-1A64E30F7F5F}'
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: '{45AA1D9F-A20E-45FA-84DE-1A64E30F7F5F}'
+  UpgradeCode: '{EBBF2DC7-7DC8-4B05-BE8B-5BC042C9DD1F}'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Echosync 9.1'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://api.luminescence-software.org/download.php?software=echosync&installer=msi&version=9101
+  InstallerSha256: 17B8E3046F0D3E5C48ECFED8C089447337DA3A59CAEA56F5BB2727BC8E586170
+ManifestType: installer
+ManifestVersion: 1.28.0
