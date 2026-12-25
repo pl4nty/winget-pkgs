@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: seb07-cloud.AVDHealthMonitor
+PackageVersion: 0.7.0
+PackageLocale: en-US
+Publisher: seb07-cloud
+PublisherUrl: https://github.com/seb07-cloud
+PublisherSupportUrl: https://github.com/seb07-cloud/avd-health-monitor/issues
+PackageName: AVD Health Monitor
+PackageUrl: https://github.com/seb07-cloud/avd-health-monitor
+License: MIT
+LicenseUrl: https://github.com/seb07-cloud/avd-health-monitor/blob/HEAD/LICENSE
+ShortDescription: Real-time Azure Virtual Desktop endpoint health monitoring with FSLogix storage tracking
+Tags:
+- avd
+- azure
+- azure-virtual-desktop
+- fslogix
+- health-monitor
+- latency
+- monitoring
+ReleaseNotes: |-
+  0.7.0 (2026-01-13)
+
+  Features
+  - add WinGet publishing workflow and remove template (2967a96)
+  - add workflow dispatch inputs for release tagging in WinGet publishing (4f921f6)
+
+  Bug Fixes
+  - extract clean version for WinGet package (a7f115f)
+ReleaseNotesUrl: https://github.com/seb07-cloud/avd-health-monitor/releases/tag/avd-health-monitor-v0.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

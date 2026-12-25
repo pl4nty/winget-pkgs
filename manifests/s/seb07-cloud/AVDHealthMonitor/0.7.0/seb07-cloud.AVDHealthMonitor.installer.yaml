@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: seb07-cloud.AVDHealthMonitor
+PackageVersion: 0.7.0
+ReleaseDate: 2026-01-13
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/seb07-cloud/avd-health-monitor/releases/download/avd-health-monitor-v0.7.0/AVD.Health.Monitor_0.7.0_x64-setup.exe
+  InstallerSha256: 6F00AFC700E4B844D9B863C44BFD4198297CC10CA01FC61F54E45FB53D22484C
+  ProductCode: AVD Health Monitor
+  AppsAndFeaturesEntries:
+  - Publisher: Sebastian Wild
+    ProductCode: AVD Health Monitor
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\AVD Health Monitor'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/seb07-cloud/avd-health-monitor/releases/download/avd-health-monitor-v0.7.0/AVD.Health.Monitor_0.7.0_x64_en-US.msi
+  InstallerSha256: D0BC0FA29C5611C84A01CF99EB2FD04342EE9D9AA32181956CCC583A138A0FBD
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{39721E80-23C5-42BB-8C62-D7E49D2258CB}'
+  AppsAndFeaturesEntries:
+  - Publisher: Sebastian Wild
+    ProductCode: '{39721E80-23C5-42BB-8C62-D7E49D2258CB}'
+    UpgradeCode: '{F06BEEDA-D789-5FFD-8D82-AC4EF1D107B1}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\AVD Health Monitor'
+ManifestType: installer
+ManifestVersion: 1.28.0
