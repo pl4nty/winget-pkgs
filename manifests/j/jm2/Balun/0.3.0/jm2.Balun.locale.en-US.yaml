@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: jm2.Balun
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: jm2
+PublisherUrl: https://github.com/jm2
+PublisherSupportUrl: https://github.com/jm2/balun/issues
+PackageName: Balun
+PackageUrl: https://github.com/jm2/balun
+License: GPL-3.0
+LicenseUrl: https://github.com/jm2/balun/blob/HEAD/LICENSE
+Copyright: Copyright © 2026 Balun Contributors
+ShortDescription: Balun is a lightweight cross-platform HDHomeRun live TV viewer.
+ReleaseNotes: |-
+  Added
+  - A preview Android package: one APK for arm64 and x86_64, Android 12 or later. A channel keeps
+    playing after Home or with the screen locked, until a call, its notification, or Android's media
+    controls stop it. It includes the licences of the libraries and Rust crates inside it.
+  - The daily check for updates to the native libraries also follows upstream releases of the
+    libraries in the Android package that a stream reaches.
+
+  Fixed
+  - The player's status text shortens in a narrow window instead of cutting off the controls.
+  - The channel list no longer stays empty after selecting a device whose lineup loads very quickly.
+  - The Fedora RPM recommends gstreamer1-plugin-openh264, Fedora's only software H.264 decoder.
+  - The Flatpak no longer asks for an FFmpeg extension that Flathub doesn't publish. Its decoders come
+    from the runtime's codecs-extra extension, as before.
+  - Narrow windows show one page at a time instead of squeezing the device and channel lists side by
+    side.
+  - Going back to Devices in a narrow window is no longer undone when the channel list loads or the
+    devices refresh.
+
+  Changed
+  - Updated Rust dependencies (tokio, gtk4, if-addrs, windows-sys, tracing-subscriber,
+    getrandom, and others).
+
+  Security
+  - Every release file has GitHub build provenance naming the release tag and its commit. Check one
+    with gh attestation verify FILE --repo jm2/balun. Releases run only from a tag on main.
+  - Updated serde_json for RUSTSEC-2026-0649 and RUSTSEC-2026-0650, and replaced yanked serde
+    1.0.229.
+  - Bundled GStreamer 1.28.10 (fixing CVE-2026-125674 in the MPEG-TS parser and other advisories) and
+    GLib 2.90.3 (fixing CVE-2026-86469 and CVE-2026-140063) across the macOS, Windows, and Android
+    packages, and updated the Android package's Expat (2.11.0), PCRE2 (10.50), libjpeg-turbo (3.2.2),
+    and Pango (1.59.0).
+ReleaseNotesUrl: https://github.com/jm2/balun/releases/tag/v0.3.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/jm2/balun/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
