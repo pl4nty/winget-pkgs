@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: patrick-1984.HandyTool
+PackageVersion: 2.9.1
+PackageLocale: en-US
+Publisher: Patrick R
+PublisherUrl: https://github.com/patrick-1984
+PublisherSupportUrl: https://github.com/patrick-1984/handy-tool/issues
+Author: Patrick R
+PackageName: Handy Tool
+PackageUrl: https://github.com/patrick-1984/handy-tool
+License: MIT
+LicenseUrl: https://github.com/patrick-1984/handy-tool/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Patrick R
+ShortDescription: Local speech-to-text dictation for Windows. Press a key, speak, and the words land in the field you were typing in.
+Description: |-
+  Handy Tool is a local-first dictation tool for Windows. Press a key, speak, and the text is
+  delivered into whatever field you were working in.
+
+  Transcription runs on your machine using local Whisper, Parakeet, Moonshine or SenseVoice
+  models, with GPU acceleration through Vulkan. No account is required and no audio or
+  transcript leaves the machine unless you configure a remote provider.
+
+  It also includes push-to-talk, a transcribe-and-submit mode, a keyboard typer for contexts
+  where pasting is blocked, and a window-anchoring system for delivering dictation into a
+  specific window across multiple screens or remote desktop sessions.
+
+  Handy Tool is a fork of Handy by CJ Pais, developed independently.
+Moniker: handy-tool
+Tags:
+- dictation
+- speech-recognition
+- speech-to-text
+- transcription
+- voice
+- whisper
+ReleaseNotes: |-
+  New (Windows)
+  - The window list shows a small picture of each window. When you choose a window for video capture, you now see what every open window looks like beside its name, also of windows that are covered. The small pictures are only shown in the list: they are not saved and not sent anywhere, and no yellow border appears for them.
+    General › Video capture › Choose a window…, or the camera button during a recording
+
+  Good to know
+  - Minimized windows and programs that keep their window out of pictures show a symbol instead of a picture. So does a program that hangs, if Windows cannot give a picture of it.
+  - This release has a new installer for Windows only. Nothing has changed for macOS and Linux: the files for them on this page are the unchanged packages of 2.9.0.
+  Full details in CHANGELOG.md.
+ReleaseNotesUrl: https://github.com/patrick-1984/handy-tool/releases/tag/v2.9.1
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://github.com/patrick-1984/handy-tool/blob/main/docs/README.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
