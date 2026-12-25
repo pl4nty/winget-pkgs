@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Puppet.puppet-bolt
+PackageVersion: 4.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+Commands:
+- bolt
+ProductCode: '{FED29679-188C-4185-A836-BB1BA25FC73A}'
+ReleaseDate: 2024-12-03
+AppsAndFeaturesEntries:
+- ProductCode: '{FED29679-188C-4185-A836-BB1BA25FC73A}'
+  UpgradeCode: '{5F2FFC54-3620-429C-B90E-D16E0348A1E7}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Puppet Labs\Bolt'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.puppetlabs.com/windows/puppet/puppet-bolt-4.0.0-x64.msi
+  InstallerSha256: BD203A38066212C392A52BA11C2F024E8B2508616DB1401B8D1B625C088DD3FE
+ManifestType: installer
+ManifestVersion: 1.28.0
