@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: patrick-1984.HandyTool
+PackageVersion: 2.9.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Handy Tool
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- Publisher: handy
+  ProductCode: Handy Tool
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Handy Tool'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/patrick-1984/handy-tool/releases/download/v2.9.1/Handy.Tool_2.9.1_x64-setup.exe
+  InstallerSha256: FC1198B92E9CA44B7796BA87A842FBB1B06F889FDF0E36E761E6A984E43A5397
+ManifestType: installer
+ManifestVersion: 1.28.0
