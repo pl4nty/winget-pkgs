@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MaximaTeam.Maxima
+PackageVersion: 5.50.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- wxmx
+ProductCode: maxima-5.50.0
+ReleaseDate: 2026-08-20
+AppsAndFeaturesEntries:
+- ProductCode: maxima-5.50.0
+InstallationMetadata:
+  DefaultInstallLocation: C:\maxima-5.50.0
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/maxima/files/Maxima-Windows/5.50.0-Windows/maxima-5.50.0-win64.exe/download
+  InstallerSha256: 40620BB3B1364BA22609DC751538ACC95D62F21BE18D017B4E53204CC9A271AB
+ManifestType: installer
+ManifestVersion: 1.28.0
