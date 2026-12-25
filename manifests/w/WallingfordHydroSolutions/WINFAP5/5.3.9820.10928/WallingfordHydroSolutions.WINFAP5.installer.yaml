@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WallingfordHydroSolutions.WINFAP5
+PackageVersion: 5.3.9820.10928
+InstallerType: burn
+Scope: machine
+ReleaseDate: 2026-11-20
+AppsAndFeaturesEntries:
+- ProductCode: '{19E3FD2C-B91F-406B-95D2-9F2F2AEC022B}'
+  UpgradeCode: '{EA983C6A-7798-4659-A0B0-2F290F02491A}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\FEH Software\WINFAP5'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://software.hydrosolutions.co.uk/winfap5/Winfap_Installer_5.3.9820.10928.exe
+  InstallerSha256: 38C98D00654634CA5DEBE4CF895F442730EF553101431BA69BD964CFDA7FD969
+ManifestType: installer
+ManifestVersion: 1.28.0
