@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Amazon.Redshift.ODBC.v1
+PackageVersion: 1.6.5.1013
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+Installers:
+- Architecture: x86
+  InstallerUrl: https://s3.amazonaws.com/redshift-downloads/drivers/odbc/1.4.52.1000/AmazonRedshiftODBC32-1.4.52.1000.msi
+  InstallerSha256: FCCD335DBFC0C3EE48D3AF244DFC1F32EAC29ECA4D6DFAC4AD8AD8EB8AE835D5
+  ProductCode: '{A5361400-1E8E-4005-8B2C-688E822C539A}'
+  ReleaseDate: 2022-05-05
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.4.52.1000
+    ProductCode: '{A5361400-1E8E-4005-8B2C-688E822C539A}'
+    UpgradeCode: '{13BB6832-293A-4D04-A0D8-7C6CCCE7E575}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Amazon Redshift ODBC Driver'
+- Architecture: x64
+  InstallerUrl: https://s3.amazonaws.com/redshift-downloads/drivers/odbc/1.6.5.1013/AmazonRedshiftODBC64-1.6.5.1013.msi
+  InstallerSha256: 2D95377C931FB8E8C9D378B9030093700EE69E52AE2D27410BCD86D29AF8BD01
+  ProductCode: '{C8AE8528-5F3E-4121-A2D6-8EB67E5B1E26}'
+  ReleaseDate: 2026-10-26
+  AppsAndFeaturesEntries:
+  - ProductCode: '{C8AE8528-5F3E-4121-A2D6-8EB67E5B1E26}'
+    UpgradeCode: '{2C177E1D-AC74-43A9-B68A-CE531A681C61}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Amazon Redshift ODBC Driver'
+ManifestType: installer
+ManifestVersion: 1.28.0
