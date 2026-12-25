@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AMSSoftware.Clipify
+PackageVersion: '26.0'
+PackageLocale: en-US
+Publisher: AMS Software
+PublisherUrl: https://ams-photo-software.com/
+PublisherSupportUrl: https://clipify.net/support.php
+PrivacyUrl: https://clipify.net/privacy-policy.php
+PackageName: Clipify
+PackageUrl: https://clipify.net/
+License: Freeware
+LicenseUrl: https://clipify.net/license-agreement.php
+Copyright: © AMS Software, 2003-2025
+ShortDescription: |
+  Developed for people of all skills and computers of all grades, this free software will give you everything you need to create awesome movies all by yourself.
+ReleaseNotesUrl: https://clipify.net/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
