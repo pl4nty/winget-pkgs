@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CCRMA.ChucK
+PackageVersion: 1.5.5.9
+PackageLocale: en-US
+Publisher: Stanford University CCRMA
+PackageName: ChucK
+License: GPL-2.0-only
+ShortDescription: Strongly-timed, Concurrent, and On-the-fly Music Programming Language.
+ReleaseNotesUrl: https://chuck.stanford.edu/release/VERSIONS
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
