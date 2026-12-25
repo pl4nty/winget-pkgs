@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rejetto.hfs.prerelease
+PackageVersion: 3.5.0-beta3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: hfs.exe
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rejetto/hfs/releases/download/v3.5.0-beta3/hfs-windows-x64-3.5.0-beta3.zip
+  InstallerSha256: 604B737E5513EABB6172F2CE695ACFB5E1BACAE3DB0C6D1EAA2BDF7415057D23
+ManifestType: installer
+ManifestVersion: 1.28.0
