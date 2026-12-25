@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Aureliolo.steamship
+PackageVersion: 1.3.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-24
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: steamship-1.3.0-x86_64-pc-windows-msvc\steamship.exe
+    PortableCommandAlias: steamship
+  InstallerUrl: https://github.com/Aureliolo/steamship/releases/download/v1.3.0/steamship-1.3.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 817912CBC76412EEB7E2A1DF079E31CC83CB1B2B9F450A5D14D30E3D3184B4B0
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: steamship-1.3.0-aarch64-pc-windows-msvc\steamship.exe
+    PortableCommandAlias: steamship
+  InstallerUrl: https://github.com/Aureliolo/steamship/releases/download/v1.3.0/steamship-1.3.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 03D2930B79BFC856D61749325862832206189D9506F7E057BBBEC8182CEC97F7
+ManifestType: installer
+ManifestVersion: 1.28.0
