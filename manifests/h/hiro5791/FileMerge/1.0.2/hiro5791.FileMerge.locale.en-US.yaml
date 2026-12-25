@@ -1,0 +1,83 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: hiro5791.FileMerge
+PackageVersion: 1.0.2
+PackageLocale: en-US
+Publisher: hiro5791
+PublisherUrl: https://github.com/hiro5791
+PublisherSupportUrl: https://github.com/hiro5791/FileMerge/issues
+PrivacyUrl: https://github.com/hiro5791/FileMerge/blob/main/PRIVACY.md
+Author: Hiroyura
+PackageName: TekuTeku File Merge
+PackageUrl: https://github.com/hiro5791/FileMerge
+License: MIT
+LicenseUrl: https://github.com/hiro5791/FileMerge/blob/main/LICENSE
+ShortDescription: Combine several files into one, byte for byte, without converting character encodings.
+Description: |-
+  TekuTeku File Merge combines several files into one, byte for byte, in the order you choose.
+  Nothing is decoded, re-encoded or converted, so CSV files, logs, text in any character encoding
+  and split binary files (.001, .002, ...) come out unchanged. Add files and folders by drag and
+  drop, reorder them or sort by name, date, size or path. Optional: add CRLF to files that do not
+  end with a line break, and remove the BOM from files after the first. 21 languages, light and
+  dark themes, no network access.
+Moniker: tekuteku-merge
+Tags:
+- concatenate
+- csv
+- file-joiner
+- file-merge
+- merge
+- split-files
+ReleaseNotes: |-
+  English
+  Combine multiple files into one, byte for byte. Nothing is decoded or converted.
+
+  Which file?
+  ──────────────────────────────┬───────────────┬────────────────────────────────────────────────────────────────────────────────────────────
+  File                          │For            │Notes
+  ──────────────────────────────┼───────────────┼────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-setup-x64.exe     │Most people    │Installer. Adds a Start menu entry; uninstall from Settings. No admin rights needed.
+  ──────────────────────────────┼───────────────┼────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-win-x64.zip       │No installation│Unzip and double-click the .exe. Settings stay in the same folder; nothing is left on the
+                                │               │PC.
+  ──────────────────────────────┼───────────────┼────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-win-arm64.zip     │ARM PCs        │The same for ARM (Snapdragon and others).
+  ──────────────────────────────┼───────────────┼────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-win-x64-netdep.zip│Small download │Needs the .NET Desktop Runtime 10.
+  ──────────────────────────────┴───────────────┴────────────────────────────────────────────────────────────────────────────────────────────
+  Windows 10 version 1809 or later.
+  The files are not code-signed yet, so Windows SmartScreen may show "Windows protected your PC" the first time. Choose More info → Run anyway.
+
+  Privacy
+  No network access and no telemetry. See PRIVACY.md.
+
+  Support
+  Free, and it stays free. If it helps, you can leave a tip on Ko-fi. Entirely optional; it unlocks nothing.
+
+  日本語
+  複数のファイルを、バイト単位でそのまま1つに結合します。文字コードの変換は一切行いません。
+
+  どれをダウンロードすればいい？
+  ──────────────────────────────┬────────────────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ファイル                      │向いている人                │説明
+  ──────────────────────────────┼────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-setup-x64.exe     │ほとんどの方                │インストーラー。スタートメニューに登録され、「設定」からアンインストールできます。管理者権限は不要です。
+  ──────────────────────────────┼────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-win-x64.zip       │インストールしたくない方    │展開して EXE をダブルクリックで起動します。設定は同じフォルダーに保存され、パソコンには何も残りません。
+  ──────────────────────────────┼────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-win-arm64.zip     │ARM 版 Windows の方         │上と同じもので、ARM（Snapdragon など）用です。
+  ──────────────────────────────┼────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────
+  FileMerge-*-win-x64-netdep.zip│ダウンロードを小さくしたい方│.NET デスクトップ ランタイム 10 が必要です。
+  ──────────────────────────────┴────────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows 10 バージョン 1809 以降で動きます。
+  まだコード署名をしていないため、初回に「Windows によって PC が保護されました」と表示されることがあります。詳細情報 → 実行 を選んでください。
+
+  プライバシー
+  通信もテレメトリーもありません。詳しくは PRIVACY.md をご覧ください。
+
+  寄付
+  無料で、これからも無料です。役に立ったら Ko-fi から寄付できます。寄付は任意で、寄付によって機能が増えることはありません。
+ReleaseNotesUrl: https://github.com/hiro5791/FileMerge/releases/tag/v1.0.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
