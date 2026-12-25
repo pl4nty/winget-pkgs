@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SeventhString.Transcribe
+PackageVersion: 9.70.3
+PackageLocale: en-US
+Publisher: Seventh String Software
+PrivacyUrl: https://seventhstring.com/contact/contact.html
+PackageName: Transcribe!
+License: Proprietary
+ShortDescription: Software to help transcribe recorded music
+ReleaseNotesUrl: https://www.seventhstring.com/xscribe/history.html
+Documentations:
+- DocumentLabel: FAQ
+  DocumentUrl: https://seventhstring.com/xscribe/faq.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
