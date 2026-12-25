@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: mininh.ConfiguradorWindows11
+PackageVersion: 2.0.0
+PackageLocale: es-ES
+Publisher: mininh
+PublisherUrl: https://github.com/Mininh1206
+PublisherSupportUrl: https://github.com/Mininh1206/windows-config/issues
+Author: Daniel (Mininh1206)
+PackageName: Configurador Windows 11
+PackageUrl: https://github.com/Mininh1206/windows-config
+License: MIT
+LicenseUrl: https://github.com/Mininh1206/windows-config/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Daniel (Mininh1206)
+ShortDescription: Configurador modular post-instalación de Windows 11 con 78 aplicaciones, dotfiles y optimizaciones de sistema.
+Description: |-
+  Configurador modular híbrido de Windows 11 para automatizar por completo la preparación,
+  instalación y personalización del entorno de trabajo tras una instalación limpia.
+  Incluye catálogo categorizado de más de 78 aplicaciones, inyección de dotfiles y perfiles,
+  resolución de dependencias con DAG, optimizaciones de sistema y soporte multidisco.
+Moniker: configurador
+Tags:
+- automation
+- configurator
+- dotfiles
+- post-install
+- powershell
+- setup
+- windows11
+ReleaseNotes: |-
+  Highlights in v2.0.0
+  - Complete modular refactor under Clean-TDD standards (0 clean-code audit errors, 88/88 tests passing, 80.1% coverage).
+  - Security hardening: path-traversal guards, Zip-Slip protection, PowerShell single-quote escaping, and env-var hook execution.
+  - Native Win32 GlobalMemoryStatusEx diagnostics replacing deprecated wmic.
+  - Structured key=value logging and injectable ConsoleWriter across CLI/TUI.
+  - Full English codebase, logs, comments, and TUI.
+  - Pruned duplicate project skills after promoting reusable ones to global.
+ReleaseNotesUrl: https://github.com/Mininh1206/windows-config/releases/tag/v2.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
