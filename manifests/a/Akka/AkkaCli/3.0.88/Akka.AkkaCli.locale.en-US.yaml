@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Akka.AkkaCli
+PackageVersion: 3.0.88
+PackageLocale: en-US
+Publisher: Akka
+PublisherUrl: https://akka.io/
+PackageName: Akka CLI
+PackageUrl: https://doc.akka.io/akka-cli/index.html
+License: Business Source License 1.1
+ShortDescription: CLI for building and deploying Akka applications
+ReleaseNotesUrl: https://doc.akka.io/reference/release-notes.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
