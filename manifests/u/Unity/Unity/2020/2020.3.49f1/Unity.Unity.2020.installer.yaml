@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Unity.Unity.2020
+PackageVersion: 2020.3.49f1
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+FileExtensions:
+- unity
+- unitypackage
+ProductCode: Unity 2020.3.48f1
+ReleaseDate: 2025-09-29
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Unity 2020.3.49f1'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.unity3d.com/download_unity/18249dd5551b/Windows64EditorInstaller/UnitySetup64-2020.3.49f1.exe
+  InstallerSha256: DF96724478E1E54C5AC8490EE284E8E8A88541B4CAA0EF7C7D13C7031DEE2740
+ManifestType: installer
+ManifestVersion: 1.28.0
