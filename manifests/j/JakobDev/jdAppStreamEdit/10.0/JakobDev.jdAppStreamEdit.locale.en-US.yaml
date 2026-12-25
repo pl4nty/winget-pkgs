@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JakobDev.jdAppStreamEdit
+PackageVersion: '10.0'
+PackageLocale: en-US
+Publisher: JakobDev
+Author: JakobDev
+PackageName: jdAppStreamEdit
+PackageUrl: https://jakobdev.codeberg.page/work/app/jdAppStreamEdit
+License: GNU GPLv3
+LicenseUrl: https://codeberg.org/JakobDev/jdAppStreamEdit/src/tag/9.2/LICENSE
+Copyright: Copyright (c) 2022-2024 JakobDev
+ShortDescription: A graphical Program to create and edit AppStream files
+Tags:
+- appstream
+- freedesktop
+ReleaseNotesUrl: https://codeberg.org/JakobDev/jdAppStreamEdit/releases/tag/10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
