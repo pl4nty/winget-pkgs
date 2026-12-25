@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DonislawDev.TestingFilesGenerator
+PackageVersion: 1.0.0
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/donislawdev/TestingFilesGenerator/releases/download/v1.0.0/tfg-setup_1.0.0_windows_amd64.msi
+  InstallerSha256: 31C5076B5F36E3A95199C43EE7437C6A2B950297E9DE191E602104FE20DABF5B
+  ProductCode: '{43647DC4-4ACB-4C0F-8FCC-0E7EC89377EA}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{43647DC4-4ACB-4C0F-8FCC-0E7EC89377EA}'
+    UpgradeCode: '{7DB637B7-3BEB-4FBD-BE84-60822854AA2F}'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Testing Files Generator'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: tfg-gui.exe
+  InstallerUrl: https://github.com/donislawdev/TestingFilesGenerator/releases/download/v1.0.0/tfg-gui_1.0.0_windows_amd64.zip
+  InstallerSha256: C89F5DF0F13B5AC5D0A4DBF3D18F8374B4D9C494E1C3251B226B28CECC15B031
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0
