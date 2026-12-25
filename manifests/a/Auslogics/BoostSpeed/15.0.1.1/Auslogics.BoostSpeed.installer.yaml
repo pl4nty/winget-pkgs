@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.BoostSpeed
-PackageVersion: 14.2.0.6
+PackageVersion: 15.0.1.1
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,9 +11,9 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: '{7216871F-869E-437C-B9BF-2A13F2DCE63F}_is1'
-ReleaseDate: 2026-05-01
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
-- DisplayName: Auslogics BoostSpeed 14
+- DisplayName: Auslogics BoostSpeed 15
   Publisher: Auslogics Labs Pty Ltd
   ProductCode: '{7216871F-869E-437C-B9BF-2A13F2DCE63F}_is1'
 ElevationRequirement: elevatesSelf
@@ -22,6 +22,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloads.auslogics.com/en/boost-speed/auslogics-boost-speed-setup.exe
-  InstallerSha256: 20C14DDCE874154C2F8B625ADA7C2A4794EF4FB11552F1E45B7CF6BF8493DD47
+  InstallerSha256: E762424B4E23CE6494B5CF445701E01B7071654303FEEEB1462DC5524E92D667
 ManifestType: installer
 ManifestVersion: 1.28.0
