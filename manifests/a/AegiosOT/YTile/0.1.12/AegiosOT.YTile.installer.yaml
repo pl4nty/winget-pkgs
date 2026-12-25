@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AegiosOT.YTile
+PackageVersion: 0.1.12
+MinimumOSVersion: 10.0.19041.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ykeys.exe
+  PortableCommandAlias: ykeys
+- RelativeFilePath: ytile.exe
+  PortableCommandAlias: ytile
+- RelativeFilePath: ytiled.exe
+  PortableCommandAlias: ytiled
+Commands:
+- ykeys
+- ytile
+- ytiled
+ReleaseDate: 2026-09-01
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/NineFiveB/YTile/releases/download/v0.1.12/ytile-0.1.12-win-x64.zip
+  InstallerSha256: CF61F1C2F1E18BF1B8A14074299BA70FBCB109FC33B6B2A881A683A4DB486EA4
+ManifestType: installer
+ManifestVersion: 1.28.0
