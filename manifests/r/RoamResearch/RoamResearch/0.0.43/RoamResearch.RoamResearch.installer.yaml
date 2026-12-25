@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RoamResearch.RoamResearch
+PackageVersion: 0.0.43
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: f224ac16-50b2-5913-b148-e0054b8f4dd6
+ReleaseDate: 2026-11-18
+AppsAndFeaturesEntries:
+- ProductCode: f224ac16-50b2-5913-b148-e0054b8f4dd6
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\roam-research'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://roam-electron-deploy.s3.us-east-2.amazonaws.com/Roam%20Research%20Setup%200.0.43.exe
+  InstallerSha256: 2DE403059E31E4F89FD72AB64F3BC6B7F0FFF976E1ABDEED5698F8468D8EFA0D
+ManifestType: installer
+ManifestVersion: 1.28.0
