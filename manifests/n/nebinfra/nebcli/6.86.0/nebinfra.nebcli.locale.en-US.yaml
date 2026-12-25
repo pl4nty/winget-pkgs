@@ -1,0 +1,81 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 6.86.0
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebcli-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebCLI
+PackageUrl: https://docs.nebcore.ai/nebcli
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+ShortDescription: Command-line tool for the NebCore platform that brokers short-lived cloud, cluster, and code-host credentials.
+Description: NebCLI is the single command-line tool for working with the NebCore platform from your terminal. You sign in once, and NebCLI then hands short-lived credentials to the standard tools you already use, including aws, kubectl, helm, and git. It never creates or stores a long-lived secret. When a task needs cloud, cluster, registry, or code-host access, NebCLI requests a short-lived credential, writes it where the matching standard tool already looks, and steps aside. NebCLI also validates Helm charts against platform rules before they merge, sets up and inspects clusters from a written description, and runs a self-check that diagnoses sign-in and connectivity problems.
+Moniker: nebcli
+Tags:
+- aws
+- cli
+- credentials
+- developer-tools
+- devops
+- helm
+- kubernetes
+- nebcore
+ReleaseNotes: |-
+  Features
+  - nebcli cluster token --breakglass now mints an emergency session on every cluster and ignores --region.
+  - NEBCORE_CLUSTER_TIER=breakglass with NEBCORE_CLUSTER_JUSTIFICATION now takes kubectl into that emergency session on every cluster.
+  - nebcli admin bootstrap and nebcli admin crossplane migrate now accept --tier breakglass with NEBCORE_CLUSTER_JUSTIFICATION set.
+  - The API server audit log of an on-premises control-plane host now names every exec and attach in a system pod, whoever makes it, with the full request address and so the command of an exec, but without the input and output of the session.
+  - A cluster node now goes on with a requested Kubernetes upgrade by itself, and its own patch reboot waits until the upgrade has ended.
+
+  Bug Fixes
+  - A chart check now reports a template it could not read, and loading custom resource files stops at one, instead of passing over it.
+  - A kubeconfig or image cache certificate authority file that is a link into another folder is read where the link leads, and a cluster bring-up changes that file and keeps the link.
+  - Commands that write chart versions, admission labels or rendered templates into your repository refuse a file that is a link out of its folder.
+  - The add-on maps check now refuses an application set that creates an application's namespace without the labels its access rules match.
+  - The application sets written at bootstrap now label the namespaces that hold each platform application's settings.
+  - nebcli helm addon-maps now writes and checks the files with the generator version the GitOps repository records, so a newer nebcli no longer reports files as changed when their sources did not change; it needs go on the PATH.
+  - Bootstrapping a management cluster now also allows the cluster-wide resources of the platform's add-ons in their project, so no list has to be kept by hand.
+  - Bootstrapping a management cluster now admits the platform operator in the project that holds its application, so the operator installs in the first run.
+  - A resumed on-prem cluster stand-up leaves Calico as it is once Argo CD delivers it, and a first install records the applied fields so a later Calico release removes the ones it dropped.
+  - Setting up a node or its safeguards no longer switches the kernel's memory defragmentation mode on while the host runs; it takes effect at the next boot, and the result says so.
+  - That the memory defragmentation mode takes effect at the next boot has not yet been confirmed on a restarted machine.
+  - nebcli github publish on a workstation now fetches origin first and leaves every commit that is already on a branch there as it is, so a branch stacked on another open branch keeps that branch's commits instead of publishing copies of them.
+  - nebcli github publish no longer counts commits that are already on a branch of origin toward its bound of 100 commits.
+  - nebcli github publish on a workstation refuses to replace a branch head on GitHub that the local branch never held, unless --expected-head names it.
+  - nebcli github publish in a platform run sends all file contents of a branch compressed in one upload, so a branch with large files publishes over a slow line.
+  - nebcli github publish no longer refuses a branch for the number of its binary files.
+  - The first hourly host check after this update restarts the Kubernetes API server of each on-premises control-plane host once, for about a minute, so that its audit log also covers every new or changed role binding.
+  - The host's daily rootkit scan now skips a container that is removed while it runs, instead of failing as an incomplete scan.
+  - After a boot, the first host safeguards run no longer makes systemd load every unit again when no unit file changed since the boot.
+  - The hourly host safeguards run, and a rerun of any host step, enables a service or timer only when it is not enabled, so on a busy node systemd no longer stops starting and stopping containers while it loads every unit again.
+  - nebcli host safeguards now also stops and disables the cups-browsed service of the cups snap, which would set up printers announced on the local network once the host's own CUPS is removed.
+  - Host safeguards now gives the host's system services a higher CPU weight, so the kubelet and the container runtime keep answering while the node's pods use every CPU.
+  - The private folder check and the retrieve tool now find NebGuard's files in your home folder only, so a setting in an opened project can no longer point them at another folder.
+  - Whether an organization is licensed on this machine is now read from your home folder only, also after an isolated sign-in.
+  - nebcli workspace add, switch and remove, app submit and github publish no longer fail when another git command updates the same clone at the same moment.
+  - Where nebcli downloads Helm itself, it now installs Helm 4.3.3, which fixes seven security advisories.
+  - Where nebcli downloads kubectl, kind and jq itself, it now installs kubectl 1.37.4, kind 0.33.0 and jq 1.8.2, which fix known security holes of the older versions.
+  - When the platform refuses a request, nebcli now reads the reason from the platform's current answer format; against a platform that is not updated yet, some commands show only the HTTP error until it is.
+  - The on-premises host check probes the chart registry named in its environment, and its report says so when none is named.
+  - The nebcli container image now runs as an unprivileged user instead of root.
+  - Helm validate catalog-completeness accepts a meta Component without a project-slug when it carries a source link.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebcli-dist/releases/tag/v6.86.0
+Documentations:
+- DocumentLabel: Authentication
+  DocumentUrl: https://docs.nebcore.ai/nebcli/authentication
+- DocumentLabel: Commands
+  DocumentUrl: https://docs.nebcore.ai/nebcli/commands
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebcli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
