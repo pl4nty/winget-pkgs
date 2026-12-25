@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AnyTXT.AnyTXTSearcher
+PackageVersion: 1.3.3822
+InstallerType: inno
+Scope: machine
+ProductCode: '{A83692D5-3E9B-4E95-9E7E-B5DF7536C09D}_is1'
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- Publisher: CBEWIN
+  ProductCode: '{A83692D5-3E9B-4E95-9E7E-B5DF7536C09D}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/anytxt/files/Anytxt_1.3.3822_Windows_X86_32.exe/download
+  InstallerSha256: A2A02C687332E2F9ED38C4E3040297F43E7CB9732FC0A2BA7D6D76697F9B8F57
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Anytxt Searcher'
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/anytxt/files/Anytxt_1.3.3822_Windows_X86_64.exe/download
+  InstallerSha256: 035D505A37159A81CFA7DDC9371AF19060FFA8116927D4CFA56E91B7B7D49A92
+ManifestType: installer
+ManifestVersion: 1.28.0
