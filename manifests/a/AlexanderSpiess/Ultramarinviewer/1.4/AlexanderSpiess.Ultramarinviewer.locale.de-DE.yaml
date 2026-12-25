@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AlexanderSpiess.Ultramarinviewer
+PackageVersion: '1.4'
+PackageLocale: de-DE
+Publisher: Alexander Spieß
+PublisherUrl: https://www.ultramarinviewer.de/
+PackageName: Ultramarin eRechnung Viewer
+PackageUrl: https://www.ultramarinviewer.de/
+License: CC-BY-ND 4.0
+LicenseUrl: https://www.ultramarinviewer.de/lizenz/
+ShortDescription: Ultramarinviewer ist eine Software zur Darstellung von XRechnung Dokumenten unter Windows
+ReleaseNotesUrl: https://www.ultramarinviewer.de/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
