@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Soheilous.GenLauncher
+PackageVersion: 0.1.15
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: GenLauncher
+ReleaseDate: 2026-10-18
+AppsAndFeaturesEntries:
+- Publisher: GenLauncher
+  ProductCode: GenLauncher
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\GenLauncher'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/soheilous/GenLauncher/releases/download/v0.1.15/GenLauncher_0.1.15_x64-setup.exe
+  InstallerSha256: 1E614D004232B248066D21C660B6BF00961AD9B94B722BF8F69F5EB0F6A6477A
+ManifestType: installer
+ManifestVersion: 1.28.0
