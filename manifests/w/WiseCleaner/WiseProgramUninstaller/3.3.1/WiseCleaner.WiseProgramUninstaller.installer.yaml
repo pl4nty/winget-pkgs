@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WiseCleaner.WiseProgramUninstaller
+PackageVersion: 3.3.1
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Wise Program Uninstaller_is1
+ReleaseDate: 2026-10-20
+AppsAndFeaturesEntries:
+- Publisher: WiseCleaner Technology Co., Ltd.
+  ProductCode: Wise Program Uninstaller_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Wise\Wise Program Uninstaller'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.wisecleaner.com/soft/WPUSetup_3.3.1.277.exe
+  InstallerSha256: B67C857236999BD36F546FE0323833662ED3DF89E06C974B48E9A4F99C2A056D
+ManifestType: installer
+ManifestVersion: 1.28.0
