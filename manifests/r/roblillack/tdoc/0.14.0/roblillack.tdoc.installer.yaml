@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: roblillack.tdoc
+PackageVersion: 0.14.0
+InstallerType: portable
+Commands:
+- tdoc
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/roblillack/tdoc/releases/download/v0.14.0/tdoc-windows-x86_64.exe
+  InstallerSha256: 1A3753FF6CAE57F58B699C63AD2A72CA20F49FCB7F4C6D6BCA719760DBC46178
+- Architecture: arm64
+  InstallerUrl: https://github.com/roblillack/tdoc/releases/download/v0.14.0/tdoc-windows-aarch64.exe
+  InstallerSha256: 475ACCADC89D5F8265036C3719E2728A7BA24C7372B1FD1236835AF7AD022333
+ManifestType: installer
+ManifestVersion: 1.28.0
