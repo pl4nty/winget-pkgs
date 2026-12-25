@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: xronocode.Mark
+PackageVersion: 2.9.3
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+ProductCode: Mark
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- ProductCode: Mark
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Mark'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/xronocode/mark/releases/download/v2.9.3/Mark_2.9.3_x64-setup.exe
+  InstallerSha256: 439F2B60454C3E6E9953D12A9FB6817F997FBE0E35FC1C55E1501300040177B5
+ManifestType: installer
+ManifestVersion: 1.28.0
