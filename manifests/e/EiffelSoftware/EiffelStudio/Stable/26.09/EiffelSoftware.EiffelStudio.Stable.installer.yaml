@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EiffelSoftware.EiffelStudio.Stable
+PackageVersion: '26.09'
+InstallerType: wix
+Scope: machine
+ProductCode: '{3A34B9BA-A8A9-4B16-B753-6280BA13763C}'
+ReleaseDate: 2026-11-02
+AppsAndFeaturesEntries:
+- ProductCode: '{3A34B9BA-A8A9-4B16-B753-6280BA13763C}'
+  UpgradeCode: '{B040D1B2-0499-4A77-A41B-DE4F363AE6E2}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Eiffel Software\EiffelStudio 26.09 Standard'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.eiffel.com/cdn/EiffelStudio/26.09/99100/Eiffel_26.09_rev_99100-win64.msi
+  InstallerSha256: 381E95D5F41FF9F0118BD984078A8A55CC863CF39306F3104A0D26B6CDCAB220
+ManifestType: installer
+ManifestVersion: 1.28.0
