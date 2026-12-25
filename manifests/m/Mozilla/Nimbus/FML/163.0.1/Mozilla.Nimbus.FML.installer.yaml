@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.Nimbus.FML
+PackageVersion: 163.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: x86_64-pc-windows-gnu\release\nimbus-fml.exe
+  PortableCommandAlias: nimbusfml
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://archive.mozilla.org/pub/app-services/releases/163.0.1/nimbus-fml.zip
+  InstallerSha256: E7E71BFB5198CF601F1C5773461247F729FA0666C9D44835AB47D0F0BB5DE05C
+ManifestType: installer
+ManifestVersion: 1.28.0
