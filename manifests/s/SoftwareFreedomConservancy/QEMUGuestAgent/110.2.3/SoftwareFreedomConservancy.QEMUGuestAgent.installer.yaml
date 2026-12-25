@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftwareFreedomConservancy.QEMUGuestAgent
+PackageVersion: 110.2.3
+InstallerType: wix
+Scope: machine
+ReleaseDate: 2026-08-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-qemu-ga/qemu-ga-win-110.2.3-2.el10/qemu-ga-i386.msi
+  InstallerSha256: A25FCF64A25D8C745F47897DDFAD66CC05768C3EDE953B3F74C789D5D391CBF2
+  ProductCode: '{47F480AD-7508-46EC-A668-CE7FFF561AAB}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{47F480AD-7508-46EC-A668-CE7FFF561AAB}'
+    UpgradeCode: '{EB6B8302-C06E-4BEC-ADAC-932C68A3A98D}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Qemu-ga'
+- Architecture: x64
+  InstallerUrl: https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-qemu-ga/qemu-ga-win-110.2.3-2.el10/qemu-ga-x86_64.msi
+  InstallerSha256: 19DCF8ABC30F70C2EB6E87282601FD0476E4E0B19936F63D9C80BE30DB0796ED
+  ProductCode: '{CF3894FA-EA82-4917-A8E9-4C1C8E123AAF}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{CF3894FA-EA82-4917-A8E9-4C1C8E123AAF}'
+    UpgradeCode: '{EB6B8302-C06E-4BEC-ADAC-932C68A3A98D}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Qemu-ga'
+ManifestType: installer
+ManifestVersion: 1.28.0
