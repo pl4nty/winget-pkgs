@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sodiraSDR.sodiraSDR
+PackageVersion: 0.100.53
+PackageLocale: en-US
+Publisher: sodiraSDR
+PublisherUrl: https://www.sodirasdr.de/
+PublisherSupportUrl: https://www.sodirasdr.de/
+Author: sodiraSDR
+PackageName: sodiraSDR
+PackageUrl: https://www.sodirasdr.de/
+License: Freeware
+ShortDescription: Software Defined Radio (SDR) for analog and digital modulation types.
+Moniker: sodirasdr
+Tags:
+- am-radio
+- dfc77
+- digital-radio-mondiale
+- fm-radio
+- nfm-radio
+- spectograms
+- spectrum-tuning
+- wfm-radio
+ReleaseNotesUrl: https://www.sodirasdr.de/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
