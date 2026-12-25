@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jamesbowden.qws
+PackageVersion: '1.57'
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+FileExtensions:
+- mid
+ProductCode: QWS
+ReleaseDate: 2022-06-02
+AppsAndFeaturesEntries:
+- ProductCode: QWS
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\QWS'
+Installers:
+- Architecture: x64
+  InstallerUrl: http://www.andrelouis.com/qws/pub/qws157.exe
+  InstallerSha256: AB2F223525DB001FBC3DF2306325560DA70B626150D5D78502EE91CC7AB820DF
+ManifestType: installer
+ManifestVersion: 1.28.0
