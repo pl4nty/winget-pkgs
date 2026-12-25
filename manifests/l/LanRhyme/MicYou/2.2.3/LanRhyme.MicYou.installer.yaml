@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LanRhyme.MicYou
+PackageVersion: 2.2.3
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{C8E6D8A6-3A1B-4E38-B76B-C9DB2A0058C0}_is1'
+ReleaseDate: 2026-11-21
+AppsAndFeaturesEntries:
+- ProductCode: '{C8E6D8A6-3A1B-4E38-B76B-C9DB2A0058C0}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MicYou'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/MicYou-Dev/MicYou/releases/download/v2.2.3/MicYou-Win-2.2.3-installer.exe
+  InstallerSha256: A7203462CB29E5565B16E9664EDF61A6CC0F1108ED84057E067690F02AEA7F0E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/MicYou-Dev/MicYou/releases/download/v2.2.3/MicYou-Win-2.2.3-installer.exe
+  InstallerSha256: A7203462CB29E5565B16E9664EDF61A6CC0F1108ED84057E067690F02AEA7F0E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
