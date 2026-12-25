@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MaxDiesel.UnrealCommander.Beta
+PackageVersion: 4.2.1.1705
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-03-02
+Installers:
+- Architecture: x86
+  InstallerType: msi
+  InstallerUrl: https://x-diesel.com/download/uncomsetup.msi
+  InstallerSha256: AF00240489FD5EE20FFEF485642D88E6C303B84518E225AD434E3B51A9F5DA84
+  ProductCode: '{D947E662-5240-3D35-9024-86E5407DA88D}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 4.21.1705
+    ProductCode: '{D947E662-5240-3D35-9024-86E5407DA88D}'
+    UpgradeCode: '{8A30A03C-939A-450E-9203-741B45E733DC}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Unreal Commander'
+- Architecture: x86
+  InstallerType: inno
+  InstallerUrl: https://x-diesel.com/download/uncomsetup.exe?32
+  InstallerSha256: BE7E8D93D4BB6F821FC35E12B953C26A1ED25299E2CDDCE1DE3B7EB86DB06B9F
+- Architecture: x64
+  InstallerType: msi
+  InstallerUrl: https://x-diesel.com/download/uncomsetup.msi
+  InstallerSha256: AF00240489FD5EE20FFEF485642D88E6C303B84518E225AD434E3B51A9F5DA84
+  ProductCode: '{D947E662-5240-3D35-9024-86E5407DA88D}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 4.21.1705
+    ProductCode: '{D947E662-5240-3D35-9024-86E5407DA88D}'
+    UpgradeCode: '{8A30A03C-939A-450E-9203-741B45E733DC}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Unreal Commander'
+- Architecture: x64
+  InstallerType: inno
+  InstallerUrl: https://x-diesel.com/download/uncomsetup.exe?64
+  InstallerSha256: BE7E8D93D4BB6F821FC35E12B953C26A1ED25299E2CDDCE1DE3B7EB86DB06B9F
+ManifestType: installer
+ManifestVersion: 1.28.0
