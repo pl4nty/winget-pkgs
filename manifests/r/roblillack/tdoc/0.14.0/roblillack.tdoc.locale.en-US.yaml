@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: roblillack.tdoc
+PackageVersion: 0.14.0
+PackageLocale: en-US
+Publisher: Rob Lillack
+PublisherUrl: https://github.com/roblillack
+PublisherSupportUrl: https://github.com/roblillack/tdoc/issues
+Author: Rob Lillack
+PackageName: tdoc
+PackageUrl: https://github.com/roblillack/tdoc
+License: MIT
+LicenseUrl: https://github.com/roblillack/tdoc/blob/main/LICENSE
+Copyright: Copyright (c) 2025-2026 Robert Lillack
+CopyrightUrl: https://github.com/roblillack/tdoc/blob/main/LICENSE
+ShortDescription: Command-line tool for reading, rendering, and converting text documents across Markdown, HTML, Gemini, and FTML.
+Description: |-
+  tdoc is a single binary for viewing and converting Markdown, HTML, Gemini, and FTML documents.
+  Point it at a file, a URL, or stdin and it renders the content as richly styled terminal output
+  with a built-in pager, or converts it from one format into another. Every supported format is
+  parsed into a single in-memory document tree, so anything tdoc can read it can also render and
+  re-emit in any other format it knows. A --watch mode re-renders or regenerates output whenever
+  the input file changes.
+Moniker: tdoc
+Tags:
+- cli
+- converter
+- ftml
+- gemini
+- gemtext
+- html
+- markdown
+- pager
+- rust
+- terminal
+ReleaseNotes: |-
+  What's Changed
+  - Read alerts of other programs in HTML, and write them like GitHub does by @roblillack in #80
+  - Terminal: Keep non-breaking spaces at the start of lines by @roblillack in #78
+  - HTML: Read locked blocks, and keep the source of split quotes by @roblillack in #79
+  - Update pulldown-cmark to 0.13.6 by @roblillack in #81
+  - Update asciidoc-parser to 0.34 by @roblillack in #82
+  - Update reqwest to 0.13, and use aws-lc-rs for TLS by @roblillack in #83
+  - Update the remaining dependencies by @roblillack in #84
+ReleaseNotesUrl: https://github.com/roblillack/tdoc/releases/tag/v0.14.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
