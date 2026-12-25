@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Dec/18
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.TotalMailConverter
-PackageVersion: 6.2.0.264
+PackageVersion: 6.2.0.266
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,13 +11,13 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: Total Mail Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-22
 AppsAndFeaturesEntries:
 - ProductCode: Total Mail Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/TotalMailConverter.exe
-  InstallerSha256: D986CED26FB86ED1D012C4DF9EAC85A3C8263BA4B3D43F23836A0C3FBC3EE7CC
+  InstallerSha256: 78FAE5EE754E4058554591BF2D75CBE3E6E89C4F64E139C7437BFB376A08A81A
 ManifestType: installer
 ManifestVersion: 1.28.0
