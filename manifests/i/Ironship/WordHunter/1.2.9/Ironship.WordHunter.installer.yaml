@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ironship.WordHunter
+PackageVersion: 1.2.9
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: WordHunter
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: WordHunter
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Word Hunter'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Ironship/WordHunter/releases/download/WordHunter1.2.9/Word.Hunter.Setup.exe
+  InstallerSha256: 4552EC2CBE0D3215E12A6510DD8398DF7BDF2B4D7EA56B9CD90829155483FEDF
+ManifestType: installer
+ManifestVersion: 1.28.0
