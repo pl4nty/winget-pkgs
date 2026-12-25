@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.36.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: usage-windows\usage.exe
+  PortableCommandAlias: usage
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/aqua5230/usage/releases/download/v0.36.2/usage-windows.zip
+  InstallerSha256: B2FF204AA9FFEF042E755F98636163D61F681BD5723343B1CC4EBB3B9D3831FC
+ManifestType: installer
+ManifestVersion: 1.28.0

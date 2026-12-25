@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.36.2
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Changed
+  - The Maple Dusk panel is redrawn, with a train on the sea and hills of red maples. The sky follows your local time, with a full moon and the Milky Way at night. Each AI has a branch, and its bright leaves are the quota you have left. When an AI starts working, the train leaves the station in that AI's color. From 80% used, a railway crossing light flashes next to the number. A ninja and a princess hop between the branches, the jetty and the boat, and sometimes a villain comes after her.
+  - Whales, manta rays, sea turtles and a diver now swim through the Midnight Aquarium panel. They pass behind the cards, and schools of small fish swim around the whale. The water gets darker as you use more quota. When a quota refills, the light comes back and a mother whale swims by with her calf. With Reduce Motion on, you only see the seabed and the jellyfish.
+
+  Fixed
+  These went wrong in older versions and are fixed once you update.
+  - Panels you leave open no longer turn choppy. In older versions, 30 seconds after you moved the pointer away, panels such as Sky Lanterns dropped to one frame a second and looked frozen. The animation now runs for 5 minutes, then stops to save power. Move the pointer back and it starts again. The numbers update either way (#613).
+  - usage gives back the memory it needs for its daily check. Once a day it reads your last 7 days of Claude Code conversations to prepare the health reminders. Older versions kept that memory until you restarted the app: about 565 MB on a Mac with a lot of history.
+  - Fighters in the Black Hole panel don't get stuck in front of the numbers. This could happen when the animation paused.
+  - The percentage in Midnight Aquarium stops being red after a quota refills. Once it had passed 80%, older versions left it red.
+
+  Small fixes
+  - After you use a Codex usage reset, the weekly row says "Resets in 6d 9h" instead of "Next in 6d 9h". It adds the date and time if they fit.
+  - If you only use Antigravity, the yearly section of the report only lists your numbers. It used to name Claude as the winner.
+  - Hiding project names in a shared report leaves dates and numbers alone. A project with a name like "2" used to break them.
+  - Removed a doubled "on" from a heading in the English report.
+
+  繁體中文
+
+  變更
+  - 楓紅暮色面板重畫了，海上有電車，對岸是整片楓樹山。 天色跟著你那邊的時間走，晚上有滿月和銀河。每家 AI 有一根樹枝，亮的葉子就是還剩的額度。AI 開始工作，電車會換上那一家的顏色出站。用到 80%，數字旁邊的平交道警示燈會閃。忍者和公主在樹枝、碼頭和小船之間跳來跳去，偶爾有壞人來抓公主。
+  - 午夜水族箱裡，鯨魚、魟魚、海龜和潛水員會游過去。 他們從卡片後面經過，小魚群遇到鯨魚會繞開。額度用得越多，海水越暗。額度補滿時，光會回來，鯨魚媽媽也會帶著寶寶游過。開了「減少動態效果」，就只看得到海底和水母。
+
+  修正
+  這些是舊版會出的錯，更新後就好了。
+  - 面板開著不關，動畫也一樣順。 舊版在滑鼠離開 30 秒後，天燈這類面板每秒只動一格，看起來像當機。現在會先動 5 分鐘，再停下來省電，滑鼠移回去就繼續動。不管有沒有停，數字都會更新（#613）。
+  - usage 每天檢查完紀錄，會把記憶體還給電腦。 它每天讀一次最近 7 天的 Claude Code 對話，用來準備健檢提醒。舊版讀完還一直佔著，要重開才會降，我們在一台紀錄很多的 Mac 上量到約 565 MB。
+  - 黑洞面板的戰機，不會停在數字前面擋住視線。 舊版的動畫一暫停，就可能卡在那裡。
+  - 午夜水族箱的額度補滿後，百分比會從紅色變回來。 舊版只要超過 80%，就一直是紅的。
+
+  小修正
+  - 用了 Codex 重置券之後，「本週」那列會寫「重置 6天 9小時」，不再寫「下次 6天 9小時」。放得下的話，也會寫日期和時間。
+  - 只用 Antigravity 的人，報告的年度區塊只列自己的數字。舊版會說 Claude 勝出。
+  - 分享報告時隱藏專案名稱，日期和數字會維持原樣。舊版遇到「2」這種專案名稱，會連數字一起改掉。
+  - 修掉英文報告標題裡重複的「on」。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.36.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
