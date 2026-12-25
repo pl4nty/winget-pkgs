@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VibeBrains.VibeIDE
+PackageVersion: 1.33.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /NORESTART /MERGETASKS=!runcode
+  SilentWithProgress: /SILENT /NORESTART /MERGETASKS=!runcode
+UpgradeBehavior: install
+ReleaseDate: 2026-12-25
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\VibeIDE'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/VibeBrains/VibeIDE/releases/download/v1.33.0/VibeIDESetup.exe
+  InstallerSha256: 2053DCA55636AE9DB11620A8913AC54FE9CC00B8B20A3084A9811A1C53984A67
+  ProductCode: '{C2A6E4B8-9012-4F5A-9C3D-7E1B0A8F6D42}_is1'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.133.0
+    ProductCode: '{C2A6E4B8-9012-4F5A-9C3D-7E1B0A8F6D42}_is1'
+- Architecture: arm64
+  InstallerUrl: https://github.com/VibeBrains/VibeIDE/releases/download/v1.33.0/VibeIDESetup-arm64.exe
+  InstallerSha256: 296082E2BA3242E615B0920C806C34D3A5250448DFF38CC892854BCB909B55D1
+  ProductCode: '{D3B7F5C9-0123-406B-AE4E-8F2C1B9A7E530}_is1'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 1.133.0
+    ProductCode: '{D3B7F5C9-0123-406B-AE4E-8F2C1B9A7E530}_is1'
+ManifestType: installer
+ManifestVersion: 1.28.0
