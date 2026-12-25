@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ElectronicTeam.VirtualSerialPortDriver
+PackageVersion: 11.0.1096
+PackageLocale: en-US
+Publisher: Electronic Team, Inc.
+PublisherUrl: https://www.eltima.com/
+Author: Electronic Team, Inc.
+PackageName: Virtual Serial Port Driver
+PackageUrl: https://www.eltima.com/products/vspdxp/
+License: Proprietary
+Copyright: © 2023 Electronic Team, Inc. All rights reserved.
+ShortDescription: Create pairs of virtual COM ports linked by virtual null-modem cable
+Tags:
+- com
+- port
+- serial
+- sershare.inf
+- spbus.inf
+- virtual
+PurchaseUrl: https://www.eltima.com/purchase/vspdxp/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
