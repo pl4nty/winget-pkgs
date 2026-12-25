@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BRL-CAD.brlcad
+PackageVersion: 7.42.2
+Scope: machine
+ReleaseDate: 2026-04-19
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  InstallerUrl: https://github.com/BRL-CAD/brlcad/releases/download/rel-7-42-2/BRL-CAD_7.42.2_win64.exe
+  InstallerSha256: B8E028F29C257AC6CCDADFB6FFE9E93FCFCF261B775285D5189D416C5614FBA2
+  ProductCode: BRL-CAD 7.42.2 win64
+  AppsAndFeaturesEntries:
+  - ProductCode: BRL-CAD 7.42.2 win64
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\BRL-CAD 7.42.2'
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/BRL-CAD/brlcad/releases/download/rel-7-42-2/BRL-CAD_7.42.2_win64.msi
+  InstallerSha256: 562618427D308F1707130A3DE49C07A06E388C77D660C61EAD5D782C53326908
+  InstallerSwitches:
+    InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+  ProductCode: '{48B492AD-7B30-4898-AD03-BA6C19180DCD}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{48B492AD-7B30-4898-AD03-BA6C19180DCD}'
+    UpgradeCode: '{B0F27D02-B67A-4294-80A4-B30CDF6B183C}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\BRLCAD 7.42.2'
+ManifestType: installer
+ManifestVersion: 1.28.0
