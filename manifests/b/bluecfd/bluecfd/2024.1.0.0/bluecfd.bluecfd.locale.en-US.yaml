@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: bluecfd.bluecfd
+PackageVersion: 2024.1.0.0
+PackageLocale: en-US
+Publisher: FSD blueCAPE Lda
+PublisherUrl: https://bluecfd.github.io/Core/
+PublisherSupportUrl: https://github.com/blueCFD/Core/issues
+Author: FSD blueCAPE Lda
+PackageName: blueCFD-Core
+PackageUrl: http://bluecfd.github.io/
+License: GPL
+Copyright: © FSD blueCAPE Lda 2016-2021.
+ShortDescription: blueCFD-Core is an open source project provided by FSD blueCAPE Lda.This project provides source code and high quality builds of OpenFOAM? technology and related open source projects, as unofficial ports for up-to-date 64 bit Windows 7 to 10.
+Moniker: bluecfd-core
+Tags:
+- c
+- cfd
+- fluid-simulation
+- openfoam
+ReleaseNotes: |-
+  Release notes for blueCFD-Core 2024-1
+  Installers provided:
+  - blueCFD-Core-2024-1-win64-setup.exe - SHA1: 87a16cd49ba891c9a5ff24d6c24b832e44f6cee7
+    - WARNING (2024-08-21): You must install in a path without spaces in the names for the folders, for example:
+      - C:\blueCFD-Core\2024\
+      - For more details, see Issue #257.
+  Patch files provided for easier inspection of changes made between OpenFOAM and blueCFD-Core:
+ReleaseNotesUrl: https://github.com/blueCFD/Core/releases/tag/blueCFD-Core-2024-1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
