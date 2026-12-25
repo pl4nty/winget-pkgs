@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Pawn-Appetit.Pawn-Appetit
+PackageVersion: 0.13.1
+PackageLocale: en-US
+Publisher: Pawn Appétit
+PublisherUrl: https://github.com/Pawn-Appetit/pawn-appetit
+PublisherSupportUrl: https://github.com/Pawn-Appetit/pawn-appetit/issues
+Author: Pawn Appétit
+PackageName: Pawn Appétit
+PackageUrl: https://github.com/Pawn-Appetit/pawn-appetit
+License: GPL-3.0
+LicenseUrl: https://github.com/Pawn-Appetit/pawn-appetit/blob/main/LICENSE
+Copyright: Copyright © Pawn Appétit
+ShortDescription: A chess game analysis tool for Windows
+Moniker: pawn-appetit
+Tags:
+- chess
+- chess-analysis
+- chess-gui
+- open-source
+- pgn-viewer
+- rust
+- tauri
+- uci
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
