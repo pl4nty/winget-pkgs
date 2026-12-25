@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: macchrome.winchrome
+PackageVersion: 156.0.8078.84
+PackageLocale: en-US
+Publisher: The Chromium Authors
+PublisherUrl: https://github.com/macchrome
+PublisherSupportUrl: https://github.com/macchrome/winchrome/issues
+Author: macchrome
+PackageName: winchrome
+PackageUrl: https://github.com/macchrome/winchrome
+License: Copyright 2026 The Chromium Authors. All rights reserved.
+Copyright: Copyright 2026 The Chromium Authors. All rights reserved.
+ShortDescription: 'Chromium for 64-bit Windows - All Codecs: MS Visual Studio 2017'
+Moniker: winchrome
+ReleaseNotes: |-
+  Chromium 156.0.8078.84 (Official Build, ungoogled-chromium)
+  538e6713d7fe77edf32bc448d8ba3d3df3aa9ae5-refs/branch-heads/8078@{#1782}
+  OS: Windows 11 Version 25H2 (Build 26200.6901)
+  - GNU/Linux cross-compiled [Ubuntu 24.04.3 LTS (GNU/Linux 6.17.0 x86_64)]
+  - RBE development platform: Baremetal Scalable Hermetic Technology - Bat SHT ©
+  - SDK 10.0.28000.2705 (VST 14.51.36231)
+  - clang/llvm (Default)
+  - PGO
+  - https://github.com/ungoogled-software/ungoogled-chromium/tree/0673f8701c94e5688c33ef8ce5e36602d311d246
+  - Crafted by The cT aided by our dear brother Idi Amin
+  Ultra He-Man build for users with a modicum of commonsense!
+  No Sync - WebRTC - Widevine - All Codecs - ThinLTO - Ungoogled
+  ungoogled-chromium-156.0.8078.84-1_Win64.7z (64-bit)
+  https://github.com/macchrome/winchrome/releases/download/v156.8078.84-M156.0.8078.84-r1706539-Win64/ungoogled-chromium-156.0.8078.84-1_Win64.7z
+  SHA1 E43FBADBE62F3796D5786189DEED991EB8EB8FB2
+  ==================
+  156.0.8078.84_ungoogled_mini_installer.exe (64-bit)
+  https://github.com/macchrome/winchrome/releases/download/v156.8078.84-M156.0.8078.84-r1706539-Win64/156.0.8078.84_ungoogled_mini_installer.exe
+  SHA1 293534E5392675BC6F65ABF9AC5C638C4CCBB53D
+ReleaseNotesUrl: https://github.com/macchrome/winchrome/releases/tag/v156.8078.84-M156.0.8078.84-r1706539-Win64
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
