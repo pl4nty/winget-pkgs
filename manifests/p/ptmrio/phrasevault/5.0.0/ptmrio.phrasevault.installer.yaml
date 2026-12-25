@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ptmrio.phrasevault
+PackageVersion: 5.0.0
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent -s
+  SilentWithProgress: --silent -s
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: PhraseVault
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: PhraseVault
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\PhraseVault'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://static.phrasevault.app/PhraseVault-Setup-5.0.0.exe
+  InstallerSha256: BBA7E76BE081D76C340EBBC0E94EBA0D2031CACD7BF820B5CA3CEABFD34067B3
+ManifestType: installer
+ManifestVersion: 1.28.0
