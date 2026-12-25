@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TextTimeline.Importer
+PackageVersion: 0.1.10
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: TextTimeline Importer
+ReleaseDate: 2026-11-09
+AppsAndFeaturesEntries:
+- Publisher: texttimeline
+  ProductCode: TextTimeline Importer
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\TextTimeline Importer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/DevDizzle/texttimeline-downloads/releases/download/v0.1.10/TextTimeline-Importer_0.1.10_x64-setup.exe
+  InstallerSha256: 7DC2C83154BBBA50915D6B8D4918EA111DBBB45DBC5824692D752A873A03292F
+ManifestType: installer
+ManifestVersion: 1.28.0
