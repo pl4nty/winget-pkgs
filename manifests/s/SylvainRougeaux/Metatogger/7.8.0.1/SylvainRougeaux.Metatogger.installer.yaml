@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SylvainRougeaux.Metatogger
+PackageVersion: 7.8.0.1
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-25
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerType: burn
+  InstallerUrl: https://api.luminescence-software.org/download.php?software=metatogger&installer=exe&version=7801
+  InstallerSha256: 5138D9D3F3DFA0C51E1A15D31EF0519DE3346613F234EDC9D6A7D05386769618
+  ProductCode: '{F8C74714-CE0E-47C0-9BBF-85CFCDB02B86}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{C1DC75AE-6F66-4DAB-9F0E-C7A1DCD27ADF}'
+    UpgradeCode: '{83461D99-7779-4D20-B309-A7D3A6213293}'
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://api.luminescence-software.org/download.php?software=metatogger&installer=msi&version=7801
+  InstallerSha256: 7D5B0DC60B5F1DE265DA1EABABE297C131DADCBA23E31CC4D9B64BA87C17C9DC
+  ProductCode: '{12E41D47-01B7-40A7-BF66-B9BD657C1C5A}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{12E41D47-01B7-40A7-BF66-B9BD657C1C5A}'
+    UpgradeCode: '{19520DE6-372D-464A-8452-C3C3194C2F5A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Metatogger 7.8'
+ManifestType: installer
+ManifestVersion: 1.28.0
