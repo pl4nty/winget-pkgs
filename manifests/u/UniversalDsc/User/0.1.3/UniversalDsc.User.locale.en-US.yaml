@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: UniversalDsc.User
+PackageVersion: 0.1.3
+PackageLocale: en-US
+Publisher: UniversalDsc
+PublisherUrl: https://github.com/dscv3-universal-resources
+PublisherSupportUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources/issues
+Author: UniversalDsc
+PackageName: Windows User
+PackageUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources
+License: MIT
+LicenseUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources/blob/main/LICENSE
+Copyright: Copyright (c) Gijs Reijn
+CopyrightUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources/blob/main/LICENSE
+ShortDescription: A Universal DSC Resource for managing Windows local user accounts.
+Description: A Universal DSC Resource for managing Windows local user accounts. This resource provides management of Windows local users through Microsoft Desired State Configuration (DSC) v3 or running the executable standalone.
+Moniker: windows-user
+Tags:
+- configuration
+- configuration-as-code
+- dsc
+- dscv3
+- idempotent
+- user
+- windows
+ReleaseNotes: |-
+  Fixed
+  - Fixed $LASTEXITCODE to return 0 if no arguments are specified
+ReleaseNotesUrl: https://github.com/dscv3-universal-resources/dscv3-universal-resources/releases/tag/resources/UniversalDsc.Resource.Windows.User/0.1.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
