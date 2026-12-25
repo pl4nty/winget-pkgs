@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rus.zip
+PackageVersion: 1.0.20
+PackageLocale: en-US
+Publisher: rus
+PublisherUrl: https://github.com/utarn/rus-zip
+PublisherSupportUrl: https://github.com/utarn/rus-zip/issues
+Author: rus-zip
+PackageName: rus-zip
+PackageUrl: https://github.com/utarn/rus-zip
+License: Proprietary
+LicenseUrl: https://github.com/utarn/rus-zip/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Asst. Prof. Utharn Buranasaksee
+ShortDescription: Cross-platform archive suite powered by the RUS ZIP v2 format (.zrus) and Avalonia.
+Description: RUS ZIP is a high-performance, cross-platform archive tool with rich desktop UI and CLI support for .zrus, .zip, .rar, .7z, .gz, and .tar.gz archives. Compression requires a valid rus-zip license; decompression remains available forever.
+Tags:
+- archiver
+- compression
+- tar
+- zip
+- zrus
+- zstd
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
