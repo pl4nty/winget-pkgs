@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FortitudeOmnis.OmnisRouter
+PackageVersion: 1.4.2
+InstallerType: wix
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+ProductCode: '{192A3F18-1523-4316-B70A-013B0E93320C}'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: '{192A3F18-1523-4316-B70A-013B0E93320C}'
+  UpgradeCode: '{7B1C0E9E-3A2D-4C7F-9E21-2A8B6D4F1C33}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\OmnisRouter'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Fortitude-Group/OmnisRouter/releases/download/v1.4.2/OmnisRouter-1.4.2-win-x64.msi
+  InstallerSha256: 75F2A2C65C27F76306039D197F00CAEC9B22493EBE5D71F516FF286CABD16A1A
+ManifestType: installer
+ManifestVersion: 1.28.0

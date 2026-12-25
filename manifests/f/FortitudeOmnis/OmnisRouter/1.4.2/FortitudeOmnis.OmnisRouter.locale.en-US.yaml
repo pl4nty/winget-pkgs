@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: FortitudeOmnis.OmnisRouter
+PackageVersion: 1.4.2
+PackageLocale: en-US
+Publisher: Fortitude Omnis
+PublisherUrl: https://fortitude-omnis.group/
+PublisherSupportUrl: https://github.com/Fortitude-Group/OmnisRouter/issues
+PackageName: OmnisRouter
+PackageUrl: https://github.com/Fortitude-Group/OmnisRouter
+License: Apache-2.0
+LicenseUrl: https://github.com/Fortitude-Group/OmnisRouter/blob/main/LICENSE
+ShortDescription: Self-hosted proxy that routes each coding-agent request to the cheapest capable model, with local budget caps and a kill-switch.
+Moniker: omnisrouter
+Tags:
+- claude
+- developer-tools
+- llm
+- usage
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
