@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RobinsonTechnologies.DinkSmallwoodHD
+PackageVersion: '2.08'
+InstallerType: nullsoft
+Scope: user
+ProductCode: Dink Smallwood HD
+ReleaseDate: 2025-03-05
+AppsAndFeaturesEntries:
+- ProductCode: Dink Smallwood HD
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\DinkSmallwoodHD'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.dinknetwork.com/download/dink_smallwood_hd-2_08.exe
+  InstallerSha256: 8582461E0ADC74669E0986BD0765009D7A6BBB616932FE39FAF26A61BF68C76C
+ManifestType: installer
+ManifestVersion: 1.28.0
