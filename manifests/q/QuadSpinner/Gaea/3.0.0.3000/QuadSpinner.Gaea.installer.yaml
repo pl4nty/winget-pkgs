@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: QuadSpinner.Gaea
+PackageVersion: 3.0.0.3000
+InstallerType: inno
+Scope: machine
+InstallerSwitches:
+  Custom: /ALLUSERS
+FileExtensions:
+- terrain
+ProductCode: QuadSpinner Gaea 3_is1
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: QuadSpinner Gaea 3_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\QuadSpinner\Gaea 3'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://get.gaea.app/Release/Gaea-3.0.0.3000.exe
+  InstallerSha256: 487251E774DC982FEAC5F25F57076D91A2F60567D7B9EE0A8D2BB504B5F7FEE7
+ManifestType: installer
+ManifestVersion: 1.28.0
