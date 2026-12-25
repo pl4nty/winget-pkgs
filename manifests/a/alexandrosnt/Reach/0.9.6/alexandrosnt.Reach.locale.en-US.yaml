@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: alexandrosnt.Reach
+PackageVersion: 0.9.6
+PackageLocale: en-US
+Publisher: Alexander Nt.
+PublisherUrl: https://github.com/alexandrosnt
+PublisherSupportUrl: https://github.com/alexandrosnt/Reach/issues
+Author: Alexander Nt.
+PackageName: Reach
+PackageUrl: https://reachssh.com/
+License: MIT
+LicenseUrl: https://github.com/alexandrosnt/Reach/blob/main/LICENSE
+ShortDescription: Open-source SSH client with SFTP, remote desktop, port tunneling and DevOps tools.
+Description: |-
+  Reach is a cross-platform SSH client with a native interface: SSH terminals in tabs, an SFTP file explorer,
+  jump hosts, port forwarding, a serial console and remote desktop over RDP and VNC. Sessions and keys live in an
+  encrypted vault with optional sync. Optional DevOps tools, switched on in Settings, add a database workspace
+  for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite and Redis, Docker, Podman and Compose, Kubernetes and Helm,
+  plus Ansible and OpenTofu.
+Moniker: reach
+Tags:
+- database
+- devops
+- docker
+- kubernetes
+- rdp
+- remote-desktop
+- sftp
+- ssh
+- ssh-client
+- terminal
+ReleaseNotes: |-
+  Your last sessions open again when you start Reach.
+  - Settings > General > Restore tabs on startup now works. The tabs you had
+    open come back in the same order once the vault is unlocked, and each
+    session logs in with what is saved for it. A server that can't be reached
+    keeps its tab. Off by default.
+  - The assistant and sharing keep working after a session reconnects.
+  0.9.5 has security fixes: if you come from an older version, plugins you use
+  have to be turned on once.
+  Full details: https://github.com/alexandrosnt/Reach/blob/main/CHANGELOG.md
+ReleaseNotesUrl: https://github.com/alexandrosnt/Reach/releases/tag/v0.9.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
