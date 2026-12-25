@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BackstaffSoftware.InstallBuilder.Qt.Enterprise
+PackageVersion: 26.11.1
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --mode unattended --unattendedmodeui none
+  SilentWithProgress: --mode unattended --unattendedmodeui minimalWithDialogs
+  Interactive: --mode win32
+  InstallLocation: --prefix <INSTALLPATH>
+UpgradeBehavior: install
+ReleaseDate: 2026-12-01
+Installers:
+- Architecture: x86
+  InstallerUrl: https://releases.installbuilder.com/installbuilder/installbuilder-qt-enterprise-26.11.1-windows-installer.exe
+  InstallerSha256: 5FC5C5C0F5312BDDAD33562A17D81DD975D40B703436A60B97E1EF22A7A67271
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Program Files (x86)\installbuilder-25.3.1
+- Architecture: x64
+  InstallerUrl: https://releases.installbuilder.com/installbuilder/installbuilder-qt-enterprise-26.11.1-windows-x64-installer.exe
+  InstallerSha256: DC1916976BB568657B03736E660E111C3FE81C24EEDE43E4726784EBC7E70AD0
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Program Files\installbuilder-25.3.1
+ManifestType: installer
+ManifestVersion: 1.28.0
