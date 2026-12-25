@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Arks-Layer.PSO2Tweaker
+PackageVersion: 6.2.2.3
+InstallerType: portable
+Commands:
+- pso2-tweaker
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Aida-Enna/PSO2TweakerReleases/raw/cc4c1a80e6598bc579a7d2b31fd57993bd547c2d/6.2.2.3/PSO2%20Tweaker.exe
+  InstallerSha256: C317F4A5736438A39FB54B716ABB4EC53448AAE1F4A6B0BC4CCAFBB56F0C42CC
+ManifestType: installer
+ManifestVersion: 1.28.0
