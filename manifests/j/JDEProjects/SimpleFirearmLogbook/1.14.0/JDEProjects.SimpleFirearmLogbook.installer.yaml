@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JDEProjects.SimpleFirearmLogbook
+PackageVersion: 1.14.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 03849f99-e535-4ae8-aff7-bc442f6a868b_is1
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: 03849f99-e535-4ae8-aff7-bc442f6a868b_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Simple Firearm Logbook'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/JDE-Projects/Simple-Firearm-Logbook/releases/download/v1.14.0/SimpleFirearmLogbook-v1.14.0-setup.exe
+  InstallerSha256: 46F7D79C0E1FDF3AEA0547E46A4FBAC9D1370C8AFB71AC2DACE6D1DC9C2DCC7B
+ManifestType: installer
+ManifestVersion: 1.28.0
