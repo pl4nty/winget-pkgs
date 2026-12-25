@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stardock.Clairvoyance
+PackageVersion: 0.92.5
+InstallerType: nullsoft
+ProductCode: ae2f2984-790d-57e1-855c-e0022eb5e02d
+AppsAndFeaturesEntries:
+- ProductCode: ae2f2984-790d-57e1-855c-e0022eb5e02d
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://www.clairvoyanceai.com/api/releases/18454fee-8f42-4b53-9e05-f780f97ef4a1/download
+  InstallerSha256: BDC02D67CC68293B71BAC0A260800B3A316A244EF09B63EAA2ECF45B86B32E55
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Clairvoyance'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://www.clairvoyanceai.com/api/releases/18454fee-8f42-4b53-9e05-f780f97ef4a1/download
+  InstallerSha256: BDC02D67CC68293B71BAC0A260800B3A316A244EF09B63EAA2ECF45B86B32E55
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
