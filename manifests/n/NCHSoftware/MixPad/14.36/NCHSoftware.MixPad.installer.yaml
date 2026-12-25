@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NCHSoftware.MixPad
+PackageVersion: '14.36'
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -LQUIET
+UpgradeBehavior: install
+ReleaseDate: 2026-10-29
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.nch.com.au/mixpad/mpsetup.exe
+  InstallerSha256: 4820F516C9CE3C4079EBE36F551E351691089702D2B47A409B2B33F803E44027
+ManifestType: installer
+ManifestVersion: 1.28.0
