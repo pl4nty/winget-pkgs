@@ -1,0 +1,62 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.15.0
+PackageLocale: en-US
+Publisher: Wasabules
+PublisherUrl: https://snmplens.com/
+PublisherSupportUrl: https://github.com/SnmpLens/SnmpLens/issues
+Author: Geoffrey Lecoq
+PackageName: SnmpLens
+PackageUrl: https://snmplens.com/
+License: MIT
+LicenseUrl: https://github.com/SnmpLens/SnmpLens/blob/main/LICENSE
+ShortDescription: Free SNMP MIB browser, trap receiver and alert router. Walk devices over v1, v2c and v3, edit MIBs with diagnostics, chart OIDs and route alerts to syslog, a webhook or email.
+Description: SnmpLens is an open-source SNMP MIB browser for Windows, macOS and Linux, in a single native binary with no runtime and no agent. It walks and sets OIDs over SNMPv1, v2c and v3, renders conceptual tables as tables by splitting the INDEX per RFC 2578, receives traps and INFORMs, charts polled OIDs over time, and routes alerts to syslog over UDP, TCP or TLS, to a webhook, or to email. It also finds and fetches the vendor MIBs a library lacks from public collections, and runs simulated SNMP devices to practise and test against.
+Moniker: snmplens
+Tags:
+- mib
+- mib-browser
+- mib-editor
+- network-monitoring
+- snmp
+- snmp-simulator
+- snmpv3
+- trap-receiver
+ReleaseNotes: |-
+  What's new in v1.15.0
+
+  Features
+  - Forward received traps to another manager. A new kind of destination, SNMP trap, in Settings › Notifications, beside syslog, webhook and email. Add it to a routing rule, and the traps the rule lets through are sent on in SNMPv1, v2c or v3, as traps or as acknowledged INFORMs.
+    - A trap leaves with the identifier and the values it came with, and carries the IPv4 address of the device that sent it.
+    - It does not go round: never back to the machine it came from, and the same trap once a minute at most, so two managers can forward to each other.
+    - Only traps and INFORMs go there, whatever else the rule lets through. SNMPv1 cannot carry a 64-bit counter: a trap that holds one is not sent, and the delivery log says so.
+  - Import MIBs with a button. The native window had no way to import files. Import… is now in the MIB Library and in Settings › MIBs.
+    - A ZIP archive is imported as it is, in both windows, with nothing to extract: only the MIBs in it are kept.
+    - "Use this version" is in the import reports of the native window too.
+  - Several identifiers in one discovery. Tick the default identifiers and any of your profiles: one scan tries them all, says which one each device answered to, and adds it to the targets with that profile. A community is sent only where no SNMPv3 user was accepted, and a device that speaks SNMPv3 but refuses your users is now shown as being there.
+  - More in the Operations tab.
+    - A GET reads several OIDs in one request. "Add to the GET" is in the menus of the MIB tree, the results and the tables.
+    - A GET or a table can read itself again every 5, 10, 30 or 60 seconds, in place, with what changed marked.
+    - A walk can be saved to a .snmprec file, and opened again from one, or from what snmpwalk -On prints.
+  - A Tools view in the Network tab. A DNS lookup that shows the records, their lifetime and the server that answered, Wake-on-LAN with a list of machines, and a subnet calculator for IPv4 and IPv6.
+  These are in the native window, the default. The classic one gets the import of ZIP archives; it lists and tests an SNMP trap destination, and does not edit it.
+
+  Fixes
+  - "+ Target" in the results of the discovery and of the IP scanner did nothing under the mouse, since v1.12.0.
+  - Decimal numbers that a device wraps in an Opaque, as net-snmp does for the load average and many sensors do, were read as 0 everywhere: results, traps and charts.
+  - A burst of alerts leaves at once. Notifications left twenty every fifteen seconds, for all destinations together, and one destination that had stopped answering held up the others. Each destination now has its own queue.
+    - When a destination stops answering, the journal says once how many alerts it lost, instead of once for each.
+  - An INFORM carrying an empty IP address was not acknowledged.
+  - On macOS, the MIB editor's file dialog left out files with no extension, as most MIBs are.
+  - The MIB editor's question about unsaved changes could be drawn under the MIB finder.
+
+  Under the hood
+  - The delivery log keeps the newest 20 000 delivered notifications, for two weeks at most as before.
+  - The site's demo, SnmpLens compiled to WebAssembly, is rebuilt with this release, and no longer fails with "Failed to fetch" when the disk has little space left.
+ReleaseNotesUrl: https://github.com/SnmpLens/SnmpLens/releases/tag/v1.15.0
+Documentations:
+- {}
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
