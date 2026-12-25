@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: mIRC.mIRC
+PackageVersion: '7.86'
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallerSuccessCodes:
+- 1223
+ReleaseDate: 2026-10-29
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\mIRC'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.mirc.com/downloads/mirc/52/mirc786.exe
+  InstallerSha256: 66F5EA8F6FB5612967A488675DB58EAF8E5B8BE8102B880DF48E02B1DA929537
+ManifestType: installer
+ManifestVersion: 1.28.0
