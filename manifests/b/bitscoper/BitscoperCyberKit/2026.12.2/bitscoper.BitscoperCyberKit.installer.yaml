@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: bitscoper.BitscoperCyberKit
+PackageVersion: 2026.12.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bitscoper_cyberkit.exe
+  PortableCommandAlias: bitscoper-cyberkit
+ReleaseDate: 2026-12-03
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/bitscoper/bitscoper_cyberkit/releases/download/v2026.12.2+20261202/Windows_x64_Executable.zip
+  InstallerSha256: AB5D2CFE9FFAD16574DF9A595116DB7A0F95F7E625883064575400B281366214
+ManifestType: installer
+ManifestVersion: 1.28.0
