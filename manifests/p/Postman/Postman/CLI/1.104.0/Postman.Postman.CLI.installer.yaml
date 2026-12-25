@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Postman.Postman.CLI
+PackageVersion: 1.104.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: postman-cli.exe
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl-cli.pstmn.io/download/version/1.104.0/win64
+  InstallerSha256: 95D16491ECC816A5BC4771F18A5C1ED2F796C15992B15FC8280BF63DC185395B
+ManifestType: installer
+ManifestVersion: 1.28.0
