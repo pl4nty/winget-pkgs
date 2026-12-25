@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DoomExplorer.DoomExplorer
+PackageVersion: '2.66'
+PackageLocale: en-US
+Publisher: Doom Explorer
+PrivacyUrl: https://ucoz.com/privacy
+PackageName: Doom Explorer
+PackageUrl: https://doomutils.ucoz.com/index/doom_explorer/0-9
+License: Proprietary
+ShortDescription: |
+  Doom Explorer is a launcher for most popular Doom source ports, with user-friendly interface and a number of useful features.
+ReleaseNotes: |-
+  Doom Explorer updated, version 2.66:
+  - ZDaemon: updated information about player statistics, removed exp, rank, added links to a new statistics site, improved work with account passwords (hide/show, encrypted in the config)
+  - Odamex: the list of parameters supported by the server has been adjusted
+  - Zandronum: fixed the problem of changing the gametype in the pwad (Zombie Horde 2) - teamgame instead of coop
+  - Default list of sites for searching for pwads has been changed
+  - Added support for UZDoom, Woof ports
+  - Removed support for Hyper3DGE
+  - Added the ability to use custom doom port program icons
+  - Added the ability to autoload command line parameters to ports (Options-Doom Ports-Add/Change).
+    These parameters can be automatically loaded when the port starts.
+    Similar parameters have been removed from the start of demos and online games settings
+  - Improved Doom Explorer update algorithm
+ReleaseNotesUrl: https://doomutils.ucoz.com/news/doom_explorer_2_66/2026-08-09-70
+Documentations:
+- DocumentLabel: FAQ
+  DocumentUrl: https://faq.ucoz.com/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
