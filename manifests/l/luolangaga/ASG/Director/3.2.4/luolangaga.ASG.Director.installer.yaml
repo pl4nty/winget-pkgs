@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: luolangaga.ASG.Director
+PackageVersion: 3.2.4
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: a6ea8244-b0a0-58f2-b859-67c0acd43cce
+AppsAndFeaturesEntries:
+- Publisher: ASG
+  ProductCode: a6ea8244-b0a0-58f2-b859-67c0acd43cce
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://gitee.com/luolangaga/asg-director/releases/download/3.2.4/Idvevent%E5%AF%BC%E6%92%AD%E7%AB%AF%20Setup%203.2.4.exe
+  InstallerSha256: 7429965D575B715BFCDF349C2823CCDC9D7BD0F59D20EDA29669C0D148392168
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\asg-director'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://gitee.com/luolangaga/asg-director/releases/download/3.2.4/Idvevent%E5%AF%BC%E6%92%AD%E7%AB%AF%20Setup%203.2.4.exe
+  InstallerSha256: 7429965D575B715BFCDF349C2823CCDC9D7BD0F59D20EDA29669C0D148392168
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
