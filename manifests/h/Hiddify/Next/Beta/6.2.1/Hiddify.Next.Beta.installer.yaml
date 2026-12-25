@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hiddify.Next.Beta
+PackageVersion: 6.2.1
+InstallerType: inno
+Scope: machine
+ProductCode: 6L903538-42B1-4596-G479-BJ779F21A65D_is1
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- DisplayName: Hiddify
+  DisplayVersion: 6.2.1+60201
+  ProductCode: 6L903538-42B1-4596-G479-BJ779F21A65D_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Hiddify'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hiddify/hiddify-app/releases/download/v6.2.1/Hiddify-Windows-Setup-x64.exe
+  InstallerSha256: 26861F514E7229015FBE0A8BCD624F646F77C9822F705AA1D344D11CF6AF26FB
+ManifestType: installer
+ManifestVersion: 1.28.0
