@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OBSProject.OBSStudio.Pre-release
+PackageVersion: 33.1.0-beta1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: OBS Studio
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- DisplayName: OBS Studio
+  DisplayVersion: 33.1.0
+  ProductCode: OBS Studio
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\obs-studio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/obsproject/obs-studio/releases/download/33.1.0-beta1/OBS-Studio-33.1.0-beta1-Windows-x64-Installer.exe
+  InstallerSha256: 757B9CC1AD061D645B30C6BCD783624CF4FA04B2EACDF7EF950B48B6DA825639
+ManifestType: installer
+ManifestVersion: 1.28.0
