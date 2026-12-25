@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RealVNC.RealVNCConnct
+PackageVersion: 8.7.0.16
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{201745EC-959E-4577-AA51-BA84996010AA}'
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: '{201745EC-959E-4577-AA51-BA84996010AA}'
+  UpgradeCode: '{33634170-CB8A-4DFD-BA15-7E6EEB7F59F0}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\RealVNC\RealVNC Connect'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.realvnc.com/download/file/realvnc-connect/RealVNC-Connect-8.7.0-Windows.msi
+  InstallerSha256: 3DB183A86452B8911080F050CD0A8A4C89EC2A2B551D92F622E4FF3890A63E49
+ManifestType: installer
+ManifestVersion: 1.28.0
