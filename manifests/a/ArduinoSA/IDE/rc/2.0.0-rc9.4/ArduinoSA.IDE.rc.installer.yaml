@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ArduinoSA.IDE.rc
+PackageVersion: 2.0.0-rc9.4
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- c
+- c++
+- cc
+- cpp
+- cxx
+- h
+- h++
+- hh
+- hpp
+- hxx
+- i++
+- inc
+- ino
+- ipp
+- ixx
+ProductCode: 459fc68c-eb53-59f8-8957-9913bc627af3
+ReleaseDate: 2022-09-08
+AppsAndFeaturesEntries:
+- DisplayName: Arduino IDE 2.0.0-rc9.4
+  ProductCode: 459fc68c-eb53-59f8-8957-9913bc627af3
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://downloads.arduino.cc/arduino-ide/arduino-ide_2.0.0-rc9.4_Windows_64bit.exe
+  InstallerSha256: D7A729E2621517B06766A64427F674A147FC3220A581A323522EF5F2A1E2954A
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Arduino IDE'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://downloads.arduino.cc/arduino-ide/arduino-ide_2.0.0-rc9.4_Windows_64bit.exe
+  InstallerSha256: D7A729E2621517B06766A64427F674A147FC3220A581A323522EF5F2A1E2954A
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
