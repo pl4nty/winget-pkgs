@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nota.Gyazo
+PackageVersion: 6.0.2
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6DB8C365-E719-4BA5-9594-10DFC244D3FD}_is1'
+ReleaseDate: 2026-10-26
+AppsAndFeaturesEntries:
+- Publisher: Helpfeel Inc.
+  ProductCode: '{6DB8C365-E719-4BA5-9594-10DFC244D3FD}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Gyazo'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://files.gyazo.com/setup/Gyazo-6.0.2.exe
+  InstallerSha256: DD54655D2B55F7405EB472F5215E7DBF8323B66573D03F455F8012729B2DF376
+ManifestType: installer
+ManifestVersion: 1.28.0
