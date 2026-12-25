@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tricentis.NeoLoad
+PackageVersion: 2026.3.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -q
+  SilentWithProgress: -q
+UpgradeBehavior: uninstallPrevious
+FileExtensions:
+- nlp
+ReleaseDate: 2026-11-26
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d24mnm5myvorwj.cloudfront.net/documents/download/neoload/v2026.3/neoload_2026_3_0_windows_x86.exe
+  InstallerSha256: 8F67E6397CA2A66FBBF7304780B552CF8EDD1E93C09D3D7976546F1CE60B8B2D
+- Architecture: x64
+  InstallerUrl: https://d24mnm5myvorwj.cloudfront.net/documents/download/neoload/v2026.3/neoload_2026_3_0_windows_x64.exe
+  InstallerSha256: 87E2D21DD17E8B1D9B219EA8DB15811830AE7B4C4F0E54B126A72E9F903FD21A
+ManifestType: installer
+ManifestVersion: 1.28.0
