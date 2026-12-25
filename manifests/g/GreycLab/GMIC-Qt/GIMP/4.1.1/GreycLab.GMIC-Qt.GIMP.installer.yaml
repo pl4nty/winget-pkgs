@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GreycLab.GMIC-Qt.GIMP
+PackageVersion: 4.1.1
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: GIMP.GIMP.3
+    MinimumVersion: 3.0.0
+ProductCode: G'MIC-Qt for GIMP 3_is1
+AppsAndFeaturesEntries:
+- DisplayName: G'MIC-Qt for GIMP 3 version 4.1.1
+  ProductCode: G'MIC-Qt for GIMP 3_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%AppData%\GIMP\3.2\plug-ins\gmic_gimp_qt'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gmic.eu/get_file.php?file=windows/gmic_4.1.1_gimp3.2_win64.exe
+  InstallerSha256: B0154BA12BBC22367E97BC529902D84F19F2EA31D131F6ACC542D4E1415219AA
+ManifestType: installer
+ManifestVersion: 1.28.0
