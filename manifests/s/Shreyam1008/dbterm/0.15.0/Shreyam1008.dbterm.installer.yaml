@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Shreyam1008.dbterm
+PackageVersion: 0.15.0
+InstallerType: portable
+Commands:
+- dbterm
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/shreyam1008/dbterm/releases/download/v0.15.0/dbterm-windows-amd64.exe
+  InstallerSha256: BC1E2BD31612FCA99AFDBC92A6E11007AA4D0382DD171FA664492A945D9F6394
+- Architecture: arm64
+  InstallerUrl: https://github.com/shreyam1008/dbterm/releases/download/v0.15.0/dbterm-windows-arm64.exe
+  InstallerSha256: DE9550CBD11FA1EDDB01DE459C3C87D9EC802F6F34A2C44A7BB5AD8D92AD1BB8
+ManifestType: installer
+ManifestVersion: 1.28.0
