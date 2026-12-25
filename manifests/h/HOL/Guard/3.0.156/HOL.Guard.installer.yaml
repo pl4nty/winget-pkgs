@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HOL.Guard
+PackageVersion: 3.0.156
+MinimumOSVersion: 10.0.17763.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{06A007DA-8632-48A6-8B85-FD83CEE53BF1}'
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- Publisher: Moonscape Labs Inc
+  ProductCode: '{06A007DA-8632-48A6-8B85-FD83CEE53BF1}'
+  UpgradeCode: '{B1345654-D939-579D-B487-BD76E62BF957}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\HOL Guard'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://hol.org/api/guard/desktop/download?platform=windows&version=3.0.156
+  InstallerSha256: F093D25D68307BC9F94AA16E22C2BE80A63147E744F671CE949F2DD70A7396F1
+ManifestType: installer
+ManifestVersion: 1.28.0
