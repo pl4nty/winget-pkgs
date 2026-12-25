@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuotationFactory.QFC
+PackageVersion: 0.7.10-beta
+PackageLocale: en-US
+Publisher: Quotation Factory
+PublisherUrl: https://github.com/quotationfactory/qf_cli
+PublisherSupportUrl: https://github.com/quotationfactory/qf_cli/issues
+PackageName: Quotation Factory CLI
+PackageUrl: https://github.com/quotationfactory/qf_cli
+License: Proprietary
+LicenseUrl: https://github.com/quotationfactory/qf_cli
+Copyright: Copyright (c) Quotation Factory
+ShortDescription: CLI for the Quotation Factory / Rhodium24 manufacturing API.
+Description: A self-contained command-line tool for discovering, describing, and calling Quotation Factory / Rhodium24 API endpoints with structured JSON output.
+Moniker: qfc
+Tags:
+- api
+- cli
+- manufacturing
+- qfc
+- quotation-factory
+- rhodium24
+ReleaseNotes: |-
+  0.7.10-beta - 2026-12-18
+
+  Private packages on UAT
+  - Publish an npm tarball, install an exact digest, and run a handler test in your party's Agent Runtime sandbox through qfc or Claude Code. Both use your existing QF login and require a publisher grant for the selected party.
+  - The CLI and its MCP server route /api/private-packages to Agent Runtime. The qf-agent-runtime-packages skill includes the upload, install, upgrade, and test commands.
+  - Empty JSON bodies such as --body '{}' work for installation and test requests on Windows.
+ReleaseNotesUrl: https://github.com/QuotationFactory/QF_CLI/releases/tag/v0.7.10-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
