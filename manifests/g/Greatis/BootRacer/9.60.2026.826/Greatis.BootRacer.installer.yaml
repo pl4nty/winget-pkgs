@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Greatis.BootRacer
+PackageVersion: 9.60.2026.826
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: BootRacerSetup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{50EB4E13-A810-411E-8F1F-C22FE7841DA2}_is1'
+ReleaseDate: 2026-08-26
+AppsAndFeaturesEntries:
+- DisplayVersion: '9.60'
+  ProductCode: '{50EB4E13-A810-411E-8F1F-C22FE7841DA2}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\BootRacer'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.greatissoftware.com/bootracer_free.zip
+  InstallerSha256: 1208258A82029C46725A86CED5756214BBBE05F5AA00A80F5014C9EECCB77013
+ManifestType: installer
+ManifestVersion: 1.28.0
