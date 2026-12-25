@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mayakron.AcrylicDNS
+PackageVersion: 2.2.1
+PackageLocale: en-US
+Publisher: Mayakron
+PackageName: Acrylic DNS
+License: GPL-2.0
+ShortDescription: A local DNS proxy which improves the performance of your computer
+ReleaseNotesUrl: https://mayakron.altervista.org/support/acrylic/Home.htm
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
