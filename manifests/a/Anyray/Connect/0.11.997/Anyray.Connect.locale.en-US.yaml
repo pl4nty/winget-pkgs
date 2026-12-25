@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Anyray.Connect
+PackageVersion: 0.11.997
+PackageLocale: en-US
+Publisher: Othentic Labs LTD
+PublisherUrl: https://anyray.ai/
+PublisherSupportUrl: https://github.com/anyrayHQ/install/issues
+PrivacyUrl: https://anyray.ai/privacy
+Author: Anyray
+PackageName: Anyray Connect
+PackageUrl: https://github.com/anyrayHQ/install
+License: Proprietary
+LicenseUrl: https://github.com/anyrayHQ/install/blob/HEAD/LICENSE
+Copyright: Copyright (c) Othentic Labs LTD
+ShortDescription: On-ramp CLI that points Claude Code, Codex, and other AI coding tools at an Anyray gateway.
+Description: |-
+  anyray-connect configures local AI coding assistants (Claude Code, Codex, and
+  compatible clients) to route their LLM traffic through an Anyray gateway. The
+  gateway routes requests to organization-configured LLM providers while
+  keeping prompt and response content within the organization's self-hosted
+  deployment and outside Anyray's systems. The Windows build is a single signed, self-contained executable —
+  no Node, nothing else to install.
+Moniker: anyray-connect
+Tags:
+- ai
+- anyray
+- claude
+- cli
+- codex
+- developer-tools
+- llm
+- proxy
+ReleaseNotes: |-
+  Standalone anyray-connect 0.11.997 executables for the zero-install connect.sh / connect.ps1 installers, plus the signed and notarized anyray-connect.pkg for macOS MDM deployment. No Node required. Built from the public npm package.
+  Verifying what you downloaded
+  SHA256SUMS carries a detached OpenPGP signature, SHA256SUMS.asc, made with the Anyray release key published here as anyray-connect-signing-key.asc. Check the checksum file before you trust any checksum in it:
+  gpg --import anyray-connect-signing-key.asc
+  gpg --verify SHA256SUMS.asc SHA256SUMS
+  sha256sum --ignore-missing --check SHA256SUMS
+  Compare the fingerprint gpg reports on import against the one recorded in RELEASING.md before trusting the key.
+  Every executable and package here also carries build provenance, attested to the workflow, repository and commit that produced it. This is independent of the checksums, and lets you establish where a file came from without trusting this page:
+  gh attestation verify anyray-connect-linux-x64 --repo anyrayHQ/install
+ReleaseNotesUrl: https://github.com/anyrayHQ/install/releases/tag/connect-v0.11.997
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
