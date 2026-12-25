@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sharpemu.SharpEmu
+PackageVersion: 0.0.10-release.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: SharpEmu.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-12-25
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sharpemu/sharpemu/releases/download/v0.0.10-release.2/sharpemu-0.0.10-release.2-win-x64.zip
+  InstallerSha256: 9CC88121A11A6A2D9E5EF0F4E208A5A029C1D3970826687492428E33A2171794
+ManifestType: installer
+ManifestVersion: 1.28.0
