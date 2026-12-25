@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Korsund.Korva
+PackageVersion: 1.11.0
+PackageLocale: en-US
+Publisher: korva
+PublisherUrl: https://korva.korsund.com/
+PublisherSupportUrl: https://github.com/kai63001/korva-releases/issues
+PrivacyUrl: https://korva.korsund.com/privacy/
+PackageName: Korva
+PackageUrl: https://korva.korsund.com/
+License: Proprietary
+Copyright: Copyright © 2026 Korsund
+ShortDescription: Desktop publishing app for flyers, newsletters, and print documents — a modern Microsoft Publisher alternative.
+Moniker: korva
+Tags:
+- desktop-publishing
+- flyer
+- layout
+- newsletter
+- publisher
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
