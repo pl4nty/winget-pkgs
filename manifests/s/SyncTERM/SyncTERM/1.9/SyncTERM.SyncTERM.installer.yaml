@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SyncTERM.SyncTERM
+PackageVersion: '1.9'
+InstallerType: inno
+ProductCode: '{4039074B-5A5B-4B2C-888C-3F857234B773}_is1'
+ReleaseDate: 2026-09-07
+AppsAndFeaturesEntries:
+- Publisher: SyncTERM
+  ProductCode: '{4039074B-5A5B-4B2C-888C-3F857234B773}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://sourceforge.net/projects/syncterm/files/syncterm/syncterm-1.9/SyncTERM-1.9-setup.exe/download
+  InstallerSha256: F9129C27E17490DCC161720E2023124460934078CD38500B31AE061811290BA5
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SyncTERM'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://sourceforge.net/projects/syncterm/files/syncterm/syncterm-1.9/SyncTERM-1.9-setup.exe/download
+  InstallerSha256: F9129C27E17490DCC161720E2023124460934078CD38500B31AE061811290BA5
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\SyncTERM'
+ManifestType: installer
+ManifestVersion: 1.28.0
