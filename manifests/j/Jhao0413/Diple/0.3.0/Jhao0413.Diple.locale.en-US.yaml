@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Jhao0413.Diple
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: Jhao
+PublisherUrl: https://github.com/jhao0413
+PublisherSupportUrl: https://github.com/jhao0413/diple/issues
+Author: Jhao
+PackageName: Diple
+PackageUrl: https://github.com/jhao0413/diple
+License: MIT
+LicenseUrl: https://github.com/jhao0413/diple/blob/v0.2.1/LICENSE
+ShortDescription: A focused terminal code-review tool for local changes, branches, and commits.
+Description: Diple is a standalone terminal user interface for reviewing uncommitted changes, branches, and commits. It supports line comments, repository browsing, staging, clipboard export, and review output to stdout.
+Moniker: diple
+Tags:
+- code-review
+- diff
+- git
+- rust
+- terminal
+- tui
+ReleaseNotes: |-
+  Added
+  - Read-only History workspace on 3, with a bounded all-ref commit graph, decorations, authors,
+    relative dates, keyboard navigation, mouse navigation, and refresh-in-place.
+
+  Changed
+  - Refined the interface with neutral pane borders, background-free header and footer chrome, and
+    clearer file-tree hierarchy.
+  - Replaced the muddy neutral active-row fill with a clean, theme-aware cool-blue highlight while
+    keeping text selection visually distinct.
+  - Compact tab labels automatically on narrow terminals so scope and commit identity remain visible.
+
+  Removed
+  - Pull-request and merge-request workspace from the public tab bar, keymap, and footer hints.
+ReleaseNotesUrl: https://github.com/jhao0413/diple/releases/tag/v0.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
