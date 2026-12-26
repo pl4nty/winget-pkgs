@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CI010.XMinecraftLauncher
+PackageVersion: 0.77.3.1650
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.14316.0
+InstallerType: appx
+UpgradeBehavior: install
+PackageFamilyName: xmcl_wbnnev551gwxy
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-20
+AppsAndFeaturesEntries:
+- DisplayName: XMCL
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\xmcl_0.77.3.1650_x64__wbnnev551gwxy'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://xmcl-core-api.azurewebsites.net/api/appx?version=0.77.3
+  InstallerSha256: B5DA18AA992947557FE93F821A5D72B0B0E5A8B9A141D8B96358BE7A76103ADF
+  SignatureSha256: CEDBD3539CFDBBFC230626B94C33C73042C9E2DEB226ECA70D61989F692ACEE8
+ManifestType: installer
+ManifestVersion: 1.28.0
