@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Memurai.MemuraiDeveloper
+PackageVersion: 4.3.2
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{26CC3294-1FC3-446E-90A5-CCA5270C6183}'
+AppsAndFeaturesEntries:
+- ProductCode: '{26CC3294-1FC3-446E-90A5-CCA5270C6183}'
+  UpgradeCode: '{8006710A-5620-4750-BA9B-EEB113183697}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Memurai'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dist.memurai.com/releases/Memurai-Developer/4.3.2/Memurai-Developer-v4.3.2.msi
+  InstallerSha256: 5642CBE181D6A2DBCE97300F44B5D58505BF592FC2879D75852A792DDA946100
+ManifestType: installer
+ManifestVersion: 1.28.0
