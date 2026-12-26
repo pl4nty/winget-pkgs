@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DewDB.DewDB
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: DewDB
+PublisherUrl: https://github.com/dewdb
+PublisherSupportUrl: https://github.com/dewdb/dewdb/issues
+PackageName: DewDB
+PackageUrl: https://github.com/dewdb/dewdb
+License: Apache-2.0
+LicenseUrl: https://github.com/dewdb/dewdb/blob/HEAD/LICENSE
+ShortDescription: Distributed document database with replication, failover, sharding, and change streams.
+Tags:
+- database
+- distributed-database
+- document-database
+- nosql
+- realtime
+- replication
+- rust
+- self-hosted
+- sharding
+ReleaseNotes: |-
+  DewDB v1.3.0
+  This release adds document expiry, and fixes replication and election faults that cost write throughput or a stable leader.
+  New
+
+  Document expiry
+  - A write can carry "expire_at", a Unix time in milliseconds, beside "value", on POST, PUT, PATCH and bulk writes. PATCH keeps a document's expire_at unless the request sends one; PUT is a full replace, so a PUT without it clears it.
+  - A collection can carry a TTL in seconds, counted from each document's last write: GET, PUT and DELETE /collections/:name/ttl. Setting or clearing it is leader-only and behind auth.admin_keys when set, because a short TTL empties the collection on the next sweep. A document's own expire_at wins over the collection TTL.
+  - Nothing filters reads. The leader's maintenance scheduler deletes documents past their deadline through the ordinary write path at w=majority, so the delete replicates, appears on the change feed as a delete event and survives a failover. Until then the document is readable: expect it to disappear within one maintenance.interval_secs (60 s by default) of its deadline on a healthy leader, later while the group has none, and never with maintenance.enabled: false.
+  - A collection with no TTL and no document carrying expire_at costs the sweep nothing. One that has either is scanned in full each sweep, about 13 ms per million keys, and commits to that collection wait for the scan.
+  - A migration keeps each document's deadline, and a collection TTL is recorded in the cluster catalogue, so a shard group that takes its first key for the collection later enforces it too.
+  - The index snapshot is now index-v3.bin, which adds each document's write time and expiry. On first open, 1.3.0 removes index-v2.bin and replays the collection's WALs once to build it.
+
+  Upgrading
+  - Set or clear a collection TTL only once every member of the shard group runs 1.3.0. A 1.2.x member cannot decode the TTL log entry, so it never acknowledges it, and the TTL waits on the newer members for its quorum: expect 202 {"status":"staged"}, or, in a three-member group with one 1.2.x member and one other member down, a TTL that cannot commit.
+  - A document's expire_at needs no such step: 1.2.x ignores the field, and the sweep's deletes replicate as ordinary deletes. A write accepted by a 1.2.x leader drops expire_at, so that document does not expire.
+  - Downgrading a node to 1.2.x: it does not read index-v3.bin, so it replays its WALs in full on first open. It skips the TTL log entries it cannot decode, so that node loses the collection TTL, but no data. No document expires while a 1.2.x node leads.
+
+  Fixes
+  - Webhook gaps counted after a promotion. A promoted replica could hold a subscription's acknowledged position while the event it names was still waiting on the promotion. Delivery counted that as a gap, set a misleading last_error and walked the position back. No event was skipped. It now waits for the feed to catch up, and gaps only counts a real gap.
+  - One dead replica slowed writes to the live ones. Outbound replication requests shared one node-wide budget, and requests to a peer that never answered held all of it while each waited out its timeout. A three-node group with one member down wrote at 8 writes/s against about 240. Each peer now has its own budget of flow_control.max_inflight_requests, and an unreachable peer is probed one request at a time on an interval from 100 ms to 2 s. A write waits on that peer no longer than the write itself waits. /metrics reports each replica's free slots and reachable, and flow_control.inflight_slots_available is now the fewest free slots of any replica.
+  - Repairing a replica re-read the whole log. Sending a lagging replica the frames it was missing scanned the collection's WALs from the start, so the cost grew with the log. Each collection now remembers where its last 4096 appended frames sit, so a replica a few frames behind is served by reading just those frames. Further back, or across a restart, the WALs are still scanned.
+  - A new leader deposed a moment after it won. When a leader died, the follower with the longer election delay could vote for the other and then stand anyway, and the leader it had just elected granted it the vote. Leadership moved twice in about a second, and writes sent to the first winner got 403. A follower that hears from a leader, or grants a vote, while waiting to stand no longer stands, and a leader no longer grants a pre-vote.
+
+  Verifying the download
+  SHA256SUMS.txt lists both archives:
+  706be64bd9926f0641b38f315fa52252cf3b1aa8276ea7a7a19615297f32b981  dewdb-v1.3.0-windows-x86_64.zip
+  d070d125a7d66100e323b3267e3cbcf19395c249662cf1280a014a05a1de1d02  dewdb-v1.3.0-linux-x86_64-musl.tar.gz
+  sha256sum -c SHA256SUMS.txt
+ReleaseNotesUrl: https://github.com/dewdb/dewdb/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
