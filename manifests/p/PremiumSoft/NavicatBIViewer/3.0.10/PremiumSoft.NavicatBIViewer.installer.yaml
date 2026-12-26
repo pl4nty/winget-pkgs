@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatBIViewer
+PackageVersion: 3.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat BI Viewer 3_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat BI Viewer 3_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat BI Viewer 2'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_de_x64.exe
+  InstallerSha256: E4028C6E93F82FB6E6388FEF6F9DB2549F1B95793457E39E0915E4A05AF3A0DE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_de_x64.exe
+  InstallerSha256: E4028C6E93F82FB6E6388FEF6F9DB2549F1B95793457E39E0915E4A05AF3A0DE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_en_x64.exe
+  InstallerSha256: 5FFA06292384B99B4D5E69D9F0AA34CBBB876DB9AFC9CF8E240D6CEA3C01B359
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_en_x64.exe
+  InstallerSha256: 5FFA06292384B99B4D5E69D9F0AA34CBBB876DB9AFC9CF8E240D6CEA3C01B359
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_es_x64.exe
+  InstallerSha256: 4D1F73965A52ACCB59146CCF74A5C30840F95E6B72F6C59CA40172849B4C51AB
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_es_x64.exe
+  InstallerSha256: 4D1F73965A52ACCB59146CCF74A5C30840F95E6B72F6C59CA40172849B4C51AB
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_fr_x64.exe
+  InstallerSha256: DBF162EB8D93982E30697D20D8CEFF95A8DC8E1CB39AA20CC37B60A13275CF66
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_fr_x64.exe
+  InstallerSha256: DBF162EB8D93982E30697D20D8CEFF95A8DC8E1CB39AA20CC37B60A13275CF66
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_id_x64.exe
+  InstallerSha256: FCB66C05CBD4F380A564C64A30CDCD5021FFA88DB000FC33A3056D1083D4910E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_id_x64.exe
+  InstallerSha256: FCB66C05CBD4F380A564C64A30CDCD5021FFA88DB000FC33A3056D1083D4910E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_jp_x64.exe
+  InstallerSha256: B3DF2AC1B1F6577FD830FD0370F262168B752EB94215E9257A58C504BF697B16
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_jp_x64.exe
+  InstallerSha256: B3DF2AC1B1F6577FD830FD0370F262168B752EB94215E9257A58C504BF697B16
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_kr_x64.exe
+  InstallerSha256: 7C0618769D11544FA2BA393FCD680ED138A15070AC8EF3596C238008E26D7B77
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_kr_x64.exe
+  InstallerSha256: 7C0618769D11544FA2BA393FCD680ED138A15070AC8EF3596C238008E26D7B77
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_pl_x64.exe
+  InstallerSha256: 6F4086125A14098D9ED72235BE6390086ECEDA0AB21B2B9440B4846D55B0BCE9
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_pl_x64.exe
+  InstallerSha256: 6F4086125A14098D9ED72235BE6390086ECEDA0AB21B2B9440B4846D55B0BCE9
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_ru_x64.exe
+  InstallerSha256: 3F6E64ACDB440471781EB66E4C58E22568A63EA62BD137E42E2F7040A12DAE07
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_ru_x64.exe
+  InstallerSha256: 3F6E64ACDB440471781EB66E4C58E22568A63EA62BD137E42E2F7040A12DAE07
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_th_x64.exe
+  InstallerSha256: 938512D238F1B35C3BDFECBC4A784EA2CF9E6399F1CDB29C2840DECF2FF3FF46
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_th_x64.exe
+  InstallerSha256: 938512D238F1B35C3BDFECBC4A784EA2CF9E6399F1CDB29C2840DECF2FF3FF46
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_cs_x64.exe
+  InstallerSha256: DC821EF4BE051C33567FE6EE9298C278031120D9C9FB3AF17162FB02B55E6C4D
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_cs_x64.exe
+  InstallerSha256: DC821EF4BE051C33567FE6EE9298C278031120D9C9FB3AF17162FB02B55E6C4D
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_ct_x64.exe
+  InstallerSha256: D362CF5BE7CE08C645EE6367F35D149DCEB6CA50D445F0E7C0A898EFCA780F60
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatbiviewer03_ct_x64.exe
+  InstallerSha256: D362CF5BE7CE08C645EE6367F35D149DCEB6CA50D445F0E7C0A898EFCA780F60
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
