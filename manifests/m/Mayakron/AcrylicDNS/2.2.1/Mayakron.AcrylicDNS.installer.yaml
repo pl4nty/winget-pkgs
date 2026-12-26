@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mayakron.AcrylicDNS
+PackageVersion: 2.2.1
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2025-02-12
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Acrylic DNS Proxy'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/acrylic/files/Acrylic/2.2.1/Acrylic.exe/download
+  InstallerSha256: BE60BDE686766A889A8878C8B27446EA3584E425583070EEEF85B0B31C60ADBC
+ManifestType: installer
+ManifestVersion: 1.28.0
