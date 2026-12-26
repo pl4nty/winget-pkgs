@@ -1,0 +1,61 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Joplin.Joplin.Pre-release
+PackageVersion: 3.8.6
+PackageLocale: en-US
+Publisher: Laurent Cozic
+PublisherUrl: https://github.com/laurent22/joplin
+PublisherSupportUrl: https://github.com/laurent22/joplin/issues
+PrivacyUrl: https://github.com/laurent22/joplin#privacy
+Author: Laurent Cozic
+PackageName: Joplin (Pre-release)
+PackageUrl: https://joplinapp.org/
+License: MIT License
+LicenseUrl: https://github.com/laurent22/joplin/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2016-2022 Laurent Cozic
+CopyrightUrl: https://raw.githubusercontent.com/laurent22/joplin/dev/LICENSE
+ShortDescription: Joplin is a free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks.
+Description: Joplin is a free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks.
+Tags:
+- cross-platform
+- foss
+- joplin
+- notes
+- open-source
+- todo
+ReleaseNotes: |-
+  - New: Add a back button to the note lock unlock panel (#17243 by @mrjo118)
+  - New: Plugins: Add editors.onInsertText so that "Link to note" works with editor plugins (#17270)
+  - Improved: Add UI for Resolving Conflicts (#16272) (#16239 by Sriram Varun Kumar)
+  - Improved: Add section support to update_note MCP tool (#17273) (#16789)
+  - Improved: Api: Return a 404 error when requesting resources with no local file (#17367 by @personalizedrefrigerator)
+  - Improved: Avoid revealing Markdown source when rendering is enabled and the editor is unfocused (#17258 by @mrjo118)
+  - Improved: Confirm before locking or removing the lock from a single note (#17122) (#17121 by @keshav0479)
+  - Improved: Correct note lock command names and visibility (#17242 by @mrjo118)
+  - Improved: Do not log the API token in the Web Clipper request log (a57a49d)
+  - Improved: Held-back unencrypted uploads: banner and dialogs talk about publishing even when the cause is a notebook shared without encryption (#17176) (#17152 by @Rygaa)
+  - Improved: Log MCP tool calls, with note content redacted (da9dbdb)
+  - Improved: Mask the API token in the Web Clipper request log instead of dropping the query string (7b6f0f2)
+  - Improved: Migrate locked note history and keep the synced key in backups during a note lock key migration (#17081) (#16959 by @keshav0479)
+  - Improved: Name externally edited note files after the note title (#17275)
+  - Improved: Only display the inline PDF viewer for files with a PDF extension (76f1de8)
+  - Improved: Remove redundant code for reading and writing to the conflict_note_states table and add handling for an edge case (#17300 by @mrjo118)
+  - Improved: Turn off plugins with a known security issue, and let users turn them back on (#17364)
+  - Improved: Update mermaid to 12.2.0 (#17208) (#15134 by sysescool)
+  - Fixed: Data API: Fix Unicode replacement characters sometimes added to long notes with multi-byte characters (#17349 by @personalizedrefrigerator)
+  - Fixed: Don't show an error when rejecting a share invitation that no longer exists (#17228) (#16943 by @Rygaa)
+  - Fixed: E2EE: Fix "master key not loaded" errors for share keys after changing the E2EE password (#17356 by @personalizedrefrigerator)
+  - Fixed: Fix "re-encrypt everything" creates conflicts for read-only items and can re-show the unencrypted upload banner (#17339 by @personalizedrefrigerator)
+  - Fixed: Fix PDF embed test (8dd816e)
+  - Fixed: Fix decryption failure error shown for resources in encrypted readonly shares (#17266 by @personalizedrefrigerator)
+  - Fixed: Fix edits made in an external editor that could be lost (00e31b7)
+  - Fixed: Fix gotoAnything command never returning when the dialog is dismissed (42e6817)
+  - Fixed: Fix issue where the first note is sometimes selected in the note list upon closing an open note window (#17213 by @mrjo118)
+  - Fixed: Fix pressing enter at the start of a list item removes the trailing space, breaking list continuation (#17260 by @mrjo118)
+  - Fixed: OneNote import: MalformedOneNoteFileData: unexpected object type: 0x60019 (#17314) (#16569 by @Rygaa)
+  - Fixed: Send a Joplin User-Agent header in requests to Joplin Server / Cloud (#17106) (#16957 by @Rygaa)
+  - Fixed: Sync: Fix leaving a share deletes some items for all share members when leaving a share (#17359 by @personalizedrefrigerator)
+ReleaseNotesUrl: https://github.com/laurent22/joplin/releases/tag/v3.8.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

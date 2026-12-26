@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Joplin.Joplin.Pre-release
+PackageVersion: 3.8.6
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 499c114e-8890-5040-9c02-24abe7d3ebe9
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: 499c114e-8890-5040-9c02-24abe7d3ebe9
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/laurent22/joplin/releases/download/v3.8.6/Joplin-Setup-3.8.6.exe
+  InstallerSha256: 9098F6229A1AE23F9DF04FC12660C704D60E0378F842563CC8ECAF6DFB827CF0
+  InstallerSwitches:
+    Custom: /currentuser /RESTARTAPPLICATIONS
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Joplin'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/laurent22/joplin/releases/download/v3.8.6/Joplin-Setup-3.8.6.exe
+  InstallerSha256: 9098F6229A1AE23F9DF04FC12660C704D60E0378F842563CC8ECAF6DFB827CF0
+  InstallerSwitches:
+    Custom: /allusers /RESTARTAPPLICATIONS
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/laurent22/joplin/releases/download/v3.8.6/Joplin-Setup-3.8.6.exe
+  InstallerSha256: 9098F6229A1AE23F9DF04FC12660C704D60E0378F842563CC8ECAF6DFB827CF0
+  InstallerSwitches:
+    Custom: /currentuser /RESTARTAPPLICATIONS
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Joplin'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/laurent22/joplin/releases/download/v3.8.6/Joplin-Setup-3.8.6.exe
+  InstallerSha256: 9098F6229A1AE23F9DF04FC12660C704D60E0378F842563CC8ECAF6DFB827CF0
+  InstallerSwitches:
+    Custom: /allusers /RESTARTAPPLICATIONS
+ManifestType: installer
+ManifestVersion: 1.28.0
