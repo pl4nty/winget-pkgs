@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DanielKreutz.SWXKIAssistent
+PackageVersion: 1.8.4
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{A37E7AAD-2636-42AE-B6FC-63808E91DD07}_is1'
+ReleaseDate: 2026-11-02
+AppsAndFeaturesEntries:
+- ProductCode: '{A37E7AAD-2636-42AE-B6FC-63808E91DD07}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\SWX KI-Assistent'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://kreutzweb.de/dl/KI-Assistent-Setup-1.8.4.exe
+  InstallerSha256: 5D211AF8D52FA94DFDABD3E6C3FF057F63513C5EE3D34F51A56457110DBD198E
+ManifestType: installer
+ManifestVersion: 1.28.0
