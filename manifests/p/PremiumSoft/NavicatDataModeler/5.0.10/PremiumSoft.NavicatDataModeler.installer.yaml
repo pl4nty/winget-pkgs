@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatDataModeler
+PackageVersion: 5.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat Data Modeler 5_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat Data Modeler 5_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat Data Modeler 4'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_de_x64.exe
+  InstallerSha256: 10ED65DAD6485098E539360AFC9709A7F145E5953140DE1F3612DA41506E35EB
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_de_x64.exe
+  InstallerSha256: 10ED65DAD6485098E539360AFC9709A7F145E5953140DE1F3612DA41506E35EB
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_en_x64.exe
+  InstallerSha256: DBCD539072C71544B20295AF8DA64ADEF4647A6DA197CE13E1F68C48A034948A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_en_x64.exe
+  InstallerSha256: DBCD539072C71544B20295AF8DA64ADEF4647A6DA197CE13E1F68C48A034948A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_es_x64.exe
+  InstallerSha256: 079722F61637DAE48D49C63B7BB5B95D1310C960D72EDDDBB1A3EA89C1F5D7AA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_es_x64.exe
+  InstallerSha256: 079722F61637DAE48D49C63B7BB5B95D1310C960D72EDDDBB1A3EA89C1F5D7AA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_fr_x64.exe
+  InstallerSha256: 07D2F9CD1F87A7EE64C6EB05ECB9B3E0428ED149E0F92B4A300E240613A03F50
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_fr_x64.exe
+  InstallerSha256: 07D2F9CD1F87A7EE64C6EB05ECB9B3E0428ED149E0F92B4A300E240613A03F50
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_id_x64.exe
+  InstallerSha256: 8DE31F7C989F2A8D853C0C4443499CAEAAD0E513EA3AE676D6F4CD0DE918259B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_id_x64.exe
+  InstallerSha256: 8DE31F7C989F2A8D853C0C4443499CAEAAD0E513EA3AE676D6F4CD0DE918259B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_jp_x64.exe
+  InstallerSha256: FB66C68959B7F677E0C2D262DCBBD19F5BF6A3386A5724CB91509FD896B5B141
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_jp_x64.exe
+  InstallerSha256: FB66C68959B7F677E0C2D262DCBBD19F5BF6A3386A5724CB91509FD896B5B141
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_kr_x64.exe
+  InstallerSha256: 472276A91D63BB19F76D52062022F6A3413BF7270C0173E15D9019A5AE0F03E1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_kr_x64.exe
+  InstallerSha256: 472276A91D63BB19F76D52062022F6A3413BF7270C0173E15D9019A5AE0F03E1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_pl_x64.exe
+  InstallerSha256: FDAC8A07B81AFA658D7AA2A5C73F4D54324C1255522F62EB82417574C13FFCB4
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_pl_x64.exe
+  InstallerSha256: FDAC8A07B81AFA658D7AA2A5C73F4D54324C1255522F62EB82417574C13FFCB4
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_ru_x64.exe
+  InstallerSha256: 24950BEDCF33A8D88914A3623ECCC4061B47E1EB3FF5C1CF05E208A01FCEB986
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_ru_x64.exe
+  InstallerSha256: 24950BEDCF33A8D88914A3623ECCC4061B47E1EB3FF5C1CF05E208A01FCEB986
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_th_x64.exe
+  InstallerSha256: A94B267FB66E0C02186C6AFF4AD0BF171E5F2D715C2CDED26540B505441929E3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_th_x64.exe
+  InstallerSha256: A94B267FB66E0C02186C6AFF4AD0BF171E5F2D715C2CDED26540B505441929E3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_cs_x64.exe
+  InstallerSha256: CE6286CD4613B079C668A1B68DC389609885CDF6F955F6E339D45D103DD442CA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_cs_x64.exe
+  InstallerSha256: CE6286CD4613B079C668A1B68DC389609885CDF6F955F6E339D45D103DD442CA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_ct_x64.exe
+  InstallerSha256: 2D22D2ABEB3DEF6161031853D0AFB3B80D6FDE1E911733E86F3255E81F3E50B5
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicatdatamodeler05_ct_x64.exe
+  InstallerSha256: 2D22D2ABEB3DEF6161031853D0AFB3B80D6FDE1E911733E86F3255E81F3E50B5
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
