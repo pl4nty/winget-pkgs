@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DuoSecurity.DuoDeviceHealth
+PackageVersion: 5.5.0.0
+InstallerType: wix
+Scope: machine
+ProductCode: '{E424BEA1-1FFE-46F3-BD8A-005D3407144C}'
+ReleaseDate: 2023-10-10
+AppsAndFeaturesEntries:
+- ProductCode: '{E424BEA1-1FFE-46F3-BD8A-005D3407144C}'
+  UpgradeCode: '{2C72DB34-23A1-4768-9BCB-23A6E036AA72}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Duo Device Health'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.duosecurity.com/DuoDeviceHealth-5.5.0.msi
+  InstallerSha256: 522EA5543C563E401D60A55093821EC52D87F3035B5D4D1DD7FFFDFB63909C65
+ManifestType: installer
+ManifestVersion: 1.28.0
