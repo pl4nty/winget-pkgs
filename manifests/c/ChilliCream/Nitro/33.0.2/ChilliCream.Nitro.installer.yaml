@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ChilliCream.Nitro
+PackageVersion: 33.0.2
+InstallerType: nullsoft
+Scope: user
+ProductCode: b6931e4b-b45c-5836-9bb2-5a2504553a62
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: b6931e4b-b45c-5836-9bb2-5a2504553a62
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\nitro'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.chillicream.com/app/Nitro-33.0.2-win-x64.exe
+  InstallerSha256: 6FC0F7D48BB295A35BA98ADB15A79C3DE607E64D1553B1B93B8B7FE028479CD7
+- Architecture: arm64
+  InstallerUrl: https://cdn.chillicream.com/app/Nitro-33.0.2-win-arm64.exe
+  InstallerSha256: A300EBB1F9664B070E17537AFBCE9D52B16E92F8209C0667651AA5500DB28281
+ManifestType: installer
+ManifestVersion: 1.28.0
