@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DiskSorterEnterprise
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Disk Sorter Enterprise
+ReleaseDate: 2026-11-17
+AppsAndFeaturesEntries:
+- ProductCode: Disk Sorter Enterprise
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.disksorter.com/setups/disksorterent_setup_v18.4.16.exe
+  InstallerSha256: EBCDE04B7A7A27F866CA8B7FD8417DD3CB20509B6C0ADABD94D1E6CAA7E214F2
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Disk Sorter Enterprise'
+- Architecture: x64
+  InstallerUrl: https://www.disksorter.com/setups_x64/disksorterent_setup_v18.4.16_x64.exe
+  InstallerSha256: A14DDB85C88114C65DD54EBCD3F1FE45EA9431BB3584A2CB382073049A1F6E38
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Disk Sorter Enterprise'
+ManifestType: installer
+ManifestVersion: 1.28.0
