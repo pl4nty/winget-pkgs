@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatSnowflake
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat 18 for Snowflake_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat 18 for Snowflake_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat 17 for Snowflake'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_de_x64.exe
+  InstallerSha256: C83D951E120E656736B23222ABC59CF44BD12CC963D13F0BE472C24DB340B157
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_de_x64.exe
+  InstallerSha256: C83D951E120E656736B23222ABC59CF44BD12CC963D13F0BE472C24DB340B157
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_en_x64.exe
+  InstallerSha256: 03F24C3A86D531A559D4AB366D8321C38731DC808C51F65409581E4635FC4826
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_en_x64.exe
+  InstallerSha256: 03F24C3A86D531A559D4AB366D8321C38731DC808C51F65409581E4635FC4826
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_es_x64.exe
+  InstallerSha256: D0D36CDABCF28975EEC096325142CEE75D83C6F3324A4AC148FFF9EB60712744
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_es_x64.exe
+  InstallerSha256: D0D36CDABCF28975EEC096325142CEE75D83C6F3324A4AC148FFF9EB60712744
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_fr_x64.exe
+  InstallerSha256: D378EEFDE1E26BC933A7FC15337F9B65CB98B48120DDB812EE571CC514554B8F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_fr_x64.exe
+  InstallerSha256: D378EEFDE1E26BC933A7FC15337F9B65CB98B48120DDB812EE571CC514554B8F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_id_x64.exe
+  InstallerSha256: 8E8E44DC2D46BE60BB5D2A0B84157F75BCA590FFD0043D4D058453DAEEAE5A4C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_id_x64.exe
+  InstallerSha256: 8E8E44DC2D46BE60BB5D2A0B84157F75BCA590FFD0043D4D058453DAEEAE5A4C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_jp_x64.exe
+  InstallerSha256: BFF001CCFC328E1977B7AB3878E1456858BA724AE49E4F1B2906DB059ECBDE4A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_jp_x64.exe
+  InstallerSha256: BFF001CCFC328E1977B7AB3878E1456858BA724AE49E4F1B2906DB059ECBDE4A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_kr_x64.exe
+  InstallerSha256: C5F2A654FCEA8BE2E178D177EE269676859ACAB3339A2304114DD56702CD73CA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_kr_x64.exe
+  InstallerSha256: C5F2A654FCEA8BE2E178D177EE269676859ACAB3339A2304114DD56702CD73CA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_pl_x64.exe
+  InstallerSha256: 81BE1A75E5360B0175EC18F41B60140AC60EB1F19FC6BCC96D4CA08D5E5137C6
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_pl_x64.exe
+  InstallerSha256: 81BE1A75E5360B0175EC18F41B60140AC60EB1F19FC6BCC96D4CA08D5E5137C6
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_ru_x64.exe
+  InstallerSha256: E1A1EFD17961000CF4B0BE79180E9206BA07AD6361C22616F162D716060F3E4D
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_ru_x64.exe
+  InstallerSha256: E1A1EFD17961000CF4B0BE79180E9206BA07AD6361C22616F162D716060F3E4D
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_th_x64.exe
+  InstallerSha256: 828FD217350B996E7E8C66E252A25F79FA5ED7DAAA681BBC1E2CB8A6A90F2AF5
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_th_x64.exe
+  InstallerSha256: 828FD217350B996E7E8C66E252A25F79FA5ED7DAAA681BBC1E2CB8A6A90F2AF5
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_cs_x64.exe
+  InstallerSha256: 7887152FB631E29FB8BA0B5EB7523B0369AA9001E56DC8CAFF171C0FA3E7D251
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_cs_x64.exe
+  InstallerSha256: 7887152FB631E29FB8BA0B5EB7523B0369AA9001E56DC8CAFF171C0FA3E7D251
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_ct_x64.exe
+  InstallerSha256: 5B607F0CD9A70F64E854AA4F02EB8351CA085FADC463F15B3A2EF462AA7A063D
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_snowflake_ct_x64.exe
+  InstallerSha256: 5B607F0CD9A70F64E854AA4F02EB8351CA085FADC463F15B3A2EF462AA7A063D
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
