@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Canact.Canact
+PackageVersion: 0.13.0
+PackageLocale: en-US
+Publisher: canact
+PublisherUrl: https://github.com/canact
+PublisherSupportUrl: https://github.com/canact/canact/issues
+Author: canact
+PackageName: canact
+PackageUrl: https://github.com/canact/canact
+License: Apache-2.0
+LicenseUrl: https://github.com/canact/canact/blob/HEAD/LICENSE
+Copyright: Copyright (c) canact contributors
+ShortDescription: Probe an LLM and return host policy
+Description: |-
+  canact probes an LLM against this host's tools and returns a capability
+  card: how many tools to send, which edit format to pick, whether to enable
+  XML fallback, and whether to wrap JSON in a repair layer.
+Moniker: canact
+Tags:
+- agents
+- cli
+- llm
+- probe
+- rust
+ReleaseNotes: |-
+  canact 0.13.0
+
+  Highlights
+  A host can read a model catalog from JSON it already fetched. That parse uses the runtime feature and does not dial HTTP.
+
+  New features
+  - Catalog parsers without the openai feature. listed_models_from_body reads a /models body into ListedModel rows. advertised_context_from_model_object and vision_from_model_object read one model object. advertised_context_from_ollama_show and vision_from_ollama_show read an Ollama /api/show body. advertised_context_for_model picks the window for a model id. These functions need runtime only. list_models still needs openai, because that call uses wiremux. ListedModel still has id, advertised_context_tokens, and supports_vision. A missing image modality stays None. The help text for canact export and canact mcp says a host may shell out instead of enabling the cli feature (#487).
+
+  Upgrading
+  No new fields on public structs or enum variants. canact::ListedModel and the catalog parsers are available with runtime alone. A crate that already enabled runtime and openai still imports them from the crate root.
+  The openai feature uses wiremux 0.12.3 and wiremux-auth 0.12.3. If you depend on those crates yourself, set both to 0.12.3. Neither crate added a public field in 0.12.3.
+  cargo install canact --locked --features cli
+
+  Full changelog
+ReleaseNotesUrl: https://github.com/canact/canact/releases/tag/v0.13.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
