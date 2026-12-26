@@ -1,0 +1,136 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JRiver.MediaCenter
+PackageVersion: '36'
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silentWithProgress
+InstallerSwitches:
+  Silent: /Silent
+  SilentWithProgress: /Silent
+UpgradeBehavior: install
+FileExtensions:
+- 3g2
+- 3gp
+- 3gp2
+- 3gpp
+- aa
+- aac
+- ac3
+- aif
+- aifc
+- aiff
+- ape
+- apl
+- arw
+- asf
+- asx
+- au
+- avi
+- bmp
+- bpl
+- cda
+- cr2
+- crw
+- divx
+- dng
+- dts
+- dvr-ms
+- evo
+- feed
+- flac
+- flv
+- gif
+- ifo
+- itpc
+- jmx
+- jpe
+- jpeg
+- jpg
+- jts
+- m1v
+- m2t
+- m2ts
+- m2v
+- m3u
+- m4a
+- m4b
+- m4p
+- m4v
+- mac
+- mid
+- midi
+- mka
+- mkv
+- mov
+- mp+
+- mp2
+- mp3
+- mp4
+- mpa
+- mpc
+- mpe
+- mpeg
+- mpg
+- mpga
+- mpv
+- mrw
+- nef
+- ogg
+- ogm
+- opml
+- orf
+- pcast
+- pef
+- pls
+- png
+- podcast
+- qt
+- ra
+- raf
+- ram
+- raw
+- rim
+- rm
+- rmid
+- rmj
+- rmm
+- rmvb
+- rmx
+- rp
+- rv
+- smi
+- smil
+- snd
+- srf
+- swf
+- tif
+- tiff
+- tivo
+- tp
+- ts
+- vob
+- wav
+- wax
+- wm
+- wma
+- wmv
+- wv
+- wvx
+- x3f
+- xpl
+- xvid
+Installers:
+- Architecture: x86
+  InstallerUrl: https://files.jriver-cdn.com/mediacenter/channels/v36/stable/MediaCenter360051.exe
+  InstallerSha256: 232419F9C5EF2118E4FFC126C886F0213DA12DAD583D3704776AB46A3B2BBA89
+  ReleaseDate: 2026-12-22
+- Architecture: x64
+  InstallerUrl: https://files.jriver-cdn.com/mediacenter/channels/v36/stable/MediaCenter360051-x64.exe
+  InstallerSha256: D1EBB05D6279F6F71C6F4FB40950F3CBA979261FD3370EA65FB07F0FB1C5B7A8
+  ReleaseDate: 2026-12-26
+ManifestType: installer
+ManifestVersion: 1.28.0
