@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DmitryChapyshev.AspiaHost
+PackageVersion: 3.10.3
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: InstallLocation="<INSTALLPATH>"
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/dchapyshev/aspia/releases/download/v3.10.3/aspia-host-3.10.3-x86.msi
+  InstallerSha256: D4454E4AB3088B30698045BB30113BAD143EAF5E3159DD32B13C2ED495DE5F65
+  ProductCode: '{FC2BFF69-FF0B-4FD2-9947-5D8BE9866A28}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{FC2BFF69-FF0B-4FD2-9947-5D8BE9866A28}'
+    UpgradeCode: '{B460F717-1546-4FFC-9EDE-B21FD07E07CB}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Aspia\Host'
+- Architecture: x64
+  InstallerUrl: https://github.com/dchapyshev/aspia/releases/download/v3.10.3/aspia-host-3.10.3-x86_64.msi
+  InstallerSha256: B42D2E4814F7D9F272A6381945A616644C9A51DCDA07472F335749F50B37A4DA
+  ProductCode: '{B25792B6-F55B-4D7E-9B4C-8BC2791A84AD}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{B25792B6-F55B-4D7E-9B4C-8BC2791A84AD}'
+    UpgradeCode: '{B460F717-1546-4FFC-9EDE-B21FD07E07CB}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Aspia\Host'
+ManifestType: installer
+ManifestVersion: 1.28.0
