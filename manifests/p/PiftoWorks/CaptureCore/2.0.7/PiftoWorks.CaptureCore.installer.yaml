@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PiftoWorks.CaptureCore
+PackageVersion: 2.0.7
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Capture Core
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: Capture Core
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Capture Core'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://piftoworks.com/downloads/capture-core/Capture%20Core_2.0.7_x64-setup.exe
+  InstallerSha256: CDEBB6F57E994932A494F46BD8528F31D1187985C1FCB10179F2E626AFF1232E
+ManifestType: installer
+ManifestVersion: 1.28.0
