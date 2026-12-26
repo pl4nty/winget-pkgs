@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Bristlenose.Bristlenose
+PackageVersion: 0.37.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+ExpectedReturnCodes:
+- InstallerReturnCode: 7
+  ReturnResponse: packageInUse
+UpgradeBehavior: install
+Commands:
+- bristlenose
+ProductCode: '{6C1F8E2A-5B3D-4E7A-9C41-B2E5D8A7F3C9}_is1'
+ReleaseDate: 2026-10-12
+AppsAndFeaturesEntries:
+- ProductCode: '{6C1F8E2A-5B3D-4E7A-9C41-B2E5D8A7F3C9}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Bristlenose'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/cassiocassio/bristlenose/releases/download/v0.37.0/bristlenose-0.37.0-setup-x64.exe
+  InstallerSha256: F1BE0702D251FCDDA7D8B61AFCFFC69FA0DDE2F5C28D2D50F83F70B3BC5EFF1B
+ManifestType: installer
+ManifestVersion: 1.28.0
