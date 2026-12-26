@@ -1,0 +1,81 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CatfinityStudios.Grimoire
+PackageVersion: 0.10.1
+PackageLocale: en-US
+Publisher: Catfinity Studios
+PublisherUrl: https://catfinity.com/
+PublisherSupportUrl: https://github.com/kelsierbot/GrimoireTUI/issues
+Author: Catfinity Studios
+PackageName: Grimoire
+PackageUrl: https://grimoiretui.com/
+License: MIT
+LicenseUrl: https://github.com/kelsierbot/GrimoireTUI/blob/main/LICENSE
+Copyright: Copyright (c) Catfinity Studios
+ShortDescription: A cozy writing desk for novels that lives in your terminal.
+Description: |-
+  Grimoire is a writing desk for novels that lives in your terminal. Your book is
+  an outline of parts, chapters and scenes beside a quiet page to write on, with
+  notes and TKs, spelling, sprints, a Pomodoro, music and nineteen themes. When
+  it's ready, export it to Word, PDF, EPUB or a paperback. Every book is a folder
+  of plain Markdown files, so your words are always yours. Free, open source, and
+  made by Catfinity Studios, makers of Catfinity.
+Moniker: grimoire
+Tags:
+- docx
+- editor
+- epub
+- manuscript
+- markdown
+- novel
+- terminal
+- tui
+- writing
+ReleaseNotes: |-
+  Release Notes
+  Four small repairs, for books that live on more than one computer and for
+  copies you open again. Thank you to the person who found the first two and
+  wrote them down so well.
+  - Emptying the Trash takes only what was in it when you were asked. If
+    something landed there while the question was still open, from your other
+    computer for example, it used to go too. Now it stays, and the desk tells
+    you.
+  - A copy of a book whose folder is called manuscript opened one folder
+    too high, with its notes and settings out of place. Now it opens as the
+    book it was.
+  - If your other computer deletes the scene you have open, the desk could
+    take the next empty scene for it and put the words you hadn't saved there.
+    Now the page closes, and your words are kept and offered the next time you
+    open the book.
+  - If your other computer renames an act, the desk stays with the scene you
+    have open, also in a new book where many scenes are still empty.
+
+  Install grimoire-tui 0.10.1
+
+  Install prebuilt binaries via shell script
+  curl --proto '=https' --tlsv1.2 -LsSf https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.10.1/grimoire-tui-installer.sh | sh
+
+  Install prebuilt binaries via powershell script
+  powershell -ExecutionPolicy Bypass -c "irm https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.10.1/grimoire-tui-installer.ps1 | iex"
+
+  Install prebuilt binaries via Homebrew
+  brew install kelsierbot/tap/grimoire
+
+  Download grimoire-tui 0.10.1
+  ──────────────────────────────────────────────────┬───────────────────┬─────────────
+  File                                              │Platform           │Checksum
+  ──────────────────────────────────────────────────┼───────────────────┼─────────────
+  grimoire-tui-aarch64-apple-darwin.tar.xz          │Apple Silicon macOS│checksum
+  ──────────────────────────────────────────────────┼───────────────────┼─────────────
+  grimoire-tui-x86_64-apple-darwin.tar.xz           │Intel macOS        │checksum
+  ──────────────────────────────────────────────────┼───────────────────┼─────────────
+  grimoire-tui-x86_64-pc-windows-msvc.zip           │x64 Windows        │checksum
+  ──────────────────────────────────────────────────┼───────────────────┼─────────────
+  grimoire-tui-aarch64-unknown-linux-gnu.tar.xz     │ARM64 Linux        │checksum
+  ──────────────────────────────────────────────────┼───────────────────┼─────────────
+  grimoire-tui-x86_64-unknown-linux-gnu.tar.xz      │x64 Linux          │checksum
+  ──────────────────────────────────────────────────┴───────────────────┴─────────────
+ReleaseNotesUrl: https://github.com/kelsierbot/GrimoireTUI/releases/tag/v0.10.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
