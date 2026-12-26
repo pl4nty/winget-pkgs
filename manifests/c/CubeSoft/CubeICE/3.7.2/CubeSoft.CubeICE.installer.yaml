@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CubeSoft.CubeICE
+PackageVersion: 3.7.2
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{C765184D-FE36-4C2C-95CE-9F0C05D61988}_is1'
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- ProductCode: '{C765184D-FE36-4C2C-95CE-9F0C05D61988}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\CubeICE'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.cube-soft.jp/archive/cubeice-3.7.2-x86.exe
+  InstallerSha256: 036A7D41E24C4075BCD027867CC69E9D1C449D06615BB423A8C05112AF3E355A
+- Architecture: x64
+  InstallerUrl: https://dl.cube-soft.jp/archive/cubeice-3.7.2-x64.exe
+  InstallerSha256: 642770302E0CA08F1830EAF710EF0898B22DB270FC54F67B4CF6936B10EFDE99
+ManifestType: installer
+ManifestVersion: 1.28.0
