@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KirraEnterprises.Presenter.Express
+PackageVersion: 5.2.23.102
+PackageLocale: en-US
+Publisher: Kirra Enterprises Pty Ltd
+PackageName: Presenter Version 5 Express Edition
+License: Proprietary
+ShortDescription: Powerful controls, extensive support for all types of media and massive list of features make Presenter 5 the go-to solution for your presentation needs.
+ReleaseNotesUrl: https://presenter.software/download/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
