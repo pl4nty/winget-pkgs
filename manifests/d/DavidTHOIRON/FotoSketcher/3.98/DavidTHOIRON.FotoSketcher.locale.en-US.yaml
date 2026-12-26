@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DavidTHOIRON.FotoSketcher
+PackageVersion: '3.98'
+PackageLocale: en-US
+Publisher: David THOIRON
+PublisherUrl: https://fotosketcher.com/
+PublisherSupportUrl: https://fotosketcher.com/contact-us/
+PrivacyUrl: https://fotosketcher.com/legal-info/
+Author: David THOIRON
+PackageName: FotoSketcher
+PackageUrl: https://fotosketcher.com/
+License: Freeware
+LicenseUrl: https://fotosketcher.com/legal-info/
+Copyright: © 2021 - David Thoiron
+ShortDescription: Turn your photos into art with FotoSketcher.
+Tags:
+- image-editor
+- photo-editor
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
