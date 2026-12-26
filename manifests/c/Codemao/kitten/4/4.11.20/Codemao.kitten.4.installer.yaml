@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Codemao.kitten.4
+PackageVersion: 4.11.20
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- bcm4
+ProductCode: 880af2f2-841f-5c57-aff3-b6a3390dac7e
+ReleaseDate: 2026-07-23
+AppsAndFeaturesEntries:
+- Publisher: Codemao
+  ProductCode: 880af2f2-841f-5c57-aff3-b6a3390dac7e
+InstallationMetadata:
+  DefaultInstallLocation: C:\Program Files\kitten4-desktop
+Installers:
+- Architecture: x86
+  InstallerUrl: https://kn-cdn.codemao.cn/kitten4/application/%E6%BA%90%E7%A0%81%E7%BC%96%E8%BE%91%E5%99%A84.0-x32-4.11.20.exe
+  InstallerSha256: E6CFBEDCF038AA4DC667237B8C9FCBC60E449B6E87918652BA1F01CC2546E002
+ManifestType: installer
+ManifestVersion: 1.28.0
