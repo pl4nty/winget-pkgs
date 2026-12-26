@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Korsund.Korva
+PackageVersion: 1.11.0
+UpgradeBehavior: install
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/kai63001/korva-releases/releases/download/v1.11.0/Korva_1.11.0_x64-setup.exe
+  InstallerSha256: FF41277FC8B1AB85C0557FB00183B7BFD08FE71AECFDD7E27DA1F9B721EA20DA
+  ProductCode: Korva
+  AppsAndFeaturesEntries:
+  - ProductCode: Korva
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Korva'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/kai63001/korva-releases/releases/download/v1.11.0/Korva_1.11.0_x64_en-US.msi
+  InstallerSha256: 0E66F7F01E8FB3FFEBDAE22568BD69793F8A47A9C66D9B6323A3F11628E70680
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{F6B979F0-4335-4391-858F-D2FBDCABA51D}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{F6B979F0-4335-4391-858F-D2FBDCABA51D}'
+    UpgradeCode: '{9AE2F8A5-37C8-59DA-95C7-D3FBF96A94B1}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Korva'
+ManifestType: installer
+ManifestVersion: 1.28.0
