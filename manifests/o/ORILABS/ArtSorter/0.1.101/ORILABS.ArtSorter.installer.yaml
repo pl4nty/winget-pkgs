@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ORILABS.ArtSorter
+PackageVersion: 0.1.101
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 2e487645-1bf4-56ff-a935-f042cc66f36b
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- Publisher: OriLabs Studio
+  ProductCode: 2e487645-1bf4-56ff-a935-f042cc66f36b
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://files.orilabs.studio/artsorter/0.1.101/ArtSorter-Setup-0.1.101-x64.exe
+  InstallerSha256: 8EC231BEACB561F56A06668DFA17011C71FE5889BCA3040E8FDF0D5F42D7C8B2
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Art Sorter'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://files.orilabs.studio/artsorter/0.1.101/ArtSorter-Setup-0.1.101-x64.exe
+  InstallerSha256: 8EC231BEACB561F56A06668DFA17011C71FE5889BCA3040E8FDF0D5F42D7C8B2
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
