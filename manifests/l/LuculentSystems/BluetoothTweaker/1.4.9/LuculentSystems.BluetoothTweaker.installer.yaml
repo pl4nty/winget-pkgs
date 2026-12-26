@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LuculentSystems.BluetoothTweaker
+PackageVersion: 1.4.9
+InstallerType: wix
+Scope: machine
+ProductCode: '{C06F762D-3103-4446-9537-8D0EB941FFB8}'
+ReleaseDate: 2025-10-17
+AppsAndFeaturesEntries:
+- DisplayVersion: 1.4.9.1
+  ProductCode: '{C06F762D-3103-4446-9537-8D0EB941FFB8}'
+  UpgradeCode: '{82A9FB48-D740-4357-ACAF-B6F342F6C125}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Luculent Systems\Bluetooth Tweaker'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.bluetoothgoodies.com/tweaker/files/BtTweakerSetup-1.4.9.1.msi
+  InstallerSha256: 2380956E585C1A7F66F1E8837A7171C7C365B8DB9BB4BA1B1A918AFFE4C9A630
+ManifestType: installer
+ManifestVersion: 1.28.0
