@@ -1,0 +1,121 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MechanicalAdvantage.AdvantageScope
+PackageVersion: 27.0.0-beta-2
+PackageLocale: en-US
+Publisher: Littleton Robotics
+PublisherUrl: https://github.com/Mechanical-Advantage
+PublisherSupportUrl: https://github.com/Mechanical-Advantage/AdvantageScope/issues
+Author: Littleton Robotics
+PackageName: Advantage Scope
+PackageUrl: https://github.com/Mechanical-Advantage/AdvantageScope
+License: BSD-3-Clause
+LicenseUrl: https://github.com/Mechanical-Advantage/AdvantageScope/blob/HEAD/LICENSE
+Copyright: Copyright © 2021-2026 Littleton Robotics
+ShortDescription: A robot diagnostics, log review/analysis, and data visualization application for FIRST teams.
+Description: AdvantageScope is a robot diagnostics, log review/analysis, and data visualization application for FIRST teams developed by Team 6328. It reads logs in WPILOG, Hoot (CTRE), REVLOG (REV Robotics), Road Runner, CSV, NI DS log, and RLOG file formats, plus live robot data viewing using NT4, Phoenix, RLOG, or FTC Dashboard streaming. AdvantageScope can be used with any WPILib project, but is also optimized for use with our AdvantageKit log replay framework. Note that AdvantageKit is not required to use AdvantageScope.
+Tags:
+- advantagescope
+- data-visualization
+- first-robotics-competition
+- first-tech-challenge
+- frc
+- logging
+ReleaseNotes: |-
+  This is the second beta release of AdvantageScope for 2027. For more information, check the What’s New in 2027? page of the documentation. Feedback, feature requests, and bug reports are welcome on the issues page. Thank you to @SamCarlberg, @bhjelstrom, and @blaze-developer for contributing to this release!
+  THIS IS A BETA. You will encounter issues not present in stable releases. Users looking for a stable release should download AdvantageScope v26.0.2, the latest 2026 release.
+  Full Changelog
+  Visualization & Analysis
+  - Added support for tracking full sample timestamps (including repeated values and synchronized loop cycles for AdvantageKit logs) (#603):
+    - Added a "Samples" style for discrete fields on the Line Graph tab that draws vertical tick marks for every recorded sample (full-height ticks for value changes, shorter ticks for repeated values)
+    - Added "Time-Weighted" and "Per-Sample" calculation modes on the Statistics tab
+    - Added an "All Samples" timestamp export mode for CSV, WPILOG, and MCAP exports
+    - Preserved repeated consecutive log messages on the Console tab instead of deduplicating them
+  - Added WPILib Commands v3 Scheduler visualization to the Line Graph tab, supporting nested command hierarchies, filtering, and customizable color schemes (#565, @SamCarlberg)
+  - Replaced "Camera Override" with a new "Camera" object on the 2D and 3D Field tabs for visualizing moving or multiple cameras with configurable FOV/aspect ratio and independent vision target visualization (#599, @bhjelstrom)
+  - Added related field actions to the sidebar and source lists ("Jump to Related", "Select All Related", "Replace with Related", "Add Related", and "Show in Sidebar") for comparing matching fields across AdvantageKit replay logs, Hoot Replay logs, and merged logs
+  - Fixed duplicate axis labels when zoomed in on the Line Graph tab
+  - Added field metadata in source list tooltips
+
+  FIRST Driver Station & AdvantageScope Lite
+  - Replaced the default FIRST Driver Station layout with nine new diagnostic tabs featuring localized field aliases, locked ranges, automatic unit conversions, and optional hidden fields (#600)
+  - Added decoding for FIRST Driver Station alerts (DS:/Dscomm/Alerts) (#600)
+  - Added support for opening external Driver Station logs in AdvantageScope Lite for the Driver Station (#557)
+  - Added support for the FIRST Driver Station option to force English in AdvantageScope Lite
+  - Updated the Driver Station Lite window title to display "Live" instead of an IP address
+  - Added a theme preference (light, dark, or system) to AdvantageScope Lite (#388)
+  - Added a log URL query parameter to open log files directly in AdvantageScope Lite
+  - Improved AdvantageScope Lite caching with versioned resources and ETags to prevent browsers from serving stale versions (#601)
+  - Optimized gzip compression in the Lite server and prevented path traversal in asset endpoints
+  - Fixed keyboard shortcuts in AdvantageScope Lite stopping after clicking inside the documentation iframe
+
+  Log Downloading, Formats, & Live Data
+  - Improved the log download window (#595):
+    - Highlighted match logs in the file list and added Ctrl+Shift+A (Cmd+Shift+A on macOS) to select or deselect all match logs
+    - Parsed WPILib, FIRST DS, AdvantageKit, Hoot, and REVLOG filenames to show localized timestamps, event names, and match details in tooltips and the footer bar
+    - Displayed selected log count and total size in the footer when multiple logs are selected
+    - Fixed the selected folder icon in dark mode
+  - Added support for the upcoming FIRST Driver Station log filename format
+  - Added support for WPILib Tunables when using AdvantageKit
+  - Added a prompt to switch between standard NetworkTables and AdvantageKit live modes when a mismatch is detected
+  - Added support for nested metadata properties in WPILOG files
+  - Fixed Telemetry metadata decoding (/Telemetry/Metadata) and sidebar hiding
+  - Fixed a unit mismatch when clamping NetworkTables timestamps
+
+  Touch, UI, & Localization
+  - Improved touch controls across the application (#602):
+    - Added 1-finger panning and 2-finger pinch-to-zoom on the timeline and line graph, with updated zoom hints on touch devices
+    - Switched drag-and-drop to touch-and-hold so normal scrolling isn't blocked
+    - Enlarged touch targets on sidebar and control pane resize handles with single-tap to reopen collapsed panels
+    - Added long-press camera menus on 2D and 3D fields and prevented AdvantageScope Lite popup menus from immediately closing on touch release
+  - Included build type and commit hash in the About window
+  - Auto-sized fixed-width popup window heights to fit their content
+  - Fixed dark mode styling for tuning and console inputs and resolved dark theme CSS specificity issues
+  - Fixed a Safari compositing issue when scrolling the sidebar
+  - Fixed joystick ordering and tab bar shadows in RTL layouts
+  - Fixed unescaped ampersands in Electron menu labels
+  - Adjusted sidebar shadow styling on macOS 27
+  - Refined Spanish, Hebrew, and Turkish translations
+
+  Documentation & Maintenance
+  - Added DataLogManager vendor log capture code snippets for Java, C++, and Python
+  - Added a dedicated FIRST Driver Station documentation page
+  - Updated "What's New in 2027?" based on new features
+  - Switched WPILib documentation links to stable (now updated for 2026)
+  - Updated the privacy policy
+  - Updated dependencies and CI/build workflows
+  ──────────────────────────────────
+  Common Downloads
+  ──────────────────────────────────
+  🪟 Windows x64
+  ──────────────────────────────────
+  🍎 macOS Apple Silicon
+  ──────────────────────────────────
+  🍎 macOS Intel
+  ──────────────────────────────────
+  🐧 Linux x86 Deb
+  ──────────────────────────────────
+  🍋‍🟩 Systemcore (Lite)
+  ──────────────────────────────────
+  All Downloads
+  ──────────────┬────────┬──────────
+  Windows       │x64     │arm64
+  ──────────────┼────────┼──────────
+  macOS         │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/deb     │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/rpm     │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/pacman  │x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/AppImage│x64     │arm64
+  ──────────────┼────────┼──────────
+  Linux/snap    │x64     │
+  ──────────────┼────────┼──────────
+  Linux/flatpak │x64     │arm64
+  ──────────────┴────────┴──────────
+ReleaseNotesUrl: https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v27.0.0-beta-2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
