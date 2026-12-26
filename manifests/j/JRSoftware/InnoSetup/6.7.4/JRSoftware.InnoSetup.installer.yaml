@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JRSoftware.InnoSetup
+PackageVersion: 6.7.4
+MinimumOSVersion: 6.1.0.0
+InstallerType: inno
+FileExtensions:
+- iss
+ProductCode: Inno Setup 6_is1
+ReleaseDate: 2026-10-28
+AppsAndFeaturesEntries:
+- DisplayName: Inno Setup version 6.7.4
+  ProductCode: Inno Setup 6_is1
+ElevationRequirement: elevatesSelf
+RepairBehavior: installer
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe
+  InstallerSha256: A549929319F9120716677C685535CA4671E4B937B5FDC87E2585F32D8EB30E8C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe
+  InstallerSha256: A549929319F9120716677C685535CA4671E4B937B5FDC87E2585F32D8EB30E8C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0

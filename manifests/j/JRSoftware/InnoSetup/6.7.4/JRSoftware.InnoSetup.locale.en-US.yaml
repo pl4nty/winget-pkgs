@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JRSoftware.InnoSetup
+PackageVersion: 6.7.4
+PackageLocale: en-US
+Publisher: jrsoftware.org
+PublisherUrl: https://github.com/jrsoftware
+PrivacyUrl: https://jrsoftware.org/isorder-privacy.php
+Author: Jordan Russell and Martijn Laan
+PackageName: Inno Setup 6
+PackageUrl: https://jrsoftware.org/isinfo.php
+License: Inno Setup License
+LicenseUrl: https://jrsoftware.org/files/is/license.txt
+Copyright: |-
+  Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+  Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+ShortDescription: |
+  Inno Setup is an open-source installation builder for Windows applications. Since its introduction in 1997, Inno Setup has been trusted by developers and organizations of all sizes to reliably deploy software to millions of PCs worldwide.
+Tags:
+- inno
+- setup
+PurchaseUrl: https://jrsoftware.org/isorder.php
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
