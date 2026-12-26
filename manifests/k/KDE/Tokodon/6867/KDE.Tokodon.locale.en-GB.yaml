@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: KDE.Tokodon
+PackageVersion: '6867'
+PackageLocale: en-GB
+Publisher: KDE
+PackageName: Tokodon
+PackageUrl: https://apps.kde.org/en-gb/tokodon/
+License: GPLv3
+ShortDescription: A modern client for Mastodon and other decentralised servers that implement its API (such as Pixelfed).
+Tags:
+- akkoma
+- fediverse
+- mastodon
+- misskey
+- pixelfed
+- pleroma
+- social-media
+- socialmedia
+ManifestType: locale
+ManifestVersion: 1.28.0

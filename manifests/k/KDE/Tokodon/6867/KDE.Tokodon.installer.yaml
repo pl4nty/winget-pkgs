@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Tokodon
+PackageVersion: '6867'
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Tokodon
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- DisplayVersion: 27.03.70
+  ProductCode: Tokodon
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Tokodon'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/network/tokodon/master/windows/tokodon-master-6867-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: A8D940740BC35A31257571741A4DE20939DD0986BA696612331A0C74833E3F07
+ManifestType: installer
+ManifestVersion: 1.28.0
