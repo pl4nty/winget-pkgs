@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Hedgewars.Hedgewars
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: Hedgewars Project
+PackageName: Hedgewars
+PackageUrl: https://hedgewars.org/
+License: GPLv2
+ShortDescription: Hedgewars is a turn-based strategy, artillery, action and comedy game, featuring the antics of pink hedgehogs with attitude as they battle from the depths of hell to the depths of space.
+Tags:
+- artillery
+- game
+- strategy
+- turn-based
+- worms
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
