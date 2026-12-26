@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DerellLicht.PrettyReMark
+PackageVersion: '1.22'
+PackageLocale: en-US
+Publisher: DerellLicht
+PublisherUrl: https://gitlab.com/DerellLicht
+PackageName: PrettyReMark
+PackageUrl: https://gitlab.com/DerellLicht/pretty-mark
+License: MIT
+LicenseUrl: https://gitlab.com/DerellLicht/pretty-mark/-/blob/main/LICENSE.MIT.txt
+ShortDescription: A native, tabbed Markdown viewer for Windows with live reload and syntax highlighting (fork of eagle1's PrettyMark).
+Description: |-
+  PrettyReMark is a native, tabbed Markdown viewer for
+  Windows built with .NET 8 and WebView2. This fork adds a JSON-based user
+  color-override config, an Options dialog, window position/size persistence,
+  per-file scroll-position memory, and fixes for local file/image links and
+  mailto: links. PrettyReMark is a fork of eagle1's PrettyMark.  
+  Features carried over from upstream include GitHub-flavored
+  Markdown rendering, syntax highlighting, live reload on file save, dark
+  mode, multi-tab support, drag and drop, find bar, print support, and
+  multi-language UI.  
+Tags:
+- markdown
+- markdown-viewer
+- viewer
+ReleaseNotesUrl: https://gitlab.com/DerellLicht/pretty-mark/-/releases/v1.22
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
