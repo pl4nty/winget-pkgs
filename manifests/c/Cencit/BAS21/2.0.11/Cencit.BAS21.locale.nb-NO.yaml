@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Cencit.BAS21
+PackageVersion: 2.0.11
+PackageLocale: nb-NO
+Publisher: Cencit AS
+PublisherUrl: https://cencit.no/
+PublisherSupportUrl: https://bas21.no/support/
+Author: Cencit AS
+PackageName: BAS21
+PackageUrl: https://bas21.no/
+License: Proprietær (Gratis)
+ShortDescription: Et enkelt og effektivt regnskaps- og faktureringsprogram for norske næringsdrivende – helt gratis, og uten tidsgrense.
+Tags:
+- fakturaer
+- noreg
+- norge
+- regnskap
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
