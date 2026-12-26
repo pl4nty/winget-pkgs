@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OctopusDeploy.Server
+PackageVersion: 2027.0.13618
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{9D675767-B5C2-444B-8C10-209D487EB5D9}'
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: '{9D675767-B5C2-444B-8C10-209D487EB5D9}'
+  UpgradeCode: '{036F1093-D8E3-43D1-A750-EE3096A57D24}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Octopus Deploy\Octopus'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.octopusdeploy.com/octopus/Octopus.2027.0.13618-x64.msi
+  InstallerSha256: B956633DC974D08E51092812FADA5D964F212B16D960FCB49D63A6F7C797641D
+ManifestType: installer
+ManifestVersion: 1.28.0
