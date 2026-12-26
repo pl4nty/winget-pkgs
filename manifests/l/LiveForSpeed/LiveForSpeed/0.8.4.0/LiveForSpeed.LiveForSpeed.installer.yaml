@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LiveForSpeed.LiveForSpeed
+PackageVersion: 0.8.4.0
+InstallerType: nullsoft
+ReleaseDate: 2026-12-11
+InstallationMetadata:
+  DefaultInstallLocation: C:\LFS
+Installers:
+- Architecture: x86
+  InstallerUrl: https://lfs-cdn.i3d.net/LFS_S3_8D_setup.exe
+  InstallerSha256: FA10A3DC241CDAE44D7C8DF280DA5D7520EE1FA9C58A1E8F5B2E2EF0345FC909
+ManifestType: installer
+ManifestVersion: 1.28.0
