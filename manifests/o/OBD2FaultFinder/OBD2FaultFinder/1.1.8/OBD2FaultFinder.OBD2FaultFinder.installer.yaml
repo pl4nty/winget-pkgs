@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OBD2FaultFinder.OBD2FaultFinder
+PackageVersion: 1.1.8
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: 9a2bf082-2198-5b09-8fe7-5fe6b4baec7d
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- ProductCode: 9a2bf082-2198-5b09-8fe7-5fe6b4baec7d
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://dl.obd2faultfinder.com/OBD2-FaultFinder-1.1.8-win.exe
+  InstallerSha256: 60F9CCBF2FB45AFCC28A1728547E092C2A68F7C07CDCF1BA3727B4384A6B068C
+  InstallerSwitches:
+    Silent: /S
+    SilentWithProgress: /S
+    Custom: /currentuser
+  UpgradeBehavior: install
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\OBD2 FaultFinder'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://dl.obd2faultfinder.com/OBD2-FaultFinder-1.1.8-win.exe
+  InstallerSha256: 60F9CCBF2FB45AFCC28A1728547E092C2A68F7C07CDCF1BA3727B4384A6B068C
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
