@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Faithlife.Logos
+PackageVersion: 9.17.20
+PackageLocale: en-US
+Publisher: Faithlife, LLC
+PublisherUrl: https://www.logos.com/
+PublisherSupportUrl: https://support.logos.com/
+PrivacyUrl: https://faithlife.com/privacy
+Author: Faithlife, LLC
+PackageName: Logos Bible Software
+PackageUrl: https://www.logos.com/install
+License: Copyright 2009-2021 Faithlife, LLC
+LicenseUrl: https://faithlife.com/terms
+Copyright: Copyright 2009-2021 Faithlife, LLC
+CopyrightUrl: https://faithlife.com/terms
+ShortDescription: Logos Bible Software
+Description: Logos is a ministry and sermon prep platform that cuts out busywork so you can be more focused and effective in your calling.
+Tags:
+- bible
+- christianity
+- churches
+- religion
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
