@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DupScoutServer
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Dup Scout Server
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: Dup Scout Server
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.dupscout.com/setups/dupscoutsrv_setup_v18.4.16.exe
+  InstallerSha256: 13954EDBFC33CB70DEC1AD44EACEB1A2BF00333CE30CA0BFFCAE3D4EC9B8EC66
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Dup Scout Server'
+- Architecture: x64
+  InstallerUrl: https://www.dupscout.com/setups_x64/dupscoutsrv_setup_v18.4.16_x64.exe
+  InstallerSha256: F8E9F10F9BD39D62BC91575E4D78A2C5CED1688DCDBA5211337A4CE67DFAA8EF
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Dup Scout Server'
+ManifestType: installer
+ManifestVersion: 1.28.0
