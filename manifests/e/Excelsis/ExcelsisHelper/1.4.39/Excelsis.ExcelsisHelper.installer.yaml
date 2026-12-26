@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Excelsis.ExcelsisHelper
+PackageVersion: 1.4.39
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: 9902802a-b027-5709-9ce3-7a9d4fdcc95c
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: 9902802a-b027-5709-9ce3-7a9d4fdcc95c
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Excelsis Helper'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/simonsystem609/ExcelsisHelper/releases/download/excelsis-helper-v1.4.39/ExcelsisHelper-1.4.39-Setup.exe
+  InstallerSha256: F9554B0299ADDD1F5D96929F497957CC88B9B3F0F7F4AB0E630B374E2C0824D1
+ManifestType: installer
+ManifestVersion: 1.28.0
