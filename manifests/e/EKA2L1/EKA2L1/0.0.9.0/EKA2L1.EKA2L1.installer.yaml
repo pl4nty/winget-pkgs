@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EKA2L1.EKA2L1
+PackageVersion: 0.0.9.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: eka2l1_qt.exe
+  PortableCommandAlias: eka2l1_qt
+FileExtensions:
+- jar
+- n-gage
+- rom
+- rpkg
+- sis
+- sisx
+- vpl
+- zip
+ReleaseDate: 2026-12-23
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/EKA2L1/EKA2L1/releases/download/continous/EKA2L1-Windows-x86_64.zip
+  InstallerSha256: 376CF807B716E09CC57F1A7F3B63D6FA1E7521B456D73930929B2D7D4E8B9F89
+ManifestType: installer
+ManifestVersion: 1.28.0
