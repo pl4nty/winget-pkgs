@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JiriPolasek.DevNumbersforCommandPalette
+PackageVersion: 0.4.0
+Platform:
+- Windows.Desktop
+- Windows.Universal
+MinimumOSVersion: 10.0.19041.0
+InstallerType: msix
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.WindowsAppRuntime.1.7
+PackageFamilyName: JiriPolasek.DevNumbersforCommandPalette_15b1mzc2p8w76
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-09-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jiripolasek/DevNumbersExtension/releases/download/v0.4.0/JiriPolasek.DevNumbersforCommandPalette_0.4.0.0_x64__15b1mzc2p8w76.Msix
+  InstallerSha256: D0D3C39E86B736AD1397356E3C2BE96AFF545946121BC352A2452C9EB11991DC
+  SignatureSha256: 32681F891E4EE2DC66C8DDE683F4C2061707BB93EA9C56173B5C82A4A6E505DC
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\JiriPolasek.DevNumbersforCommandPalette_0.4.0.0_x64__15b1mzc2p8w76'
+- Architecture: arm64
+  InstallerUrl: https://github.com/jiripolasek/DevNumbersExtension/releases/download/v0.4.0/JiriPolasek.DevNumbersforCommandPalette_0.4.0.0_arm64__15b1mzc2p8w76.Msix
+  InstallerSha256: 15523A3F702D589C74F5BE61F7C99B0DF7973C60065C13FB9DFA7EEABCD8767C
+  SignatureSha256: 34A995F587C90B1408708E82B5511321F1138259632445C482D6E049908F91DD
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\JiriPolasek.DevNumbersforCommandPalette_0.4.0.0_arm64__15b1mzc2p8w76'
+ManifestType: installer
+ManifestVersion: 1.28.0
