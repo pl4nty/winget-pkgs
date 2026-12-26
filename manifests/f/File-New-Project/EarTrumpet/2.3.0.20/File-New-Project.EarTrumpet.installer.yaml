@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: File-New-Project.EarTrumpet
+PackageVersion: 2.3.0.20
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.14393.0
+InstallerType: appx
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCLibs.14
+PackageFamilyName: 40459File-New-Project.EarTrumpet_725pr5jq8wr8a
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2024-11-15
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\40459File-New-Project.EarTrumpet_2.3.0.20_x86__725pr5jq8wr8a'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://install.eartrumpet.app/master/EarTrumpet.Package_2.3.0.20_x86.appxbundle
+  InstallerSha256: B73961D05FA7647879CD5CC63D93B161E04ACA2C1A1A69A79643EFB59DAE0671
+  SignatureSha256: D6ABE7E9956D66AA259A8D0242EBCC1EFC1A0F22AF01CF93B097B34CECA11B0E
+ManifestType: installer
+ManifestVersion: 1.28.0

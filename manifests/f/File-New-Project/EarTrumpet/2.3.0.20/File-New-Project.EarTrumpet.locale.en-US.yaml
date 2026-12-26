@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: File-New-Project.EarTrumpet
+PackageVersion: 2.3.0.20
+PackageLocale: en-US
+Publisher: File-New-Project
+PackageName: EarTrumpet
+PackageUrl: https://eartrumpet.app/
+License: MIT
+LicenseUrl: https://github.com/File-New-Project/EarTrumpet/blob/master/LICENSE
+ShortDescription: A powerful volume control app for Windows.
+Moniker: eartrumpet
+Tags:
+- 9nblggh516xp
+- audio-controls
+- audio-devices
+- audio-volume
+- audiocontrols
+- audiovolume
+- sound-controls
+- sound-devices
+- sound-mixer
+- sound-volume
+- soundcontrols
+- soundmixer
+- volume-controls
+- volume-settings
+- volumecontrols
+- volumesettings
+ReleaseNotesUrl: https://github.com/File-New-Project/EarTrumpet/blob/master/CHANGELOG.md
+Documentations:
+- DocumentLabel: Alternate Homepage
+  DocumentUrl: https://github.com/File-New-Project/EarTrumpet
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
