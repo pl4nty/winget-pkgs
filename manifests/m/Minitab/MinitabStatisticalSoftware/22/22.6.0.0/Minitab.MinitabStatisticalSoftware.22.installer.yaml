@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Minitab.MinitabStatisticalSoftware.22
+PackageVersion: 22.6.0.0
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: minitab22.6.0.0setup.x64.exe
+Scope: machine
+InstallerSwitches:
+  Silent: /exenoui /qn ACCEPT_SOFTWARESUBSCRIPTIONAGREEMENT=1 LICENSE_PORTAL=1
+  SilentWithProgress: /exebasicui /qb ACCEPT_SOFTWARESUBSCRIPTIONAGREEMENT=1 LICENSE_PORTAL=1
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-10-13
+AppsAndFeaturesEntries:
+- DisplayName: Minitab Statistical Software (x64) - 22.4.0.0
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files3.minitab.com/prodinstalls/minitab/minitab22/22.6.0.0/win/massdeploy/minitab22.6.0.0.x64.zip
+  InstallerSha256: 87513863D1C3802C40E98FCC04E09723C8B3521F8BB861943BFBACDA2AD97211
+ManifestType: installer
+ManifestVersion: 1.28.0
