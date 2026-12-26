@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GrooveLabs.OmniDialer
+PackageVersion: 26.1209.937
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+ProductCode: 7ffc99df-5895-5bb2-8796-e45cae7648fb
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: 7ffc99df-5895-5bb2-8796-e45cae7648fb
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\dialer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://groove-dialer.s3-us-west-2.amazonaws.com/electron/Groove%20OmniDialer%20Setup%2026.1209.937.exe
+  InstallerSha256: 79A295173FFFF3D0C24B6593E3C2658F8C1954EB72E9F07D4356AA28ACD757DD
+ManifestType: installer
+ManifestVersion: 1.28.0
