@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Highercomve.GhostPen
+PackageVersion: 0.7.1
+PackageLocale: en-US
+Publisher: Sergio Marin
+PublisherUrl: https://highercomve.github.io/GhostPen/
+PublisherSupportUrl: https://github.com/highercomve/GhostPen/issues
+PackageName: GhostPen
+PackageUrl: https://highercomve.github.io/GhostPen/
+License: MIT
+LicenseUrl: https://github.com/highercomve/GhostPen/blob/main/LICENSE
+ShortDescription: AI text editing anywhere on your desktop
+Description: 'Select text in any app, press a hotkey and pick an action (proofread, rewrite, translate, ...): the result is pasted back in place. Also a Playground, live captions and voice dictation. Works with any OpenAI-compatible endpoint, or runs AI models itself (llama.cpp, whisper.cpp) on the GPU.'
+Moniker: ghostpen
+Tags:
+- ai
+- captions
+- dictation
+- llm
+- productivity
+- proofreading
+- whisper
+- writing
+ReleaseNotes: |-
+  GhostPen 0.7.1
+  The menu works on the text you selected, and your clipboard comes back.
+  - Fixed: the menu's shortcut works on the selected text. Its own keys were
+    often still down when GhostPen copied the selection, so nothing was
+    copied: the menu showed the old clipboard as the selected text, and an
+    action replaced the selection with a result made from that. A dictation
+    ended with its shortcut could lose its text the same way.
+  - With nothing selected, the menu says that its text is from the clipboard,
+    and shows the result instead of pasting it. Press Enter to paste it.
+  - Fixed: the clipboard comes back after an action. What you had copied was
+    replaced by the result, and when the text needed no change, the old
+    clipboard was even pasted into the document in its place.
+  - Fixed: closing the menu always cancels its action, also after pressing
+    the shortcut again while one was running.
+  - Fixed, Linux: the Paste button of Summarize a link works, and a link you
+    just copied is filled in.
+  - Built on Oriel 0.22.2. GhostPen's own memory comes from its zigward
+    allocator, which stops the app at a double free or a write past the end
+    instead of letting it corrupt memory.
+  In a terminal, the menu's shortcut still sends Ctrl+C, which interrupts a
+  running program.
+ReleaseNotesUrl: https://github.com/highercomve/GhostPen/releases/tag/v0.7.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
