@@ -1,0 +1,77 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.DSC.Preview
+PackageVersion: 3.4.5
+Commands:
+- dsc-preview
+FileExtensions:
+- dsc.json
+- dsc.yaml
+- winget
+ReleaseDate: 2026-12-08
+Installers:
+- Platform:
+  - Windows.Universal
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://github.com/PowerShell/DSC/releases/download/v3.4.0-preview.5/DSC-3.4.0-preview.5-Win.msixbundle
+  InstallerSha256: DEDDE679840FEAD72C2414AD48D0842568FAB359C6DDE44080E56105DE404D02
+  SignatureSha256: F24EE2DAA34EA69258AA330AB263D5B446C39027C5C89B835150AEF7CE01A32B
+  UpgradeBehavior: install
+  PackageFamilyName: Microsoft.DesiredStateConfiguration-Preview_8wekyb3d8bbwe
+  Capabilities:
+  - internetClient
+  RestrictedCapabilities:
+  - appLicensing
+  - packageManagement
+  - packageQuery
+  - runFullTrust
+  - unvirtualizedResources
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Microsoft.DesiredStateConfiguration-Preview_3.4.5.0_x64__8wekyb3d8bbwe'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: dsc.exe
+    PortableCommandAlias: dsc-preview
+  InstallerUrl: https://github.com/PowerShell/DSC/releases/download/v3.4.0-preview.5/DSC-3.4.0-preview.5-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 52148ECDC13A6B09724B2D034B44510FEEAD06F4FEBFBF60D55AA73998019B2B
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Platform:
+  - Windows.Universal
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: arm64
+  InstallerType: msix
+  InstallerUrl: https://github.com/PowerShell/DSC/releases/download/v3.4.0-preview.5/DSC-3.4.0-preview.5-Win.msixbundle
+  InstallerSha256: DEDDE679840FEAD72C2414AD48D0842568FAB359C6DDE44080E56105DE404D02
+  SignatureSha256: F24EE2DAA34EA69258AA330AB263D5B446C39027C5C89B835150AEF7CE01A32B
+  UpgradeBehavior: install
+  PackageFamilyName: Microsoft.DesiredStateConfiguration-Preview_8wekyb3d8bbwe
+  Capabilities:
+  - internetClient
+  RestrictedCapabilities:
+  - appLicensing
+  - packageManagement
+  - packageQuery
+  - runFullTrust
+  - unvirtualizedResources
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\Microsoft.DesiredStateConfiguration-Preview_3.4.5.0_arm64__8wekyb3d8bbwe'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: dsc.exe
+    PortableCommandAlias: dsc-preview
+  InstallerUrl: https://github.com/PowerShell/DSC/releases/download/v3.4.0-preview.5/DSC-3.4.0-preview.5-aarch64-pc-windows-msvc.zip
+  InstallerSha256: D128BE8F669E65A7BA6BAF60EA12EDDE8C4C1B96B8C42885A0C9A6C16B5F9BBD
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
