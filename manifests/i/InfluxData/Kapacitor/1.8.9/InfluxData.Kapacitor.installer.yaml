@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: InfluxData.Kapacitor
+PackageVersion: 1.8.9
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: kapacitor-1.8.9-1\kapacitor.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-11-04
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.influxdata.com/kapacitor/releases/kapacitor-1.8.9_windows_amd64.zip
+  InstallerSha256: EC97D93907F6BD056C2B5EAE4D872AB5B598F49898195573E2F730210EABC7EF
+ManifestType: installer
+ManifestVersion: 1.28.0
