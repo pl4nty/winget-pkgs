@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Greatis.A1RunGuard
+PackageVersion: 2.20.2026.120
+PackageLocale: en-US
+Publisher: Greatis Software
+PublisherUrl: https://greatis.com/contacts.html
+PublisherSupportUrl: https://greatis.com/a1runguard/support.htm
+PackageName: A1RunGuard
+PackageUrl: https://greatis.com/a1runguard/
+License: Freeware (EULA)
+LicenseUrl: https://greatis.com/a1runguard/eula.htm
+Copyright: Copyright Ⓒ Greatis Software 2005-2025
+CopyrightUrl: https://greatis.com/#:~:text=Copyright
+ShortDescription: Free Ultimate Process Firewall for Windows!
+Description: |
+  A1RunGuard blocks unwanted programs, adds password protection for executables, and prevents Ransomware attacks.
+ReleaseNotesUrl: https://greatis.com/a1runguard/news.htm
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

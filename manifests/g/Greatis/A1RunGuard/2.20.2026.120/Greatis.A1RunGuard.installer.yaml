@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Greatis.A1RunGuard
+PackageVersion: 2.20.2026.120
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: A1RunGuard_setup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: A1RunGuard_is1
+ReleaseDate: 2026-01-21
+AppsAndFeaturesEntries:
+- ProductCode: A1RunGuard_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\A1RunGuard'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.greatissoftware.com/a1runguard.zip
+  InstallerSha256: A7B642F0C692F36A98C9AF85587899B2E3DDF30BF7254509329FE348D2D47428
+ManifestType: installer
+ManifestVersion: 1.28.0
