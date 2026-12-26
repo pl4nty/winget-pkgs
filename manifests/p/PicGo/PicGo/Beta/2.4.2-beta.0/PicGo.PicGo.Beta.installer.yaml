@@ -1,0 +1,61 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PicGo.PicGo.Beta
+PackageVersion: 2.4.2-beta.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 767a1454-0d7f-5a1a-b71b-d01e895b49f8
+ReleaseDate: 2025-12-31
+AppsAndFeaturesEntries:
+- DisplayName: PicGo 2.4.2-beta.0
+  Publisher: Molunerfinn
+  ProductCode: 767a1454-0d7f-5a1a-b71b-d01e895b49f8
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/Molunerfinn/PicGo/releases/download/v2.4.2-beta.0/PicGo-2.4.2-beta.0-ia32.exe
+  InstallerSha256: AC9E3BA5819362361B546E7CB13C3B455EC96A3F949D728C146CC990AE235401
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PicGo'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/Molunerfinn/PicGo/releases/download/v2.4.2-beta.0/PicGo-2.4.2-beta.0-ia32.exe
+  InstallerSha256: AC9E3BA5819362361B546E7CB13C3B455EC96A3F949D728C146CC990AE235401
+  InstallerSwitches:
+    Custom: /allusers
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Molunerfinn/PicGo/releases/download/v2.4.2-beta.0/PicGo-2.4.2-beta.0-x64.exe
+  InstallerSha256: 71EAC06A924889EDCC09EEAD80E8E709B865909E324A8504369E122CB5864791
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PicGo'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Molunerfinn/PicGo/releases/download/v2.4.2-beta.0/PicGo-2.4.2-beta.0-x64.exe
+  InstallerSha256: 71EAC06A924889EDCC09EEAD80E8E709B865909E324A8504369E122CB5864791
+  InstallerSwitches:
+    Custom: /allusers
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/Molunerfinn/PicGo/releases/download/v2.4.2-beta.0/PicGo-2.4.2-beta.0-arm64.exe
+  InstallerSha256: A920546CDE3106A412413AE98EDC8CB080C3AE7375B88E07A10A24A12146FF3B
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PicGo'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/Molunerfinn/PicGo/releases/download/v2.4.2-beta.0/PicGo-2.4.2-beta.0-arm64.exe
+  InstallerSha256: A920546CDE3106A412413AE98EDC8CB080C3AE7375B88E07A10A24A12146FF3B
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
