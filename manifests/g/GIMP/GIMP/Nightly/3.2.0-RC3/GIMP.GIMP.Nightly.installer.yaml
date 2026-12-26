@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GIMP.GIMP.Nightly
+PackageVersion: 3.2.0-RC3
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: GIMP-3.1_is1
+ReleaseDate: 2026-03-02
+AppsAndFeaturesEntries:
+- DisplayName: GIMP 3.2.0-RC3
+  DisplayVersion: 3.2.0.0
+  ProductCode: GIMP-3.1_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.0-RC3-setup.exe
+  InstallerSha256: 98A28F2B2606C60AA689BE6C733BF1E157F1391E34BA901F9DE1CDDE913E0047
+  InstallerSwitches:
+    Custom: /CURRENTUSER /NORESTART
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP 3.1'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.0-RC3-setup.exe
+  InstallerSha256: 98A28F2B2606C60AA689BE6C733BF1E157F1391E34BA901F9DE1CDDE913E0047
+  InstallerSwitches:
+    Custom: /ALLUSERS /NORESTART
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP 3.1'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.0-RC3-setup.exe
+  InstallerSha256: 98A28F2B2606C60AA689BE6C733BF1E157F1391E34BA901F9DE1CDDE913E0047
+  InstallerSwitches:
+    Custom: /CURRENTUSER /NORESTART
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP 3.1'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.0-RC3-setup.exe
+  InstallerSha256: 98A28F2B2606C60AA689BE6C733BF1E157F1391E34BA901F9DE1CDDE913E0047
+  InstallerSwitches:
+    Custom: /ALLUSERS /NORESTART
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP 3.1'
+ManifestType: installer
+ManifestVersion: 1.28.0
