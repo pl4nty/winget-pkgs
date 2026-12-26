@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MakPr016.zyguard
+PackageVersion: 0.1.0-beta.2.8
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+UpgradeBehavior: install
+ProductCode: '{94A9D51D-AD61-4A09-B4E1-818753871766}_is1'
+ReleaseDate: 2026-10-05
+AppsAndFeaturesEntries:
+- ProductCode: '{94A9D51D-AD61-4A09-B4E1-818753871766}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\zyguard'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/MakPr016/zyguard-releases/releases/download/v0.1.0-beta.2.8/zyguard-setup-0.1.0-beta.2.8.exe
+  InstallerSha256: 00E529FF8CA902936E670332225597CE5BE2958372DF5DAF25FAB972C4CE9BBD
+ManifestType: installer
+ManifestVersion: 1.28.0

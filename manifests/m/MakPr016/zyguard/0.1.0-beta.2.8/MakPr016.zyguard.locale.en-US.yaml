@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MakPr016.zyguard
+PackageVersion: 0.1.0-beta.2.8
+PackageLocale: en-US
+Publisher: MakPr016
+PublisherUrl: https://github.com/MakPr016
+PublisherSupportUrl: https://github.com/MakPr016/zyguard-releases/issues
+PackageName: zyguard
+PackageUrl: https://github.com/MakPr016/zyguard-releases
+License: MIT
+LicenseUrl: https://github.com/MakPr016/zyguard-releases/blob/main/LICENSE
+ShortDescription: A from-scratch, GPU-accelerated local inference engine and TUI chat client for the LFM2.5 model family.
+Description: 'zyguard is a from-scratch LLM inference engine written in Rust, running entirely on Vulkan compute shaders via wgpu. It ships two binaries: zyguard, a CLI (run / chat / tools / bench), and zyguard-tui, a terminal chat UI with a model picker, live RAM/GPU graphs, and saved conversations.'
+Tags:
+- gpu
+- inference
+- llm
+- rust
+- tui
+- vulkan
+- wgpu
+ReleaseNotes: |-
+  Zyguard v0.1.0-beta.2.8
+
+  New: Linux
+  Zyguard now runs on Linux, on x86_64 and aarch64 (for example AWS Graviton), with any distribution from glibc 2.28 up: Amazon Linux 2023, Ubuntu 20.04+, Debian 10+, RHEL 8+.
+  curl -fsSL https://raw.githubusercontent.com/MakPr016/zyguard-releases/main/install.sh | sh
+  Installs zyguard, zyguard-tui and zyguard-server into ~/.local/bin, after checking the download against the SHA-256 GitHub records for it. You also need the Vulkan loader and a GPU driver: sudo apt install libvulkan1 mesa-vulkan-drivers (Debian/Ubuntu) or sudo dnf install vulkan-loader mesa-vulkan-drivers (Amazon Linux/Fedora); on NVIDIA machines the NVIDIA driver provides Vulkan. Models, keys and logs live in ~/.local/share/zyguard.
+  The Linux builds start and find their folders on Amazon Linux 2023 and Ubuntu 20.04, but no model has been run on a Linux GPU yet, NVIDIA included. Please report what you see.
+  A GPU is required on every platform: software Vulkan (Mesa's llvmpipe) is below the engine's minimum buffer size, so CPU-only machines are refused at start-up with that reason.
+
+  New: Spark-X2.5-4B in 4-bit (Q4_K_M)
+  + Download a model offers Spark-X2.5-4B (Q4_K_M): a 2.6 GB download (8 GB for the Q8 version) that takes 3.3 GB on disk. The weights stay 4-bit on the GPU and run on new Q4_K / Q6_K kernels instead of being converted to Q8. Pick it with --precision q4_k_m, or precision: "q4_k_m" in the server's model settings.
+
+  New: smaller KV cache for long contexts (Spark)
+  The KV cache, which grows with the context size, can now be stored at half or a quarter of its size. Use --kv-dtype f16 or --kv-dtype q8 (CLI, TUI and zyguard launch claude), ZYGUARD_KV_DTYPE, or kv_dtype in the server's engine settings. On the Spark Q4_K_M model (Intel Arc 140V), memory after load is:
+  ───────┬─────────────┬──────────────────┬──────
+  context│f32 (default)│f16               │q8
+  ───────┼─────────────┼──────────────────┼──────
+  8,200  │4.7 GB       │3.6 GB            │3.0 GB
+  ───────┼─────────────┼──────────────────┼──────
+  22,100 │8.5 GB       │5.5 GB            │4.0 GB
+  ───────┼─────────────┼──────────────────┼──────
+  65,536 │does not fit │11.5 GB (estimate)│7.1 GB
+  ───────┴─────────────┴──────────────────┴──────
+  f16 gave the same output as f32 in every test, at the same speed. q8 is slightly lossier but makes a 65k-token context possible. Spark only for now; LFM2 and Gemma 4 keep f32.
+
+  Clearer out-of-memory errors
+  A model that doesn't fit in GPU memory now reports what it needed (weights plus KV cache, and what the other KV cache types would take) and what to try, in the TUI as well as the server, instead of crashing. A crash while generating now shows as an error in the chat, rather than leaving the reply unfinished and the app looking frozen.
+
+  Fixes
+  - Scoop: scoop update zyguard didn't notice new releases, because all of them are pre-releases. Fixed in the bucket.
+
+  Install / upgrade
+  - Windows, one command: irm https://raw.githubusercontent.com/MakPr016/zyguard-releases/main/install.ps1 | iex
+  - Linux: see above.
+  - Scoop: scoop update, then scoop update zyguard (or scoop install zyguard for a fresh install).
+  - Installer: zyguard-setup-0.1.0-beta.2.8.exe below.
+ReleaseNotesUrl: https://github.com/MakPr016/zyguard-releases/releases/tag/v0.1.0-beta.2.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
