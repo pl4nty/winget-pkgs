@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JangaFX.EmberGen
+PackageVersion: 1.2.13
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{DE763102-10C6-4665-BBAF-05EB6B177DE2}_is1'
+ReleaseDate: 2026-11-03
+AppsAndFeaturesEntries:
+- ProductCode: '{DE763102-10C6-4665-BBAF-05EB6B177DE2}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: C:\Program Files\JangaFX\EmberGen
+Installers:
+- Architecture: x64
+  InstallerUrl: https://jangafx-software-files.s3.amazonaws.com/embergen/installers/windows/embergen_1_2_13_installer.exe
+  InstallerSha256: A78086A04CA31D21FBDEA58F1BD7E525E566170FB874B0F2D2FACBE001C28492
+ManifestType: installer
+ManifestVersion: 1.28.0
