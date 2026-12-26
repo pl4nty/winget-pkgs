@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenTofu.Tofu.RC
+PackageVersion: 1.13.0-rc1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: tofu.exe
+ReleaseDate: 2026-09-17
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/opentofu/opentofu/releases/download/v1.13.0-rc1/tofu_1.13.0-rc1_windows_386.zip
+  InstallerSha256: 60CA49765CE6CF4C4029DABF526631BA12D0EF808DB3CFEEBED80382EF6DCF23
+- Architecture: x64
+  InstallerUrl: https://github.com/opentofu/opentofu/releases/download/v1.13.0-rc1/tofu_1.13.0-rc1_windows_amd64.zip
+  InstallerSha256: 9CFF607E11D02D57EB6AE5C7384CE47AF7271838B46D98A9A805A6DBA5688B0A
+ManifestType: installer
+ManifestVersion: 1.28.0
