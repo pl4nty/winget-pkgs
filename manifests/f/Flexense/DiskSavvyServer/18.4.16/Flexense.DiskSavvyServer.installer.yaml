@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DiskSavvyServer
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Disk Savvy Server
+ReleaseDate: 2026-11-12
+AppsAndFeaturesEntries:
+- ProductCode: Disk Savvy Server
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.disksavvy.com/setups/disksavvysrv_setup_v18.4.16.exe
+  InstallerSha256: 59BBE409FD6A4B9E3C59728225F19FF988558210FA8AE2562990A730F66796AA
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Disk Savvy Server'
+- Architecture: x64
+  InstallerUrl: https://www.disksavvy.com/setups_x64/disksavvysrv_setup_v18.4.16_x64.exe
+  InstallerSha256: E4A9E6F52158888357A407A2EF1BC223E67E644E173595DADB14866B4A2ABC96
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Disk Savvy Server'
+ManifestType: installer
+ManifestVersion: 1.28.0
