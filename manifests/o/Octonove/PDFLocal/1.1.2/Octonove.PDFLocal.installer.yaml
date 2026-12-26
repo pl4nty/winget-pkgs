@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Octonove.PDFLocal
+PackageVersion: 1.1.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{9E5C2A18-7B41-4D6F-AE93-2C84F1D70B55}_is1'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{9E5C2A18-7B41-4D6F-AE93-2C84F1D70B55}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Octonove/pdflocal/releases/download/v1.1.2/PDFLocal-Setup.exe
+  InstallerSha256: D3DA55C3B29671CF3ED7C4370C1CB33D360491CACF38CC799852C5284B619187
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PDFLocal'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Octonove/pdflocal/releases/download/v1.1.2/PDFLocal-Setup.exe
+  InstallerSha256: D3DA55C3B29671CF3ED7C4370C1CB33D360491CACF38CC799852C5284B619187
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\PDFLocal'
+ManifestType: installer
+ManifestVersion: 1.28.0
