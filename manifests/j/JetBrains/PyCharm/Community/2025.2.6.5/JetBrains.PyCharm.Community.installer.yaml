@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JetBrains.PyCharm.Community
+PackageVersion: 2025.2.6.5
+InstallerType: nullsoft
+InstallerSwitches:
+  Log: /LOG="<LOGPATH>"
+UpgradeBehavior: uninstallPrevious
+FileExtensions:
+- ipr
+- py
+ProductCode: PyCharm Community Edition 2025.2.6.5
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- DisplayVersion: 252.28539.186
+  ProductCode: PyCharm Community Edition 2025.2.6.5
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\JetBrains\PyCharm Community Edition 2025.2.6.5'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://download.jetbrains.com/python/pycharm-community-2025.2.6.5.exe
+  InstallerSha256: 5D1857CB760E6032B91CDC7CDD94C94B56F9713479B07A3A7437F6A35CB21B63
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download.jetbrains.com/python/pycharm-community-2025.2.6.5.exe
+  InstallerSha256: 5D1857CB760E6032B91CDC7CDD94C94B56F9713479B07A3A7437F6A35CB21B63
+  ElevationRequirement: elevationRequired
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://download.jetbrains.com/python/pycharm-community-2025.2.6.5-aarch64.exe
+  InstallerSha256: AAFAAAA4592B38865644BAC76B03444D42AF60B263FA8620B1053B20131EF6AE
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://download.jetbrains.com/python/pycharm-community-2025.2.6.5-aarch64.exe
+  InstallerSha256: AAFAAAA4592B38865644BAC76B03444D42AF60B263FA8620B1053B20131EF6AE
+  ElevationRequirement: elevationRequired
+ManifestType: installer
+ManifestVersion: 1.28.0
