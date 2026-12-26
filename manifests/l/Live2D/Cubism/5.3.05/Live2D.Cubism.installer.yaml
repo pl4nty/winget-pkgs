@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Live2D.Cubism
+PackageVersion: 5.3.05
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Live2D Cubism
+AppsAndFeaturesEntries:
+- ProductCode: Live2D Cubism
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Live2D Cubism 5.3'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cubism.live2d.com/editor/bin/Live2D_Cubism_Setup_5.3.05.exe
+  InstallerSha256: 0AC1BB481064ACED860D4620074AE7619389D3F754857F02FC0D1F170FF42E55
+ManifestType: installer
+ManifestVersion: 1.28.0
