@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DiskBossServer
+PackageVersion: 17.2.18
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: DiskBoss Server
+ReleaseDate: 2026-11-12
+AppsAndFeaturesEntries:
+- ProductCode: DiskBoss Server
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.diskboss.com/setups/diskbosssrv_setup_v17.2.18.exe
+  InstallerSha256: 608DDE0760DFCCC2B97F16FA95486698936E9B08661CE31BDAE5923AAC08D07C
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\DiskBoss Server'
+- Architecture: x64
+  InstallerUrl: https://www.diskboss.com/setups_x64/diskbosssrv_setup_v17.2.18_x64.exe
+  InstallerSha256: 85FC24BBE074FD2A221EAB956879F8DF6371F36FEC3D756AE1C3023ABE2451C9
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\DiskBoss Server'
+ManifestType: installer
+ManifestVersion: 1.28.0
