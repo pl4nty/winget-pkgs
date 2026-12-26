@@ -1,0 +1,113 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OrkestraOnline.Orkestra
+PackageVersion: 2.8.1.83
+PackageLocale: en-US
+Publisher: Orkestra
+PublisherUrl: https://orkestra.online/
+PublisherSupportUrl: https://github.com/OrkestraOnline/Orkestra_Online/issues
+PackageName: Orkestra
+PackageUrl: https://orkestra.online/
+License: Proprietary
+Copyright: Copyright Â© 2026 Orkestra
+ShortDescription: Cloud based deployment solution for Dynamo, Grasshopper, and OkPy content.
+Description: |-
+  Orkestra is a cloud based deployment and automation platform for AEC teams.
+  It deploys and runs Dynamo, Grasshopper, and OkPy (Python) content across
+  Autodesk Revit, Civil 3D, and Rhino, with centralized workspaces, package
+  management, batch runs, playlists, and analytics.
+Moniker: orkestra
+Tags:
+- aec
+- automation
+- bim
+- cad
+- civil-3d
+- dynamo
+- grasshopper
+- revit
+- rhino
+ReleaseNotes: |-
+  Orkestra 2.8.1
+  Here's our Christmas present 🎄 It's a big one! In short:
+  - Your tools in Revit's right-click menu, or in their own tab next to your views
+  - Batches scheduled with Windows Scheduler: they run even when Orkestra is closed
+  - Rhino 9 and Grasshopper 2
+  - OkPy draws your tool while it builds it, and writes your version notes
+  - A wiki with your own logo, colors and font
+  - Over 400 fixes
+
+  🧩 Two new kinds of OkPy tools
+  2.7 brought panel tools and event tools. This time we're adding right-click tools and view tools.
+
+  Right-click tools
+  Select some doors, right-click, and run the tool your team made for doors.
+  It works in the Project Browser too: views, sheets, schedules and types.
+  Admins decide which tools show up on what, in QuickAccess > Right-click menu.
+  Note
+  Revit 2025.3 and newer.
+
+  View tools
+  They open in their own tab, right next to your views. Handy for anything you keep open all day. They work in Revit (2023 and newer), AutoCAD, Civil 3D and Rhino 8 and 9.
+  In Revit: your rooms, as a chart and in 3D. Click a room and the plan goes to it. Move a wall and everything follows.
+  In AutoCAD: every block, counted. Click a chair and the plan shows them all. Copy a desk and the numbers go up.
+  In Civil 3D: the pipe run, drawn from the side. Click the pipe that is too flat and the plan goes there. Lower its end and the profile follows.
+  In Rhino: every floor, with its area. Point at a floor and its building lights up. Pull a tower up and the floors follow.
+  Not in Navisworks.
+
+  🌙 Batches, now with Windows Scheduler
+  You could already schedule batches, but Orkestra had to stay open. Now Windows Scheduler starts them for you. Schedule one for 10 pm, lock your computer and go home. There's also an option to wake the computer up for it.
+  Already have schedules from 2.7? Open Orkestra once after the update and Windows Scheduler takes over.
+  Batches are also a lot more robust, and they report much better. While one runs, you see which model it's on and you can stop it. At the end, a notification tells you how it went, which models failed and why. And if a batch couldn't start at all, it tells you that too.
+  For the details of an online batch, right-click it and open Run Inspector. You get every run, model by model, and you can open the graph exactly as it ran.
+
+  🦏 Rhino 9 and Grasshopper 2
+  Orkestra now runs in Rhino 9, and your Grasshopper 2 definitions work wherever your other tools do: Orkestra pane, QuickAccess, playlists, version history, compare and merge. Rhino environments take Grasshopper 2 plugins too.
+  You choose the inputs to show, and your team gets a form with a live 3D preview. The graph behind it can be as complex as you want.
+  We covered pretty much every type of input, including the tricky ones: curves, gradients, materials, pictures, dates, angles, points and planes.
+  Open in Viewer, DevOps and Run Inspector work for Grasshopper 2 too. Look at a graph without opening Rhino, see exactly what changed between two versions before you merge, and check which values a run was made with.
+  And if you're still on Grasshopper 1: you can now right-click an input on the canvas and add it to the form from there.
+
+  🤖 OkPy
+
+  See what OkPy is building
+  Ask for a tool, and OkPy draws it as it goes: what it reads in your model, what it does with it, and the window you'll get. You can tell right away if it understood you.
+
+  OkPy tool recipes
+  You like the design of a list or a card in one of your tools? Save it as a recipe, right next to your notes to OkPy, and use it in the next one. You can also click a control in a tool you already have and give it one of your recipes. OkPy adapts it to the new content.
+
+  Version notes with pictures
+  When you update a tool, click Draft with agent and OkPy writes what changed, with a before and an after picture.
+  If the tool has a wiki page, OkPy also finds the parts that are now outdated and suggests the edits. You choose which ones to keep, and the rest of the page stays as it is.
+  Note
+  Version notes and wiki updates by the agent are part of Orkestra Pro, the new name of OkPy Pro.
+
+  📖 A wiki that looks like your company
+  Choose your font and PDF cover once in Management Console > Wiki. Every page uses them, with the logo and color from your Branding. You can also define the chapters each page should have.
+
+  🏢 For admins
+  Turn the agent off for a project. For clients who don't allow AI on their projects: add the project, and the OkPy Agent is off whenever one of its files is open. People can still run their tools and write code by hand.
+  Analytics by person or group. See what each team really uses and how much time it saves, and export it all to CSV.
+  - Choose which types of files people can give to the agent.
+  - GitHub Sync: link a folder to a repository once, and what you save in Orkestra goes to GitHub by itself.
+
+  ✨ And also
+  - Hover over a tool to see what it does and which workspace it's in. Right-click it to run it or go to its workspace.
+  - Search in one hub, workspace or folder only.
+  - Open an existing tool in OkPy and it suggests what to do with it, like fixing its last failed run.
+  - Test it and Run it are always there in OkPy's Simple view.
+  - Tools can react to Revit commands, like Save or Synchronize.
+  - Opening a large C# tool doesn't freeze Revit anymore.
+  - The agent handles very long tools much better, and uses less of your plan doing it.
+  - Run Inspector groups all the runs of a session on one line.
+
+  📦 Install it
+  Download Orkestra Setup below. It finds your design apps, you pick the ones you want Orkestra in, and that's it. If one of them is still open, Setup waits for you to save your work. And the download is almost half the size.
+  Important
+  2.8.1 doesn't support Revit 2018 and 2019 anymore. If you still need them on a computer, keep Orkestra 2.7 there.
+  For IT: /quiet installs silently. Setup tells us if the installation worked, which version it is and which design apps it found. /notelemetry turns that off, and the details are in our privacy policy.
+  Thanks to everyone who reported bugs and sent us ideas. A lot of this release comes from you, so keep them coming!
+ReleaseNotesUrl: https://github.com/OrkestraOnline/Orkestra_Online/releases/tag/2.8.1.83
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
