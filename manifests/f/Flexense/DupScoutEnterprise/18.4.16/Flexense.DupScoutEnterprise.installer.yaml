@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DupScoutEnterprise
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Dup Scout Enterprise
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: Dup Scout Enterprise
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.dupscout.com/setups/dupscoutent_setup_v18.4.16.exe
+  InstallerSha256: 9BEC1D19E3980B5A5EE493FEB6DAF134A33366C1010CE2EB1783AFE0C225C2AD
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Dup Scout Enterprise'
+- Architecture: x64
+  InstallerUrl: https://www.dupscout.com/setups_x64/dupscoutent_setup_v18.4.16_x64.exe
+  InstallerSha256: 24228D570E34798A79419BD89C159855EB4EE4072D5E18E38BF83D8E2C106900
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Dup Scout Enterprise'
+ManifestType: installer
+ManifestVersion: 1.28.0
