@@ -1,0 +1,57 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OpenJS.NodeJS.6
+PackageVersion: 6.17.1
+PackageLocale: en-US
+Publisher: Node.js Foundation
+PublisherUrl: https://openjsf.org/
+PublisherSupportUrl: https://github.com/nodejs/node/blob/HEAD/.github/SUPPORT.md
+PrivacyUrl: https://privacy-policy.openjsf.org/
+Author: OpenJS Foundation
+PackageName: Node.js 6
+PackageUrl: https://nodejs.org/
+License: MIT
+LicenseUrl: https://github.com/nodejs/node/blob/v6.17.0/LICENSE
+Copyright: Copyright Node.js contributors. All rights reserved.
+CopyrightUrl: https://trademark-policy.openjsf.org/
+ShortDescription: Run JavaScript Everywhere
+Description: Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.
+Moniker: nodejs-6
+Tags:
+- coding
+- cross-platform
+- develop
+- development
+- environment
+- javascript
+- js
+- lts
+- node
+- npm
+- programming
+- runtime
+- v8
+ReleaseNotes: |-
+  Node 6 is due to go End-of-Life on 2019-04-30.
+  Notable Changes
+  - http:
+    - fix error check in Execute() (Brian White) #25939
+
+  Commits
+  - [c9d21a0c10] - build: set -blibpath: for AIX (Richard Lau) #25447
+  - [1371a6f88b] - doc: simplify CODE_OF_CONDUCT.md (Rich Trott) #23989
+  - [ad62971573] - doc: document that addMembership must be called once in a cluster (James M Snell) #23746
+  - [8080a9bf40] - http: fix error check in Execute() (Brian White) #25939
+  - [aedc7120ea] - src: fix bootstrap_node on bsd (sylkat) #22663
+  - [b5d464955a] - test: fix test-repl-envvars (Anna Henningsen) #25226
+ReleaseNotesUrl: https://github.com/nodejs/node/releases/tag/v6.17.1
+Documentations:
+- DocumentLabel: About
+  DocumentUrl: https://nodejs.org/about/
+- DocumentLabel: Documentation
+  DocumentUrl: https://nodejs.org/docs/v6.17.0/api/
+- DocumentLabel: Learn
+  DocumentUrl: https://nodejs.org/learn/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
