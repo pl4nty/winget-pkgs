@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MapleMedia.PulseSMS
+PackageVersion: 4.5.4
+PackageLocale: en-US
+Publisher: Maple Media, LLC.
+PublisherUrl: https://github.com/maplemedia
+PrivacyUrl: https://home.pulsesms.app/privacy.html
+PackageName: Pulse SMS
+PackageUrl: https://home.pulsesms.app/overview/platform-windows.html
+License: Proprietary
+LicenseUrl: https://home.pulsesms.app/tos.html
+Copyright: Copyright (c) 2021 Maple Media, LLC.
+ShortDescription: All the power of Pulse SMS, from your work computer and your home PC
+Tags:
+- android
+- electron-app
+- javascript
+- nodejs
+- pulse
+- sms
+ReleaseNotes: |-
+  Pulse SMS Desktop v4.5.4
+  This release moves the app to a current Electron runtime on Windows, macOS and Linux. It fixes the app failing to launch on modern Linux distributions, brings native builds for Apple Silicon Macs and Windows on ARM, and fixes several Windows issues.
+  Fixed
+  - App now launches on Ubuntu 24.04+. Previously the app crashed on startup with a chrome-sandbox sandbox error on Ubuntu 23.10/24.04 (and behaved inconsistently across other distros). This was caused by the outdated Electron runtime; the app now starts correctly with the sandbox properly configured.
+  - macOS: fixed a "JavaScript error occurred in the main process" ("Cannot create BrowserWindow before app is ready") that could appear at launch, notably on newer Apple Silicon Macs.
+  - Windows: fixed a white bar that could appear at the bottom of the window.
+  - Windows: with the tray icon turned off, closing the window now quits the app instead of leaving it running in the background. Ctrl+Q also quits.
+  - Windows: when the app opens at login with the tray icon turned off, it now starts minimized to the taskbar.
+  - Windows: replying from a notification now sends the reply once. It could previously be sent twice or not at all.
+  Changed
+  - Updated to a current Electron runtime (from Electron 10), bringing an up-to-date Chromium, security fixes, and proper support for modern Linux sandboxing.
+  - Spell check now uses the built-in system/Chromium spellchecker. Dictionaries download automatically on first use (previously bundled).
+  - macOS: the app is now a universal build that runs natively on both Apple Silicon and Intel Macs (previously Intel-only, running through Rosetta on Apple Silicon).
+  - Windows: the app now runs natively on ARM64 devices.
+  - Windows: added Help > Save Logs… to save a diagnostic log to send to support.
+  Notes for Windows users
+  - Existing installs update automatically. To install manually, download pulse-sms-4.5.4.exe, which picks the right version for your PC. The -x64, -ia32 and -arm64 installers are smaller downloads for a specific architecture.
+  - Requires Windows 10 or later. On Windows 7, 8 or 8.1, keep using v4.5.3.
+  Notes for macOS users
+  - Download pulse-sms-4.5.4-universal.dmg, open it, and drag Pulse SMS to Applications, replacing the old version.
+  - Existing installs (v4.5.3 and earlier) will not update automatically to this version. Please install it manually. Your login carries over.
+  - Requires macOS 12 (Monterey) or later. On older macOS versions, keep using v4.5.3.
+  Notes for Linux users
+  - The .deb is recommended — it keeps the Chromium sandbox enabled via an AppArmor profile on Ubuntu 24.04+.
+  - The AppImage runs on systems with restricted user namespaces but launches without the sandbox on those systems.
+  - Packages are x86_64 (amd64) only.
+ReleaseNotesUrl: https://github.com/maplemedia/pulse-sms-desktop/releases/tag/v4.5.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
