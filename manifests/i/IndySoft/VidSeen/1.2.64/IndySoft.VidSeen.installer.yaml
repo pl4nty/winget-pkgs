@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IndySoft.VidSeen
+PackageVersion: 1.2.64
+MinimumOSVersion: 10.0.17763.0
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: VidSeen
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: VidSeen
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\VidSeen'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://indyvidsrecordings.blob.core.windows.net/releases/win/1.2.64/VidSeen-win-x64-Setup.exe
+  InstallerSha256: 4DFB01D61F268929E5025B78C7426D8AF8D8E24FC7EDED88EF1598CBA4CA9BB1
+- Architecture: arm64
+  InstallerUrl: https://indyvidsrecordings.blob.core.windows.net/releases/win/1.2.64/VidSeen-win-arm64-Setup.exe
+  InstallerSha256: 451D76AC0829307FE40C441A519F9253F3619BDAC1D489CFBC493342E9ADE99E
+ManifestType: installer
+ManifestVersion: 1.28.0
