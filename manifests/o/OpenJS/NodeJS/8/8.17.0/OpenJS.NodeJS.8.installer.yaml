@@ -1,0 +1,68 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenJS.NodeJS.8
+PackageVersion: 8.17.0
+Commands:
+- corepack
+- node
+- npm
+- npx
+FileExtensions:
+- cjs
+- js
+- mjs
+ReleaseDate: 2019-12-17
+Installers:
+- Architecture: x86
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://nodejs.org/dist/v8.17.0/node-v8.17.0-x86.msi
+  InstallerSha256: 4DD333F7E11177E7A8CC7BD91F0FC74A4BA241797B1F328BEE670D41E847D65B
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: '{77BB73C5-5A6D-4F4E-8EE2-682E905BA196}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Node.js
+    ProductCode: '{77BB73C5-5A6D-4F4E-8EE2-682E905BA196}'
+    UpgradeCode: '{47C07A3A-42EF-4213-A85D-8F5A59077C28}'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\nodejs'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: node-v8.17.0-win-x86\node.exe
+    PortableCommandAlias: node
+  InstallerUrl: https://nodejs.org/dist/v8.17.0/node-v8.17.0-win-x86.zip
+  InstallerSha256: 3ECC0AB4C6AD957F5DFB9CA22453CD35908029FBA86350FC96D070E8E5C213B5
+  ArchiveBinariesDependOnPath: true
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://nodejs.org/dist/v8.17.0/node-v8.17.0-x64.msi
+  InstallerSha256: 587064CE90BA373DE075409A558E196DD58B502FFEC4858EA5EF91EBB10288C3
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  UpgradeBehavior: install
+  ProductCode: '{8906D288-0FC0-45B0-B092-21F6AA87D166}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Node.js
+    ProductCode: '{8906D288-0FC0-45B0-B092-21F6AA87D166}'
+    UpgradeCode: '{47C07A3A-42EF-4213-A85D-8F5A59077C28}'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\nodejs'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: node-v8.17.0-win-x64\node.exe
+    PortableCommandAlias: node
+  InstallerUrl: https://nodejs.org/dist/v8.17.0/node-v8.17.0-win-x64.zip
+  InstallerSha256: E95A63E81B27E78872C0EFB9DD5809403014DBF9896035CC17ADF51A350F88FA
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OpenJS.NodeJS.8
+PackageVersion: 8.17.0
+PackageLocale: en-US
+Publisher: Node.js Foundation
+PublisherUrl: https://openjsf.org/
+PublisherSupportUrl: https://github.com/nodejs/node/blob/HEAD/.github/SUPPORT.md
+PrivacyUrl: https://privacy-policy.openjsf.org/
+Author: OpenJS Foundation
+PackageName: Node.js 8
+PackageUrl: https://nodejs.org/
+License: MIT
+LicenseUrl: https://github.com/nodejs/node/blob/v8.11.3/LICENSE
+Copyright: Copyright Node.js contributors. All rights reserved.
+CopyrightUrl: https://trademark-policy.openjsf.org/
+ShortDescription: Run JavaScript Everywhere
+Description: Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.
+Moniker: nodejs-8
+Tags:
+- coding
+- cross-platform
+- develop
+- development
+- environment
+- javascript
+- js
+- lts
+- node
+- npm
+- programming
+- runtime
+- v8
+ReleaseNotes: |-
+  This is a security release.
+  For more details about the vulnerability please consult the npm blog:
+  https://blog.npmjs.org/post/189618601100/binary-planting-with-the-npm-cli
+  Notable changes
+  - deps: update npm to 6.13.4 #30904
+
+  Commits
+  - [208b813e49] - build,win: add test-ci-native and test-ci-js (João Reis) #30724
+  - [369a23a670] - deps: update npm to 6.13.4 (Audrey Eschright) #30904
+ReleaseNotesUrl: https://github.com/nodejs/node/releases/tag/v8.17.0
+Documentations:
+- DocumentLabel: About
+  DocumentUrl: https://nodejs.org/about/
+- DocumentLabel: Documentation
+  DocumentUrl: https://nodejs.org/docs/v8.11.3/api/
+- DocumentLabel: Learn
+  DocumentUrl: https://nodejs.org/learn/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
