@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatMariaDB
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat 18 for MariaDB_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat 18 for MariaDB_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat 17 for MariaDB'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_de_x64.exe
+  InstallerSha256: 99BB5254513EB4EA04C197E8A9B01AC2D0546CE3CB61ADC81F169F0AF3062259
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_de_x64.exe
+  InstallerSha256: 99BB5254513EB4EA04C197E8A9B01AC2D0546CE3CB61ADC81F169F0AF3062259
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_en_x64.exe
+  InstallerSha256: 10635C605D921E36D28EBD4BE213FABC24ECC204FDE70EA05F0493AEFECA4033
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_en_x64.exe
+  InstallerSha256: 10635C605D921E36D28EBD4BE213FABC24ECC204FDE70EA05F0493AEFECA4033
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_es_x64.exe
+  InstallerSha256: CB4119181570416578355895C320889A9C2679247FB53F147A96289415C0F7FE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_es_x64.exe
+  InstallerSha256: CB4119181570416578355895C320889A9C2679247FB53F147A96289415C0F7FE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_fr_x64.exe
+  InstallerSha256: 76EBF8BB35CB8ACEF5ABC3B8B906D233E3069227A492F9832A2333EC02B12A6B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_fr_x64.exe
+  InstallerSha256: 76EBF8BB35CB8ACEF5ABC3B8B906D233E3069227A492F9832A2333EC02B12A6B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_id_x64.exe
+  InstallerSha256: 4DA432CFDB46E44C87097CB43F7D0DB35990959E0CD4A27056461AB25AD25FFD
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_id_x64.exe
+  InstallerSha256: 4DA432CFDB46E44C87097CB43F7D0DB35990959E0CD4A27056461AB25AD25FFD
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_jp_x64.exe
+  InstallerSha256: 77D496661E4DD5615C738C7BB58EADD847B424268FBD9C4044522139FBD431FE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_jp_x64.exe
+  InstallerSha256: 77D496661E4DD5615C738C7BB58EADD847B424268FBD9C4044522139FBD431FE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_kr_x64.exe
+  InstallerSha256: D62D9FF1DC331436D7FCD7FC5C0ED41307F2697F91D04D58A6A06784B99360C8
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_kr_x64.exe
+  InstallerSha256: D62D9FF1DC331436D7FCD7FC5C0ED41307F2697F91D04D58A6A06784B99360C8
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_pl_x64.exe
+  InstallerSha256: C60028991D60144D4CD5C929BA2BA84FF3AE9F58AF163BA6DB803510C4FBBFDE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_pl_x64.exe
+  InstallerSha256: C60028991D60144D4CD5C929BA2BA84FF3AE9F58AF163BA6DB803510C4FBBFDE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_ru_x64.exe
+  InstallerSha256: A74CCA88D00D663DCA9B344D9E96E2E7DE6A45F9B3EE124DC31CDC97BB42CC06
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_ru_x64.exe
+  InstallerSha256: A74CCA88D00D663DCA9B344D9E96E2E7DE6A45F9B3EE124DC31CDC97BB42CC06
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_th_x64.exe
+  InstallerSha256: 465F5717713F7F031D31ACACD81594CC8F7E167AF6B8DEF9D20DFF328E97BD29
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_th_x64.exe
+  InstallerSha256: 465F5717713F7F031D31ACACD81594CC8F7E167AF6B8DEF9D20DFF328E97BD29
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_cs_x64.exe
+  InstallerSha256: 96DE0EB1327E12DE3D928287E0BEF1490BF114A52B7903B5EA029E0DFA3C2D1F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_cs_x64.exe
+  InstallerSha256: 96DE0EB1327E12DE3D928287E0BEF1490BF114A52B7903B5EA029E0DFA3C2D1F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_ct_x64.exe
+  InstallerSha256: B5529E9AAC49762B21AAEE602D14A25F299E1830D7E425A5CA2576C2945651A3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_mariadb_ct_x64.exe
+  InstallerSha256: B5529E9AAC49762B21AAEE602D14A25F299E1830D7E425A5CA2576C2945651A3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
