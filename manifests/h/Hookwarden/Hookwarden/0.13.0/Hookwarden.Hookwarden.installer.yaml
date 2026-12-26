@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hookwarden.Hookwarden
+PackageVersion: 0.13.0
+InstallerType: portable
+Commands:
+- hookwarden
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Hookwarden/hookwarden/releases/download/v0.13.0/hookwarden-windows-x64.exe
+  InstallerSha256: 6F29B702195E8D4923EFBAD4C551BDAA608C24D2B09E8C123B64D2A98D3B85DE
+ManifestType: installer
+ManifestVersion: 1.28.0
