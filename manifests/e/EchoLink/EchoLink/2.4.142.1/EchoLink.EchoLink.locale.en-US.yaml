@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EchoLink.EchoLink
+PackageVersion: 2.4.142.1
+PackageLocale: en-US
+Publisher: Synergenics, LLC
+PublisherUrl: https://www.echolink.org/
+PublisherSupportUrl: https://www.echolink.org/support.htm
+Author: EchoLink.org
+PackageName: EchoLink
+PackageUrl: https://www.echolink.org/download.htm
+License: Proprietary Software
+Copyright: Copyright (c) EchoLink.org All rights reserved.
+ShortDescription: EchoLink® software allows licensed Amateur Radio stations to communicate with one another over the Internet, using streaming-audio technology.
+Moniker: echolink
+ReleaseNotesUrl: https://www.echolink.org/news.htm
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
