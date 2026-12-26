@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DavidLago.LakeDB
+PackageVersion: 1.1.0
+InstallerType: nullsoft
+ProductCode: 950f4f42-51a8-5cec-bed5-2755183695b8
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- ProductCode: 950f4f42-51a8-5cec-bed5-2755183695b8
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/DavLagoHern/LakeDB/releases/download/v1.1.0/LakeDB-1.1.0-win-x64-setup.exe
+  InstallerSha256: 679F922D7EF9FE8B555B93BCDACBB22353301CAFBCB62F13D902CD1F3F223F6D
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\LakeDB'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/DavLagoHern/LakeDB/releases/download/v1.1.0/LakeDB-1.1.0-win-x64-setup.exe
+  InstallerSha256: 679F922D7EF9FE8B555B93BCDACBB22353301CAFBCB62F13D902CD1F3F223F6D
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
