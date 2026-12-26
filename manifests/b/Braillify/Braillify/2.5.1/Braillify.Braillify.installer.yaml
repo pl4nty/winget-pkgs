@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Braillify.Braillify
+PackageVersion: 2.5.1
+InstallerType: portable
+Commands:
+- braillify
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-24
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dev-five-git/braillify/releases/download/braillify(libs/braillify/Cargo.toml)@2.5.1/braillify-windows-x86_64.exe
+  InstallerSha256: FEB8619301D567432D124F5C48BE6DEE59227A04845F2D8C568B98E644DD07D3
+ManifestType: installer
+ManifestVersion: 1.28.0

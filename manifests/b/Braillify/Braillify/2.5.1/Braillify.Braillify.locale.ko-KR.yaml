@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Braillify.Braillify
+PackageVersion: 2.5.1
+PackageLocale: ko-KR
+Publisher: Devfive
+PublisherUrl: https://github.com/dev-five-git
+PublisherSupportUrl: https://github.com/dev-five-git/braillify/issues
+PackageName: Braillify
+PackageUrl: https://github.com/dev-five-git/braillify
+License: Apache-2.0
+LicenseUrl: https://github.com/dev-five-git/braillify/blob/HEAD/LICENSE
+ShortDescription: 점역, 역점역 라이브러리
+Tags:
+- braille
+- braille-translator
+- devup-ui
+- hacktoberfest
+- korean
+- nodejs
+- pyo3
+- python
+- rust
+- wasm
+ReleaseNotes: |-
+  braillify@2.5.0 → 2.5.1 - libs/braillify/Cargo.toml
+
+  Patch
+  - Roman sections in Korean text: a 제18항 약어 after a Roman word closes the section (UAE 그리고 15일), a bracket after an unterminated unit no longer repeats the Roman indicator (1GB(MB)), and the grade-1 symbol before a capitals word that collides with a shortform is written once.
+ReleaseNotesUrl: https://github.com/dev-five-git/braillify/releases/tag/braillify(libs/braillify/Cargo.toml)@2.5.1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/dev-five-git/braillify/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
