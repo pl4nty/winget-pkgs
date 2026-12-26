@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Navigraph.NavigraphHub
+PackageVersion: 1.2.24
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+ProductCode: 55f042a9-1285-5a7a-abcd-4e2044c5b51b
+ReleaseDate: 2025-11-21
+AppsAndFeaturesEntries:
+- ProductCode: 55f042a9-1285-5a7a-abcd-4e2044c5b51b
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\navigraph-hub'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.navigraph.com/software/navigraph/windows/Navigraph%20Hub%201.2.24.exe
+  InstallerSha256: 21A4A1370B5BC4D99944248A575DA57AFB35D09AA46267BA2B1D412248850B5A
+ManifestType: installer
+ManifestVersion: 1.28.0
