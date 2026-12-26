@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FileOpenSystems.FileOpenClient
+PackageVersion: 1.0.147.1020
+InstallerType: inno
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Adobe.Acrobat.Reader.64-bit
+ProductCode: FileOpenClient_is1
+ReleaseDate: 2026-11-20
+AppsAndFeaturesEntries:
+- DisplayName: FileOpen Client B1020
+  DisplayVersion: B1020
+  ProductCode: FileOpenClient_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\FileOpen'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://plugin.fileopen.com/current/FileOpenInstaller.exe
+  InstallerSha256: 33DCA55B0B3180AFE6A851623753F39E148F709A8210068010813770D5F1721E
+ManifestType: installer
+ManifestVersion: 1.28.0
