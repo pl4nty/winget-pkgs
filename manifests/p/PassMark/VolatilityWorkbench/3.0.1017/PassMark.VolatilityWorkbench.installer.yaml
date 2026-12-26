@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PassMark.VolatilityWorkbench
+PackageVersion: 3.0.1017
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: VolatilityWorkbench.exe
+- RelativeFilePath: vol.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-09-24
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.osforensics.com/downloads/VolatilityWorkbench.zip
+  InstallerSha256: 61474FD9E85444C339DCFD38EB5060EAAB71B32245E8A2A477D6C4B303D738A3
+ManifestType: installer
+ManifestVersion: 1.28.0
