@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Meituan.TabbitBrowser.CN
+PackageVersion: 2.1.42.0
+PackageLocale: zh-CN
+Publisher: The Tabbit Authors
+PublisherUrl: https://www.tabbit-ai.com/
+PrivacyUrl: https://www.tabbit-ai.com/privacy
+Author: 北京酷讯互动科技有限公司
+PackageName: Tabbit Browser
+PackageUrl: https://www.tabbit-ai.com/
+License: 专有软件
+LicenseUrl: https://www.tabbit-ai.com/terms
+Copyright: Copyright © 2026 Tabbit. All rights reserved.
+CopyrightUrl: https://www.tabbit-ai.com/terms
+ShortDescription: 理解你的上下文、帮你组织工作、执行任务、无限可能
+Description: Tabbit 是新一代 AI 原生浏览器，智能理解你的上下文。一键引用网页、截图、收藏、文件进行对话，Agent 自动执行重复任务，自定义妙招提升效率，智能分组管理标签页。支持 GLM-5、DeepSeek-V3.2、Doubao-seed-1.8、Kimi-k2.5、MiniMax-M2.7、Qwen3.5-Plus、LongCat 等多个 AI 模型自由切换。适用于内容创作、科研学习、数据分析等场景。
+Tags:
+- chromium
+- 互联网
+- 浏览器
+- 网页
+ReleaseNotesUrl: https://www.tabbit.com/docs/zh-CN/whats-new
+Documentations:
+- DocumentLabel: 入门指南
+  DocumentUrl: https://www.tabbit-ai.com/guide/usage
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
