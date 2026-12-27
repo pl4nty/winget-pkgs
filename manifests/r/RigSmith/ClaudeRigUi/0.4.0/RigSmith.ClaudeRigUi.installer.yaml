@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RigSmith.ClaudeRigUi
+PackageVersion: 0.4.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: claudeRigUi.exe
+  PortableCommandAlias: claudeRigUi
+Commands:
+- claudeRigUi
+ReleaseDate: 2026-09-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rigsmith/rigsmith/releases/download/ui/v0.4.0/claudeRigUi_0.4.0_windows_amd64.zip
+  InstallerSha256: 62EC7870C3617558786F0C10F57910021FF3F1C5710A84B21F5A419168B5F201
+- Architecture: arm64
+  InstallerUrl: https://github.com/rigsmith/rigsmith/releases/download/ui/v0.4.0/claudeRigUi_0.4.0_windows_arm64.zip
+  InstallerSha256: 411776250F722C034300BFD6A287806F053BE18DB75105F3BE5D4D79B237C7A1
+ManifestType: installer
+ManifestVersion: 1.28.0
