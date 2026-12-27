@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WeebLabs.DSPiConsole
+PackageVersion: 1.1.7
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: DSPi Console v1.1.7\DSPiConsole.exe
+  PortableCommandAlias: DSPiConsole
+Commands:
+- dspi
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.8
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/WeebLabs/DSPi-Console-Windows/releases/download/v1.1.7/DSPi.Console.v1.1.7.zip
+  InstallerSha256: 81DE3CF6DECD87B13D0B6C4DC55AC61DB01912CD18A35E38340725AEE7E98DED
+ManifestType: installer
+ManifestVersion: 1.28.0
