@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RossCarlson.VATSpy
+PackageVersion: 1.4.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: VATSpy
+ReleaseDate: 2023-10-25
+AppsAndFeaturesEntries:
+- ProductCode: VATSpy
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\VATSpy'
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://vatspy.rosscarlson.dev/files/VATSpy-Setup-1.4.2.exe
+  InstallerSha256: 5FB1331EDA75FFD119857D07B5A6FCA2B4034FA0AC104C654DEA106FAD2D1D1A
+ManifestType: installer
+ManifestVersion: 1.28.0
