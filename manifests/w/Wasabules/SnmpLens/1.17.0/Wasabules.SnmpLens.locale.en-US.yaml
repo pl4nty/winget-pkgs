@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wasabules.SnmpLens
+PackageVersion: 1.17.0
+PackageLocale: en-US
+Publisher: Wasabules
+PublisherUrl: https://snmplens.com/
+PublisherSupportUrl: https://github.com/SnmpLens/SnmpLens/issues
+Author: Geoffrey Lecoq
+PackageName: SnmpLens
+PackageUrl: https://snmplens.com/
+License: MIT
+LicenseUrl: https://github.com/SnmpLens/SnmpLens/blob/main/LICENSE
+ShortDescription: Free SNMP MIB browser, trap receiver and alert router. Walk devices over v1, v2c and v3, edit MIBs with diagnostics, chart OIDs and route alerts to syslog, a webhook or email.
+Description: SnmpLens is an open-source SNMP MIB browser for Windows, macOS and Linux, in a single native binary with no runtime and no agent. It walks and sets OIDs over SNMPv1, v2c and v3, renders conceptual tables as tables by splitting the INDEX per RFC 2578, receives traps and INFORMs, charts polled OIDs over time, and routes alerts to syslog over UDP, TCP or TLS, to a webhook, or to email. It also finds and fetches the vendor MIBs a library lacks from public collections, and runs simulated SNMP devices to practise and test against.
+Moniker: snmplens
+Tags:
+- mib
+- mib-browser
+- mib-editor
+- network-monitoring
+- snmp
+- snmp-simulator
+- snmpv3
+- trap-receiver
+ReleaseNotes: |-
+  What's new in v1.17.0
+
+  Features
+  - A server for a team. snmplens server watches the network day and night and holds the targets, their identifiers, the maps, the dashboards, the events and the MIBs. Each person works from their own window, over TLS 1.3. SnmpLens on a single computer works as before and asks for no server.
+    - The server asks the devices. No community and no passphrase ever reaches a window.
+    - Accounts that read, operate or administer, on all targets or some groups of them. Writing to devices is a right apart.
+    - Signing in with a password and a second factor, through Active Directory or LDAP, or in the browser with OpenID Connect.
+    - A log and a record of who did what, which can be sent to a syslog collector.
+    - Installed on Linux (amd64 or arm64) as a systemd service with one command, or with Docker. It keeps its data in SQLite or PostgreSQL.
+  - Updates for a server and its windows, with or without Internet access. snmplens server update updates the server, and puts the version before back if the new one does not answer. Each window then takes its update from the server. One file, SnmpLens-offline.tar.gz, has everything for a network with no Internet access. It works for a single computer too: Settings › General › From a file…
+  - The documentation in SnmpLens. Press F1: it opens on the place you are at and needs no Internet access. Search it with a question, an error message or the name of a setting.
+  - Network tools that go further, in one list.
+    - New: an NTP and NTS analyser that can also test a server under load, a time server to test your devices with, an SNMP diagnostic, a TLS and certificate check, a RADIUS test, a search for DHCP servers and a syslog test.
+    - Ping, traceroute, DNS lookup and the IP scanner do more, and one address can be tried with all of them at once.
+  - Clocks. What time each device says it is, how far that is from your computer or your time server, and which one it follows.
+  - More for AI agents. They can read the documentation, the clocks and a device's page, and run the SNMP diagnostic. Network tests such as ping or DNS are off until you allow them in Settings › Agent.
+  - Choose how many values a walk asks for at once, for all devices or one of them. Some devices do not answer when asked for 50. GETBULK can also go on to the end of the subtree.
+  - The MIB tree says which modules define a node, and whether a column is part of the INDEX. Thanks to @alangregory.
+  These are in the native window, the default. The classic window will be removed in a later version.
+
+  Fixes
+  - On Linux, the portable program closed after an update and did not open again. This version corrects it, but the version you update from does not have the correction: open SnmpLens again by hand this once.
+  - The MIB editor could put what you typed in the wrong place.
+  - A database first made by a version before v1.5.0 could stop recording readings after an update.
+  - A damaged MIB file could close SnmpLens at every start.
+  - Traceroute works on Linux without the traceroute program.
+  - OIDs already on screen kept their old names after MIBs were loaded.
+
+  Good to know
+  - The server was tested with Samba, OpenLDAP and Keycloak, but not with a Microsoft domain controller, Entra ID or Google, nor with a real security key. If something goes wrong with yours, please open an issue.
+  - The server is installed as a service on Linux only. Windows and macOS computers join it with their window.
+ReleaseNotesUrl: https://github.com/SnmpLens/SnmpLens/releases/tag/v1.17.0
+Documentations:
+- {}
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
