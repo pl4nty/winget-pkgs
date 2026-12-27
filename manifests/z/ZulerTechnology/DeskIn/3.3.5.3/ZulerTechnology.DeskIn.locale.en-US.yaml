@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ZulerTechnology.DeskIn
+PackageVersion: 3.3.5.3
+PackageLocale: en-US
+Publisher: ToDesk Remote Desktop
+PackageName: DeskIn
+PackageUrl: https://deskin.io/
+License: Proprietary
+Copyright: ZULER TECHNOLOGY PTE. LTD.
+ShortDescription: The most reliable remote desktop experience.
+Tags:
+- android
+- deskln
+- ios
+- remote-desktop
+- remotedesktop
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
