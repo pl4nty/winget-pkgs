@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WiseCleaner.WiseMemoryOptimizer
+PackageVersion: 4.2.4
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: Wise Memory Optimizer_is1
+ReleaseDate: 2025-10-30
+AppsAndFeaturesEntries:
+- Publisher: Lespeed Technology Co., Ltd.
+  ProductCode: Wise Memory Optimizer_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Wise\Wise Memory Optimizer'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.wisecleaner.com/soft/WMOSetup_4.2.4.132.exe
+  InstallerSha256: 406675BCD0AF379F0A9CA4C09170F71A189F53A545405ED8019E15734CC9DF2A
+ManifestType: installer
+ManifestVersion: 1.28.0
