@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WowUp.Wowup.Beta
+PackageVersion: 2.26.0-beta.2
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: b31ca559-50e4-54d8-a458-330e72a28314
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: b31ca559-50e4-54d8-a458-330e72a28314
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\wowup'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/WowUp/WowUp/releases/download/v2.26.0-beta.2/WowUp-Setup-2.26.0-beta.2.exe
+  InstallerSha256: 18B1DD479594A23CE2265F62C48C83D3ACABDE50A70B3DAEB371C2673CC78486
+ManifestType: installer
+ManifestVersion: 1.28.0
