@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SeptyStudios.Rune
+PackageVersion: 0.4.6
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{7D035E14-AA08-43C7-A840-D2CC1EE8DCAC}'
+ReleaseDate: 2026-09-02
+AppsAndFeaturesEntries:
+- ProductCode: '{7D035E14-AA08-43C7-A840-D2CC1EE8DCAC}'
+  UpgradeCode: '{501EFB8C-E95E-58CD-BABA-7444F804F357}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Rune'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.rune-launcher.com/releases/0.4.6/windows/Rune_0.4.6_x64_en-US.msi
+  InstallerSha256: 8551E5916851B18CAC87E1C1E74FD33D05F2A6ED6182B51D090127340AF570BC
+ManifestType: installer
+ManifestVersion: 1.28.0
