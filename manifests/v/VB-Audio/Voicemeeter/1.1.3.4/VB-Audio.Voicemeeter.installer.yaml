@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VB-Audio.Voicemeeter
+PackageVersion: 1.1.3.4
+MinimumOSVersion: 5.1.2600.2180
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: voicemeetersetup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silentWithProgress
+InstallerSwitches:
+  Silent: -install
+  SilentWithProgress: -install
+  Upgrade: -upgrade
+InstallerSuccessCodes:
+- 1
+UpgradeBehavior: install
+Protocols:
+- vban
+ReleaseDate: 2026-12-14
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.vb-audio.com/Download_CABLE/VoicemeeterSetup_v1134.zip
+  InstallerSha256: BA0BC8246934AB8F057F5AB434D07FFDCBC309CFE66073AF631A66F62EB1F0AD
+ManifestType: installer
+ManifestVersion: 1.28.0
