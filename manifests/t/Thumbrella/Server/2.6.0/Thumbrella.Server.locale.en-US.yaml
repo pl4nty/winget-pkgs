@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Thumbrella.Server
+PackageVersion: 2.6.0
+PackageLocale: en-US
+Publisher: Thumbrella
+PublisherUrl: https://thumbrella.dev/
+PublisherSupportUrl: https://github.com/thumbrella-dev/thumbrella/issues
+PackageName: Thumbrella Server
+PackageUrl: https://thumbrella.dev/
+License: Apache-2.0
+LicenseUrl: https://github.com/thumbrella-dev/thumbrella/blob/v2.5.1/LICENSE
+ShortDescription: Fast thumbnail server for online media
+Description: Thumbrella is a fast thumbnail server for online media, supporting 100+ formats including photos, video, documents, and 3D models through a simple HTTP API.
+Moniker: thumbrella
+Tags:
+- http
+- images
+- media
+- server
+- thumbnail
+- video
+ReleaseNotes: |-
+  Faster document thumbnails and standard api spec
+  - Slow tier3 tools (blender, soffice) startup parallel with file download
+  - Optimize pdf render options
+  - Add openapi.json spec
+ReleaseNotesUrl: https://github.com/thumbrella-dev/thumbrella/releases/tag/v2.6.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
