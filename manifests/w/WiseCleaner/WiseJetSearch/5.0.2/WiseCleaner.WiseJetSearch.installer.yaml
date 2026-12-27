@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WiseCleaner.WiseJetSearch
+PackageVersion: 5.0.2
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Wise JetSearch_is1
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- Publisher: WiseCleaner Technology Co., Ltd.
+  ProductCode: Wise JetSearch_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Wise\Wise JetSearch'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.wisecleaner.com/soft/WJSSetup_5.0.2.221.exe
+  InstallerSha256: 15BB92CF293E57C756E87CE42107852CABC9328DCB511E07C5758AA415369796
+ManifestType: installer
+ManifestVersion: 1.28.0
