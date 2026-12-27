@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: capnproto.capnproto
+PackageVersion: 1.6.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: capnproto-tools-win32-1.6.1\capnp.exe
+  PortableCommandAlias: capnp
+- RelativeFilePath: capnproto-tools-win32-1.6.1\capnpc-c++.exe
+  PortableCommandAlias: capnpc-c++
+- RelativeFilePath: capnproto-tools-win32-1.6.1\capnpc-capnp.exe
+  PortableCommandAlias: capnpc-capnp
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x86
+  InstallerUrl: https://capnproto.org/capnproto-c++-win32-1.6.1.zip
+  InstallerSha256: 42F1EF68D315A7DDB0514F5916ACD384516B51A54A193636EFD8B022A11CAF62
+ManifestType: installer
+ManifestVersion: 1.28.0
