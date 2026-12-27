@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ekvedaras.redis-gui
+PackageVersion: 2.4.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: f99206ba-c4ce-5861-8213-43183fb6361c
+ReleaseDate: 2026-09-05
+AppsAndFeaturesEntries:
+- ProductCode: f99206ba-c4ce-5861-8213-43183fb6361c
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\redis-gui'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ekvedaras/redis-gui/releases/download/v2.4.0/redis-gui-Setup-2.4.0.exe
+  InstallerSha256: 9B52A6A75D9455B410C0339BF7CBF990D8594945C9726D135B6CE719E96BB92E
+ManifestType: installer
+ManifestVersion: 1.28.0
