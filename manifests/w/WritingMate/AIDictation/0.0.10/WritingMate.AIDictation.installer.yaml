@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WritingMate.AIDictation
+PackageVersion: 0.0.10
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{8FCE81BC-30C8-41B5-BF1E-A1B47D3D5747}_is1'
+ReleaseDate: 2026-09-17
+AppsAndFeaturesEntries:
+- ProductCode: '{8FCE81BC-30C8-41B5-BF1E-A1B47D3D5747}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/writingmate/aidictation/releases/download/windows-v0.0.10/AIDictation-Windows-Setup-v0.0.10.exe
+  InstallerSha256: A958F7DA0310009C150FD017A0B76BD8671D2AF76F8010ACC9E936227DFF29E1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\AIDictation'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/writingmate/aidictation/releases/download/windows-v0.0.10/AIDictation-Windows-Setup-v0.0.10.exe
+  InstallerSha256: A958F7DA0310009C150FD017A0B76BD8671D2AF76F8010ACC9E936227DFF29E1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\AIDictation'
+ManifestType: installer
+ManifestVersion: 1.28.0
