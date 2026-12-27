@@ -1,0 +1,62 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RoniLehto.LMath
+PackageVersion: 1.11.2
+PackageLocale: en-US
+Publisher: Roni Lehto
+PublisherUrl: https://github.com/lehtoroni
+PublisherSupportUrl: https://github.com/lehtoroni/lmath-issues/issues
+PrivacyUrl: https://lehtodigital.fi/?p=privacy
+Author: Roni Lehto
+PackageName: L'Math
+PackageUrl: https://www.lehtodigital.fi/lmath/
+License: (c) Roni Lehto 2021
+LicenseUrl: https://www.lehtodigital.fi/lmath/?p=license
+Copyright: (c) Roni Lehto 2021
+CopyrightUrl: https://www.lehtodigital.fi/lmath/?p=license
+ShortDescription: L'Math is software that allows you to create, store and test familiar formulas from Digab. Train for YO exams even while doing course assignments!
+Description: L'Math is a computer application that can be used to write text and generate mathematical formulas in electronic yo-tests using the answer box used. It is handy for practicing yo exams, for example, and for recording math, physics, and chemistry assignments. In L'Math, you can share tasks on their own pages. Formulas and screenshots can be added to the text, and you can save your output to your own computer's hard drive.
+Moniker: lmath
+Tags:
+- editor
+- latex
+- math
+ReleaseNotes: |-
+  Korjauspäivitys kaavaeditorin kanssa esiintyneihin bugeihin.
+  Tämä versio ei ole tarjolla automaattipäivityksissä MacOS:lle. MacOS-käyttäjien tulee päivittää versioon manuaalisesti (#134).
+  Latauslinkit
+  ─────────────────────┬───────────────────────────────────────────────────────┬───────────────────────────────────────────────────────
+  💻️ Alusta            │🙎 Yksityisversio                                      │🏫 Organisaatioversio
+  ─────────────────────┼───────────────────────────────────────────────────────┼───────────────────────────────────────────────────────
+  Windows              │⬇️ Lataa asennin (.exe)                                │⬇️ Lataa asennin (.exe)
+  ─────────────────────┼───────────────────────────────────────────────────────┼───────────────────────────────────────────────────────
+  macOS (Apple Silicon)│⬇️ Lataa levykuva (.dmg)                               │⬇️ Lataa levykuva (.dmg)
+  ─────────────────────┼───────────────────────────────────────────────────────┼───────────────────────────────────────────────────────
+  macOS (Intel)        │⬇️ Lataa levykuva (.dmg)                               │⬇️ Lataa levykuva (.dmg)
+  ─────────────────────┼───────────────────────────────────────────────────────┼───────────────────────────────────────────────────────
+  GNU/Linux            │⬇️ Lataa AppImage                                      │⬇️ Lataa AppImage
+                       │                                                       │
+                       │⬇️ Lataa asennuspaketti (.deb)                         │⬇️ Lataa asennuspaketti (.deb)
+  ─────────────────────┴───────────────────────────────────────────────────────┴───────────────────────────────────────────────────────
+  [Käyttöoikeussopimus (EULA)] [Lisenssit kouluille ja yrityksille]
+  Warning
+  ❗️ Apple Silicon -käyttäjät 🍎
+  L'Mathin arm64- eli Apple Silicon -versiota ei ole Applen vaatimusten mukaisesti notarisoitu ja allekirjoitettu, eli se ei aukea ilman pientä kikkailua.
+
+  Muutokset
+  Tämä versio ei ole tarjolla automaattipäivityksissä MacOS:lle. MacOS-käyttäjien tulee päivittää versioon manuaalisesti (ks. #134).
+  - Kräks-laskinpaketti päivitetty versioon v0.1.2
+  - Abicode-pikalinkki avataan jatkossa järjestelmän oletusselaimella
+  - Bugikorjauksia
+    - #131: Korjattu taulukoiden ja matriisien viivojen näkymättömyys kaavoissa
+    - #132: Korjattu ohjelmointisivujen syötebufferin tyhjennys syöte- ja ajokertojen välillä
+    - #133: Korjattu enterin painaminen kaavaruudussa, kun kaava on palsta-, taulukko- ym. elementin sisällä
+    - Korjauksia ohjelmointiympäristön keskeytyspainikkeen toimintaan
+
+  🔒️ Käyttöoikeudet ja lisenssit
+  Yksityisversion käyttöoikeussopimus löytyy osoitteesta https://lehtodigital.fi/lmath/license/
+  L'Mathin käyttöön lukion tai työnantajan laitteella täytyy hankkia maksullinen lisenssi. Tue sinäkin suomalaista opetusohjelmistokehitystä ja hanki lisenssi nyt: https://lehtodigital.fi/lmath/commercial/.
+ReleaseNotesUrl: https://github.com/lehtoroni/lmath-issues/releases/tag/v1.11.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
