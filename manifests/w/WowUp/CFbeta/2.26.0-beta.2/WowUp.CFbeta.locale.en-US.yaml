@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WowUp.CFbeta
+PackageVersion: 2.26.0-beta.2
+PackageLocale: en-US
+Publisher: WowUp LLC
+PublisherUrl: https://wowup.io/
+PublisherSupportUrl: https://wowup.io/guide/wowup/overview
+PrivacyUrl: https://wowup.io/privacy
+PackageName: WowUp with CurseForge beta
+PackageUrl: https://github.com/WowUp/WowUp.CF
+License: GNU General Public License v3.0
+LicenseUrl: https://github.com/WowUp/WowUp.CF/blob/main/LICENSE
+Copyright: Copyright © 2022 WowUp LLC
+ShortDescription: World of Warcraft addon updater with Curseforge Support
+Description: WowUp is the community centered World of Warcraft addon updater. We attempt to bring the addon community together in an easy to use updater application. We have an ever growing list of supported features.
+Tags:
+- beta
+ReleaseNotes: Many dependency updates.
+ReleaseNotesUrl: https://github.com/WowUp/WowUp.CF/releases/tag/v2.26.0-beta.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
