@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: coldhighsun.AIUsageMonitor.Cli
+PackageVersion: 0.8.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: aimon.exe
+ReleaseDate: 2026-11-11
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/coldhighsun/AIUsageMonitor/releases/download/v0.8.1/aimon-cli-v0.8.1-win-x64.zip
+  InstallerSha256: C498B996A8D3E053A549AD4409EF1250294AA352BEFD77503C0E51FBE39D2DEB
+ManifestType: installer
+ManifestVersion: 1.28.0
