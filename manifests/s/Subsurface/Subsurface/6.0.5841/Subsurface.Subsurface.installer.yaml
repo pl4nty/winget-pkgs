@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Subsurface.Subsurface
+PackageVersion: 6.0.5841
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: Subsurface
+ReleaseDate: 2026-11-22
+AppsAndFeaturesEntries:
+- DisplayVersion: 6.0.5841-local
+  ProductCode: Subsurface
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Subsurface'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://subsurface-divelog.org/downloads/Subsurface-6.0.5841-CICD-release-installer.exe
+  InstallerSha256: 39E92F359401745449D715158C9AB2A7BA359538D5044D87A684BC019DDA1835
+ManifestType: installer
+ManifestVersion: 1.28.0
