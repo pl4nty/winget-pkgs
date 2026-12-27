@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: UweSieber.UsbDriveInfo
+PackageVersion: 5.7.6
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: UsbDriveInfo.exe
+ReleaseDate: 2026-05-17
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.uwe-sieber.de/files/UsbDriveInfo576_Win32.zip
+  InstallerSha256: 0001139A14B9CA0FB4CEF8FE8B7E4C69932F00CB158B6C0D3B93BA826E80D43D
+- Architecture: x64
+  InstallerUrl: https://www.uwe-sieber.de/files/UsbDriveInfo576_x64.zip
+  InstallerSha256: 66AC7CF8A3AD7A10F09E7292EC7CE9BC88140245A387EEBF408C49C2D47C123C
+ManifestType: installer
+ManifestVersion: 1.28.0
