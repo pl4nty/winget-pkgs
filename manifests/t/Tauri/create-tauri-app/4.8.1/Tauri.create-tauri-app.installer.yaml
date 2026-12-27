@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tauri.create-tauri-app
+PackageVersion: 4.8.1
+InstallerType: portable
+Commands:
+- create-tauri-app
+ReleaseDate: 2026-12-03
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-i686-pc-windows-msvc.exe
+  InstallerSha256: 0C56BD9A86145CC076C518709B8C98673BEAAA2FDA0B5771E933809DF18F9AFD
+- Architecture: x64
+  InstallerUrl: https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-x86_64-pc-windows-msvc.exe
+  InstallerSha256: AF42C0B71F2C8DCFA9B09FE7E6A2A149D1606C241DA7F971F77EA229029FF354
+- Architecture: arm64
+  InstallerUrl: https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-aarch64-pc-windows-msvc.exe
+  InstallerSha256: 26014E6C39D95623793757B5E5D4BD05CE4A2A67EB2DC6EAB426C39188B06384
+ManifestType: installer
+ManifestVersion: 1.28.0
