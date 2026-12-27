@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: altosaxplayer.ping-uin
+PackageVersion: 0.2.15
+PackageLocale: en-US
+Publisher: altosaxplayer
+PublisherUrl: https://github.com/altosaxplayer
+PublisherSupportUrl: https://github.com/altosaxplayer/ping-uin/issues
+PrivacyUrl: https://github.com/altosaxplayer/ping-uin/blob/main/PRIVACY.md
+PackageName: ping-uin
+PackageUrl: https://github.com/altosaxplayer/ping-uin
+License: MIT
+LicenseUrl: https://github.com/altosaxplayer/ping-uin/blob/main/LICENSE
+ShortDescription: Btop-style TUI for monitoring IPs and hostnames
+Tags:
+- monitor
+- network
+- ping
+- tui
+ReleaseNotes: |-
+  SHA-256 Checksums
+  e5d07ec4bb28005e722930af161a32d6a01e0c799dd5c115aedf1f61129e3a46  ping-uin-linux-x86_64.tar.gz
+  4b8daef19059f6066b3448e1537f91bce381bf02fbf9d0bc676eee5b06cc0832  ping-uin-macos-aarch64.tar.gz
+  6bcbad088f388a365ae3ffb4de40b8cc4637e4a7c9959d6126d031c2e7812be8  ping-uin-macos-x86_64.tar.gz
+  DAC7AB32AA3CB27C8B8F132DEE798BFDFA70649246E4528F90B17166B5487E82```
+ReleaseNotesUrl: https://github.com/altosaxplayer/ping-uin/releases/tag/v0.2.15
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

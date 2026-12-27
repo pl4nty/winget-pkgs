@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: altosaxplayer.ping-uin
+PackageVersion: 0.2.15
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ping-uin.exe
+  PortableCommandAlias: ping-uin
+ReleaseDate: 2026-09-28
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/altosaxplayer/ping-uin/releases/download/v0.2.15/ping-uin-windows-x86_64.zip
+  InstallerSha256: DAC7AB32AA3CB27C8B8F132DEE798BFDFA70649246E4528F90B17166B5487E82
+ManifestType: installer
+ManifestVersion: 1.28.0
