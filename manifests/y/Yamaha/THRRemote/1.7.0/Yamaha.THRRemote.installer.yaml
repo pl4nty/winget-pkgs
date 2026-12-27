@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Yamaha.THRRemote
+PackageVersion: 1.7.0
+InstallerType: zip
+NestedInstallerType: nullsoft
+NestedInstallerFiles:
+- RelativeFilePath: THR_Remote_1.7.0_Win\THR Remote 1.7.0 Installer.exe
+Scope: machine
+ProductCode: Yamaha Corporation THR Remote Uninstaller
+AppsAndFeaturesEntries:
+- DisplayName: Yamaha Corporation THR Remote Uninstaller
+  ProductCode: Yamaha Corporation THR Remote Uninstaller
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Yamaha'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://europe.yamaha.com/en/download/files/3244838/
+  InstallerSha256: 3B83ECDD29E28FD6CEEC11961F01C4C88C8FB8428B779BB7D5CBB55C8B040A6D
+ManifestType: installer
+ManifestVersion: 1.28.0
