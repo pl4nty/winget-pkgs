@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SamTaylor.MapInABox
+PackageVersion: 2026.11.25
+InstallerType: inno
+ProductCode: Map in a Box_is1
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- ProductCode: Map in a Box_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/sjtaylor82/MapInABox/releases/download/v2026.11.25/MapInABox-2026.11.25-setup.exe
+  InstallerSha256: 69714716CF3B1CDE4FF16C04BEBFB410D7133056E2EF16479AB843E3904F7E99
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Map in a Box'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/sjtaylor82/MapInABox/releases/download/v2026.11.25/MapInABox-2026.11.25-setup.exe
+  InstallerSha256: 69714716CF3B1CDE4FF16C04BEBFB410D7133056E2EF16479AB843E3904F7E99
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Map in a Box'
+ManifestType: installer
+ManifestVersion: 1.28.0
