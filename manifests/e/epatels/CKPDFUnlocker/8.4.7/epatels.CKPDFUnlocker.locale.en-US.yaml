@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: epatels.CKPDFUnlocker
+PackageVersion: 8.4.7
+PackageLocale: en-US
+Publisher: epatels
+PublisherUrl: https://github.com/epatels/ck-pdf-unlocker
+PublisherSupportUrl: https://github.com/epatels/ck-pdf-unlocker/issues
+PackageName: CK PDF Unlocker
+PackageUrl: https://github.com/epatels/ck-pdf-unlocker
+License: Proprietary
+LicenseUrl: https://github.com/epatels/ck-pdf-unlocker/blob/main/LICENSE
+ShortDescription: Remove passwords and copy/print restrictions from PDF files
+Description: |
+  CK PDF Unlocker removes open-password protection and copy/print restrictions from PDF files. It processes files locally — nothing leaves your device. Supports batch processing, per-file passwords, drag & drop, and dark/light themes.
+Tags:
+- decrypt
+- password
+- pdf
+- pikepdf
+- unlock
+ReleaseNotes: |-
+  CK PDF Unlocker v8.4.7
+
+  What's new
+  update_type: bug fixes
+
+  What's changed in v8.4.7
+  Right-click menu: the shared "CK Utilities" group no longer has an AppliesTo condition (only the CK PDF Unlocker item does), and any leftover condition on the group is removed automatically.
+ReleaseNotesUrl: https://github.com/epatels/ck-pdf-unlocker/releases/tag/v8.4.7
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

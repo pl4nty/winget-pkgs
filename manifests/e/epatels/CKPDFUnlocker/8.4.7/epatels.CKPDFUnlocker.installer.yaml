@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: epatels.CKPDFUnlocker
+PackageVersion: 8.4.7
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-11-23
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\CK PDF Unlocker'
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  InstallerUrl: https://github.com/epatels/ck-pdf-unlocker/releases/download/v8.4.7/ck-pdf-unlocker-setup-x64.exe
+  InstallerSha256: F37F065C1F292F8C34434FA5A6B8A1B9AF75835462502AE8B16B0E3E9C378C9C
+  InstallerSwitches:
+    Silent: /S
+    SilentWithProgress: /S
+  ProductCode: CK PDF Unlocker
+  AppsAndFeaturesEntries:
+  - ProductCode: CK PDF Unlocker
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://github.com/epatels/ck-pdf-unlocker/releases/download/v8.4.7/ck-pdf-unlocker-setup-x64.msi
+  InstallerSha256: D59A38B54FA718D4C7D7631EC2E43A46FB8B924C436136014A2403768AAD0E1F
+  InstallerSwitches:
+    Silent: /quiet
+    SilentWithProgress: /passive
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{051CDB5E-9B38-5B3C-989A-E266EF2C2741}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{051CDB5E-9B38-5B3C-989A-E266EF2C2741}'
+    UpgradeCode: '{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}'
+ManifestType: installer
+ManifestVersion: 1.28.0
