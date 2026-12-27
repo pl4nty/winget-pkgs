@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WiseCleaner.WiseDuplicateFinder
+PackageVersion: 2.1.9
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Wise Duplicate Finder_is1
+ReleaseDate: 2025-11-21
+AppsAndFeaturesEntries:
+- Publisher: Lespeed Technology Co., Ltd.
+  ProductCode: Wise Duplicate Finder_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Wise\Wise Duplicate Finder'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.wisecleaner.com/soft/WDFSetup_2.1.9.71.exe
+  InstallerSha256: 096137644E54D4B088DD6C76C2A8CCA56C6B58E8085AEDC6E0BBD374E9AC05CB
+ManifestType: installer
+ManifestVersion: 1.28.0
