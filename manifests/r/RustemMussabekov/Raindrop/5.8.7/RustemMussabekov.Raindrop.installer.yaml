@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RustemMussabekov.Raindrop
+PackageVersion: 5.8.7
+InstallerType: exe # Squirrel
+Scope: user
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+UpgradeBehavior: install
+ProductCode: Raindrop.io
+ReleaseDate: 2026-12-01
+AppsAndFeaturesEntries:
+- ProductCode: Raindrop.io
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Raindrop.io'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/raindropio/desktop/releases/download/v5.8.7/Raindrop.io-Setup-5.8.7.exe
+  InstallerSha256: 0C6572B89B1A9332FD59DB190D12C4E1CAC9BEB77693EE8FD2ADC8ADD155697E
+ManifestType: installer
+ManifestVersion: 1.28.0
