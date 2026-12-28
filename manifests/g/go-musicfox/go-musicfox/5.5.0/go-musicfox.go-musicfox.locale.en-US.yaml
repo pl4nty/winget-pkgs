@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: go-musicfox.go-musicfox
+PackageVersion: 5.5.0
+PackageLocale: en-US
+Publisher: go-musicfox
+PublisherUrl: https://github.com/go-musicfox/go-musicfox
+PublisherSupportUrl: https://github.com/go-musicfox/go-musicfox/issues/new
+PackageName: go-musicfox
+PackageUrl: https://github.com/go-musicfox/go-musicfox
+License: GPL-3.0
+LicenseUrl: https://github.com/go-musicfox/go-musicfox/blob/HEAD/LICENSE
+ShortDescription: A netease music player in terminal.
+Description: A netease music player in terminal.
+Moniker: go-musicfox
+Tags:
+- cli
+- golang
+- musicfox
+- netease-music
+ReleaseNotes: |-
+  Changelog
+
+  Bug fixes
+  - 1b9622d fix: Potential fix for code scanning alert no. 13: Use of a broken or weak cryptographic hashing algorithm on sensitive data (#778)
+  - 9c7f89a fix: Potential fix for code scanning alert no. 12: Size computation for allocation may overflow (#776)
+ReleaseNotesUrl: https://github.com/go-musicfox/go-musicfox/releases/tag/v5.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
