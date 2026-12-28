@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rus.zip
+PackageVersion: 1.0.24
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: RUS ZIP
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- Publisher: rus-zip
+  ProductCode: RUS ZIP
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\rus-zip'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/utarn/rus-zip/releases/download/v1.0.24/rus-zip-desktop_with_cli-1.0.24-setup.exe
+  InstallerSha256: 10A536127BD59F1EFF128551C5163EF6A8FE4A84A7B039B57B1434C3298938E0
+ManifestType: installer
+ManifestVersion: 1.28.0
