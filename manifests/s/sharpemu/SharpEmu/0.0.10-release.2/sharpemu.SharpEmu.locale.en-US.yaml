@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sharpemu.SharpEmu
+PackageVersion: 0.0.10-release.2
+PackageLocale: en-US
+Publisher: SharpEmu
+PublisherUrl: https://github.com/sharpemu
+PublisherSupportUrl: https://github.com/sharpemu/sharpemu/issues
+Author: SharpEmu
+PackageName: SharpEmu
+PackageUrl: https://github.com/sharpemu/sharpemu
+License: GPL-2.0
+LicenseUrl: https://github.com/sharpemu/sharpemu/blob/main/LICENSE.txt
+ShortDescription: An experimental PlayStation 5 emulator for Windows, Linux and macOS.
+Tags:
+- csharp
+- emulation
+- emulator
+- linux
+- macos
+- playstation5
+- ps5
+- windows
+ReleaseNotes: |-
+  Automated SharpEmu v0.0.10-release.2 build for commit 4bec27b.
+  Changes since v0.0.10-obsidian
+  - [ShaderCompiler] Read a half wave's lane predicate back from its ballot (#1255) (27e0830) by @TarkusR
+  - [GPU] Fix rendering, crashes and cutscene hangs in Ghost of Yōtei (#1253) (6b234a2) by @Kuaryn, @par274
+  - [HLE] Fix startup and save icons in Mega Man Star Force Legacy Collection (#1258) (7683654) by @Im-Usif
+  - [Kernel] Advance the held process time counter on each guest read (#1259) (f8a999a) by @tragicdiscordly-spec
+  - [Docs] Fix log file option in README (#1260) (749a234) by @tragicdiscordly-spec
+  - [GPU] Share large buffer memory across mappings (#1261) (8f60c41) by @tragicdiscordly-spec
+  - Draw record reuse (#1263) (27e9668) by @par274
+  - [GPU] Reject texture descriptors without a host format (a694a68) by @par274
+  - [GPU] Reduce stutter from shader first use and texture streaming (#1264) (69915a9) by @par274
+  - [GUI] Offer recommended patches when a game first starts (25b0e69) by @par274
+  - [ShaderCompiler] Implement PS5 S_SEXT_I32_I16 (895300e) by @par274
+  - Idle guest threads (#1265) (ea8da2d) by @par274
+  - chore: bump version to 0.0.10-release.2 (#1266) (4bec27b) by @par274
+ReleaseNotesUrl: https://github.com/sharpemu/sharpemu/releases/tag/v0.0.10-release.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
