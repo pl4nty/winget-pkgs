@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: mttzzz.PoE2Oracle
+PackageVersion: 1.1.3
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: PoE2 Oracle
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: PoE2 Oracle
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\PoE2 Oracle'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mttzzz/poe2-oracle/releases/download/v1.1.3/PoE2-Oracle-Setup-1.1.3.exe
+  InstallerSha256: 942D1EF9B247310CEA0D90E27A30D1568727A1FCB6BE2091CDF4819D1EB8589C
+ManifestType: installer
+ManifestVersion: 1.28.0
