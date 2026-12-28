@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: netbsd.rawrite32
+PackageVersion: 1.0.13.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Rawrite32
+ReleaseDate: 2025-06-05
+AppsAndFeaturesEntries:
+- ProductCode: Rawrite32
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Rawrite32'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.netbsd.org/~martin/download/rw32-setup-1.0.13.0.exe
+  InstallerSha256: 22E51017C0D1B8A4DECF36899FC234D89C8BA78C5B027A9AC15B7739957D8E05
+ManifestType: installer
+ManifestVersion: 1.28.0
