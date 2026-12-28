@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: keif888.SSISMHash
+PackageVersion: 1.7.7.0
+PackageLocale: en-US
+Publisher: Keith Martin
+PublisherUrl: https://github.com/keif888
+PublisherSupportUrl: https://github.com/keif888/SSISMHash/issues
+PackageName: SSIS Multiple Hash
+PackageUrl: https://github.com/keif888/SSISMHash
+License: MS-RL license
+LicenseUrl: https://github.com/keif888/SSISMHash/blob/HEAD/license.md
+ShortDescription: SSIS Multiple Hash makes it possible to generate many Hash values from each input row. Hash's supported include MD5 and SHA1.
+Tags:
+- hash
+- sql-server
+- ssis
+- ssis-component
+ReleaseNotes: |-
+  This release adds SQL 2025 and Visual Studio 2025 support.
+  It removes support for SQL Server versions prior to SQL 2017.
+  It does not make any changes to the hashing algorithms or component functionality.
+  If you need support for a previous version of SQL Server, then use the previous release of this component.
+  This release has been tested against SQL Server 2025, SQL Server 2022, SQL Server 2019 and Visual Studio 2025.
+  All Unit tests have passed.
+  Please note that if you are upgrading from SQL 2016 and earlier, you must upgrade you solution in Visual Studio 2022 or earler.
+  Visual Studio 2025 does not support upgrading from SQL 2016 and earlier.
+ReleaseNotesUrl: https://github.com/keif888/SSISMHash/releases/tag/v1.7.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
