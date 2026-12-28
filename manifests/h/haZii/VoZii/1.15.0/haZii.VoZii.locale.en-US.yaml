@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: haZii.VoZii
+PackageVersion: 1.15.0
+PackageLocale: en-US
+Publisher: haZii.org
+PublisherUrl: https://hazii.org/
+PublisherSupportUrl: https://github.com/haZiinstinct/VoZii/issues
+PackageName: VoZii
+PackageUrl: https://github.com/haZiinstinct/VoZii
+License: Proprietary
+LicenseUrl: https://github.com/haZiinstinct/VoZii/blob/master/LICENSE
+Copyright: (c) 2026 haZii.org
+ShortDescription: Local voice-to-text for Windows — hold a hotkey, speak, done.
+Description: |-
+  VoZii turns speech into text anywhere on Windows. Hold a hotkey (or toggle
+  with auto-stop on silence), speak, and the transcribed text is inserted into
+  the active application. Transcription runs entirely on your machine via
+  whisper.cpp (CUDA, Vulkan or CPU) — no audio ever leaves your PC. Features
+  include 9 UI languages, custom vocabulary, dictation history, an optional
+  local AI post-processing step via Ollama, and automatic model download on
+  first run.
+Moniker: vozii
+Tags:
+- dictation
+- offline
+- speech-recognition
+- speech-to-text
+- transcription
+- voice
+- whisper
+ReleaseNotes: |-
+  Wer Parakeet nutzt, sollte aktualisieren: In 1.14.0 und 1.14.1 startete es nicht und ließ sich auch nicht mehr herunterladen.
+  Behoben
+  - Parakeet startet wieder und lässt sich wieder herunterladen.
+  - Die Korrektur beantwortet Diktate nicht mehr, sondern korrigiert sie nur. Weicht das Ergebnis zu stark ab, fügt VoZii den Rohtext ein.
+
+  Geändert
+  - Parakeet erkennt genauer und schneller: Auf 347 deutschen Testaufnahmen sinkt die Wortfehlerrate von 7,6 % auf 5,6 %. Wer es schon nutzt, lädt das Modell einmalig neu (~660 MB).
+  - Die Korrektur nutzt jetzt gemma4:e2b (~4,6 GB). Wer sie schon eingeschaltet hat, klickt nach dem Update in den Einstellungen einmal auf „Korrektur“, um das Modell zu laden.
+ReleaseNotesUrl: https://github.com/haZiinstinct/VoZii/releases/tag/v1.15.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
