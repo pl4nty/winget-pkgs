@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rexenv.rexenv
+PackageVersion: 0.9.10
+PackageLocale: en-US
+Publisher: rexenv
+PublisherUrl: https://github.com/rexenv
+PublisherSupportUrl: https://github.com/rexenv/rexenv/issues
+PackageName: rexenv
+PackageUrl: https://github.com/rexenv/rexenv
+License: Apache-2.0
+LicenseUrl: https://github.com/rexenv/rexenv/blob/master/LICENSE
+ShortDescription: A native, lightweight, no-Docker local development environment for web & WordPress developers.
+Description: rexenv runs the whole local stack — edge proxy with auto-HTTPS, shared web server, multi-version PHP, MySQL/PostgreSQL, one-click WordPress, .rex DNS, mail catching, tunnels — from one window, with native binaries and no Docker.
+Moniker: rexenv
+Tags:
+- laravel
+- local-development
+- php
+- wordpress
+ReleaseNotes: |-
+  Security
+  - PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 — php.net's security release of 17 December 2026, on macOS, Windows and Linux. PHP 7.4, 8.0 and 8.1, which php.net no longer patches, are rebuilt with the same fixes backported. After the update, each PHP version downloads its new build the first time it is started.
+  - FrankenPHP 1.14.2, which fixes 16 security advisories in FrankenPHP itself. Its built-in PHP is now 8.6.1 (it was 8.5), so every site served by FrankenPHP runs on PHP 8.6 after the update.
+  Fixes
+  - WordPress: an update of WordPress itself, a plugin or a theme is no longer cut off part-way by PHP's time limit. On a slow disk the update could stop while unpacking and leave the site on "Briefly unavailable for scheduled maintenance" for ten minutes, then try again.
+  - nginx, Apache and OpenLiteSpeed now wait for PHP to finish. Before, a request that took longer than a minute (30 seconds on OpenLiteSpeed) showed "504 Gateway Time-out" or a 500 error although PHP went on and completed it — an update started from wp-admin, for example.
+  - A site created while rexenv was still downloading PHP at launch could stop answering a few minutes later. It now keeps working, and rex site info says "not routed" with the command that fixes it when a site is missing from the HTTPS server, instead of blaming another program on port 443.
+  - Windows: PHP 8.6.1 and FrankenPHP need Microsoft Visual C++ runtime 14.52 or later. rexenv says so when the installed one is older, with Microsoft's download link. A PHP 8.6 or FrankenPHP site that cannot start for this reason now names the runtime, instead of "did not start within 10s" or an error about its configuration.
+  - Windows: new PHP patch versions are now offered in the app. They were never offered there before.
+  - A service whose new version was already downloaded moves to it at launch. Before, it could keep running the old version until it was restarted by hand.
+  - New Site: every option in the PHP, Web server and Database lists fits its box.
+ReleaseNotesUrl: https://github.com/rexenv/rexenv/releases/tag/v0.9.10
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
