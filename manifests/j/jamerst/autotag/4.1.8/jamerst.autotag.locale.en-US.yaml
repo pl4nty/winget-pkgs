@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: jamerst.autotag
+PackageVersion: 4.1.8
+PackageLocale: en-US
+Publisher: James Tattersall
+PublisherUrl: https://github.com/jamerst
+PublisherSupportUrl: https://github.com/jamerst/AutoTag/issues
+PackageName: autotag
+PackageUrl: https://github.com/jamerst/AutoTag
+License: MIT License
+LicenseUrl: https://github.com/jamerst/AutoTag/blob/HEAD/LICENSE
+ShortDescription: Automatic tagging and renaming of TV show episodes and movies
+Tags:
+- c-sharp
+- metadata
+- mkv
+- movie
+- mp4
+- rename
+- subtitles
+- taglib-sharp
+- tags
+- tmdb
+- tmdb-api
+- tv
+- tv-episodes
+ReleaseNotes: |-
+  Changelog
+  - Add --ignore option to ignore file name patterns for empty folder checking and file discovery
+  - Fix error reporting
+  - Minor movie name parsing fixes
+ReleaseNotesUrl: https://github.com/jamerst/AutoTag/releases/tag/v4.1.8
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/jamerst/AutoTag/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
