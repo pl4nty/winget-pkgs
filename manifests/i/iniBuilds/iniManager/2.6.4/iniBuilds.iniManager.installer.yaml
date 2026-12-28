@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: iniBuilds.iniManager
+PackageVersion: 2.6.4
+InstallerType: exe # Squirrel
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent /S
+  SilentWithProgress: --silent /S
+UpgradeBehavior: install
+ProductCode: iniManager
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: iniManager
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\iniManager'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://inibuilds.s3.eu-west-1.amazonaws.com/website/manager/iniManager-2.6.4+Setup.exe
+  InstallerSha256: 85BE5BE79A21CCDFE72CC38A57DE61A3FC349081E405C5C247ED95CD9854028B
+ManifestType: installer
+ManifestVersion: 1.28.0
