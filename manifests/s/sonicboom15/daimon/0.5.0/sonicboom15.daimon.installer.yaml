@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sonicboom15.daimon
+PackageVersion: 0.5.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-10-09
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: daimon.exe
+    PortableCommandAlias: daimon
+  InstallerUrl: https://github.com/sonicboom15/daimon/releases/download/v0.5.0/daimon_0.5.0_windows_amd64.zip
+  InstallerSha256: F37A175E5797CA463F027D4D17F74CA1698A6315402C14AE19CED81E71C8BCFF
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: daimon.exe
+  InstallerUrl: https://github.com/sonicboom15/daimon/releases/download/v0.5.0/daimon_0.5.0_windows_arm64.zip
+  InstallerSha256: 8DBE3EC163638C620D5E3E9CC2B3AD801C50EE26033981AE85CF9067F9C1A743
+ManifestType: installer
+ManifestVersion: 1.28.0
