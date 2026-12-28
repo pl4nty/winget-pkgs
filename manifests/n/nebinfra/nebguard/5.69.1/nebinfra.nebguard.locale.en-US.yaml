@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebguard
+PackageVersion: 5.69.1
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebguard-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebGuard
+PackageUrl: https://docs.nebcore.ai/nebguard
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebguard-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebguard-dist/blob/main/LICENSE
+ShortDescription: Policy-driven guardrails for AI coding agents and autonomous agents.
+Description: NebGuard sits between an AI coding agent and the actions it takes, such as running shell commands, editing files, pushing to git, and applying infrastructure changes. It checks each action against a library of rules at the moments that matter and responds in one of four ways. It allows the action, adds a guiding note, blocks the action before it runs, or injects context that keeps the agent on task. Rules are organized into six domains covering security, development, devops, itsm, ai-governance, and business. The same engine and the same rules run on a developer laptop and inside an agent pod in a cluster, and every decision is recorded so teams get an audit trail for compliance and security review.
+Moniker: nebguard
+Tags:
+- ai-agents
+- ai-governance
+- cli
+- coding-assistant
+- guardrails
+- nebcore
+- policy-engine
+- security
+ReleaseNotes: |-
+  Bug Fixes
+  - A script that takes its cluster configuration from a variable is no longer refused when each cluster command in it names an accepted context.
+  - A single-quoted word that only gets printed, such as an example sign-in header, is no longer read as printing a secret value.
+  - Setting up or updating NebGuard now also updates its copy in every other Codex folder it was set up in, so a second Codex folder no longer keeps an old version.
+  - The check of a pull request's changes takes far less time on a very large branch, so creating or editing that pull request no longer runs out of time there.
+  - The offline rule commands now refuse a rule pack's own file instead of reporting it as good without checking one of its rules.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebguard-dist/releases/tag/v5.69.1
+Documentations:
+- DocumentLabel: Concepts
+  DocumentUrl: https://docs.nebcore.ai/nebguard/concepts
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebguard
+- DocumentLabel: Setup
+  DocumentUrl: https://docs.nebcore.ai/nebguard/setup
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
