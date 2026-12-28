@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: osk.tetr
+PackageVersion: 11.0.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: 9a3dfa06-7288-5a53-9344-33af40bb4e08
+AppsAndFeaturesEntries:
+- ProductCode: 9a3dfa06-7288-5a53-9344-33af40bb4e08
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\tetrio-desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://tetr.io/about/desktop/builds/11/TETR.IO%20Setup.exe
+  InstallerSha256: F695426570AA9C443BC069920A8AA92B6D6B695CBBCBFA9F2B92E73382737B1F
+ManifestType: installer
+ManifestVersion: 1.28.0
