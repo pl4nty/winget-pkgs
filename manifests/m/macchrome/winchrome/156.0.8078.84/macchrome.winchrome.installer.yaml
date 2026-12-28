@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: macchrome.winchrome
+PackageVersion: 156.0.8078.84
+InstallerType: exe
+UpgradeBehavior: install
+Protocols:
+- http
+- https
+FileExtensions:
+- crx
+- htm
+- html
+- pdf
+- url
+ReleaseDate: 2026-10-31
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/macchrome/winchrome/releases/download/v156.8078.84-M156.0.8078.84-r1706539-Win64/156.0.8078.84_ungoogled_mini_installer.exe
+  InstallerSha256: 3943FECA3B4F6AB8B2823A3D343A312D2D41D5EAF150F4B5EEA67AA8F0245B2E
+ManifestType: installer
+ManifestVersion: 1.28.0
