@@ -1,0 +1,89 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 6.87.0
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebcli-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebCLI
+PackageUrl: https://docs.nebcore.ai/nebcli
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+ShortDescription: Command-line tool for the NebCore platform that brokers short-lived cloud, cluster, and code-host credentials.
+Description: NebCLI is the single command-line tool for working with the NebCore platform from your terminal. You sign in once, and NebCLI then hands short-lived credentials to the standard tools you already use, including aws, kubectl, helm, and git. It never creates or stores a long-lived secret. When a task needs cloud, cluster, registry, or code-host access, NebCLI requests a short-lived credential, writes it where the matching standard tool already looks, and steps aside. NebCLI also validates Helm charts against platform rules before they merge, sets up and inspects clusters from a written description, and runs a self-check that diagnoses sign-in and connectivity problems.
+Moniker: nebcli
+Tags:
+- aws
+- cli
+- credentials
+- developer-tools
+- devops
+- helm
+- kubernetes
+- nebcore
+ReleaseNotes: |-
+  Breaking changes
+  - An elevation started with --cloud alone, or picked without the cluster, no longer gives kubectl write, operator or admin access on an EKS cluster; elevate the whole role or name the cluster with --cluster.
+  - Kubectl on an EKS cluster is refused write, operator and admin access in the last 10 minutes of an elevation; elevate the role again to go on.
+
+  Features
+  - Your sign-in is now bound to a key that nebcli keeps on the device, so a copied configuration file or token does not work on another machine once the platform checks the key.
+  - The new command nebcli auth header prints the sign-in headers of one request, for a script that calls the platform API itself.
+  - You can now extend or shorten tool access or a role elevation that is in use.
+  - Approvers can ask why access in use is still held, and its holder can answer from the command line.
+  - Looking at one access request now shows where it was filed from, its incident, its questions and the lengths you may choose.
+  - Access requests now show the names of the people who decided them or were asked to.
+  - nebcli app prepare takes --commit or --deploy to cut the release branch from an older build that dev ran healthy, instead of the newest one.
+  - nebcli app release and nebcli app prepare take --hold, which keeps the release from asking for its approval until nebcli app release go.
+  - nebcli app release hold holds a running release back until its approval is asked, and nebcli app prepare hold holds the release a preparation will start.
+  - --for-users says what the release changes for its users, and the approver reads those lines first.
+  - Administrators can still reach their own cluster while the platform is offline, and each such use is recorded.
+  - Helm validate accepts a component declaration of up to 17 components, one more than before.
+  - nebcli elevate takes --cluster for an EKS cluster without --cloud, and that elevation opens the picked cluster alone, with no access to its AWS account.
+  - Kubectl and nebcli cluster token on an EKS cluster now get write, operator and admin access from the platform as a 10 minute token of that one cluster, while an elevation that holds the cluster is live.
+  - The host safeguards now report the processor time of each system service, of all user sessions and of all pods of an on-premises node to the node's metrics, so a full node shows what fills it.
+  - The console can rotate a single control plane on-prem cluster's OIDC signing key while AWS trusts both public keys, ending the old key after you approve it.
+  - nebcli app now shows, for each repository, whether its merges are held: who set the hold, since when, until when and why, and which changes were let out of it.
+  - nebcli app now sends the changes of a repository on hold only when you say so, and lets an administrator send the changes they name, together or one alone, while the hold keeps every other change.
+
+  Bug Fixes
+  - When nebcli on a computer is older than the newest public release, an AI coding session says so at its start; it installs nothing.
+  - The background update log of nebcli names the old and the new version of nebcli.
+  - nebcli app secret set and submit name each other environment that got the key with no value, in their text and their JSON.
+  - nebcli app secret set and submit say on standard error, before the write, when a value changes production.
+  - nebcli app sign-in-session now checks the environment name, the login item id and the login item name before it calls the platform, and says which one has the wrong form.
+  - nebcli app submit and its --check now show the way the platform names for a repository that takes no submitted changes, with the difference between the repository's settings file and its link, where they always advised a pull request to main that such a repository can refuse.
+  - The bring-up of an AWS management cluster no longer gives the account root access to the cluster.
+  - nebcli github publish sends the whole request compressed, so a branch with large generated files publishes from a workstation behind a slow or lossy line.
+  - The host control-plane drift command also compares the etcd release and names both releases when a regeneration would replace etcd.
+  - nebcli host control-plane-requests now replaces etcd well within kubeadm's time limit on a node with many volume claims.
+  - With --wan-egress-rate auto, nebcli host safeguards measures a site's upload speed from the router's own byte counter where the router offers one, so uploads from other machines no longer lower the node's upload limit.
+  - A command, an agent session or its memory in a folder linked to an organization you are not signed in to now stops and names the sign-in it needs, where it used another organization you were signed in to.
+  - A command started in a folder outside every git repository finds its tenant without running git.
+  - nebcli app repair-binding now reports a main as frozen only while a person or an agent has paused merges to it, so a red main no longer shows as a freeze.
+  - The nebcli app submit help now says that while a repair from another repository is on its way, work in the red repository goes on and only its merges wait for a green main.
+  - The help of nebcli app and of its repair-binding command now says that a red main holds only the merge to main, while the work before it goes on.
+  - nebcli workspace resolve-tenant --dir on a folder that holds several checkouts now also records the tenant of each one that has no current answer.
+  - A memory that would reach fewer people than its team is refused, and the refusal says why: a source, a cited record or something read earlier in the session.
+  - What lies in a folder you linked to an organization now acts as that organization or stops and names the sign-in it needs, where it used the organization you had signed in to last.
+  - On a computer with more than one organization, a folder whose organization is not clear now stops commands and agent tools and names the command that settles it, where it used the organization you had signed in to last.
+  - A repository you gave to one of several organizations stays with it after you sign out of it.
+  - A running agent session stops acting for an organization as soon as you sign out of it, and works again after the next sign-in.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebcli-dist/releases/tag/v6.87.0
+Documentations:
+- DocumentLabel: Authentication
+  DocumentUrl: https://docs.nebcore.ai/nebcli/authentication
+- DocumentLabel: Commands
+  DocumentUrl: https://docs.nebcore.ai/nebcli/commands
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebcli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
