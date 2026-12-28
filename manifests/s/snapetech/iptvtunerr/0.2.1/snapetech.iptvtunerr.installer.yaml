@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: snapetech.iptvtunerr
+PackageVersion: 0.2.1
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- iptv-tunerr
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: iptv-tunerr-v0.2.1-windows-amd64\iptv-tunerr.exe
+    PortableCommandAlias: iptv-tunerr
+  InstallerUrl: https://github.com/snapetech-org/iptvtunerr/releases/download/v0.2.1/iptv-tunerr-v0.2.1-windows-amd64.zip
+  InstallerSha256: 8AD4D3F359477E316A136BF7F8F66A123AD2CA7CC6571BAC852A76F2A8022BBA
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: iptv-tunerr-v0.2.1-windows-arm64\iptv-tunerr.exe
+  InstallerUrl: https://github.com/snapetech-org/iptvtunerr/releases/download/v0.2.1/iptv-tunerr-v0.2.1-windows-arm64.zip
+  InstallerSha256: 9C87037F7DC5D93EB0BD8FFDD03AC2BB7D901180DD42F14BD0BD4F3E526CA932
+ManifestType: installer
+ManifestVersion: 1.28.0
