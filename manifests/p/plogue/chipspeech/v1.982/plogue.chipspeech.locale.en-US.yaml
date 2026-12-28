@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: plogue.chipspeech
+PackageVersion: v1.982
+PackageLocale: en-US
+Publisher: Plogue
+PublisherUrl: https://www.plogue.com/
+Author: Plogue
+PackageName: Plogue chipspeech
+PackageUrl: https://www.plogue.com/products/chipspeech.html
+License: Copyright (c) Plogue
+Copyright: Copyright (c) Plogue
+ShortDescription: Vintage speech synthesizer
+ReleaseNotesUrl: https://www.plogue.com/products/chipspeech.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
