@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: iOSGods.Sideloadly
+PackageVersion: 0.80.0
+InstallerType: nullsoft
+Scope: user
+ReleaseDate: 2026-11-30
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Sideloadly'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sideloadly.io/SideloadlySetup32.exe
+  InstallerSha256: 03D13524D9C9FA6FEEA7D31540D54E92F24410D4F33A95907D2BE8C657537A2D
+- Architecture: x64
+  InstallerUrl: https://sideloadly.io/SideloadlySetup64.exe
+  InstallerSha256: 1CCE6847671DCDC625E3DB17CF57BA0AE9A3788597750B6A7D74E08572ACFEB1
+ManifestType: installer
+ManifestVersion: 1.28.0
