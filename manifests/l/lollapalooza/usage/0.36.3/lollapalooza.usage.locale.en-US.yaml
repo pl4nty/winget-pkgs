@@ -1,0 +1,89 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.36.3
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Changed
+  - The share image in the report now sums up your year with AI and comes in 27 designs. Open the report and click "Make a share image". It starts with the design that matches the panel you use, and you can choose another. It shows your tokens for the past year, your current streak and how you split your work across tools. The months it covers are printed at the bottom. Project and task names are left out.
+  - The World Cup 2026 panel is now a real match in a stadium. Players pass, tackle, shoot and celebrate, and the sky follows your local time. The more quota you use, the more players come on. A team gets a yellow card at 85% of its 5-hour quota and a red one at 100%.
+  - In Prism Arcade, the color of a bar tells you how much is used. It runs from cyan through yellow to pink. When a quota runs out, CONTINUE? blinks next to the reset time.
+  - The report shows your yearly numbers at the top and combines the three annual cards into one.
+  - The report says which Gemini quota it means, and lists the big quotas first. "Gemini" is now "Antigravity Gemini". Antigravity's Claude/GPT quota is tiny, and a few calls can use up half of it, so it comes last.
+
+  Fixed
+  These went wrong in older versions and are fixed once you update.
+  - On Windows, the panel rests again after a quota update. If an update changed the panel's height, the animation kept running after you switched to another app. It used about 9% of the whole computer's CPU instead of 0.3%.
+  - On Windows, the panel fits its window after you change the display scale. If the World Cup 2026 panel was open when you switched to 150%, older versions cut off the numbers on the right. At 125%, switching to a narrower panel also left a gap on the right. The panel now stays at the edge.
+  - Birds and butterflies fly behind the numbers in Migration and Lepidoptera. In older versions they covered reset times, and a drifting "9" could make 88% look like 988%.
+  - Quota bars in Origami and Windows 95 look full at 100%. Older versions made a used-up quota look as if some was left. Origami bars also turn red from 80%.
+  - Heart Monitor draws its line across the whole card. The line used to run out before the dot did. A quota with nothing left now shows a flat line.
+  - Long warnings such as "At this pace, empty in 2h 12m" fit inside the card. The end was cut off in Migration, Matrix, Vintage Newspaper, Lepidoptera and Catppuccin.
+  - Notes about old data and Codex are no longer hidden behind cards. Warnings are also easier to read on light panels.
+  - The report shows "—" instead of $0.00 for old days whose cost was never recorded. It looked as if those days were free.
+  - The Stained Glass pattern fills the whole panel as it turns. Older versions left the top and bottom bare and then jumped back to the start.
+
+  Small fixes
+  - Report: a week that isn't over yet no longer counts as your busiest week. On Sundays, older versions compared it with full weeks.
+  - Report: the download button says what the full report contains. With names hidden, the dates are fixed. With names shown, the file includes every date.
+  - Report: "API equivalent" is now "API estimate, not billed" at the top and in your yearly numbers, so it doesn't look like your bill.
+  - Report: the daily average says which day it counts from, and conversations without a title say so instead of repeating the project name.
+  - Report: the spreadsheet has a row for all other projects, so it adds up to the total on the page.
+  - Matrix has cleaner icons, and its numbers stand out from the rain.
+  - Sketchbook gauges stay level when a warning takes two lines, and the unused part of its small bars no longer looks used.
+  - Report: in a window about 600 pixels wide, project names no longer break over several lines. Your tools section says so when a day has no usage. Usage without a project keeps that label when you hide project names.
+  - "Antigravity" keeps its full name when its numbers are out of date.
+
+  繁體中文
+
+  變更
+  - 報告的分享圖改成你跟 AI 的這一年，有 27 款可以挑。 打開報告，按「做一張分享圖」，會先給你跟目前面板同一款的圖，想換再挑。圖上有過去一年的 tokens、目前連續用了幾天，還有各家工具各用多少。最下面會寫是哪幾個月的數字。專案和工作名稱不會放上去。
+  - 世界盃 2026 面板變成一場真的在踢的比賽。 球員會傳球、搶球、射門和慶祝，天色跟著你那邊的時間走。額度用得越多，上場的人越多。5 小時額度用到 85%，那一隊會吃黃牌，用完就是紅牌。
+  - 稜鏡街機看顏色就知道用了多少。 額度條從青色、黃色一路走到粉紅。額度用完時，重置時間旁邊會閃「CONTINUE?」。
+  - 報告把年度數字放到最上面，底下三張年度卡併成一張。
+  - 報告把 Gemini 額度的名稱寫清楚了，大額度排前面。 原本的「Gemini」改叫「Antigravity Gemini」。Antigravity 裡的 Claude/GPT 額度很小，幾次呼叫就能用掉一半，所以排在最後。
+
+  修正
+  這些是舊版會出的錯，更新後就好了。
+  - Windows 版更新額度後，面板會照常休息。 舊版只要額度更新改變了面板高度，你切到別的程式後動畫還是一直跑，吃掉整台電腦約 9% 的 CPU；正常休息時只有 0.3%。
+  - Windows 版調整顯示比例後，面板內容會完整顯示。 舊版開著世界盃 2026 面板時切到 150%，右邊的數字會被切掉。在 125% 下換成比較窄的款式，右邊還會空一塊；現在會繼續貼著右邊。
+  - 候鳥遷徙的鳥和蝶類圖鑑的蝴蝶，改從數字後面飛過。 舊版會擋住重置時間，飄過來的「9」還可能讓 88% 看起來像 988%。
+  - 摺紙和視窗 95 的額度用完時，額度條看起來就是滿的。 舊版明明用完了，看起來卻像還剩一點。摺紙的額度條從 80% 起也會變紅。
+  - 心電圖的線會畫滿整張卡片。 舊版的線跑到一半就沒了，只剩光點。額度用完的那一列，現在是一條平線。
+  - 「照目前速度」這類比較長的提醒，不會超出卡片。 舊版在候鳥遷徙、駭客任務、復古報紙、蝶類圖鑑和 Catppuccin 裡，最後幾個字會被切掉。
+  - 資料過舊和 Codex 的說明，不會再被卡片蓋住。 淺色面板上的警告字也更清楚了。
+  - 報告遇到沒留下費用紀錄的舊日子，會顯示「—」，不再寫 $0.00。 舊版看起來像那天沒花錢。
+  - 彩繪玻璃轉動時，花紋會鋪滿整個面板。 舊版轉到一半，上下會空一塊，然後突然跳回開頭。
+
+  小修正
+  - 報告：還沒過完的這一週，不會再被當成用量最高的一週。舊版在星期日會拿它跟完整的一週比。
+  - 報告：下載按鈕會寫清楚完整報告裡有什麼。隱藏名稱時，日期是固定的；沒隱藏時，檔案含全部日期。
+  - 報告：最上面和年度數字的「API 等值」改成「API 估價，非實付」，才不會看成帳單。
+  - 報告：平均一天的用量會寫從哪天算起；沒有標題的對話會寫明，不再重複印專案名稱。
+  - 報告：數字表格多了「其他專案」一列，加起來跟頁面上的總數一樣。
+  - 駭客任務的圖示更乾淨，數字也不會跟後面的字雨混在一起。
+  - 手繪筆記的提醒變成兩行時，兩個儀表還是對齊的；小額度條沒用到的部分，也不會看起來像用掉了。
+  - 報告：視窗拉窄到 600 像素左右時，專案名稱不會斷成好幾行；沒有用量的日子，工具區會寫明，不再空白；隱藏專案名稱時，「沒有專案紀錄」照樣顯示，不會被編成某個專案。
+  - Antigravity 的數字過舊時，名稱還是會完整顯示。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.36.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
