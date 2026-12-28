@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jm2.Balun
+PackageVersion: 0.3.0
+InstallerType: inno
+ProductCode: '{3B7A0CD1-33F6-5D60-9973-2B7A1B53E02A}_is1'
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- Publisher: Balun Contributors
+  ProductCode: '{3B7A0CD1-33F6-5D60-9973-2B7A1B53E02A}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/jm2/balun/releases/download/v0.3.0/balun-windows-x86_64-setup.exe
+  InstallerSha256: BEDE7D721A1537773B49981B5D83D49B4502A05FD07CC087210BC0573CB064D3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Balun'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/jm2/balun/releases/download/v0.3.0/balun-windows-x86_64-setup.exe
+  InstallerSha256: BEDE7D721A1537773B49981B5D83D49B4502A05FD07CC087210BC0573CB064D3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Balun'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/jm2/balun/releases/download/v0.3.0/balun-windows-aarch64-setup.exe
+  InstallerSha256: 9BA40A75787F0D079FE006DBE27A240AB06BBB456BF7F729D992D8E9E8A2C649
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Balun'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/jm2/balun/releases/download/v0.3.0/balun-windows-aarch64-setup.exe
+  InstallerSha256: 9BA40A75787F0D079FE006DBE27A240AB06BBB456BF7F729D992D8E9E8A2C649
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Balun'
+ManifestType: installer
+ManifestVersion: 1.28.0
