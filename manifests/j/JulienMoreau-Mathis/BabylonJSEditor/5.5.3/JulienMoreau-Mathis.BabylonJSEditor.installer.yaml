@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JulienMoreau-Mathis.BabylonJSEditor
+PackageVersion: 5.5.3
+InstallerType: nullsoft
+ProductCode: d173019d-55c2-5c70-b238-70f8988a3723
+ReleaseDate: 2026-10-29
+AppsAndFeaturesEntries:
+- ProductCode: d173019d-55c2-5c70-b238-70f8988a3723
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://babylonjs-editor.fra1.cdn.digitaloceanspaces.com/updates/BabylonJS%20Editor%20Setup%205.5.3.exe
+  InstallerSha256: 6429CFDD137B86D6CD1AF7BB4988611F62B144A359283F7623D06440880CA139
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\BabylonJS Editor'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://babylonjs-editor.fra1.cdn.digitaloceanspaces.com/updates/BabylonJS%20Editor%20Setup%205.5.3.exe
+  InstallerSha256: 6429CFDD137B86D6CD1AF7BB4988611F62B144A359283F7623D06440880CA139
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
