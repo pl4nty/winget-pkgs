@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EchoLink.EchoLink
+PackageVersion: 2.4.142.1
+InstallerType: burn
+Scope: machine
+ProductCode: '{5ae42bc2-b60c-4a25-b0aa-c25e36aad094}'
+ReleaseDate: 2025-05-17
+AppsAndFeaturesEntries:
+- ProductCode: '{032D648F-095C-4DE0-A079-F9BB0CD5C211}'
+  UpgradeCode: '{1C74FE4B-E6FE-4264-598B-F82BE9802686}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d34yfhzor7jtt3.cloudfront.net/EchoLinkSetup-2-4-142.exe
+  InstallerSha256: 21BB44921136165F78141312F21173CFC39D4EEF1FDDF6928A882F3971514C04
+ManifestType: installer
+ManifestVersion: 1.28.0
