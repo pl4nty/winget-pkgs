@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CEB.CEBEBankAssistant
+PackageVersion: 4.1.0.0
+InstallerType: zip
+NestedInstallerType: nullsoft
+NestedInstallerFiles:
+- RelativeFilePath: EBankingAssistant.CEB.exe
+Scope: machine
+UpgradeBehavior: install
+ProductCode: CEB EBanking Assistant
+ReleaseDate: 2026-06-15
+AppsAndFeaturesEntries:
+- ProductCode: CEB EBanking Assistant
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\CEB\EBankingAssistant'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://static.cebbank.com/static/cebbank/cebent/ass1/CEBAssistant.zip
+  InstallerSha256: C2BD60709C5F5A6FBD206129B258D17B762A25EF92A46EAFE78F6C4495C83F4D
+ManifestType: installer
+ManifestVersion: 1.28.0
