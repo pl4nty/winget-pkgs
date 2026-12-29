@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JTL.Wawi
+PackageVersion: 2.3.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: burn
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /quiet /norestart
+  SilentWithProgress: /passive /norestart
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  Log: /log "<LOGPATH>"
+  Custom: /msicl "INSTALLATIONROLE=Client"
+UpgradeBehavior: install
+FileExtensions:
+- jtlwawi
+ProductCode: '{5D422FFB-62E3-46B3-8805-D750E4B908E7}'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: '{910676C8-9A2A-473D-86E4-0A381723FFE0}'
+  UpgradeCode: '{E5A2B8C9-D4E3-4F1C-9A7B-6D8E2F5C3A9B}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.jtl-software.de/setup-jtl-wawi_2.3.0_2026-12-22_14-10_34957ce.exe
+  InstallerSha256: CCB6A91F7C342404085AB41439F1597267784811FD2825C4049EBA0E6DC93A84
+ManifestType: installer
+ManifestVersion: 1.28.0
