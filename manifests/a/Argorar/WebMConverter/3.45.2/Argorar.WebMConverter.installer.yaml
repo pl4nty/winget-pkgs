@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Argorar.WebMConverter
+PackageVersion: 3.45.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: WebMConverter-3.45.2\WebMConverter.exe
+  PortableCommandAlias: WebMConverter.exe
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: AviSynth.AviSynth
+ReleaseDate: 2026-12-26
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/argorar/WebMConverter/releases/download/3.45.2/WebMConverter-3.45.2.zip
+  InstallerSha256: 607502C6A3FDA62D48C8D6A0D902562F0586EBF69956471B59D4653FA69287C5
+ManifestType: installer
+ManifestVersion: 1.28.0

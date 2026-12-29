@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Argorar.WebMConverter
+PackageVersion: 3.45.2
+PackageLocale: en-US
+Publisher: argorar
+PublisherUrl: https://github.com/argorar
+PublisherSupportUrl: https://github.com/argorar/WebMConverter/issues
+Author: argorar
+PackageName: WebMConverter
+PackageUrl: https://github.com/argorar/WebMConverter
+License: MIT
+LicenseUrl: https://github.com/argorar/WebMConverter/raw/refs/heads/master/LICENSE.md
+Copyright: Copyright (c) 2014 WebMBro
+CopyrightUrl: https://github.com/argorar/WebMConverter/raw/refs/heads/master/LICENSE.md
+ShortDescription: GUI for ffmpeg to convert videos to WebM and mp4.
+Description: A wrapper around ffmpeg and AviSynth made for converting videos to WebM without having to use the command line.
+Moniker: webmconverter
+Tags:
+- ffmpeg
+- mkv
+- mp4
+- video
+- webm
+ReleaseNotes: |-
+  - Improve calculation to limited size clips.
+  - Add new options to convert MP4 using hardware acceleration to AMD request
+  - Add Blur filter to blur multiple rectangular areas of the video with live preview, adjustable strength, and optional frame range request
+  - Add RIFE Interpolation integration (rife-ncnn-vulkan) for GPU-accelerated frame rate interpolation
+  - Fix playlist downloads saving only the first video to the selected path
+  - Fix generation of output file to detect if exist when load the file issue
+  - Announcement This project will be frozen and will not receive any further updates. LazyConverter for macOS will continue in development
+  - Add option to put target frames per second in change rate filter request
+  - Fix bug loading a second file that makes it stuck at "Extracting subtitle tracks and attachments..." issue
+  - Fix uncheck loop box after load new video
+  - Add General button in dynamic crop filter, to add initial and last points with same value
+  - Add function to load point value in dynamic crop filter if it already exist
+  - Fix loading files with subtitles
+  - Fix blocking video source issue
+ReleaseNotesUrl: https://github.com/argorar/WebMConverter/releases/tag/3.45.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
