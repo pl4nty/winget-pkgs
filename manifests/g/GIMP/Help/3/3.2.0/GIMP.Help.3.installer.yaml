@@ -1,0 +1,581 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GIMP.Help.3
+PackageVersion: 3.2.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSuccessCodes:
+- 3
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: GIMP.GIMP.3
+ProductCode: GIMP-Help-3_is1
+ReleaseDate: 2026-08-29
+AppsAndFeaturesEntries:
+- ProductCode: GIMP-Help-3_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- InstallerLocale: bg-BG
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-bg-setup.exe
+  InstallerSha256: 09A84FA876BF2624DCF6C56BB5FAE173BEEFFDE1895E0F43D9115D3D61F0F8B2
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: bg-BG
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-bg-setup.exe
+  InstallerSha256: 09A84FA876BF2624DCF6C56BB5FAE173BEEFFDE1895E0F43D9115D3D61F0F8B2
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: ca-ES
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ca-setup.exe
+  InstallerSha256: F899E2E4A6457DC87D54584BB1339459B7946E25CEE7CAA44533BC43AA40FF74
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: ca-ES
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ca-setup.exe
+  InstallerSha256: F899E2E4A6457DC87D54584BB1339459B7946E25CEE7CAA44533BC43AA40FF74
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: cs-CZ
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-cs-setup.exe
+  InstallerSha256: F0E92CDC67A16C7D3669ABD01C7832724F8968670E1F7B76C83C6359B4EA5AFE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: cs-CZ
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-cs-setup.exe
+  InstallerSha256: F0E92CDC67A16C7D3669ABD01C7832724F8968670E1F7B76C83C6359B4EA5AFE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: da-DK
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-da-setup.exe
+  InstallerSha256: B28439630AD8732015B1E4B2F457E9A1404194889ADAC3530C0F3BAA562BD511
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: da-DK
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-da-setup.exe
+  InstallerSha256: B28439630AD8732015B1E4B2F457E9A1404194889ADAC3530C0F3BAA562BD511
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: de-DE
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-de-setup.exe
+  InstallerSha256: CCB240B870EE4BF7BE2C6A1D4F2F69A6CF6EFB23B9E9C221D461E8C8AD15202A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: de-DE
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-de-setup.exe
+  InstallerSha256: CCB240B870EE4BF7BE2C6A1D4F2F69A6CF6EFB23B9E9C221D461E8C8AD15202A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: el-GR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-el-setup.exe
+  InstallerSha256: F36DFE109ABBEEAF115E42729683EC01CAA4695E25F685411135ABE276A236AC
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: el-GR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-el-setup.exe
+  InstallerSha256: F36DFE109ABBEEAF115E42729683EC01CAA4695E25F685411135ABE276A236AC
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: en-GB
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-en_GB-setup.exe
+  InstallerSha256: C846AB0DAC96CD3BBCF64331157A91A4AD0266C0FE9510B4C15878A6C5DDC711
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: en-GB
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-en_GB-setup.exe
+  InstallerSha256: C846AB0DAC96CD3BBCF64331157A91A4AD0266C0FE9510B4C15878A6C5DDC711
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: en-US
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-en-setup.exe
+  InstallerSha256: A2B47BD5B865911721947FE3C20C3AF8420DF77702A3CE4904D814F1EDFB00DA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: en-US
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-en-setup.exe
+  InstallerSha256: A2B47BD5B865911721947FE3C20C3AF8420DF77702A3CE4904D814F1EDFB00DA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: es-ES
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-es-setup.exe
+  InstallerSha256: 0A0F13FC92DA5ECB7791EE29F1321588995B8460CED01ACC7C1E8A4C49B9A0F2
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: es-ES
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-es-setup.exe
+  InstallerSha256: 0A0F13FC92DA5ECB7791EE29F1321588995B8460CED01ACC7C1E8A4C49B9A0F2
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: fa-IR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-fa-setup.exe
+  InstallerSha256: 5733612291C8954C5FA5F88C2A85C10FFE0AE4A2D6E51DAE7413E0AD6F335160
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: fa-IR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-fa-setup.exe
+  InstallerSha256: 5733612291C8954C5FA5F88C2A85C10FFE0AE4A2D6E51DAE7413E0AD6F335160
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: fi-FI
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-fi-setup.exe
+  InstallerSha256: C186BB6637CB2D6747CA9891EC82EC8EF620D5E7C2705F67466627FF4BC3A914
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: fi-FI
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-fi-setup.exe
+  InstallerSha256: C186BB6637CB2D6747CA9891EC82EC8EF620D5E7C2705F67466627FF4BC3A914
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: fr-FR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-fr-setup.exe
+  InstallerSha256: 90418B58467A94C122B9531D76CE5EBA00109F59E1C3919F2882757717A14984
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: fr-FR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-fr-setup.exe
+  InstallerSha256: 90418B58467A94C122B9531D76CE5EBA00109F59E1C3919F2882757717A14984
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: hr-HR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-hr-setup.exe
+  InstallerSha256: 7C67E9B497AF1A5B046C86FEF166604D47E4B43A029D93B9D17C0DB78731EEFA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: hr-HR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-hr-setup.exe
+  InstallerSha256: 7C67E9B497AF1A5B046C86FEF166604D47E4B43A029D93B9D17C0DB78731EEFA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: hu-HU
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-hu-setup.exe
+  InstallerSha256: C5884F1C6EAF1E6A34BA903058BFCB094A194143C36F21A59887AC61BCB1C6FF
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: hu-HU
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-hu-setup.exe
+  InstallerSha256: C5884F1C6EAF1E6A34BA903058BFCB094A194143C36F21A59887AC61BCB1C6FF
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: it-IT
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-it-setup.exe
+  InstallerSha256: CED50CB8CD8FC036E5E5FF9DC59727764A7FE9193A31A5580022FCB66F182260
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: it-IT
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-it-setup.exe
+  InstallerSha256: CED50CB8CD8FC036E5E5FF9DC59727764A7FE9193A31A5580022FCB66F182260
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: ja-JP
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ja-setup.exe
+  InstallerSha256: 8A97AB26FC930D60CD11006CD1B79A3D6D8000D684CD84545EBB8886A78F4468
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: ja-JP
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ja-setup.exe
+  InstallerSha256: 8A97AB26FC930D60CD11006CD1B79A3D6D8000D684CD84545EBB8886A78F4468
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: ko-KR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ko-setup.exe
+  InstallerSha256: 4983C5CBD145765C616CEC579739F87D4C6F3053EFF762531200E45A90A976F3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: ko-KR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ko-setup.exe
+  InstallerSha256: 4983C5CBD145765C616CEC579739F87D4C6F3053EFF762531200E45A90A976F3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: lt-LT
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-lt-setup.exe
+  InstallerSha256: 48FAFC76F786AC356BF7F651992E910EE4F34B2163DC477FDBAFCD1A10FBFDCE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: lt-LT
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-lt-setup.exe
+  InstallerSha256: 48FAFC76F786AC356BF7F651992E910EE4F34B2163DC477FDBAFCD1A10FBFDCE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: nl-NL
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-nl-setup.exe
+  InstallerSha256: 76BA9E3F12DDD0C0518E5DAE4672568E0DBF1E0CF296B1E731E25C950D0690CE
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: nl-NL
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-nl-setup.exe
+  InstallerSha256: 76BA9E3F12DDD0C0518E5DAE4672568E0DBF1E0CF296B1E731E25C950D0690CE
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: pl-PL
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-pl-setup.exe
+  InstallerSha256: AA934F613ECE0ECAB7447AB2589D02AACCAE85D09954265CEFCFF96491D8EEE2
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: pl-PL
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-pl-setup.exe
+  InstallerSha256: AA934F613ECE0ECAB7447AB2589D02AACCAE85D09954265CEFCFF96491D8EEE2
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: pt-BR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-pt_BR-setup.exe
+  InstallerSha256: E9E3EA9DE82DE3ED04B518CF3794DDD39BFA3D3DAA9F2D25B1029CFAF733D5E9
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: pt-BR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-pt_BR-setup.exe
+  InstallerSha256: E9E3EA9DE82DE3ED04B518CF3794DDD39BFA3D3DAA9F2D25B1029CFAF733D5E9
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: pt-PT
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-pt-setup.exe
+  InstallerSha256: 11FD1CCD376E0FD961EA6839D6E042C415281243C834206B21EA0F12DFD934C3
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: pt-PT
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-pt-setup.exe
+  InstallerSha256: 11FD1CCD376E0FD961EA6839D6E042C415281243C834206B21EA0F12DFD934C3
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: ro-RO
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ro-setup.exe
+  InstallerSha256: A7D255B816034999775D12B0453238EC6CF7F7017D663E8DB29822A5EB65B02C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: ro-RO
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ro-setup.exe
+  InstallerSha256: A7D255B816034999775D12B0453238EC6CF7F7017D663E8DB29822A5EB65B02C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: ru-RU
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ru-setup.exe
+  InstallerSha256: 6ED43DD9F588DEAEB5E3C7D15DA52CA8BB9122688F536081FB64224129D06A0E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: ru-RU
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-ru-setup.exe
+  InstallerSha256: 6ED43DD9F588DEAEB5E3C7D15DA52CA8BB9122688F536081FB64224129D06A0E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: sk-SK
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-sk-setup.exe
+  InstallerSha256: 35A1C14CAF34ABD67A63256EC6157EBBA896136C30A92C5A2FD3227E4B92E68B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: sk-SK
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-sk-setup.exe
+  InstallerSha256: 35A1C14CAF34ABD67A63256EC6157EBBA896136C30A92C5A2FD3227E4B92E68B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: sl-SI
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-sl-setup.exe
+  InstallerSha256: FBEDFC4D20FB8D9F5E33FBA63FC329404DD867C40BA0CCF1DBBDE61BC91AEB8C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: sl-SI
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-sl-setup.exe
+  InstallerSha256: FBEDFC4D20FB8D9F5E33FBA63FC329404DD867C40BA0CCF1DBBDE61BC91AEB8C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: sv-SE
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-sv-setup.exe
+  InstallerSha256: 46BF1DCF98B9CA01E2520B73AD30764385E7EB9427ED92CFB4D59362581586F2
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: sv-SE
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-sv-setup.exe
+  InstallerSha256: 46BF1DCF98B9CA01E2520B73AD30764385E7EB9427ED92CFB4D59362581586F2
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: tr-TR
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-tr-setup.exe
+  InstallerSha256: 12506FEDAABE3C0438904D74B875C90DAD73D327AE64112D4E8A63D973227A17
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: tr-TR
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-tr-setup.exe
+  InstallerSha256: 12506FEDAABE3C0438904D74B875C90DAD73D327AE64112D4E8A63D973227A17
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: uk-UA
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-uk-setup.exe
+  InstallerSha256: 877D091CD8F200D492287F68C585F0661A0534754AE652E1D4B0B9E6ECCB3A54
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: uk-UA
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-uk-setup.exe
+  InstallerSha256: 877D091CD8F200D492287F68C585F0661A0534754AE652E1D4B0B9E6ECCB3A54
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: und
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-eo-setup.exe
+  InstallerSha256: 6E93DE4E49809CC466C1516D07DE5589DBA5ADE69885EB0F675B55356A384AFB
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: und
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-eo-setup.exe
+  InstallerSha256: 6E93DE4E49809CC466C1516D07DE5589DBA5ADE69885EB0F675B55356A384AFB
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+- InstallerLocale: zh-CN
+  Architecture: x86
+  Scope: user
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-zh_CN-setup.exe
+  InstallerSha256: B5357A6C62A8DA80A44D636ECA98F809558CA852E0121532D98E0224FF9BAA70
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GIMP Help 3'
+- InstallerLocale: zh-CN
+  Architecture: x86
+  Scope: machine
+  InstallerUrl: https://download.gimp.org/gimp/help/windows/3.2/gimp-help-3.2.0-zh_CN-setup.exe
+  InstallerSha256: B5357A6C62A8DA80A44D636ECA98F809558CA852E0121532D98E0224FF9BAA70
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GIMP Help 3'
+ManifestType: installer
+ManifestVersion: 1.28.0
