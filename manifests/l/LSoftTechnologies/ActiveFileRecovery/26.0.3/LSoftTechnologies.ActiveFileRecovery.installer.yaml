@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActiveFileRecovery
+PackageVersion: 26.0.3
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{177608F6-F029-4301-B176-15BA7C605B73}_is1'
+ReleaseDate: 2026-07-09
+AppsAndFeaturesEntries:
+- DisplayName: Active@ File Recovery 26
+  DisplayVersion: '26'
+  ProductCode: '{177608F6-F029-4301-B176-15BA7C605B73}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LSoft Technologies\Active@ File Recovery'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.lsoft.net/filerecovery-demo.exe
+  InstallerSha256: 4E0908308D31526FDE7247057A2CFF5C30AA2DC1808C4AF76D2FFBA45A9F7EC4
+ManifestType: installer
+ManifestVersion: 1.28.0
