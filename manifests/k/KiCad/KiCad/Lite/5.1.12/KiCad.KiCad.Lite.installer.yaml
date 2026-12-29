@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KiCad.KiCad.Lite
+PackageVersion: 5.1.12
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+Commands:
+- bitmap2component
+- eeschema
+- gerbview
+- kicad
+- pcb_calculator
+- pcbnew
+- pl_editor
+FileExtensions:
+- dcm
+- drl
+- kicad_lib
+- kicad_mod
+- kicad_pcb
+- kicad_wks
+- net
+- pro
+- sch
+ProductCode: KiCad
+ReleaseDate: 2021-11-05
+AppsAndFeaturesEntries:
+- DisplayName: KiCad 5.1.12_1
+  DisplayVersion: 5.1.12_1
+  ProductCode: KiCad
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\KiCad'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://kicad-downloads.s3.cern.ch/windows/stable/kicad-5.1.12_1-x86_64-lite.exe
+  InstallerSha256: A0AC8B45951C67CEF94AB1F104A14C1E138312D3310FA5A42EC899593C160571
+ManifestType: installer
+ManifestVersion: 1.28.0
