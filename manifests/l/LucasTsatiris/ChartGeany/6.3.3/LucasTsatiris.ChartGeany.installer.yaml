@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LucasTsatiris.ChartGeany
+PackageVersion: 6.3.3
+InstallerType: inno
+Scope: machine
+ProductCode: '{D86B5B96-D4F3-4117-9457-042429BC1B32}_is1'
+ReleaseDate: 2023-05-07
+AppsAndFeaturesEntries:
+- ProductCode: '{D86B5B96-D4F3-4117-9457-042429BC1B32}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Chart Geany'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/chart-geany/files/6.0/chartgeany-6.3.3-setup-win10.exe/download
+  InstallerSha256: 1285459F10CD0FD3DF290F6F477649C0C6B31E0898FBE034F160DF6E27B3BD78
+ManifestType: installer
+ManifestVersion: 1.28.0

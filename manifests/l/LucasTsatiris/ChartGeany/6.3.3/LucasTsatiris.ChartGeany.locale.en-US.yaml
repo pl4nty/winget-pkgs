@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LucasTsatiris.ChartGeany
+PackageVersion: 6.3.3
+PackageLocale: en-US
+Publisher: Lucas Tsatiris
+PackageName: Chart Geany
+License: GPL v2
+Copyright: (c) 2022 Lucas Tsatiris
+ShortDescription: Chart Geany Setup
+ReleaseNotesUrl: https://sourceforge.net/projects/chart-geany/files/6.0/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
