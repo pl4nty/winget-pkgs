@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EFDSoftware.HDTunePro
+PackageVersion: '6.10'
+InstallerType: inno
+Scope: machine
+ProductCode: '{51DCD78D-1075-4207-A6A5-74D87AFF9D86}_is1'
+ReleaseDate: 2024-10-24
+AppsAndFeaturesEntries:
+- ProductCode: '{51DCD78D-1075-4207-A6A5-74D87AFF9D86}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\HD Tune Pro'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.hdtune.com/files/HDTunePro_610_trial.exe
+  InstallerSha256: EBE26C573EC678B1A2D12B2E46D2E8368F3D628F514866826C5D3135CD1E212E
+ManifestType: installer
+ManifestVersion: 1.28.0
