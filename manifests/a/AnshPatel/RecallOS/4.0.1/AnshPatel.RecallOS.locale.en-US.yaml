@@ -1,0 +1,74 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AnshPatel.RecallOS
+PackageVersion: 4.0.1
+PackageLocale: en-US
+Publisher: Ansh Patel
+PublisherUrl: https://www.recallosai.com/
+PublisherSupportUrl: https://www.recallosai.com/founders
+PrivacyUrl: https://www.recallosai.com/privacy
+PackageName: RecallOS
+PackageUrl: https://www.recallosai.com/
+License: Proprietary
+LicenseUrl: https://www.recallosai.com/terms
+Copyright: Copyright (c) 2026 RecallOS
+ShortDescription: A private, searchable memory of everything you see on your PC, with a local AI.
+Description: |-
+  RecallOS records what is on your screen, reads the text on it, and makes every moment
+  searchable by the words that were on screen or by meaning. Ask questions in plain words
+  and a local AI model, included in the installer, answers with every claim linked to the
+  moment it came from.
+
+  Everything is stored on your PC. There is no cloud, no sync and no telemetry, and the AI
+  runs on your own computer. Passwords, card numbers, API keys and other secrets are removed
+  before anything is saved, apps can be excluded from recording, and anything recorded can
+  be deleted for good.
+
+  It also fills in timesheets from your screen time, drafts pull request descriptions and
+  status updates from what you worked on, and restores the windows you had open.
+Moniker: recallos
+Tags:
+- ai
+- memory
+- ocr
+- privacy
+- productivity
+- screen-capture
+- search
+- timeline
+ReleaseNotes: |-
+  Privacy fixes, and Ask understands dates better
+
+  Privacy
+  - Erase everything now also removes screens held for your decision, screens teammates shared with you, and the projects, people and topics RecallOS had picked up.
+  - Apps you've excluded stay out of recordings when they're only visible beside another window.
+  - Private keys are hidden in full, and more kinds are recognised.
+  - Held screens can't be opened by other AI tools you've connected.
+  - Changing your password now limits wrong guesses.
+
+  Better
+  - Ask understands "in March", "last year" and "since Monday".
+  - Promises are missed less often, and words like "decided 3" no longer turn into due dates.
+  - Team questions aren't lost when the AI fails partway.
+  - An AI download that finished but was never checked now completes by itself.
+  - The forget shortcut tells you if it couldn't delete something.
+  Your recordings and settings are kept.
+
+  Verify your download
+  The installer isn't code-signed yet, so Windows SmartScreen may warn you. These are the SHA-256 checksums of what we built:
+  ───────────────────────┬────────────────────────────────────────────────────────────────
+  File                   │SHA-256
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Setup.exe     │90b7e08d6a7e6052419c7350b23f0754e3bbd3c795101e7c53746a6b50a626da
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Lite-Setup.exe│491d9c403b0eda66ab50671136a45d29d6030c88ba09b45d55715cc4a4f31b35
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Setup.msi     │4551c515827dd76c31bb40d2524fed64e963d31474adcdcdb1ce329e6d0ac1b5
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  RecallOS-Portable.zip  │d8f6669459874aee09af15cca3c1a09c6594f507ca68fe1469a84ade08d9ac70
+  ───────────────────────┴────────────────────────────────────────────────────────────────
+  If you have 4.0, RecallOS updates itself, with a download of about 35 MB.
+ReleaseNotesUrl: https://github.com/anshppatel4-crypto/recallos/releases/tag/v4.0.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

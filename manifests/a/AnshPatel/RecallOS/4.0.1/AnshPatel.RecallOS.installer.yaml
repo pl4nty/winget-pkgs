@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AnshPatel.RecallOS
+PackageVersion: 4.0.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: RecallOSApp
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: RecallOSApp
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\RecallOSApp'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/anshppatel4-crypto/recallos/releases/download/v4.0.1/RecallOS-Setup.exe
+  InstallerSha256: 90B7E08D6A7E6052419C7350B23F0754E3BBD3C795101E7C53746A6B50A626DA
+ManifestType: installer
+ManifestVersion: 1.28.0
