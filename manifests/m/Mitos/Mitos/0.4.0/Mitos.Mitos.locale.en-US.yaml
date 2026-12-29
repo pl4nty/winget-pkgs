@@ -1,0 +1,162 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mitos.Mitos
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: Mitos
+PublisherUrl: https://github.com/mitos-editor
+PublisherSupportUrl: https://github.com/mitos-editor/mitos/issues
+PackageName: Mitos
+PackageUrl: https://github.com/mitos-editor/mitos
+License: MPL-2.0
+LicenseUrl: https://github.com/mitos-editor/mitos/blob/HEAD/LICENSE
+ShortDescription: Mitos is a fast and minimal modal text editor.
+Tags:
+- editor
+ReleaseNotes: |-
+  Session persistence
+  Run ms without arguments in a project to pick up where you left off. Mitos reopens your files and splits, returns the cursor to its previous position in each file, and remembers whether the file explorer was open. Your jumplists, quicklist, and recorded macros come back too.
+  - Use ms --no-restore to start a fresh session instead. Opening a file directly with ms README.md leaves your saved session available for next time.
+  - Reopen your layout and run :recover to compare a draft with the file on disk. Press r to load it into the buffer, then save when you're ready.
+  - Open :recent-files or use g; and g, to move between recent edits in the current file.
+  - To undo changes after reopening a saved file, set persistent-undo = true under [editor.files].
+  Mitos also supports the Program Resume Protocol (OSC 7577). If you use Rex, it can automatically reopen Mitos with your files and splits after the terminal restarts. See Resume with Rex for setup instructions.
+
+  Plugins
+  Plugin support is experimental and under active development. Expect breaking changes to the plugin API. You may need to update or rebuild plugins when you upgrade Mitos.
+  WebAssembly plugins can add commands, pickers, completions, diagnostics, formatters, themes, and language support. For inspiration, see how github.ms uses pickers to browse GitHub issues and pull requests inside Mitos.
+  Only install plugins you trust. They can read open documents even in untrusted workspaces.
+  Install a plugin from a GitHub release with ms --install-plugin <owner>/<repository>. In Mitos, run :plugins to inspect its commands, check for errors, or reload it. To use the same plugins on another machine, pin their versions in config.toml and run ms --sync-plugins.
+
+  Breaking changes and upgrading
+  - Keyboard shortcuts. Ctrl-C now dismisses prompts and pickers or cancels the latest cancellable command. Use Space c to toggle comments. #1387
+  - Recovery drafts are on by default. Mitos stores unsaved file contents locally as plain text and clears active drafts on normal exit. Use :recover-policy for one workspace or set recover-unsaved = false under [editor.files] in your user configuration to disable drafts everywhere.
+  - Session restore is on by default in detected workspaces. To turn it off, set restore-session = false under [editor].
+  - File and search history persist across runs. To stop remembering recent files and edit locations, set history = false under [editor.files]. For searches, set search = false under [editor.history].
+  - Nightly plugin users. Update plugins built for earlier APIs. Plugin authors should rebuild with the 0.4 SDK. #1504
+
+  Editing and fixes
+  - Search highlights other matches while you type. Set editor.search.highlight to "persistent" to keep them visible or "off" to hide them.
+  - Use :color-presentation to choose another way to write a color when your language server supports it. Inlay hints stay visible while the server refreshes them. #1446 · #1464
+  - Slow file opens and saves show progress in the status line. Supported terminals also show command activity. #1388 · #1389
+  - Long lines scroll more efficiently, Git blame works in shallow clones, and clipboard helpers time out if they stop responding. #1456 · #1450 · #1435
+
+  Languages, themes, and configuration
+  - Added support for Roc, go.sum, and sudoers files, rainbow brackets for Typst and Make, and a language server configuration for D2.
+  - Try the ocean-space, jbrouant-dark, and jbrouant-light themes. Set native-color = "theme" under [editor.cursor] to change the terminal cursor color by mode on supported terminals.
+  - Release downloads include JSON schemas for config.toml, languages.toml, and snippets.toml. #1366
+
+  Documentation
+  - explain sessions and recovery by task (#1428)
+  - (plugins) build the first plugin with the published Rust SDK (#1486)
+  - (book) organize the sidebar into collapsible sections (#1487)
+  - (plugins) use the 0.3 SDK and the tutorial project throughout the guide (#1520)
+  - add SECURITY.md (#1545)
+  - clarify plugin installation and update examples for API 0.4 (#1552)
+
+  Features
+  - (config) publish versioned TOML schemas (#1366)
+  - (languages) add rainbow queries for make (#1368)
+  - (search) make buffer match highlighting configurable (#1378)
+  - (themes) Add ocean-space theme (#1373)
+  - (tui) report command activity over OSC 9;4 (#1389)
+  - (term) cancel foreground commands with Ctrl-C (#1387)
+  - (term) show progress for slow file opens and saves (#1388)
+  - (editor) restore workspace sessions (#1391)
+  - (editor) restore session split layouts (#1392)
+  - (terminal) support OSC 7577 program resume (#1394)
+  - (editor) remember recent files and cursor positions (#1395)
+  - (editor) persist prompt history (#1396)
+  - (terminal) allow a one-off launch without session restore (#1397)
+  - (editor) persist undo trees for saved files (#1398)
+  - recover workspace layouts after crashes (#1400)
+  - recover unsaved file edits after crashes (#1401)
+  - persist jumplists in editor sessions (#1407)
+  - restore sessions by default in detected workspaces (#1408)
+  - persist quicklists in workspace sessions (#1409)
+  - remember recent edit locations (#1411)
+  - (languages) detect environment.d files as env language (#1420)
+  - (languages) detect language of all WSL config files (#1421)
+  - remember recovery consent per workspace (#1415)
+  - (languages) detect crush coding agent config as bash (#1425)
+  - (languages) configure language server for d2 (#1426)
+  - (dev) configure language server for tree-sitter queries (#1423)
+  - (languages) add rainbow brackets to Typst (#1437)
+  - (languages) add language for go.sum files (#1440)
+  - (languages) add roc language (#1441)
+  - (lsp) add color presentation command (#1446)
+  - (recovery) keep unsaved drafts by default (#1451)
+  - (languages) add /etc/sudoers language (#1462)
+  - (session) remember whether the file explorer is open (#1468)
+  - (session) store recorded macros (#1469)
+  - (plugins) Breaking: add WebAssembly plugin support (#1429)
+  - (plugins) install plugins from GitHub releases (#1474)
+  - (plugins) list, inspect, update and uninstall installed packages (#1478)
+  - (plugins) sync plugins and pin GitHub releases in config.toml (#1479)
+  - (plugins) let plugins read their settings from config.toml (#1480)
+  - (plugins) read lines, text ranges and document metadata (#1491)
+  - (plugins) declare command arguments, aliases and availability (#1492)
+  - (plugins) offer commands as code actions and ask for input (#1493)
+  - (plugins) remember small values per session, workspace or user (#1494)
+  - (plugins) notify plugins about document and editor events (#1495)
+  - (plugins) add previews, row actions and paging to pickers (#1496)
+  - (plugins) show highlights, virtual text and gutter markers (#1497)
+  - (plugins) add hover, document link and text object providers (#1498)
+  - (plugins) run formatters on demand and on save (#1499)
+  - (plugins) stream tool output and cancel running commands (#1500)
+  - (plugins) suggest command arguments from plugin state (#1501)
+  - (plugins) ask for input after a command reads the document (#1502)
+  - (plugins) refresh providers when plugin data changes (#1511)
+  - (plugins) share diagnostics across commands and hooks (#1512)
+  - (plugins) support tool input, working directories and temporary files (#1513)
+  - (plugins) query syntax nodes and scope commands to the cursor (#1514)
+  - (plugins) copy picker results to the clipboard (#1515)
+  - (plugins) show workspace status and report progress (#1516)
+  - (plugins) subscribe to workspace file changes (#1517)
+  - (plugins) show plugin commands alongside language server code lenses (#1519)
+  - (term) support mode-specific colors for native cursors (#1546)
+  - (plugins) conceal and replace inline text without editing the buffer (#1535)
+  - (plugins) show plugin suggestions in the completion menu (#1537)
+  - (plugins) inspect and reload installed plugins from a picker (#1490)
+
+  Fixes
+  - (diagnostics) restore inline severity colors (#1360)
+  - fix zig's decl litteral calls highlight when it collides with parameter name (#1362)
+  - (languages) detect legacy .sky files as starlark (#1365)
+  - (locals) make zig decl litteral match more cases (#1376)
+  - (search) default search highlighting to preview (#1381)
+  - (editor) load breadcrumbs for restored buffers (#1413)
+  - (languages) detect more lockfiles and SLNX solutions (#1417)
+  - (languages) allow both '#' and ';' as comment token for ini lang (#1422)
+  - write recovery drafts off the input loop (#1414)
+  - preserve and clean up recovery checkpoints (#1424)
+  - (highlights) zig: add an exception for type parameters (#1427)
+  - (clipboard) enforce helper deadlines (#1435)
+  - (file-watch) bump filesentry for macOS stream failures (#1445)
+  - (vcs) blame files in shallow clones (#1450)
+  - (editor) skip recent-file history for Git edit files (#1455)
+  - (inlay-hints) keep hints visible during server refreshes (#1464)
+  - (theme) preserve diff and conflict tints for transparent theme overrides (#1465)
+  - (editing) use syntax highlights to distinguish line comments from code (#1466)
+  - (plugins) cancel running tools when workspace trust is revoked (#1483)
+  - (plugins) restore links and text objects after configuration changes (#1510)
+  - (plugins) refresh providers after parsing and saving a file (#1521)
+  - (theme) define inline diagnostic text colors for jetbrains_dark theme (#1532)
+  - (plugins) label the completions provider (#1548)
+  - (explorer) resolve ".." lexically in previews (#1553)
+
+  Other changes
+  - (grammar) bump upstream grammars (#1361)
+  - Add themes jbrouant-{dark,light} (#1356)
+  - (deps) bump taiki-e/install-action from 2.90.11 to 2.90.16 (#1382)
+  - (deps) bump the rust-dependencies group with 5 updates (#1383)
+  - (deps) bump windows-sys from 0.61.2 to 0.101.0 (#1384)
+  - (deps) bump ratatui-image from 11.1.0 to 12.0.0 (#1385)
+  - Fix highlighting of types for Lean (#1431)
+  - (loader) support extra language defaults and query paths (#1436)
+  - (grammar) lint Tree-sitter query captures and predicates (#1442)
+  - (grammar) enforce Tree-sitter query formatting (#1443)
+ReleaseNotesUrl: https://github.com/mitos-editor/mitos/releases/tag/v0.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
