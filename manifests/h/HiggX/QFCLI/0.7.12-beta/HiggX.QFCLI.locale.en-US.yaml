@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HiggX.QFCLI
+PackageVersion: 0.7.12-beta
+PackageLocale: en-US
+Publisher: Quotation Factory
+PublisherUrl: https://github.com/quotationfactory/qf_cli
+PublisherSupportUrl: https://github.com/quotationfactory/qf_cli/issues
+PackageName: HiggX - Quotation Factory CLI
+PackageUrl: https://github.com/quotationfactory/qf_cli
+License: Proprietary
+LicenseUrl: https://github.com/quotationfactory/qf_cli
+Copyright: Copyright (c) Quotation Factory
+ShortDescription: CLI for the Quotation Factory manufacturing API.
+Description: A self-contained command-line tool for discovering, describing, and calling Quotation Factory API endpoints with structured JSON output.
+Moniker: qfc
+Tags:
+- api
+- cli
+- higgx
+- manufacturing
+- qfcli
+- quotation-factory
+- rhodium24
+ReleaseNotes: |-
+  0.7.12-beta - 2026-12-28
+  - Fixed fresh Linux profiles losing failed material assignments and telemetry preferences between working directories. If an earlier version saved settings in your working directory, sign in again as needed and run qfc telemetry off again if you opted out.
+  - Updated Microsoft.Bcl.Cryptography to 10.0.16 to address CVE-2026-128145.
+ReleaseNotesUrl: https://github.com/QuotationFactory/QF_CLI/releases/tag/v0.7.12-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
