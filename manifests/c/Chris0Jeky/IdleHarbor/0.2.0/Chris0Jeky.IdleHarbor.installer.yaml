@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Chris0Jeky.IdleHarbor
+PackageVersion: 0.2.0
+InstallerType: zip
+NestedInstallerType: portable
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-08-24
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: IdleHarbor-0.2.0-windows-x64-portable\IdleHarbor.exe
+    PortableCommandAlias: idleharbor
+  InstallerUrl: https://github.com/Chris0Jeky/IdleHarbor/releases/download/v0.2.0/IdleHarbor-0.2.0-windows-x64-portable.zip
+  InstallerSha256: 18B4A517EF767C005A6D01BA53C13A79FF50E4A956BD7C43F3635B17B80C75F7
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: IdleHarbor-0.2.0-windows-arm64-portable\IdleHarbor.exe
+    PortableCommandAlias: idleharbor
+  InstallerUrl: https://github.com/Chris0Jeky/IdleHarbor/releases/download/v0.2.0/IdleHarbor-0.2.0-windows-arm64-portable.zip
+  InstallerSha256: 419B9EC0BE40546AA262C3DDDFB34FB648C47775459A7FF66D31C16F66DC3D38
+ManifestType: installer
+ManifestVersion: 1.28.0
