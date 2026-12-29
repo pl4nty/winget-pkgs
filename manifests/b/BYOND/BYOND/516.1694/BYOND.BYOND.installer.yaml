@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BYOND.BYOND
+PackageVersion: '516.1694'
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSuccessCodes:
+- 1223
+UpgradeBehavior: install
+ProductCode: BYOND
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: BYOND
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\BYOND'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.byond.com/download/build/516/516.1694_byond.exe
+  InstallerSha256: B58C6FD032DB5004834FB9A2D86B681ABEA41FD7AD856703A716C913C91B3DC5
+ManifestType: installer
+ManifestVersion: 1.28.0
