@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FreeCiv.FreeCiv
+PackageVersion: 3.2.7
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Freeciv-3.2.7-win64-10-gtk3.22
+ReleaseDate: 2026-11-06
+AppsAndFeaturesEntries:
+- ProductCode: Freeciv-3.2.7-win64-10-gtk3.22
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Freeciv-3.2.7-win64-10-client-gtk3.22'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://files.freeciv.org/packages/windows/Freeciv-3.2.7-msys2-win64-10-gtk3.22-setup.exe
+  InstallerSha256: 025E04192F8CC960350FC19800920E3067B84142545824C62A594EF7ACC57984
+  InstallerSwitches:
+    Custom: /CurrentUser
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://files.freeciv.org/packages/windows/Freeciv-3.2.7-msys2-win64-10-gtk3.22-setup.exe
+  InstallerSha256: 025E04192F8CC960350FC19800920E3067B84142545824C62A594EF7ACC57984
+  InstallerSwitches:
+    Custom: /AllUsers
+ManifestType: installer
+ManifestVersion: 1.28.0
