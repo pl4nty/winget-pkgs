@@ -1,28 +1,32 @@
-# Created using wingetcreate 1.10.3.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: EKA2L1.EKA2L1
-PackageVersion: 0.0.8.2
+PackageVersion: 0.0.9.0
 PackageLocale: en-US
 Publisher: EKA2L1
+PublisherUrl: https://github.com/EKA2L1
+PublisherSupportUrl: https://github.com/EKA2L1/EKA2L1/issues
 PackageName: EKA2L1
-PackageUrl: https://eka2l1.github.io
+PackageUrl: https://eka2l1.github.io/
 License: GPL-3.0
+LicenseUrl: https://github.com/EKA2L1/EKA2L1/blob/HEAD/LICENSE
 ShortDescription: Symbian OS/N-Gage emulator, written in C++ 17.
 Tags:
+- emulating
+- emulation
+- emulator
+- mmccards
 - n-gage
-- ngage
 - n-gage-2
+- ngage
 - ngage2
 - nokia
-- symbianos
-- symbian-os
-- emulator
-- emulation
-- emulating
-- xpressmusic
-- mmccards
 - nokia-ovi-suite
+- symbian-os
+- symbianos
+- xpressmusic
+ReleaseNotesUrl: https://github.com/EKA2L1/EKA2L1/releases/tag/continous
 InstallationNotes: |-
   • Though the program does not ask on its own for admin rights, users must run it with admin rights, or else the emulator will very likely (but is not guaranteed to) silently crash on launch.
   • When installed through Winget, the installed program has different config folders based on whether it is run through PATH or from its folder. The seemingly easiest way to sync the two launch methods, is to:
@@ -35,4 +39,4 @@ InstallationNotes: |-
   • When using "Mount game card image", ensure that the selected folder is unzipped and has a "system" subfolder immediately inside it, or the game won't show up in EKA2L1's app drawer.
   • Occasionally, an app can crash soon after launch for no easily apparently reason, with the CMD errors implying missing scripts/files/folders. Installing a 2nd and non-"N-Gage" device can possibly make the app successfully launch in the 1st N-Gage device.
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
