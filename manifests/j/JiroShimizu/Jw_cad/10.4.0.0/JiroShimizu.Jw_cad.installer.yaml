@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JiroShimizu.Jw_cad
+PackageVersion: 10.4.0.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{14AD89C2-76BA-4588-93E7-BD4A609409B8}}_is1'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: '{14AD89C2-76BA-4588-93E7-BD4A609409B8}}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: C:\jww
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.jwcad.net/download/jww10040.exe
+  InstallerSha256: 2F60C24A9A71D7FFF2497B78B558D45BD8A862D5CF7C882A7E213856370F9858
+ManifestType: installer
+ManifestVersion: 1.28.0
