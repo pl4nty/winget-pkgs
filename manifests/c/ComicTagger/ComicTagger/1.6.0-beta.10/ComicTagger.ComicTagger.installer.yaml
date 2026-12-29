@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ComicTagger.ComicTagger
+PackageVersion: 1.6.0-beta.10
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: comictagger.exe
+  PortableCommandAlias: comictagger
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2025-12-07
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/comictagger/comictagger/releases/download/1.6.0-beta.10/ComicTagger-1.6.0b10-Windows-AMD64.zip
+  InstallerSha256: 706F1CF99BD9E205562E448AE6DA40253F934B4EB16C0E5025930F1935A01A1B
+ManifestType: installer
+ManifestVersion: 1.28.0
