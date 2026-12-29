@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mojang.BedrockDedicatedServer
+PackageVersion: 1.26.71.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bedrock_server.exe
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip
+  InstallerSha256: EB4E3845B3D4BB31B4BBB520FA0C102E4106E2F94DF3DD9B17DC57273D2D29ED
+ManifestType: installer
+ManifestVersion: 1.28.0
