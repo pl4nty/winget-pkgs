@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.SyncBreezeEnterprise
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Sync Breeze Enterprise
+ReleaseDate: 2026-11-11
+AppsAndFeaturesEntries:
+- ProductCode: Sync Breeze Enterprise
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.syncbreeze.com/setups/syncbreezeent_setup_v18.4.16.exe
+  InstallerSha256: 8548D63073890B9CF757B1D949F9B91168E56A2EADDBDA3D130F4F05C973DD7F
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Sync Breeze Enterprise'
+- Architecture: x64
+  InstallerUrl: https://www.syncbreeze.com/setups_x64/syncbreezeent_setup_v18.4.16_x64.exe
+  InstallerSha256: A22A2EDF2C380160BBEBB16CF6673AE6EA61D265B3670C527CCCB6B6AB0AA4BA
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Sync Breeze Enterprise'
+ManifestType: installer
+ManifestVersion: 1.28.0
