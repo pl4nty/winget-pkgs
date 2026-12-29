@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Hyvanmielenpelitry.GnollHack
+PackageVersion: 3.66.466
+PackageLocale: en
+Publisher: Hyvän mielen pelit ry
+PublisherUrl: https://github.com/hyvanmielenpelit
+PackageName: GnollHack
+PackageUrl: https://gnollhack.com/
+License: NetHack General Public License
+LicenseUrl: https://github.com/hyvanmielenpelit/GnollHack/blob/master/LICENSE.md
+ShortDescription: Builds upon the codebase of the classic roguelike game NetHack, enhancing the game with modern gaming improvements, such as graphics, sounds, voiceovers, and a streamlined user interface.
+Moniker: gnollhack
+Tags:
+- SoundMindGames.GnollHack
+- games
+- gnoll-hack
+- hyvan-mielen-pelit-ry
+- hyvän-mielen-pelit-ry
+- hyvänmielenpelitry
+- nethack-fork
+- roguelike
+- role-playing-game
+- roleplayinggame
+- rpg
+- single-player
+- singleplayer
+- sound-mind-games
+- videogame
+ReleaseNotes: |-
+  Build 66 makes the following changes:
+  - Added critical condition and low hit point glow effects that can be toggled on and off in settings, on by default
+  - Added damage flash and orb effects that can be toggled on and off in settings, off by default
+  - Added Effects section in Settings with four new effects settings
+  - Moved mouse related settings to a new Mouse section
+  - Added a clearer select all button to the left-top corner of multi-select menus, which works like tapping the title
+  - Stash all button in menus now normally only apply stashing to all selected items rather than also selecting all items
+  - Battery sign shows now both charging and plugged in symbols (when not charging)
+  - Added orc smugglers who can sell stolen items from the mine town, based on existing code that rarely appeared
+  - Lowered the default Map FPS at 144 Hz to 48 FPS, and normal Animation Speed is then also 48 FPS
+  - Added a system to capture early key presses in GetLine, which previously were often lost on Windows
+  - Added support for macros like "n20s" for Search 20 times to KeyBindingsPage
+  - Fixed counting when vi-keys are on
+  - Fixed a problem with inset listeners on Android in MAUI 11.0.20
+  - Fixed a problem with tapping left-side buttons in the top-right corner of the screen in directional gamepad mode
+  - In directional gamepad mode L1 fire button has now a special short timeout of 200ms to avoid accidental firing
+  - Random monsters for various spells and effects are now properly generated
+  - Fixed a problem with luck adjustments when saving and loading during full moon and Friday the 13th
+  - A large number of other technical bug fixes
+  - Several minor improvements
+  The ZIP archive contains the legacy Windows version, the MSIX package installs the modern Windows version, the AppImage is the modern Linux version, and the DMG has the modern macOS version. Each .SHA256SUMS file holds the SHA-256 checksums for the matching download.
+ReleaseNotesUrl: https://github.com/hyvanmielenpelit/GnollHack/releases/tag/4.3.0-66
+Documentations:
+- DocumentLabel: Alternate Homepage
+  DocumentUrl: https://github.com/hyvanmielenpelit/GnollHack
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

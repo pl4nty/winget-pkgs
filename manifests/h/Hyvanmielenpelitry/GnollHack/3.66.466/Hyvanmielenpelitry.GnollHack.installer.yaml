@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hyvanmielenpelitry.GnollHack
+PackageVersion: 3.66.466
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: GnollHackM.exe
+Commands:
+- gnollhackm
+ReleaseDate: 2026-12-27
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hyvanmielenpelit/GnollHack/releases/download/4.3.0-66/GnollHackM_3.66.466.0_x64.msix
+  InstallerSha256: B07DBFD001C38D00A38359BC9EFDD74C6A7533DBBE1BBA048C731AC36B2C981E
+ManifestType: installer
+ManifestVersion: 1.28.0
