@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.BoostSpeed
-PackageVersion: 14.2.0.6
+PackageVersion: 15.0.1.1
 PackageLocale: en-US
 Publisher: Auslogics
 PublisherUrl: https://www.auslogics.com/en/about/
@@ -39,6 +39,7 @@ Description: |-
 Tags:
 - BoostSpeed
 - Optimize
+ReleaseNotesUrl: https://www.auslogics.com/en/software/boost-speed/ajax/history/
 PurchaseUrl: https://www.auslogics.com/en/software/boost-speed/purchase/?coupon=ACTUAL15
 Documentations:
 - DocumentLabel: Help manual (PDF)
