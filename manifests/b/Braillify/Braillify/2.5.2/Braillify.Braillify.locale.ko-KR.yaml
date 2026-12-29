@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Braillify.Braillify
+PackageVersion: 2.5.2
+PackageLocale: ko-KR
+Publisher: Devfive
+PublisherUrl: https://github.com/dev-five-git
+PublisherSupportUrl: https://github.com/dev-five-git/braillify/issues
+PackageName: Braillify
+PackageUrl: https://github.com/dev-five-git/braillify
+License: Apache-2.0
+LicenseUrl: https://github.com/dev-five-git/braillify/blob/HEAD/LICENSE
+ShortDescription: 점역, 역점역 라이브러리
+Tags:
+- braille
+- braille-translator
+- devup-ui
+- hacktoberfest
+- korean
+- nodejs
+- pyo3
+- python
+- rust
+- wasm
+ReleaseNotes: |-
+  braillify@2.5.1 → 2.5.2 - libs/braillify/Cargo.toml
+
+  Patch
+  - Read \dfrac, \tfrac and \cfrac as \frac, \leqq and \leqslant as \leq, and \geqq and \geqslant as \geq.
+  - Write the equals sign of a web address query (view?no=5) with no blank on either side.
+ReleaseNotesUrl: https://github.com/dev-five-git/braillify/releases/tag/braillify(libs/braillify/Cargo.toml)@2.5.2
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/dev-five-git/braillify/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
