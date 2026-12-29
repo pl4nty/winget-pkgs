@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KirraEnterprises.Presenter.Premium
+PackageVersion: 5.2.23.102
+InstallerType: inno
+Scope: machine
+ProductCode: '{FDD47899-DB3E-4CF6-95A3-3AAB1D4EF5A3}_is1'
+ReleaseDate: 2023-03-03
+AppsAndFeaturesEntries:
+- DisplayName: Presenter 5 Premium
+  ProductCode: '{FDD47899-DB3E-4CF6-95A3-3AAB1D4EF5A3}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Presenter Premium'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://presenter.software/dl/Presenter_Premium_Setup_5-2-23-102.exe
+  InstallerSha256: 0C59D07F18B97BDB69D7BA56631CEF04AB262B46903CD123F8918B2A7149A2B0
+ManifestType: installer
+ManifestVersion: 1.28.0
