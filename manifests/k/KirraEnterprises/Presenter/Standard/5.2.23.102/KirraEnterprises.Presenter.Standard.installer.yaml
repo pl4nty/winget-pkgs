@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KirraEnterprises.Presenter.Standard
+PackageVersion: 5.2.23.102
+InstallerType: inno
+Scope: machine
+ProductCode: '{2F3816FC-A873-463E-9B0B-496C664A4EB4}_is1'
+ReleaseDate: 2023-03-03
+AppsAndFeaturesEntries:
+- DisplayName: Presenter 5 Standard
+  ProductCode: '{2F3816FC-A873-463E-9B0B-496C664A4EB4}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Presenter Standard'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://presenter.software/dl/Presenter_Standard_Setup_5-2-23-102.exe
+  InstallerSha256: 8A8779DCC890EA9FEC21CF41A0715AE4F5BBD31099CEDAEBAA0F0798C748B2C1
+ManifestType: installer
+ManifestVersion: 1.28.0
