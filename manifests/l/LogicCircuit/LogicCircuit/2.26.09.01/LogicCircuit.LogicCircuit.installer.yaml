@@ -1,0 +1,79 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LogicCircuit.LogicCircuit
+PackageVersion: 2.26.09.01
+InstallerType: zip
+ReleaseDate: 2026-09-05
+Installers:
+- Architecture: x86
+  NestedInstallerType: wix
+  NestedInstallerFiles:
+  - RelativeFilePath: LogicCircuitSetup_32.msi
+  Scope: machine
+  InstallerUrl: https://www.logiccircuit.org/downloads/LogicCircuit.Setup32bit.2.26.09.01.zip
+  InstallerSha256: 3F80F31304F3CBBB48B5ADD21C40AE35A836780D42CDF2D58E05E171349D9D37
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{D496C35A-B497-4A18-A81D-3AAE721D8241}'
+  AppsAndFeaturesEntries:
+  - Publisher: LogicCircuit.org
+    DisplayVersion: 2.26.901
+    ProductCode: '{D496C35A-B497-4A18-A81D-3AAE721D8241}'
+    UpgradeCode: '{D2D9AB38-631B-471D-B6C1-2C4F4391FE5E}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\LogicCircuit'
+- Architecture: x86
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: LogicCircuit.exe
+  InstallerUrl: https://www.logiccircuit.org/downloads/LogicCircuit_32bit.2.26.09.01.zip
+  InstallerSha256: F3B3CBBDBDE87D769A34DFCDB61BCC735B3C91DB0EC4C7351A58A3AA552F0D59
+- Architecture: x64
+  NestedInstallerType: wix
+  NestedInstallerFiles:
+  - RelativeFilePath: LogicCircuitSetup_64.msi
+  Scope: machine
+  InstallerUrl: https://www.logiccircuit.org/downloads/LogicCircuit.Setup64bit.2.26.09.01.zip
+  InstallerSha256: E149AEAD1B462549372A4B52FFF884034BC34477EEF3E9D43DA4A0F42E326C17
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{A56D366D-EAAD-445D-8255-48F161D8788E}'
+  AppsAndFeaturesEntries:
+  - Publisher: LogicCircuit.org
+    DisplayVersion: 2.26.901
+    ProductCode: '{A56D366D-EAAD-445D-8255-48F161D8788E}'
+    UpgradeCode: '{D2D9AB38-631B-471D-B6C1-2C4F4391FE5E}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\LogicCircuit'
+- Architecture: x64
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: LogicCircuit.exe
+  InstallerUrl: https://www.logiccircuit.org/downloads/LogicCircuit_64bit.2.26.09.01.zip
+  InstallerSha256: 0A5D8E0F550B4FB6A5BBD702336D57D74756D75B182B53830F035B8A176B56B4
+- Architecture: arm64
+  NestedInstallerType: wix
+  NestedInstallerFiles:
+  - RelativeFilePath: LogicCircuitSetup_arm64.msi
+  Scope: machine
+  InstallerUrl: https://www.logiccircuit.org/downloads/LogicCircuit.SetupArm64bit.2.26.09.01.zip
+  InstallerSha256: AA16AC18230FEC42BED7D3E5BCC758871A0DD035C16E20B16B8A357774AF0251
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{A56D366D-EAAD-445D-8255-48F161D8788E}'
+  AppsAndFeaturesEntries:
+  - Publisher: LogicCircuit.org
+    DisplayVersion: 2.26.901
+    ProductCode: '{A56D366D-EAAD-445D-8255-48F161D8788E}'
+    UpgradeCode: '{D2D9AB38-631B-471D-B6C1-2C4F4391FE5E}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\LogicCircuit'
+- Architecture: arm64
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: LogicCircuit.exe
+  InstallerUrl: https://www.logiccircuit.org/downloads/LogicCircuit_arm64bit.2.26.09.01.zip
+  InstallerSha256: 34392745C2C514852B25A9917A691F677103CC5895D04FE55277D3ACCD87B61A
+ManifestType: installer
+ManifestVersion: 1.28.0
