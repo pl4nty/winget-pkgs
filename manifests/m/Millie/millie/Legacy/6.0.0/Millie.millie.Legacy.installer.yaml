@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Millie.millie.Legacy
+PackageVersion: 6.0.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: b24ba4db-d513-589f-8a1f-5ce431748de2
+ReleaseDate: 2024-12-09
+AppsAndFeaturesEntries:
+- DisplayName: 밀리의 서재
+  ProductCode: b24ba4db-d513-589f-8a1f-5ce431748de2
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\millie'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://install.millie.co.kr/win/millie-6.0.0.exe
+  InstallerSha256: 95010F9FEC25A0ED2AC8D6451699840B262FC1A51C1B77AA59269C042394C152
+ManifestType: installer
+ManifestVersion: 1.28.0
