@@ -1,0 +1,74 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GoldSim.TechnologyGroup.GoldSim
+PackageVersion: 15.0.319
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /s /v"/qn /norestart" /v/qn
+  SilentWithProgress: /s /v"/qb /norestart" /v/qn
+  InstallLocation: /v"INSTALLDIR=""<INSTALLPATH>"""
+  Log: /v"/log ""<LOGPATH>"""
+  Custom: /clone_wait
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1150
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1201
+  ReturnResponse: diskFull
+- InstallerReturnCode: 1203
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1601
+  ReturnResponse: contactSupport
+- InstallerReturnCode: 1602
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1618
+  ReturnResponse: installInProgress
+- InstallerReturnCode: 1623
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1625
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1628
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1633
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1638
+  ReturnResponse: alreadyInstalled
+- InstallerReturnCode: 1639
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1640
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1641
+  ReturnResponse: rebootInitiated
+- InstallerReturnCode: 1643
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1644
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1649
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1650
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1654
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+UpgradeBehavior: install
+ProductCode: '{51E28B9F-1D80-4483-99A1-1A052C51F83C}'
+ReleaseDate: 2026-03-05
+AppsAndFeaturesEntries:
+- ProductCode: '{51E28B9F-1D80-4483-99A1-1A052C51F83C}'
+  UpgradeCode: '{D696F8EE-342F-4996-B28C-5449B055BC37}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://29f47c9f939381a973ca-12e283108c711e866765bf13c6d170c2.ssl.cf1.rackcdn.com/GoldSim_15_R2_Setup.exe
+  InstallerSha256: 213C7FEB3FCB47F128AC1082BB644BE7A7ADAAD45C7276DF17C28DDAF3F234DF
+ManifestType: installer
+ManifestVersion: 1.28.0
