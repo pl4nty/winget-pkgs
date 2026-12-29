@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.RegistryCleaner
-PackageVersion: 11.2.0.6
+PackageVersion: 12.0.1.1
 PackageLocale: en-US
 Publisher: Auslogics
 PublisherUrl: https://www.auslogics.com/en/about/
@@ -30,6 +30,7 @@ Tags:
 - cleaner
 - registry
 - repair
+ReleaseNotesUrl: https://www.auslogics.com/en/software/registry-cleaner/ajax/history/
 PurchaseUrl: https://www.auslogics.com/en/software/registry-cleaner/purchase/
 Documentations:
 - DocumentLabel: User Manual in PDF
