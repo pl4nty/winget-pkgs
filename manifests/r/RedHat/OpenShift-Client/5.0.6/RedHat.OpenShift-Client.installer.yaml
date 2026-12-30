@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RedHat.OpenShift-Client
+PackageVersion: 5.0.6
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: oc.exe
+ReleaseDate: 2026-12-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.6/openshift-client-windows.zip
+  InstallerSha256: C2BE65418CD66B525ED23FAB94404DD09D904E4E14ABE03C776A1B703659634C
+ManifestType: installer
+ManifestVersion: 1.28.0
