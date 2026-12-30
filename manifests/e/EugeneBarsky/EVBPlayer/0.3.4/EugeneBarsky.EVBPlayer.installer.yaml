@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EugeneBarsky.EVBPlayer
+PackageVersion: 0.3.4
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: c94747a7-5d2b-56ae-813e-98c1b40550a3
+ReleaseDate: 2026-10-23
+AppsAndFeaturesEntries:
+- ProductCode: c94747a7-5d2b-56ae-813e-98c1b40550a3
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\evb-player'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/evb0110/evb-player/releases/download/v0.3.4/EVB-Player-0.3.4-x64-setup.exe
+  InstallerSha256: CFCA938A6607FBD2EA5A2ADBCE2A64F84F435CD55DE73D7A7E91A310751524BC
+ManifestType: installer
+ManifestVersion: 1.28.0
