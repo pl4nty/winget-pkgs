@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: hazeliscoding.Staypaw
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Hazel Granados
+PublisherUrl: https://github.com/hazeliscoding
+PublisherSupportUrl: https://github.com/hazeliscoding/staypaw/issues
+PrivacyUrl: https://github.com/hazeliscoding/staypaw#the-trust-contract
+Author: Hazel Granados
+PackageName: Staypaw
+PackageUrl: https://github.com/hazeliscoding/staypaw
+License: Apache-2.0
+LicenseUrl: https://github.com/hazeliscoding/staypaw/blob/main/LICENSE
+Copyright: Copyright 2026 Hazel Granados
+ShortDescription: A tray app that stops other apps from stealing your keyboard focus.
+Description: |-
+  Windows lets apps pull focus to themselves: a chat popup, an installer, a browser an agent is driving. Your next keypress lands in the wrong window. Staypaw puts focus back where it belongs.
+  It protects an app you pick, keeps focus where you're typing, and holds the keys you press during a steal, so they never reach the app that took focus. Its tray menu and log name the app that did it.
+  Nothing is injected into other apps, there is no telemetry, and it never stores which keys you press.
+Moniker: staypaw
+Tags:
+- focus
+- focus-stealing
+- gaming
+- keyboard
+- productivity
+- tray-app
+- window-focus
+ReleaseNotes: |-
+  Staypaw 1.3.0 keeps coding agents' windows off your keyboard, even while you're idle.
+  Try it
+  1. From 1.1 or later, do nothing: Staypaw updates itself within 4 hours, or a minute after it next starts.
+  2. Ask Claude Code or Codex to check something in a browser, and take your hands off the keyboard.
+  3. When the browser opens, focus stays where you were. The focus log says "in a window claude.exe started".
+
+  What's new
+  - Agent windows: a window that claude.exe or codex.exe started, or a browser Playwright installed, never keeps focus it takes. No app needs protecting, and you don't need to be typing.
+  - Your switches still count: click or Alt+Tab to an agent's window and it stays in front. A link you open from one opens as before.
+  - The log names the agent: a restored steal's Reason ends with the launcher, such as "in a window codex.exe started".
+  - It only asks who started what: Staypaw reads which process started which from a Windows snapshot, and opens each only far enough to see when it started. A test fails on any process opened for more.
+
+  Heads-up
+  - An app you ask an agent to open won't stay in front. Its window counts as the agent's, so click it to use it.
+  - A page an agent opens in a browser you started isn't an agent window, since the agent didn't start that browser. Staypaw treats it like any other app.
+
+  Thanks
+  To everyone who described agents' browsers stealing focus in Playwright #41306 and chrome-devtools-mcp #2856.
+ReleaseNotesUrl: https://github.com/hazeliscoding/staypaw/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
