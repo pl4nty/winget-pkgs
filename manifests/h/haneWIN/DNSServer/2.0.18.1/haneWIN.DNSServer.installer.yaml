@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: haneWIN.DNSServer
+PackageVersion: 2.0.18.1
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: haneWIN DNS Server_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Dr. Hanewinkel
+  ProductCode: haneWIN DNS Server_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\dns'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://r.hanewin.net/dns2018.exe
+  InstallerSha256: 057D27A33796D3C4F02EC2BA5D92E7C6D6897916AB1C80AD7DE0A2A317D42766
+ManifestType: installer
+ManifestVersion: 1.28.0
