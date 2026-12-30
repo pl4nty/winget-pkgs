@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WebCatalogLtd.Singlebox
+PackageVersion: 70.20.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 705430b0-e801-51d6-a2fc-5e3793e2c4b7
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- ProductCode: 705430b0-e801-51d6-a2fc-5e3793e2c4b7
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Singlebox'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn-2.webcatalog.io/singlebox2/Singlebox%20Setup%2070.20.0.exe
+  InstallerSha256: 02B709999820D276C6C1CD8522529673D65DAC4FC2EF5557074D84F6A9EADA01
+ManifestType: installer
+ManifestVersion: 1.28.0
