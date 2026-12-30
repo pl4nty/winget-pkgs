@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Innovaphone.myApps
+PackageVersion: 16.1.1117
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\innovaphone\myApps'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://store.innovaphone.com/release/innovaphone-appstore?filename=1611117myappswindowsmyAppsSetup32.msi&nameout=myAppsSetup32.msi&update=true
+  InstallerSha256: 140C6A30EB8AC37DDD5CE30E9A358BBB42C932019ED78DCE12F0C3D69A38D0C5
+  ProductCode: '{2ED430A7-408C-48B7-B752-6CD8D8336F49}'
+  AppsAndFeaturesEntries:
+  - DisplayName: innovaphone myApps 1611117
+    ProductCode: '{2ED430A7-408C-48B7-B752-6CD8D8336F49}'
+    UpgradeCode: '{41FF4E29-A422-46F6-8C0F-F7D9B30A32B6}'
+- Architecture: x64
+  InstallerUrl: https://store.innovaphone.com/release/innovaphone-appstore?filename=1611117myappswindowsmyAppsSetup.msi&nameout=myAppsSetup.msi&update=true
+  InstallerSha256: A8C0DA4DB4763D3D8C94E5547C60180C19B3F5B6716D897FD6D3537AA0C10B71
+  ProductCode: '{4BE22BBF-7E8B-4ED9-8CCE-C806022EF8A8}'
+  AppsAndFeaturesEntries:
+  - DisplayName: innovaphone myApps 1611117
+    ProductCode: '{4BE22BBF-7E8B-4ED9-8CCE-C806022EF8A8}'
+    UpgradeCode: '{41FF4E29-A422-46F6-8C0F-F7D9B30A32B6}'
+ManifestType: installer
+ManifestVersion: 1.28.0
