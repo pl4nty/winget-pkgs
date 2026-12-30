@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ractive.saturnus-app
+PackageVersion: 0.13.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Saturnus
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: Saturnus
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Saturnus'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ractive/saturnus/releases/download/v0.13.0/saturnus_0.13.0_x64-setup.exe
+  InstallerSha256: 86994CE035B13AD6C8C47DB4FD5EAF49443C4046F4C9BE2AF6E4863E08CF9E0C
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/ractive/saturnus/releases/download/v0.13.0/saturnus_0.13.0_arm64-setup.exe
+  InstallerSha256: 0CED4D1A21305A1FD1B4CF57C78404E922DD505E2C5E6B134F92F7192AEC7B74
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
