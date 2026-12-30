@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jsimlo.tednotepad
+PackageVersion: 6.4.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: TED Notepad
+AppsAndFeaturesEntries:
+- ProductCode: TED Notepad
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\TED Notepad'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://jsimlo.sk/notepad/files.php/tnp642se_uni_32.exe
+  InstallerSha256: E62F249A0E954E7226629CAE6FAF94E537554D762E88E85FD0E45E7EE2C5C18F
+ManifestType: installer
+ManifestVersion: 1.28.0
