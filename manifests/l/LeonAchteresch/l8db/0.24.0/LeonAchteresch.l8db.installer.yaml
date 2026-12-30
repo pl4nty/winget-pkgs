@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LeonAchteresch.l8db
+PackageVersion: 0.24.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{59C02E35-386C-4020-B21A-0FEF75818E9E}'
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: '{59C02E35-386C-4020-B21A-0FEF75818E9E}'
+  UpgradeCode: '{37F3E6A2-830E-5276-925C-980120C9D5C1}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\l8db'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Leon-Achteresch/l8db/releases/download/v0.24.0/l8db_0.24.0_x64_en-US.msi
+  InstallerSha256: 5FC9EF03DB311A2444444B64FB428AF6E7D3D3F1893F4DBBF4D48166D9A03E22
+ManifestType: installer
+ManifestVersion: 1.28.0
