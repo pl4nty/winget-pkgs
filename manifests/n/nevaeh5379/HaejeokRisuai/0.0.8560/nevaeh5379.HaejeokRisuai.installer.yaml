@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: nevaeh5379.HaejeokRisuai
+PackageVersion: 0.0.8560
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /P
+ProductCode: HaejeokRisuai
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: HaejeokRisuai
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\HaejeokRisuai'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nevaeh5379/HaejeokRisuai/releases/download/v26.12.1/HaejeokRisuai_0.0.8560_x64-setup.exe
+  InstallerSha256: 09EACEB3C463FB7579C00958530DA63290141BE4C53E558B1E198FF27E958EE8
+ManifestType: installer
+ManifestVersion: 1.28.0

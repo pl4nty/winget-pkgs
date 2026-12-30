@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nevaeh5379.HaejeokRisuai
+PackageVersion: 0.0.8560
+PackageLocale: en-US
+Publisher: nevaeh5379
+PublisherUrl: https://github.com/nevaeh5379/HaejeokRisuai
+PublisherSupportUrl: https://github.com/nevaeh5379/HaejeokRisuai/issues
+PrivacyUrl: https://github.com/nevaeh5379/HaejeokRisuai/blob/b7544/docs/PRIVACY.md
+Author: nevaeh5379
+PackageName: HaejeokRisuai
+PackageUrl: https://github.com/nevaeh5379/HaejeokRisuai
+License: GPL-3.0 license
+LicenseUrl: https://github.com/nevaeh5379/HaejeokRisuai/blob/b7544/LICENSE
+ShortDescription: HaejeokRisuai is a fork of the Risuai repository.
+Description: HaejeokRisuai is a fork of the Risuai repository.
+Tags:
+- risuai
+ReleaseNotes: |-
+  Perf: Resolved an issue where a bottleneck occurred for several secon… (#588)
+  - Perf: Resolved an issue where a bottleneck occurred for several seconds during message transmission. (b0c3d50d4) — nevaeh5379
+  - fix: Resolve issue where errors were being displayed as normal (831f1bacb) — nevaeh5379
+  Downloads
+  macOS:
+  - HaejeokRisuai_0.0.8560_aarch64.dmg
+  - HaejeokRisuai_0.0.8560_x64.dmg
+  Linux:
+  - haejeok-risuai-26.12.1-1-aarch64.pkg.tar.zst
+  - haejeok-risuai-26.12.1-1-x86_64.pkg.tar.zst
+  - HaejeokRisuai-0.0.8560-1.aarch64.rpm
+  - HaejeokRisuai-0.0.8560-1.x86_64.rpm
+  - HaejeokRisuai_0.0.8560_aarch64.AppImage
+  - HaejeokRisuai_0.0.8560_amd64.AppImage
+  - HaejeokRisuai_0.0.8560_amd64.deb
+  - HaejeokRisuai_0.0.8560_arm64.deb
+  Termux:
+  - RisuAI-Termux-v26.12.1.tar.gz
+  Android:
+  - RisuAI-Android-v26.12.1.apk
+  Windows:
+  - HaejeokRisuai_0.0.8560_arm64-setup.exe
+  - HaejeokRisuai_0.0.8560_x64-setup.exe
+ReleaseNotesUrl: https://github.com/nevaeh5379/HaejeokRisuai/releases/tag/v26.12.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
