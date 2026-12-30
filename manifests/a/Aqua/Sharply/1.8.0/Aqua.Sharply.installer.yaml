@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Aqua.Sharply
+PackageVersion: 1.8.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: Sharply
+Markets:
+  ExcludedMarkets:
+  - AT
+  - AX
+  - BE
+  - BG
+  - CY
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GF
+  - GP
+  - GR
+  - HR
+  - HU
+  - IE
+  - IS
+  - IT
+  - LI
+  - LT
+  - LU
+  - LV
+  - MF
+  - MQ
+  - MT
+  - NL
+  - NO
+  - PL
+  - PT
+  - RE
+  - RO
+  - SE
+  - SI
+  - SK
+  - YT
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: Sharply
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Sharply'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.aqua-apps.net/sharply/Sharply_1.8.0_x64-setup.exe
+  InstallerSha256: F3F88E719AEB85BD49E7124CAEDF076CD2C435A828EA2D9979246AEC30EEC421
+ManifestType: installer
+ManifestVersion: 1.28.0
