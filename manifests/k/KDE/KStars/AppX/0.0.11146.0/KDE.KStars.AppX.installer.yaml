@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.KStars.AppX
+PackageVersion: 0.0.11146.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: KDEe.V.KStars_02277gyd3vs50
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-08
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.KStars_0.0.11146.0_x64__02277gyd3vs50'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/kstars/stable-3.8.6/windows/kstars-stable-3.8.6-11146-windows-cl-msvc2022-x86_64-sideload.appx
+  InstallerSha256: 650C1B64FD6975A8A2D03D5828C517F06D1C73AECA2CCB97A587E9E25539FAF3
+  SignatureSha256: 598D9C0D27F96C83AA9E6D638DE6AE92D41C8382F02026F2475B9E0280FF981A
+ManifestType: installer
+ManifestVersion: 1.28.0
