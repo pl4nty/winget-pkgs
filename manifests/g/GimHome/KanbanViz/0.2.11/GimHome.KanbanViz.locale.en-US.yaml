@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GimHome.KanbanViz
+PackageVersion: 0.2.11
+PackageLocale: en-US
+Publisher: gim-home
+PublisherUrl: https://github.com/gim-home
+PublisherSupportUrl: https://github.com/hngye02/KanbanViz-Releases/issues
+PackageName: KanbanViz
+PackageUrl: https://github.com/hngye02/KanbanViz-Releases
+License: Proprietary
+Copyright: Copyright (c) 2026 gim-home
+ShortDescription: Local Kanban board and AI insights for GitHub Copilot CLI sessions.
+Description: KanbanViz visualizes the current Windows user's local GitHub Copilot CLI session store as a per-repository Kanban board, with continuous and on-demand AI-generated workflow insights.
+Moniker: kanbanviz
+Tags:
+- ai
+- copilot
+- developer-tools
+- github
+- kanban
+ReleaseNotes: |-
+  Windows x64 release of KanbanViz.
+  Install the Copilot Canvas plugin:
+  copilot plugin marketplace add hngye02/KanbanViz-Releases
+  copilot plugin install kanbanviz@kanbanviz
+ReleaseNotesUrl: https://github.com/hngye02/KanbanViz-Releases/releases/tag/v0.2.11
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
