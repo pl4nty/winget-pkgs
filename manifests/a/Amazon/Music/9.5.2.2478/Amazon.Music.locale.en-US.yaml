@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Amazon.Music
+PackageVersion: 9.5.2.2478
+PackageLocale: en-US
+Publisher: Amazon.com Services LLC
+Author: Amazon
+PackageName: Amazon Music
+License: Copyright Amazon.com Services LLC
+ShortDescription: Amazon.Music
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
