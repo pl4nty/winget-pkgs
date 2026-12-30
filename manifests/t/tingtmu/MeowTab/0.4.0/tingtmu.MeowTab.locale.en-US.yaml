@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: tingtmu.MeowTab
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: tingtmu
+PublisherUrl: https://github.com/tingtmu
+PublisherSupportUrl: https://github.com/tingtmu/meowtab/issues
+PackageName: MeowTab
+PackageUrl: https://github.com/tingtmu/meowtab
+License: MIT
+LicenseUrl: https://github.com/tingtmu/meowtab/blob/main/LICENSE
+ShortDescription: Alt+Tab the Windows 11 way, with a cat peeking over the edge.
+Moniker: meowtab
+Tags:
+- alt-tab
+- autohotkey
+- window-switcher
+ReleaseNotes: |-
+  MeowTab now starts when you sign in, lists every monitor's windows, and can put your own picture behind the tiles.
+  - Start at login. On a new install, MeowTab's first run sets it to start when you sign in. Untick Start at login in the tray menu to stop it; the check mark follows Windows' own Startup switch in Settings. An update doesn't turn it on: tick it in the tray if you want it.
+  - Every monitor's windows. The switcher now lists windows from all monitors by default. Tick Only this monitor's windows in the settings panel to list only the monitor the pane opens on.
+  - Your own background. The settings panel's new Background section puts a picture of your choice behind the tiles, softly blended over the glass (Windows 11 22H2 or later).
+  - A demo GIF at the top of the README, in English and 繁體中文, and a README written for users, with developer notes moved to CONTRIBUTING.md.
+  To update, exit MeowTab from the tray, then run the Quick start one-liner again or replace the folder you unzipped. With Scoop, run scoop update and then scoop update meowtab. Your settings and pictures in %APPDATA%\MeowTab are kept.
+  Check the download
+  ───────────────────────────┬────────────────────────────────────────────────────────────────┬───────────────────────────────────────┬───────────
+  File                       │SHA-256                                                         │Detections                             │VirusTotal
+  ───────────────────────────┼────────────────────────────────────────────────────────────────┼───────────────────────────────────────┼───────────
+  meowtab.zip                │d74542ceb9d430d3d1e2aa459623a41b43035dea2dbd4e5378d7d2573e5c7d8d│0 malicious, 0 suspicious of 67 engines│report
+  ───────────────────────────┼────────────────────────────────────────────────────────────────┼───────────────────────────────────────┼───────────
+  meowtab/meowtab.exe        │8e7b18be05b581f68491d5b8cdcc7180ed6cb0b67523268f80ceab61ddbadb28│2 malicious, 0 suspicious of 69 engines│report
+  ───────────────────────────┼────────────────────────────────────────────────────────────────┼───────────────────────────────────────┼───────────
+  meowtab/meowtab-classic.exe│8d86702ef0bf3b57986eabf61f7a0024a8a18d4efa8509e57e4331e7ad8bf403│1 malicious, 0 suspicious of 70 engines│report
+  ───────────────────────────┴────────────────────────────────────────────────────────────────┴───────────────────────────────────────┴───────────
+  SHA256SUMS.txt lists the same hashes; Check the download shows how to compare them.
+  What the scans do and don't show:
+  - Microsoft Defender finds nothing. One or two of the other engines report generic heuristic matches on the exes, which new, unsigned exes often get: Gridinsoft (Trojan.Heur!) and Zillya (Trojan.Xegumumune). The zip itself scores 0 of 67.
+  - MeowTab works offline: its code never connects to the internet.
+  - The zip was built from tag v0.4.0 by GitHub Actions, with pinned, hash-checked AutoHotkey 2.0.28 and Ahk2Exe. The source is all in this repo.
+  - Scans are heuristic: a clean report is no guarantee. The exes aren't code-signed, so SmartScreen may warn the first time: More info, then Run anyway.
+ReleaseNotesUrl: https://github.com/tingtmu/meowtab/releases/tag/v0.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
