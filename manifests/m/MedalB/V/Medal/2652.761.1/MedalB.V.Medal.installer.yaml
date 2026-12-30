@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MedalB.V.Medal
+PackageVersion: 2652.761.1
+InstallerType: exe # Velopack
+Scope: user
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+ProductCode: Medal
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: Medal
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Medal'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.medal.tv/production/electron/Medal-production-2652.761.1-Web-Setup.exe
+  InstallerSha256: D04D728232EAEA450DF0F9DEE0725D8C98A23A3E58C0182B54F0B10B66E6371A
+ManifestType: installer
+ManifestVersion: 1.28.0
