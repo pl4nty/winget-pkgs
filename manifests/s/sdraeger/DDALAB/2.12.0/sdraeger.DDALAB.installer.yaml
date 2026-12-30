@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sdraeger.DDALAB
+PackageVersion: 2.12.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ddalab.exe
+  PortableCommandAlias: ddalab
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sdraeger/DDALAB/releases/download/v2.12.0/ddalab-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 3E85B37515F364D15B6502FEFF6AD26D6991CEB2E48CF2AA44D0CFACDE1E994C
+ManifestType: installer
+ManifestVersion: 1.28.0
