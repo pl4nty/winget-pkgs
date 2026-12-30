@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GlyphrStudio.Desktop
+PackageVersion: 0.6.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: 6f97162b-947c-5cd5-aae2-d87a2dcc3c0d
+ReleaseDate: 2024-02-06
+AppsAndFeaturesEntries:
+- ProductCode: 6f97162b-947c-5cd5-aae2-d87a2dcc3c0d
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\glyphr-studio-desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/glyphr-studio/Glyphr-Studio-Desktop/releases/download/v0.6.0/Glyphr.Studio.Setup.0.6.0-x64.exe
+  InstallerSha256: 3EC72F200490963AEC313DC769C972E46A7B383F9116F1B0BAAFD360CA70D2EA
+ManifestType: installer
+ManifestVersion: 1.28.0
