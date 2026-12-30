@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: chad3814.Zenvik
+PackageVersion: 1.4.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: zenvik_1.4.0_windows_amd64\zenvik.exe
+  PortableCommandAlias: zenvik
+ReleaseDate: 2026-11-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/chad3814/zenvik/releases/download/v1.4.0/zenvik_1.4.0_windows_amd64.zip
+  InstallerSha256: F9D13EDADF228FC01D1228222539499DBA0D0B11F9397CC5F2D74C243147EB72
+ManifestType: installer
+ManifestVersion: 1.28.0
