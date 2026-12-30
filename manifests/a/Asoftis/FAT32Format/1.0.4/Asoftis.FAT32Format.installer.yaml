@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Asoftis.FAT32Format
+PackageVersion: 1.0.4
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{EE39968F-ED8C-4FCD-B3ED-1854AD5140CE}_is1'
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: '{EE39968F-ED8C-4FCD-B3ED-1854AD5140CE}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://www.asoftis.cz/download/AsoftisFat32FormatSetup.exe
+  InstallerSha256: 2EF5FFA67A8AC762E46C38558FFC0CB3CFA370361DDF934534C1D0523E045117
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Asoftis\FAT32Format'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://www.asoftis.cz/download/AsoftisFat32FormatSetup.exe
+  InstallerSha256: 2EF5FFA67A8AC762E46C38558FFC0CB3CFA370361DDF934534C1D0523E045117
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Asoftis\FAT32Format'
+ManifestType: installer
+ManifestVersion: 1.28.0
