@@ -1,0 +1,104 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OvermindLabs.PraxisChat
+PackageVersion: 0.4.5
+PackageLocale: en-US
+Publisher: Overmind Labs
+PublisherUrl: https://github.com/shanmukhram
+PublisherSupportUrl: https://github.com/shanmukhram/praxis-chat-releases/issues
+PrivacyUrl: https://github.com/shanmukhram/praxis-chat-releases/blob/main/PRIVACY.md
+Author: Overmind Labs Private Limited
+PackageName: Praxis Chat
+PackageUrl: https://github.com/shanmukhram/praxis-chat-releases
+License: Proprietary
+LicenseUrl: https://github.com/shanmukhram/praxis-chat-releases/blob/main/LICENSE.md
+Copyright: Copyright (c) 2026 Overmind Labs. All rights reserved.
+ShortDescription: A private AI workspace for Windows. Your models, your files, your PC.
+Description: Praxis Chat is a desktop AI workspace that runs on your PC. Chat with the model providers you connect (OpenAI, Anthropic, Google, DeepSeek and other OpenAI-compatible services), work with your project folders, and let an agent read, search and edit files and run PowerShell commands, with every change waiting for your approval. Chats, projects and settings stay on your PC.
+Moniker: praxis-chat
+Tags:
+- agent
+- ai
+- assistant
+- chat
+- llm
+- privacy
+ReleaseNotes: |-
+  Praxis Chat 0.4.5 for 64-bit Windows.
+  What changed
+  A chat can now lead a team. With Team on, the chat plans the work, starts
+  teammates that each build one part in their own copy of your project, has
+  the result checked by an independent verifier, and reports back. Nothing
+  reaches your branch until you accept it.
+
+  Agent Teams (Praxis Harness)
+  - Turn it on per chat. In a project chat on Praxis Harness, choose Team
+    in the chat menu: Off, Auto (a team when the work splits) or On. /team
+    turns it on or off. Team needs a lead model, Claude Opus 5.5 or Claude
+    Fable 5.1; Auto and On switch the chat to one.
+  - The lead decides first, and says why. Before any team starts, the
+    lead answers four questions: does one context suffice, does the work
+    split, how will it be checked, and is it worth the cost. A team costs
+    several times the tokens of one agent (about 10 times on small tasks in
+    our tests), so work one agent can do stays with one agent. When the lead
+    chooses to work alone, the chat simply goes on as a normal chat.
+  - Ask for a team by name. Write "use a team for this" and you get one,
+    as long as the work has at least two separate parts. The lead quotes
+    your words, and Praxis checks the quote against your messages.
+  - Teammates in the sidebar. Each teammate is its own chat, nested under
+    the lead's chat. Click the arrow to show or hide them; open one to watch
+    it work or send it a message.
+  - The team panel. What waits for you comes first, then the budget, the
+    members, the task board, the merge queue and the feed, with Pause, Resume
+    and Stop.
+  - A changelog for every team. After each task: who did it, in which
+    session, which files changed and how many lines. The lead reads it to
+    know where every teammate is.
+  - Checked before it lands. Work reaches the team's branch only through
+    a merge queue that runs your project's checks. Each finished task is
+    reviewed by the lead against your goal, and a verifier that never saw the
+    build checks the result against the spec. A failed check blocks the
+    finish.
+  - You decide at the end. A final report with Accept (merged into your
+    branch only if the checks pass on the merged result), Keep (the team's
+    branch stays for you), Ask for changes, or Discard.
+  - A budget. Each team has a token budget, 3,000,000 by default. At 100%
+    the team pauses and asks you.
+  - Two teams in one project. Each team works inside its own part of the
+    project. Praxis stops a team whose goal contradicts another's until you
+    choose, and asks you when two leads cannot agree. The project's Teams tab
+    shows every team, conflict and change request.
+  - Settings, Teams: the model for each role (lead, builder, writer,
+    verifier), the builder cap, budgets, and whether starting a team or the
+    final merge needs your OK. In a project, Team checks sets the commands
+    the merge queue runs.
+  - Teammates cannot move another team's branch, and their commits never
+    carry an AI attribution line.
+  Agent Teams runs on Praxis Harness only. In a folder that is not a git
+  repository, teammates share one folder with strict file leases, and the app
+  says so.
+
+  Models
+  - Claude Fable 5.1 is in the model list.
+
+  Install or update
+  Installed copies update themselves: the new version downloads in the
+  background and installs when you restart Praxis Chat or quit it. A new
+  install: download Praxis-Chat-Setup-0.4.5.exe below and run it.
+  Your chats, projects and settings stay in %APPDATA%\PraxisChat. This
+  version changes the database. Before it first opens them, Praxis Chat
+  copies its database to %APPDATA%\PraxisChat\backups.
+
+  Windows warning
+  This beta is not signed yet. Windows may show "Windows protected your PC"
+  with "Unknown publisher". Click "More info", then "Run anyway". If Smart
+  App Control is on, Windows blocks unsigned apps and this beta cannot be
+  installed. Signed releases come later.
+
+  Feedback
+  Report problems and ideas under Issues on this page:
+  https://github.com/shanmukhram/praxis-chat-releases/issues
+ReleaseNotesUrl: https://github.com/shanmukhram/praxis-chat-releases/releases/tag/v0.4.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
