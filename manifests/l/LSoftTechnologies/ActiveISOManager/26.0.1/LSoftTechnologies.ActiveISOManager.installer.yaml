@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActiveISOManager
+PackageVersion: 26.0.1
+InstallerType: inno
+Scope: machine
+ProductCode: '{810FB564-88DF-4F78-91C9-9B2B9AF51E59}_is1'
+ReleaseDate: 2026-07-09
+AppsAndFeaturesEntries:
+- DisplayName: Active@ ISO Manager 26
+  DisplayVersion: '26'
+  ProductCode: '{810FB564-88DF-4F78-91C9-9B2B9AF51E59}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LSoft Technologies\Active@ ISO Manager'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.lsoft.net/ActiveISO-Setup.exe
+  InstallerSha256: 8A913C7A8066CC87FE3946D344D6887DB25E0650CCD6EC3CF67E5789E438757C
+ManifestType: installer
+ManifestVersion: 1.28.0
