@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: arnab825.MissionControl
+PackageVersion: 4.2.7
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+Commands:
+- MissionControl
+ProductCode: 4712d48e-0447-58d9-9278-661a4200dd37
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: 4712d48e-0447-58d9-9278-661a4200dd37
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Mission Control'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/arnab825/Mission-Control/releases/download/v4.2.7/MissionControl-Setup.exe
+  InstallerSha256: EC548705627D272D503AD699C0E54FA17EB58233CE984F7FE53FF4DCC9EC536C
+ManifestType: installer
+ManifestVersion: 1.28.0
