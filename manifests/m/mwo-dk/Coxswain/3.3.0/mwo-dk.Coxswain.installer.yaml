@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: mwo-dk.Coxswain
+PackageVersion: 3.3.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Coxswain
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- Publisher: mwo
+  ProductCode: Coxswain
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Coxswain'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mwo-dk/coxswain/releases/download/v3.3.0/Coxswain_3.3.0_x64-setup.exe
+  InstallerSha256: 7ECE340FDF83C061DC3FF8009BDD7D0CCCC461844FFFE258DCFE45FA880440DA
+- Architecture: arm64
+  InstallerUrl: https://github.com/mwo-dk/coxswain/releases/download/v3.3.0/Coxswain_3.3.0_arm64-setup.exe
+  InstallerSha256: 00458B8E46CB8ED0CCF6D10B8E369C2B398F5CFA574E19A454FF990BB4F5E118
+ManifestType: installer
+ManifestVersion: 1.28.0
