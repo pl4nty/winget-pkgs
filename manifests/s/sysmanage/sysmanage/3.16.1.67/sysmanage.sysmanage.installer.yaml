@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sysmanage.sysmanage
+PackageVersion: 3.16.1.67
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-30
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\SysManage Server'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/bceverly/sysmanage/releases/download/v3.16.1.67/sysmanage-3.16.1.67-windows-x64.msi
+  InstallerSha256: 7A68F2FD8B17FB0F9F8C80DC210768C7BE75F651E49F55B262E3B4AED585C906
+  ProductCode: '{7F7166DD-B7BF-40D5-9A9D-EC326431358B}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{7F7166DD-B7BF-40D5-9A9D-EC326431358B}'
+    UpgradeCode: '{F1E2D3C4-B5A6-4D7C-9E8F-1A2B3C4D5E6F}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/bceverly/sysmanage/releases/download/v3.16.1.67/sysmanage-3.16.1.67-windows-arm64.msi
+  InstallerSha256: 3BC61AE186B712EB3F0E35C1AD3FAADE966788A9C9E3176AE2BDBD9DE8E517B4
+  ProductCode: '{899AF049-FDAA-4F14-B1BB-74666168D15B}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{899AF049-FDAA-4F14-B1BB-74666168D15B}'
+    UpgradeCode: '{F1E2D3C4-B5A6-4D7C-9E8F-1A2B3C4D5E6F}'
+ManifestType: installer
+ManifestVersion: 1.28.0
