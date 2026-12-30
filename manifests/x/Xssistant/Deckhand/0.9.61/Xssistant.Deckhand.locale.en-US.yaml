@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Xssistant.Deckhand
+PackageVersion: 0.9.61
+PackageLocale: en-US
+Publisher: Xssistant
+PublisherUrl: https://github.com/AuZzii-Xssistant
+PublisherSupportUrl: https://github.com/AuZzii-Xssistant/Deckhand/issues
+PrivacyUrl: https://auzzii-xssistant.github.io/Deckhand/privacy.html
+PackageName: Deckhand
+PackageUrl: https://auzzii-xssistant.github.io/Deckhand/
+License: Proprietary
+LicenseUrl: https://github.com/AuZzii-Xssistant/Deckhand/blob/main/LICENSE
+ShortDescription: A rule-based file organiser for Windows.
+Description: Watch folders and organise files with custom rules. Preview changes before running a rule and undo supported file operations.
+Tags:
+- automation
+- file-management
+- file-organiser
+ReleaseNotes: |-
+  Beta. Files whose names end in a copy number such as (2) are sorted by their real type instead of making a new folder for each number; .user.js userscripts sort under Code > Scripts; Undo also removes the folders a run created; sorting again no longer nests the same sort folders twice; text boxes show one focus ring.
+  Deckhand is still in beta: try rules on copies of your folders first and always preview before you run.
+  SHA-256 of Deckhand.exe: ca4296810528afafa87e48a2f3ae5130d83e85b2666bb320c0a853e6435e18ba
+ReleaseNotesUrl: https://github.com/AuZzii-Xssistant/Deckhand/releases/tag/v0.9.61
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
