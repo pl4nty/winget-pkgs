@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Kitware.ParaView
+PackageVersion: 6.2.1
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+ProductCode: '{BED44CB1-8CAC-444A-BEC0-32EEB36F6F20}'
+ReleaseDate: 2026-11-10
+AppsAndFeaturesEntries:
+- ProductCode: '{BED44CB1-8CAC-444A-BEC0-32EEB36F6F20}'
+  UpgradeCode: '{C937C45E-99CA-4B2F-BBB2-0A82D3815BCD}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ParaView 6.2.1'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.paraview.org/files/v6.2/ParaView-6.2.1-Windows-Python3.12-msvc2017-AMD64.msi
+  InstallerSha256: A54FA547FB21F2C2A8F079DE19B4E5520E1E0D0299F58150731EED355D50B823
+ManifestType: installer
+ManifestVersion: 1.28.0
