@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: InlitX.Streak
+PackageVersion: 2.14.0
+InstallerType: inno
+Scope: user
+ProductCode: '{EB1BEEEF-EC84-4267-A9E7-078FE4863579}_is1'
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: '{EB1BEEEF-EC84-4267-A9E7-078FE4863579}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Streak'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/InlitX/streak/releases/download/v2.14.0/Streak-windows-x64-setup.exe
+  InstallerSha256: 5ED0F3069EDDC5A82B517646D89BA86BDD0A9E41381BA00EFC4900C609D86881
+ManifestType: installer
+ManifestVersion: 1.28.0
