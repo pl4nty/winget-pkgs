@@ -1,0 +1,189 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nteract.nteract
+PackageVersion: 2.11.0
+PackageLocale: en-US
+Publisher: nteract contributors
+PublisherUrl: https://github.com/nteract
+PublisherSupportUrl: https://github.com/nteract/nteract/issues
+Author: nteract
+PackageName: nteract
+PackageUrl: https://github.com/nteract/nteract
+License: BSD-3-Clause
+LicenseUrl: https://github.com/nteract/nteract/blob/main/LICENSE
+ShortDescription: nteract is an open-source organization committed to creating fantastic interactive computing experiences that allow people to collaborate with ease.
+Tags:
+- data-science
+- developer
+- electron
+- ipython
+- jupyter
+- notebook
+- python
+- react
+- repl
+- zeromq
+ReleaseNotes: |-
+  Grab the latest stable nteract for macOS, Windows, or Linux. Signed, notarized, and ready to run your notebooks.
+  Install
+
+  nteract (desktop app)
+  ────────┬─────────────────────┬───────────────────────────────────
+  Platform│Architecture         │Download
+  ────────┼─────────────────────┼───────────────────────────────────
+  macOS   │ARM64 (Apple Silicon)│nteract-stable-darwin-arm64.dmg
+  ────────┼─────────────────────┼───────────────────────────────────
+  macOS   │x64 (Intel)          │nteract-stable-darwin-x64.dmg
+  ────────┼─────────────────────┼───────────────────────────────────
+  Windows │x64                  │nteract-stable-windows-x64.exe
+  ────────┼─────────────────────┼───────────────────────────────────
+  Windows │ARM64                │nteract-stable-windows-arm64.exe
+  ────────┼─────────────────────┼───────────────────────────────────
+  Linux   │x64                  │nteract-stable-linux-x64.AppImage
+  ────────┼─────────────────────┼───────────────────────────────────
+  Linux   │ARM64                │nteract-stable-linux-arm64.AppImage
+  ────────┴─────────────────────┴───────────────────────────────────
+  macOS and Windows builds are signed. macOS builds are also notarized. Linux AppImage: chmod +x and run. DEB/RPM packages are not currently supported because runtimed is a per-user daemon managed by the app and CLI, not by system package-manager scripts.
+
+  Shell installer for Linux/macOS
+  Pinned to this release:
+  curl -fsSL https://github.com/nteract/nteract/releases/download/v2.11.0-stable.202611261702/install-linux-release | bash
+  CLI-only install for notebooks, MCP, and workstations (no local daemon service is started):
+  curl -fsSL https://github.com/nteract/nteract/releases/download/v2.11.0-stable.202611261702/install-linux-release | bash -s -- --cli
+  nteract --help
+  nteract mcp
+  Latest stable shortcut:
+  curl -fsSL https://sh.nteract.io | bash
+  This release includes auto-update support. Existing installations will be notified of this update automatically.
+
+  Notebook UI (embedders)
+  The platform-neutral production frontend is available as nteract-stable-notebook-ui.tar.gz. Verify it with the adjacent .sha256 file before extracting it into an embedding host.
+
+  runtimed (Python — macOS, Linux, Windows)
+  pip install runtimed
+
+  nteract CLI and compatibility helpers
+  The installer exposes the CLI as nteract. macOS and Windows include it in the signed desktop bundle; Linux also provides a standalone backend. Existing runt and MCP entrypoints remain available:
+  ────────┬────────────┬──────────────────────────
+  Platform│Architecture│Download
+  ────────┼────────────┼──────────────────────────
+  Linux   │x64         │nteract-cli-linux-x64
+  ────────┼────────────┼──────────────────────────
+  Linux   │x64         │runt-linux-x64
+  ────────┼────────────┼──────────────────────────
+  Linux   │x64         │runtimed-linux-x64
+  ────────┼────────────┼──────────────────────────
+  Linux   │x64         │nteract-mcp-linux-x64
+  ────────┼────────────┼──────────────────────────
+  Linux   │ARM64       │nteract-cli-linux-arm64
+  ────────┼────────────┼──────────────────────────
+  Linux   │ARM64       │runt-linux-arm64
+  ────────┼────────────┼──────────────────────────
+  Linux   │ARM64       │runtimed-linux-arm64
+  ────────┼────────────┼──────────────────────────
+  Linux   │ARM64       │nteract-mcp-linux-arm64
+  ────────┼────────────┼──────────────────────────
+  macOS   │ARM64       │runt-darwin-arm64
+  ────────┼────────────┼──────────────────────────
+  macOS   │ARM64       │runtimed-darwin-arm64
+  ────────┼────────────┼──────────────────────────
+  macOS   │x64 (Intel) │runt-darwin-x64
+  ────────┼────────────┼──────────────────────────
+  macOS   │x64 (Intel) │runtimed-darwin-x64
+  ────────┼────────────┼──────────────────────────
+  Windows │x64         │runtimed-windows-x64.exe
+  ────────┼────────────┼──────────────────────────
+  Windows │ARM64       │runtimed-windows-arm64.exe
+  ────────┴────────────┴──────────────────────────
+
+  Release highlights
+  - Install this release to keep getting updates. nteract moved to a new
+    update signing key. Stable 2.11.0 is the bridge: it is the last stable
+    release signed with the previous key, and it carries the new one. Later
+    releases are signed with the new key only, so an install that skips 2.11.0
+    cannot update in the app and needs a fresh download. Nightly made the same
+    move on 2026-11-25.
+  - Installed Jupyter kernels: environment selection now lists the Jupyter
+    kernels installed on your machine, so a notebook can run on a kernel you
+    already manage.
+  - Clearer runtime errors: a failed interpreter probe is reported as such,
+    and no longer as a missing ipykernel.
+  - Signed release checksums: every release ships a SHA256SUMS file signed
+    with minisign. The shell installer checks each download against it, and
+    --require-signature makes the signature check mandatory.
+  - macOS shell installer: the app now installs to /Applications, the same
+    place the DMG uses, and an older copy in ~/Applications is removed.
+  - APT repository retired: apt.runtimed.com no longer publishes, and its
+    signing key is retired. If you added it, remove the source and the keyring:
+    sudo rm -f /etc/apt/sources.list.d/nteract.list \
+      /etc/apt/sources.list.d/nteract-nightly.list \
+      /usr/share/keyrings/nteract-keyring.gpg
+    sudo apt update
+
+  Full generated changelog
+  Open the raw git-cliff changelog
+
+  Bug Fixes
+  - include attached tables in sources and distinguish file types (#5107) (pages)(9a8b6ac)
+  - keep the image widget element inline so ArrowDown can leave it (#5108) (pages)(9e0df91)
+  - derive tunnel predecessors from the route registry (#5112) (pages)(ef428d9)
+  - keep a revoked shared Page's local copy out of the library (#5130) (pages)(2f6fe95)
+  - distinguish data sources and highlight source previews (#5131) (pages)(629e6b7)
+  - mark a local copy pending only when it holds unacknowledged edits (#5132) (pages)(a85983d)
+  - apply external notebook rewrites and snapshot displaced edits (#5114) (runtimed)(ab5d29f)
+  - watcher retry deadline and late-edit put-back at admission (#5135) (runtimed)(bebd380)
+  - record a Page moved to Trash on its local copy so the library drops it (#5136) (pages)(e265abf)
+  - advertise none instead of null in clearable enums so Gemini takes the tool list (#5147) (pages)(865df3b)
+  - turn a role of none into null on the REST access route (#5150) (pages)(6d4a816)
+  - drop the notice after copying a heading link (#5152) (pages)(fb57523)
+  - finish a claimed renewal after its client leaves, and answer with a valid proof (#5153) (session)(577a497)
+  - drop the import declaration source from executable views (#5154) (pages)(e09db38)
+  - load the frame runtime as a classic script so its import map applies in Firefox (#5155) (pages)(5b2e603)
+  - share one read budget across a view's files and queue reads past it (#5156) (output-frame)(4fddb7f)
+  - keep comment resolution in the open review queue (#5160) (pages)(5918581)
+  - read file size from the host on warm loads (#5162) (pages)(4f83486)
+  - serve a fixed frame bootstrap and send the runtime from the page (#5165) (pages)(3649a34)
+  - keep interactive views readable and compatible with the viewer CSP (#5175) (pages)(4b59a0f)
+  - admit every path on the Pages hostname's tunnel but a refused list (#5174) (pages)(b5ad71b)
+  - anchor the link menu to visible page titles (#5170) (pages)(62b99b7)
+  - nest tasks with Tab (#5171) (pages)(73f9aaf)
+  - tell the viewer the host's library catalog on every host (#5177) (pages)(16d339f)
+  - hold link previews after a 401 until the session answers (#5183) (pages)(fd4edcf)
+  - tell Project members to retry when the Project can't be read (#5188) (pages)(f2f966b)
+  - use an Automerge build whose updateSpans stops re-marking (#5197) (pages)(686d901)
+  - renew Project sync leases in place (#5202) (pages)(e3c940b)
+  - gate member search on advertised capabilities and resolve picks off the queue (#5205) (pages)(9b9839b)
+  - re-arm a Page alarm that fails while sockets are open (#5209) (pages)(babbb95)
+  - distinguish interpreter probe failures from missing ipykernel (#5115) (runtime)(f82423d)
+  - renew provider sessions with their provider at OAuth consent (#5217) (pages)(16e6109)
+  - rotate the updater signing public key (#5228) (notebook)(f1e0128)
+  - gate release secrets behind environments and ref guards (#5229) (ci)(086ce54)
+  - put the macOS app in /Applications and keep one copy (#5237) (install)(a73bbc1)
+  - move the updater channel ahead of PyPI (#5236) (release)(be82487)
+  - publish sync-task snapshots under the doc lock (#5242) (notebook-sync)(f2ed965)
+  - spare the caller when stopping the Windows daemon (#5243) (runtimed-service)(079e118)
+  - skip SMAppService registration in no-start modes (#5245) (runtimed-service)(e78737d)
+  - wait for the daemon after doctor starts the service (#5239) (runt)(142d551)
+  - give environment Apply the kernel launch timeout (#5247) (notebook)(66ed4ce)
+
+  Documentation
+  - say where shared code belongs and what a release asset may carry (#5142) (agents)(74eb98b)
+  - say how a pull request reaches main through the merge queue (#5145) (agents)(8460f11)
+  - clarify session write checks and Pages shared-source steps (#5146)(4e693c9)
+  - describe the view frame, request rules and placement between passages (#5184) (pages)(75fc8fe)
+  - give the Slack work objects setup an app manifest (#5179) (pages)(5291093)
+  - describe how a Page answers when its Project can't be read (#5189) (pages)(0685d16)
+  - clarify language and structure across ADRs and app guides (#5199)(666fca8)
+  - clarify runbooks, memos, packages, PRDs, plans, audits, and measurements (#5200)(76793f4)
+  - guide agents toward views and transparent diagrams (#5201) (pages)(f8cae3e)
+  - say the view dry-runner is not a sandbox (#5207) (pages)(32575c0)
+  - clarify crate AGENTS, plugin skills, Python, Docker, and Sift guides (#5204)(37156d6)
+  - one flow per Page, with blocks as storage (#5211) (pages)(bf7e666)
+
+  Features
+  - ship the output Worker in the release package (#5111) (pages)(b90908c)
+  - report server phase timings on the library's data calls (#5117) (pages)(9537f7f)
+ReleaseNotesUrl: https://github.com/nteract/nteract/releases/tag/v2.11.0-stable.202611261702
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
