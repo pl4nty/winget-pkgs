@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rulssss.CloudCostTree
+PackageVersion: 0.2.52
+InstallerType: portable
+Commands:
+- cloudcosttree
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rulssss/cloudcosttree/releases/download/v0.2.52/cloudcosttree-windows-amd64.exe
+  InstallerSha256: 62270AB1FDA63A81F47DA7128CE786217DE5444532B112D6697E3D9B1EABF0B9
+- Architecture: arm64
+  InstallerUrl: https://github.com/rulssss/cloudcosttree/releases/download/v0.2.52/cloudcosttree-windows-arm64.exe
+  InstallerSha256: DBE66EF6D3AAC908BF230BEAD1628B7CFE7789E0B6C436F9451389265C63D1C1
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rulssss.CloudCostTree
+PackageVersion: 0.2.52
+PackageLocale: en-US
+Publisher: rulssss
+PublisherUrl: https://github.com/rulssss
+PublisherSupportUrl: https://github.com/rulssss/cloudcosttree/issues
+PackageName: CloudCostTree
+PackageUrl: https://cloudcosttree.com/
+License: Apache-2.0 (open-source core) and proprietary (CloudCostTree Roots features)
+LicenseUrl: https://raw.githubusercontent.com/rulssss/cloudcosttree/main/LICENSE
+ShortDescription: Estimate AWS infrastructure costs in a hierarchical tree before you apply
+Tags:
+- aws
+- cli
+- cost-estimation
+- cost-management
+- cost-optimization
+- devops
+- finops
+- iac
+- infrastructure-as-code
+- mcp
+- terraform
+ReleaseNotes: |-
+  Changes that can affect your totals or your CI
+  - Lambda provisioned concurrency was always priced as 128 MB. It now uses the memory of its function, so some estimates go up.
+  - A price overrides file with an unknown key is now an error that names the key. A misspelled region used to give the discount to every region.
+  - CloudFormation templates that use a list parameter as text, or functions such as Fn::FindInMap in a property that sets the price, can show a different (now correct) total.
+  - org report: a stack with loops or SAM resources that have no price now counts as a minimum, so its budget can go from under to incomplete.
+
+  CloudFormation and SAM
+  - Fn::ForEach loops are expanded and each resource is priced. Fn::FindInMap, Sub, Join, Split, Select and Length are worked out when their values are known.
+  - List parameters are read from their default or from --params: a VPC endpoint in three subnets costs three zones, not one.
+  - SAM templates (AWS::Serverless) are priced without sam build or sam deploy: functions, APIs, tables, state machines and layers, with Globals and what SAM adds by itself.
+  - The iam command reads SAM templates too: the roles, policy templates, permissions and event rules AWS makes of them.
+  - Tags written as a map are read, so a required-tags policy no longer fails on tagged API Gateway v2 resources.
+
+  IAM policies
+  - iam follows an instance profile or a launch template to its role, in every input format.
+  - iam:PassRole for launch templates, Auto Scaling groups, EC2 and Spot fleets, Image Builder, Batch job definitions and RDS option groups.
+  - Permissions that were missing for Lambda functions, IAM roles, event rules, Auto Scaling groups, Batch, DynamoDB replicas, parameter groups, and deleting subnets or security groups.
+  - CloudCostTree Roots: an action on another service's resource is limited to that resource, and a role given by reference is that role only.
+
+  Discounts (price overrides)
+  - They now reach the savings in history and org report, the usage-based recommendations, the flow-logs figures and the Reserved Instance and Spot savings.
+  - A region or service that discounts nothing is named in a note.
+  - policy check and guard take --price-overrides.
+
+  Reports and Optimize
+  - org report shows the notes of each stack: usage or parameter entries that changed nothing, and loops left out of the total.
+  - Optimize in the JSON output points at the exact resource when several share a name.
+
+  Estimates without AWS credentials
+  - aws_ami lookups by account ID use the accounts Amazon publishes from in each region. Opt-in regions and Bottlerocket have their own.
+ReleaseNotesUrl: https://github.com/rulssss/cloudcosttree/releases/tag/v0.2.52
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
