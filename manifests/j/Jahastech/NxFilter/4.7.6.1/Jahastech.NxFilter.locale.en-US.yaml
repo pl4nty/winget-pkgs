@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Jahastech.NxFilter
+PackageVersion: 4.7.6.1
+PackageLocale: en-US
+Publisher: Jahastech
+PublisherUrl: https://nxfilter.org/
+PackageName: NxFilter
+License: Proprietary
+LicenseUrl: https://tutorial.nxfilter.org/license.php
+Copyright: ©2024 All rights reserved by Jahastech.
+ShortDescription: NxFilter is a DNS filter for blocking harmful or unwanted websites.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
