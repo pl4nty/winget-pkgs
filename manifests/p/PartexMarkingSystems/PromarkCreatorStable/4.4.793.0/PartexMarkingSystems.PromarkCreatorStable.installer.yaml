@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PartexMarkingSystems.PromarkCreatorStable
+PackageVersion: 4.4.793.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{5A764D38-720C-42B9-BAA4-A36618DF416E}'
+AppsAndFeaturesEntries:
+- DisplayName: Promark Creator
+  ProductCode: '{5A764D38-720C-42B9-BAA4-A36618DF416E}'
+  UpgradeCode: '{557097D6-90B6-4239-B1FE-64ADB83DBD54}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Promark'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://promark.partex.pl/download/stable-v3/4.4.793/en-US/Promark_Creator_Setup.msi
+  InstallerSha256: 8394488EFA02DC6409246ED33662B087A856354D594292C67CFE5D9F0CA4EBB3
+ManifestType: installer
+ManifestVersion: 1.28.0
