@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: abdenasser.NeoHtop
+PackageVersion: 1.3.0
+InstallerType: portable
+Commands:
+- neohtop
+ProductCode: NeoHtop
+ReleaseDate: 2026-10-29
+AppsAndFeaturesEntries:
+- ProductCode: NeoHtop
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Abdenasser/neohtop/releases/download/v1.3.0/NeoHtop_1.3.0_x64-setup.exe
+  InstallerSha256: 1FEA282F1BDF0C0397781608ADE0C46F823B4D2C5F7176C89F87F44B6BD38638
+ManifestType: installer
+ManifestVersion: 1.28.0
