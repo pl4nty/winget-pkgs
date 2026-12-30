@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: husodrn46.WindowsStats
+PackageVersion: 0.3.1
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: WindowsStats.exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --install --quiet
+  SilentWithProgress: --install --quiet
+  Interactive: --install
+UpgradeBehavior: install
+ProductCode: WindowsStats
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- Publisher: Windows Stats
+  ProductCode: WindowsStats
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/husodrn46/windows-stats/releases/download/v0.3.1/WindowsStats-0.3.1-x64.zip
+  InstallerSha256: 5C23BBD8CCA6CFF47034CFABEBF793BE4109E4BBB975343D04ABB96F800D0694
+ManifestType: installer
+ManifestVersion: 1.28.0
