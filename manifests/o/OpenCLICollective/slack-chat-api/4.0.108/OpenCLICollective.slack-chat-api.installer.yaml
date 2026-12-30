@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenCLICollective.slack-chat-api
+PackageVersion: 4.0.108
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: slck.exe
+  PortableCommandAlias: slack-chat-api
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/open-cli-collective/slack-chat-api/releases/download/v4.0.108/slck_v4.0.108_windows_amd64.zip
+  InstallerSha256: 498AB5DBC477EA6B13AC45B508DB7FB6A3ABEC435E09006E4033CF16674055DC
+- Architecture: arm64
+  InstallerUrl: https://github.com/open-cli-collective/slack-chat-api/releases/download/v4.0.108/slck_v4.0.108_windows_arm64.zip
+  InstallerSha256: 261F75572172282A9FF8818B6CD2A27E5FC19302C89C5FCE84C5CD66B3FB0ECC
+ManifestType: installer
+ManifestVersion: 1.28.0
