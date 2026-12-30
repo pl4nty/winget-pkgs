@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: navarodesk.navarolink.Host
+PackageVersion: 1.2.262.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{F606D844-B334-42A5-B098-29919DAB3578}'
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: '{F606D844-B334-42A5-B098-29919DAB3578}'
+  UpgradeCode: '{2F8B6D14-9E37-4A52-8C0D-5E1F3A7B9C46}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\navarolink Host'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.navarodesk.com/navarolink/host/1.2.262.0
+  InstallerSha256: 32E0AD93E3C58C33331DF0DCB9636F4F96FD7AEAD36D0087BE6F443E2B1FF1AC
+ManifestType: installer
+ManifestVersion: 1.28.0
