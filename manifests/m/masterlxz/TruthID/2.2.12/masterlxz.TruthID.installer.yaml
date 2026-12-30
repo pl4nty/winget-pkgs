@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: masterlxz.TruthID
+PackageVersion: 2.2.12
+MinimumOSVersion: 10.0.17763.0
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/Arven-Labs/truthid/releases/download/v2.2.12/TruthID_2.2.12_x64-setup.exe
+  InstallerSha256: 77E5BB8BE841A6D06BEF78114C94E5F5022C97E9C9BAA50BF16037AC7D93D7B7
+  ProductCode: TruthID
+  AppsAndFeaturesEntries:
+  - Publisher: truthid
+    ProductCode: TruthID
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\TruthID'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/Arven-Labs/truthid/releases/download/v2.2.12/TruthID_2.2.12_x64_en-US.msi
+  InstallerSha256: AED30F93F23A40B5883F72B718F6C1B2B069EA0B51DBA1DE2884C7C649659DEB
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{0D666ED7-06A9-4EC6-BEB9-75A694D33F88}'
+  AppsAndFeaturesEntries:
+  - Publisher: truthid
+    ProductCode: '{0D666ED7-06A9-4EC6-BEB9-75A694D33F88}'
+    UpgradeCode: '{1AD4B7E8-01F8-50E3-9FDC-E3584B0C9E05}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\TruthID'
+ManifestType: installer
+ManifestVersion: 1.28.0
