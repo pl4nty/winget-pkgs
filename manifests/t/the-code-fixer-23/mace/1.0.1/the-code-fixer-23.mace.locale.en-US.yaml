@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: the-code-fixer-23.mace
+PackageVersion: 1.0.1
+PackageLocale: en-US
+Publisher: the-code-fixer-23
+PublisherUrl: https://github.com/louiss0
+PublisherSupportUrl: https://github.com/louiss0/mace/issues/new
+PackageName: mace
+PackageUrl: https://github.com/louiss0/mace
+License: MIT
+LicenseUrl: https://github.com/louiss0/mace/blob/HEAD/LICENSE
+ShortDescription: Deterministic typed configuration language and Go toolkit.
+Moniker: mace
+ReleaseNotes: |-
+  Changelog
+
+  Features
+  - ec010d1 feat(types): support guarded recursive self references
+
+  Bug Fixes
+  - 3acad47 fix(processor): reject schema file selector conflicts
+
+  Others
+  - 1863078 revert(types): remove recursive self type support
+ReleaseNotesUrl: https://github.com/louiss0/mace/releases/tag/v1.0.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
