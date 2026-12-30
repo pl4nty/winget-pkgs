@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: mfl28.BoundingBoxEditor
+PackageVersion: 3.2.0
+PackageLocale: en-US
+Publisher: Markus Fleischhacker
+PublisherUrl: https://github.com/mfl28
+PublisherSupportUrl: https://github.com/mfl28/BoundingBoxEditor/issues
+Author: Markus Fleischhacker
+PackageName: Bounding Box Editor
+PackageUrl: https://github.com/mfl28/BoundingBoxEditor
+License: GPL-3.0
+LicenseUrl: https://github.com/mfl28/BoundingBoxEditor/blob/master/LICENSE
+ShortDescription: Image annotation tool for bounding boxes and polygons.
+Description: |-
+  Bounding Box Editor is a desktop application for annotating objects in images with rectangular and polygonal bounding boxes, e.g. to create training data for object detection.
+  Annotations can be imported and exported in the Pascal VOC, YOLO, JSON and CSV formats, and boxes can be predicted by a TorchServe or LitServe inference server.
+Moniker: boundingboxeditor
+Tags:
+- annotation
+- annotation-tool
+- bounding-box
+- computer-vision
+- image-annotation
+- image-labeling
+- labeling
+- object-detection
+- yolo
+ReleaseNotes: |-
+  What's new
+  - Automatic saving: annotations that aren't exported yet are saved automatically a few seconds after each change, so a crash or a forced quit no longer loses them. When you open the folder again, the program offers to restore them (Restore Unsaved Annotations), and at startup it offers to reopen the last folder that has unsaved annotations. The tooltip of the saved-status circle in the status bar shows when they were last saved. Exporting, or quitting without saving, deletes the automatic save. See Automatic saving.
+  - Masks in the JSON format: JSON exports and imports now keep pixel masks (as COCO run-length encoding), together with nesting and tags.
+  - Homebrew on Intel Macs: brew install --cask mfl28/tap/boundingboxeditor installs the Intel build on Intel Macs, too.
+  Fixed: annotations that were imported while the shown image was still loading could appear at the wrong position and twice.
+  See the user manual for details.
+
+  Changes:
+  - dbc76f7 README for 3.2.0: automatic saving, and masks in the JSON format (#232)
+  - 6e25751 Split the long UI tests into focused tests, and fix the memory leaks this exposed (#231)
+  - e9686b5 Fix the remaining SonarCloud issues in Controller and AutosaveController (#230)
+  - fc23983 Fix SonarCloud issues: simplify complex methods and clean up (#229)
+  - d7763f0 Move the autosave logic from Controller into AutosaveController (#228)
+  - 509e580 Autosave unexported annotations and offer to restore them (#226)
+  - cf928c7 Fix the flaky File-menu UI tests: wait for submenu items to stop being replaced (#227)
+  - 60b874c Make the hash codes of boxes and polygons consistent with equals, which compares their coordinates with a tolerance (#225)
+  - b07ce5e README: Homebrew installs the app on Intel Macs too (#224)
+  - 9b1222c README: show the build status of master (the old badge also counted cancelled PR runs as failing) (#223)
+  See More
+  - c277d54 Homebrew: check the cask's Intel variant (#222)
+  - fa1a272 Bump version to 3.2.0. (#220)
+  - 07acf5b Homebrew: install the Intel disk image on Intel Macs (#221)
+ReleaseNotesUrl: https://github.com/mfl28/BoundingBoxEditor/releases/tag/v3.2.0
+Documentations:
+- DocumentLabel: User Manual
+  DocumentUrl: https://github.com/mfl28/BoundingBoxEditor/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
