@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ViralMint.ViralMint
+PackageVersion: 1.5.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ViralMint\ViralMint.exe
+  PortableCommandAlias: viralmint
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/openclaw-easy/ViralMint/releases/download/v1.5.0/ViralMint-1.5.0-win.zip
+  InstallerSha256: 217AC66FDBFAC092BF3BFC246CFB1B8126A0562897EFC44DDF27CFFBD73ACF75
+ManifestType: installer
+ManifestVersion: 1.28.0
