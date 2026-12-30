@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: alexandrosnt.Reach
+PackageVersion: 0.9.8
+MinimumOSVersion: 10.0.17763.0
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/alexandrosnt/Reach/releases/download/v0.9.8/Reach_0.9.8_x64-setup.exe
+  InstallerSha256: 199A78F9EFDF3D2EDD4DDCBA93E61A5123510A1999B888010FB9880D564D8203
+  InstallerSwitches:
+    Custom: /CurrentUser
+  ProductCode: Reach
+  AppsAndFeaturesEntries:
+  - ProductCode: Reach
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://github.com/alexandrosnt/Reach/releases/download/v0.9.8/Reach_0.9.8_x64-setup.exe
+  InstallerSha256: 199A78F9EFDF3D2EDD4DDCBA93E61A5123510A1999B888010FB9880D564D8203
+  InstallerSwitches:
+    Custom: /AllUsers
+  ProductCode: Reach
+  AppsAndFeaturesEntries:
+  - ProductCode: Reach
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Reach'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/alexandrosnt/Reach/releases/download/v0.9.8/Reach_0.9.8_x64_en-US.msi
+  InstallerSha256: 07891D784D01CDFC1F1296BCD01D3153788319F4D475A7B6F7343FDD886FC1EC
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{D6185CCB-9411-4C2E-87E7-A9FE94C51E83}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{D6185CCB-9411-4C2E-87E7-A9FE94C51E83}'
+    UpgradeCode: '{1100BA3D-2CD3-5FD2-9DAD-903D23E8C53B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Reach'
+ManifestType: installer
+ManifestVersion: 1.28.0
