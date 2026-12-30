@@ -1,0 +1,91 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 7.0.0
+PackageLocale: en-US
+Publisher: Nebinfra Technologies
+PublisherUrl: https://nebinfra.com/
+PublisherSupportUrl: https://github.com/nebinfra/nebcli-dist/issues
+Author: Nebinfra Technologies
+PackageName: NebCLI
+PackageUrl: https://docs.nebcore.ai/nebcli
+License: Proprietary
+LicenseUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Nebinfra Technologies. All rights reserved.
+CopyrightUrl: https://github.com/nebinfra/nebcli-dist/blob/main/LICENSE
+ShortDescription: Command-line tool for the NebCore platform that brokers short-lived cloud, cluster, and code-host credentials.
+Description: NebCLI is the single command-line tool for working with the NebCore platform from your terminal. You sign in once, and NebCLI then hands short-lived credentials to the standard tools you already use, including aws, kubectl, helm, and git. It never creates or stores a long-lived secret. When a task needs cloud, cluster, registry, or code-host access, NebCLI requests a short-lived credential, writes it where the matching standard tool already looks, and steps aside. NebCLI also validates Helm charts against platform rules before they merge, sets up and inspects clusters from a written description, and runs a self-check that diagnoses sign-in and connectivity problems.
+Moniker: nebcli
+Tags:
+- aws
+- cli
+- credentials
+- developer-tools
+- devops
+- helm
+- kubernetes
+- nebcore
+ReleaseNotes: |-
+  Breaking changes
+  - NebCore now connects Google's Antigravity CLI in place of Google's earlier command line tool; install the Antigravity CLI and run nebcli login again.
+  - nebcli host commands run with sudo now go on only from a file that root alone can change: on a host with the root-owned copy of nebcli every other file is refused and the message shows the command to use.
+
+  Features
+  - An agent on the Antigravity CLI now gets your organization's own Gemini API key at its start.
+  - nebcli login connects the Antigravity CLI to NebCore memory and NebGuard, like Claude Code and Codex.
+  - nebcli cloud console opens the AWS console in your browser from a live elevated AWS session, as the elevated role or with --role as another role of the same account.
+  - The AWS sign-in goes to the browser alone and is neither printed nor stored.
+  - The session of a role named with --role ends no later than the elevated session it comes from.
+  - nebcli drbc get prints whether each bucket and database of an application has a copy in a second region and a trial restore twice a year, and nebcli drbc set turns them on or off.
+  - nebcli host connect makes an EKS primary's identity provider and its three IAM roles with your own CloudShell session, prints each document, and stops when one of the same name differs.
+  - An automated run with a Google Cloud grant now gets its own gcloud configuration, apart from your own sign-in.
+  - nebcli host agent-session starts an agent session on a host in a user of its own that exists only while the session runs and has no root, with the memory limit you give it.
+  - nebcli host agent-action lets such a session ask the host's root service for a fixed trace of slow etcd syncs or of one disk's request times, and every call is recorded in the host's journal.
+  - On-prem stand-up and node join accept Debian 13 or newer and a distribution based on it, and a site host that becomes a node gets the node safeguards.
+  - A node join installs the pending security updates only and no longer upgrades every package of the host.
+  - nebcli host kubelet-capacity --host-cpu --host-memory keeps CPU and memory for work that runs on the host outside the cluster.
+  - The worker check accepts the idle rpcbind that the NFS client package brings.
+  - nebcli can make a new on-prem cluster's signing key before the cluster's AWS stack exists, and prints the checksums of the two public documents that the stack names. The private key stays on the host.
+  - nebcli vault item withdraw takes back an open request for a new vault item, and a request refused because too many are open now lists the open ones with their end.
+
+  Bug Fixes
+  - nebcli admin bootstrap repeats a failed action only when the action timed out, no longer when its settings merely mention a timeout.
+  - An empty nebcli monitoring alerts list --q now says that no firing alert has that exact name and that a part of a name does not match, instead of "no alerts".
+  - nebcli elevate --breakglass now starts the emergency session without filing an elevation first, so it waits for no approver, and it replaces a longer session of the same role.
+  - nebcli cloud search no longer marks a role with a warning sign because of its name.
+  - On an on-prem cluster the controller manager and the scheduler answer on the node itself only; a running cluster takes this with its next Kubernetes update, once its monitoring reads their metrics through the sign-in proxy.
+  - Elevating a role that another person has to approve now asks for one confirmation and starts the role once it is approved, also when you pick only a cluster of it.
+  - Elevating a role with production targets now extends a production right that is about to end, so the new sign-in no longer ends minutes later.
+  - Production access now takes the length you ask for as far as production offers it, and the result names when each right ends.
+  - A role that is about to end no longer shortens the sign-in to production you have just started.
+  - nebcli elevate revoke now names each issued credential that still works and until when, and each kube context it did not find.
+  - nebcli elevate status now also shows your live roles started from another home folder or machine.
+  - nebcli elevate revoke with a role name now also ends that role when it was started from another home folder or machine, and without a name it lists such roles.
+  - nebcli elevate list now shows until when each of your roles runs.
+  - nebcli elevate status now says when a role recorded here has already ended on the platform.
+  - nebcli github publish in a platform run sends a changed file as its changes, so a merge of large generated files publishes whatever their size.
+  - A publish refused for its size names the largest files and what to do.
+  - A node whose host keeps a reserve for work of its own is no longer rebooted for a silent kubelet, container runtime or NFS server; the held reboot is reported instead.
+  - Preparing a host as a node no longer lowers the hard limit of open files of its logins.
+  - On an on-prem node, systemd-oomd ends work under a login at 80% memory pressure, no longer at the 50% its package sets.
+  - nebcli helm validate accepts monitoring that a chart switches on for its domains release, the one that runs the gateways.
+  - A Kubernetes upgrade of an on-prem node is refused before it starts when the node's kubelet user has subordinate ids the new kubelet does not accept, and the reason names the range and the files to correct.
+  - The daily check for owed updates of an on-premises host still counts the other updates when the package manager finds no solution for the held packages.
+  - When the check for owed updates fails, the host keeps the full answer of the package manager and the state of its package lists, so a person can read the cause later.
+  - When the daily check for owed updates of an on-premises host fails, it runs again after 10 minutes instead of after the next daily update, and its error names the packages that block it.
+  - The short wait of an extra disk refuses a name that another disk may carry too, and says which name to use.
+  - The audit log of an on-prem control plane now also names every request that one of Kubernetes' own controllers sends to a pod, a service or a node through the API server. An existing control plane takes this in the hourly host job, which restarts its API server once.
+  Signed, verifiable artifacts. Verify per the repository README before use.
+ReleaseNotesUrl: https://github.com/nebinfra/nebcli-dist/releases/tag/v7.0.0
+Documentations:
+- DocumentLabel: Authentication
+  DocumentUrl: https://docs.nebcore.ai/nebcli/authentication
+- DocumentLabel: Commands
+  DocumentUrl: https://docs.nebcore.ai/nebcli/commands
+- DocumentLabel: Installation
+  DocumentUrl: https://docs.nebcore.ai/installation
+- DocumentLabel: Overview
+  DocumentUrl: https://docs.nebcore.ai/nebcli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
