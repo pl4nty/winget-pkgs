@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Melodex.Melodex
+PackageVersion: 0.7.29
+PackageLocale: en-US
+Publisher: Melodex contributors
+PublisherUrl: https://github.com/Cliff-Lee/melodex
+PublisherSupportUrl: https://github.com/Cliff-Lee/melodex/issues
+PackageName: Melodex
+PackageUrl: https://github.com/Cliff-Lee/melodex
+License: MIT
+LicenseUrl: https://github.com/Cliff-Lee/melodex/blob/main/LICENSE
+ShortDescription: Local-first music player for exploring, rediscovering and steering your music collection.
+Description: Melodex is an open-source, local-first music player for local libraries and connected music sources. It includes Flow sequencing, listening journeys, library rediscovery, visual exploration, plugins and optional AI integration.
+Tags:
+- audio
+- local-first
+- music
+- music-player
+- open-source
+- privacy
+ReleaseNotes: |-
+  Melodex v0.7.29 — macOS startup hotfix
+  This maintenance release fixes a macOS startup crash introduced in v0.7.28.
+
+  Fixed
+  - Guard the early Qt WindowStateChange callback during window geometry restoration, before the playback feature is initialized. This prevents the AttributeError: 'MainWindow' object has no attribute 'playback_feature' crash on launch.
+  - Add a regression test for window-state events occurring during startup geometry restoration.
+
+  Testing
+  - Mac owners: replace v0.7.28 with the v0.7.29 installer appropriate for Apple Silicon or Intel, open Melodex, and confirm it reaches the main window and can start playback.
+  - Automated tests and packaged startup checks must complete successfully before considering the release verified.
+
+  Installation
+  Download the correct macOS .dmg asset from this release. If macOS blocks the unsigned application, use Finder's Open context action and follow the macOS security prompt. Only bypass the warning if you obtained the installer directly from this project's official GitHub release.
+ReleaseNotesUrl: https://github.com/Cliff-Lee/melodex/releases/tag/v0.7.29
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

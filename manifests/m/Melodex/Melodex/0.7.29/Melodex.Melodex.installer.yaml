@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Melodex.Melodex
+PackageVersion: 0.7.29
+InstallerType: inno
+Scope: machine
+ProductCode: '{9F4DD1D7-5318-4A74-91FB-3EE43A8D6407}_is1'
+ReleaseDate: 2026-10-10
+AppsAndFeaturesEntries:
+- ProductCode: '{9F4DD1D7-5318-4A74-91FB-3EE43A8D6407}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Melodex'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Cliff-Lee/melodex/releases/download/v0.7.29/Melodex-Windows-x64-Setup.exe
+  InstallerSha256: 197CE25EF9C4BDB19D25C67F71275B0B395E7C4AE8C57462B19076D889BCBDB8
+ManifestType: installer
+ManifestVersion: 1.28.0
