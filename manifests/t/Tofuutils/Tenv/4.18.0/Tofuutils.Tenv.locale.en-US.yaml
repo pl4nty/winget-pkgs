@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tofuutils.Tenv
+PackageVersion: 4.18.0
+PackageLocale: en-US
+Publisher: Tofuutils
+PublisherUrl: https://tofuutils.github.io/tenv/
+PublisherSupportUrl: https://github.com/tofuutils/tenv/issues/new/choose
+PackageName: tenv
+PackageUrl: https://github.com/tofuutils/tenv
+License: Apache-2.0
+LicenseUrl: https://github.com/tofuutils/tenv/blob/v4.17.0/LICENSE
+Copyright: Tofuutils
+ShortDescription: OpenTofu, Terraform, Terragrunt, Terramate and Atmos version manager, written in Go
+Description: Tenv helps you install and switch versions of OpenTofu/Terraform, Terragrunt, and Atmos with simple commands.
+Moniker: tenv
+Tags:
+- atmos
+- cli
+- golang
+- opentofu
+- terraform
+- terragrunt
+- terramate
+ReleaseNotes: |-
+  Changelog
+  - 46b7e13 Merge pull request #704 from Dzhodddi/fix/url-transformer
+  - 3019dfd Merge pull request #706 from Rushikesh-purohit-0503/fix/zip-directory-entries
+  - a0feaae test(uncompress): use descriptive loop variable names
+  - 054d211 Merge pull request #687 from goul4rt/fix/archive-path-prefix
+  - b23b4a2 Merge pull request #705 from tofuutils/dependabot/github_actions/codecov/codecov-action-7.2.0
+  - 7549a7f refactor(uncompress): use filepath.IsLocal for archive path check
+  - 90de352 chore: add changelog for #706
+  - 2c7616e fix(zip): create directories for directory entries, add uncompress tests
+  - cd4edbf gh-actions: bump codecov/codecov-action from 7.1.1 to 7.2.0
+  - 1e5c750 fix(download): handle edge cases found in review
+  - 5edf0d3 fix(download): keep query strings and check host boundary in URL rewriting
+  - 8a929ed fix: CCI style bagde
+  - 23d64b3 fix(uncompress): reject archive paths escaping to a sibling directory
+ReleaseNotesUrl: https://github.com/tofuutils/tenv/releases/tag/v4.18.0
+InstallationNotes: |
+  If other Terraform/OpenTofu binaries appear earlier on PATH, they may shadow Tenv-managed shims. Uninstall those or adjust PATH so Tenv shims take precedence.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

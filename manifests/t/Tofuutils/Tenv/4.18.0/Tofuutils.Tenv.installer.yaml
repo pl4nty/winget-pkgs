@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tofuutils.Tenv
+PackageVersion: 4.18.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: atmos.exe
+  PortableCommandAlias: atmos
+- RelativeFilePath: tenv.exe
+  PortableCommandAlias: tenv
+- RelativeFilePath: terraform.exe
+  PortableCommandAlias: terraform
+- RelativeFilePath: terragrunt.exe
+  PortableCommandAlias: terragrunt
+- RelativeFilePath: terramate.exe
+  PortableCommandAlias: terramate
+- RelativeFilePath: tf.exe
+  PortableCommandAlias: tf
+- RelativeFilePath: tofu.exe
+  PortableCommandAlias: tofu
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Windows_i386.zip
+  InstallerSha256: C22A159BC48CBCB576F0D79DD61AF91345E3985AD13D85009F0261C7F66FA3C8
+- Architecture: x64
+  InstallerUrl: https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Windows_x86_64.zip
+  InstallerSha256: 937487D8D645AF3933B6AEABFA4B68F458DBA541FD104622799D090D2A40038F
+- Architecture: arm64
+  InstallerUrl: https://github.com/tofuutils/tenv/releases/download/v4.18.0/tenv_v4.18.0_Windows_arm64.zip
+  InstallerSha256: F481478E2C2C0FC0B66BEE2F2FECC319E106F3BF5D0880F56FF498E6A3F476F4
+ManifestType: installer
+ManifestVersion: 1.28.0
