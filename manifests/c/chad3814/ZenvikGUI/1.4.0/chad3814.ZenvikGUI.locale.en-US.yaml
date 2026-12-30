@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: chad3814.ZenvikGUI
+PackageVersion: 1.4.0
+PackageLocale: en-US
+Publisher: Chad Walker
+PublisherUrl: https://github.com/chad3814
+PublisherSupportUrl: https://github.com/chad3814/zenvik/issues
+Author: Chad Walker
+PackageName: Zenvik
+PackageUrl: https://github.com/chad3814/zenvik
+License: MIT, GPL-2.0 (bundled mkvmerge)
+LicenseUrl: https://github.com/chad3814/zenvik/blob/main/LICENSE
+ShortDescription: Desktop app to remux Blu-ray and DVD disc images to MKV
+Description: Zenvik is a desktop app that queues and remuxes unencrypted Blu-ray and DVD disc images to MKV. It bundles mkvmerge from MKVToolNix (GPLv2) and needs the Microsoft Edge WebView2 runtime, which Windows 11 includes.
+Tags:
+- bluray
+- dvd
+- mkv
+- mkvmerge
+- remux
+ReleaseNotes: |-
+  What's Changed
+  - winget-check: authenticate the winget update and fall back if it fails by @chad3814 in #4
+  - Read DVD images written with ISO 9660 alone (no UDF bridge) by @chad3814 in #5
+ReleaseNotesUrl: https://github.com/chad3814/zenvik/releases/tag/v1.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

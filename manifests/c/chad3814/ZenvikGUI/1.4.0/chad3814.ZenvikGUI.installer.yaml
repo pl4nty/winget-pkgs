@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: chad3814.ZenvikGUI
+PackageVersion: 1.4.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: zenvik-gui_1.4.0_windows_amd64\zenvik-gui.exe
+  PortableCommandAlias: zenvik-gui
+ReleaseDate: 2026-11-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/chad3814/zenvik/releases/download/v1.4.0/zenvik-gui_1.4.0_windows_amd64.zip
+  InstallerSha256: 3B581FAD5CC10351D550E8226376C7E7AC0F49DB473DA59C912C7F6F33FC2803
+ManifestType: installer
+ManifestVersion: 1.28.0
