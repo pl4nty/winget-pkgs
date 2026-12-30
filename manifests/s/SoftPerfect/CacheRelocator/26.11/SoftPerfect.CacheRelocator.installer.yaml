@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftPerfect.CacheRelocator
+PackageVersion: '26.11'
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-11-23
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: arm64\cacherelocator.exe
+  InstallerUrl: https://www.softperfect.com/download/freeware/cacherelocator_portable.zip
+  InstallerSha256: AF7376456641B8AE1AFC0A3B454B1E17116A8137C243253CDC96C9486E2DE3AF
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: x64\cacherelocator.exe
+  InstallerUrl: https://www.softperfect.com/download/freeware/cacherelocator_portable.zip
+  InstallerSha256: AF7376456641B8AE1AFC0A3B454B1E17116A8137C243253CDC96C9486E2DE3AF
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: arm64\cacherelocator.exe
+  InstallerUrl: https://www.softperfect.com/download/freeware/cacherelocator_portable.zip
+  InstallerSha256: AF7376456641B8AE1AFC0A3B454B1E17116A8137C243253CDC96C9486E2DE3AF
+ManifestType: installer
+ManifestVersion: 1.28.0
