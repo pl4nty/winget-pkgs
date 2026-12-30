@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: timemir.PagleCompanion
+PackageVersion: 0.3.2
+InstallerType: nullsoft
+Scope: user
+ProductCode: Pagle Companion
+ReleaseDate: 2026-11-10
+AppsAndFeaturesEntries:
+- ProductCode: Pagle Companion
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Pagle Companion'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/timemir/pagle-companion/releases/download/v0.3.2/Pagle.Companion_0.3.2_x64-setup.exe
+  InstallerSha256: 9930CAD087C2A134730981B9C9145D437B9B9B8E67833D90B287B4BD0D1C670B
+ManifestType: installer
+ManifestVersion: 1.28.0
