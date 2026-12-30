@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GlacierLens.Kattalog
+PackageVersion: 1.6.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: com.glacierlens.app
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- ProductCode: com.glacierlens.app
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/GlacierLens/Kattalog-releases/releases/download/v1.6.0/Kattalog-Setup-1.6.0.exe
+  InstallerSha256: 4073EC27C941B59FF9BBF6739E5C41ACA7A61968B53F9873D50C4BE207670E32
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Kattalog'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/GlacierLens/Kattalog-releases/releases/download/v1.6.0/Kattalog-Setup-1.6.0.exe
+  InstallerSha256: 4073EC27C941B59FF9BBF6739E5C41ACA7A61968B53F9873D50C4BE207670E32
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
