@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: 54145a.145watch
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: 145a
+PublisherUrl: https://github.com/54145a
+PublisherSupportUrl: https://github.com/54145a/145watch/issues
+PackageName: Watch
+PackageUrl: https://github.com/54145a/145watch
+License: GPL-3.0
+LicenseUrl: https://github.com/54145a/145watch/blob/HEAD/LICENSE
+ShortDescription: watch
+Tags:
+- procps
+- watch
+ReleaseNotes: 'Note: This release accidentally includes CompilerIdCXX.exe, a CMake compiler-detection probe that was swept up by an overly broad upload glob.'
+ReleaseNotesUrl: https://github.com/54145a/145watch/releases/tag/v1.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
