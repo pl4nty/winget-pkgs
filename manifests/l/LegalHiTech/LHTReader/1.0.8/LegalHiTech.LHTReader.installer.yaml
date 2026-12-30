@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LegalHiTech.LHTReader
+PackageVersion: 1.0.8
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+UpgradeBehavior: install
+FileExtensions:
+- bmp
+- doc
+- docx
+- jpeg
+- jpg
+- pdf
+- png
+- rtf
+- tif
+- tiff
+- webp
+ProductCode: '{91bd2782-afb9-4b8d-a1cf-4f493e005d7d}_is1'
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- ProductCode: '{91bd2782-afb9-4b8d-a1cf-4f493e005d7d}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://downloads.legalhitech.com/LHTReader_Win_Setup.exe
+  InstallerSha256: E0895FA50E6CF7B375F2AEF96ED492033DD07FBA25D8064E543DDAEF8CB3C719
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\LHT Reader'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://downloads.legalhitech.com/LHTReader_Win_Setup.exe
+  InstallerSha256: E0895FA50E6CF7B375F2AEF96ED492033DD07FBA25D8064E543DDAEF8CB3C719
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\LHT Reader'
+ManifestType: installer
+ManifestVersion: 1.28.0
