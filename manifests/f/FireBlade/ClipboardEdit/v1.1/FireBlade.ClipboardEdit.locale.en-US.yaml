@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: FireBlade.ClipboardEdit
+PackageVersion: v1.1
+PackageLocale: en-US
+Publisher: FireBlade
+PublisherUrl: https://github.com/FireBlade211
+PublisherSupportUrl: https://github.com/FireBlade211/ClipboardEdit/issues
+PackageName: ClipboardEdit
+PackageUrl: https://github.com/FireBlade211/ClipboardEdit
+License: MIT License
+LicenseUrl: https://github.com/FireBlade211/ClipboardEdit/blob/HEAD/LICENSE
+ShortDescription: A utility that allows you to view and edit the Windows clipboard.
+ReleaseNotes: |-
+  - Clipboard Snapshot format v2
+  - Bug fixes
+  - Improved documentation viewer
+ReleaseNotesUrl: https://github.com/FireBlade211/ClipboardEdit/releases/tag/v1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
