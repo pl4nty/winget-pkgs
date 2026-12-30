@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EsteemWorks.DynaTones
+PackageVersion: 0.6.1
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{A5553E1F-0B58-4C60-A11B-E013BB7F8CC9}_is1'
+ReleaseDate: 2026-11-15
+AppsAndFeaturesEntries:
+- Publisher: Leon Tüpker
+  ProductCode: '{A5553E1F-0B58-4C60-A11B-E013BB7F8CC9}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/esteemworks/DynaTones/releases/download/v0.6.1/DynaTones-Setup-0.6.1.exe
+  InstallerSha256: 1B9FEFC69C6BFD7442390F71C517C70990E75B7FD1DE8AC687CB94F182EEA3B2
+  InstallerSwitches:
+    Custom: /CURRENTUSER /MERGETASKS="!adminfeatures"
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\DynaTones'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/esteemworks/DynaTones/releases/download/v0.6.1/DynaTones-Setup-0.6.1.exe
+  InstallerSha256: 1B9FEFC69C6BFD7442390F71C517C70990E75B7FD1DE8AC687CB94F182EEA3B2
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\DynaTones'
+ManifestType: installer
+ManifestVersion: 1.28.0
