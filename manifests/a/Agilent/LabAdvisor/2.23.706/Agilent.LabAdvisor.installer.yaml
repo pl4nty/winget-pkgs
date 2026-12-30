@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Agilent.LabAdvisor
+PackageVersion: 2.23.706
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{E9BFB4DA-5F87-41FD-9FDB-1E60CF03DD9B}'
+ReleaseDate: 2026-10-30
+AppsAndFeaturesEntries:
+- ProductCode: '{E9BFB4DA-5F87-41FD-9FDB-1E60CF03DD9B}'
+  UpgradeCode: '{C921DF57-AA2E-47A3-B478-D19FFCDE3F38}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Agilent Technologies\Lab Advisor'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://update.pl29.agilent.com/files/la/2.23.706/AgilentLabAdvisor.msi
+  InstallerSha256: 80F04DCAC45E8845B73AE8987E757A2DABE0411C9D20099381B7434C59E60662
+ManifestType: installer
+ManifestVersion: 1.28.0
