@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Elinesoft.XTester
+PackageVersion: 1.0.0-rc.1
+PackageLocale: en-US
+Publisher: Elinesoft
+PublisherUrl: https://xtester.pw/
+PublisherSupportUrl: https://github.com/79231232393/XTester-releases/issues
+PackageName: XTester Studio
+PackageUrl: https://xtester.pw/
+License: Freeware
+ShortDescription: Desktop cryptocurrency trading strategy simulator and backtester with an AI strategy builder.
+Description: |-
+  XTester Studio is a Windows desktop application for designing, backtesting and simulating
+  cryptocurrency trading strategies on historical market data from major exchanges.
+  Includes a C# strategy editor with IntelliSense, an AI-assisted strategy builder,
+  interactive charts, portfolio statistics and automatic updates.
+Moniker: xtester
+Tags:
+- backtesting
+- cryptocurrency
+- simulator
+- strategy
+- trading
+ReleaseNotes: |-
+  XTester Studio 1.0.0 RC1
+  Download · What's new · Справка
+  Install RC1 once to receive signed engine patches for this build. Studio shows a badge on the gear when a patch is available. You can install it, ask for a reminder, or turn on automatic installation. The latest patch includes the earlier fixes. Studio keeps the previous working engine for recovery.
+  - Convert MetaTrader strategies with additional checks for candle indexing and compare the results with the original strategy.
+  - Place manual orders across charts on the same simulation timeline and step through a session at your own pace.
+  - Explore Moscow Exchange shares and bonds and review calculations in rubles.
+  - Investigate unusual price reactions and false breakouts in the Lab.
+  - Sign in with a ChatGPT subscription for Studio chat. Strategy generation and conversion require a compatible engine provider.
+  If you are upgrading from Preview 3, install the full RC1 package for your system first. Check the installed version in About.
+
+  Packages
+  Windows x64 setup and portable ZIP, Apple Silicon and Intel Mac DMG and ZIP, Linux x64 DEB, RPM and tar.gz. The macOS builds are signed locally (ad hoc) without Apple notarization. macOS may display an unidentified developer warning.
+  SHA-256 checksums · MCP tools
+  Built from commit 5260c88f5bcf90281d8018f8c65502dce6702985.
+ReleaseNotesUrl: https://github.com/79231232393/XTester-releases/releases/tag/v1.0.0-rc.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
