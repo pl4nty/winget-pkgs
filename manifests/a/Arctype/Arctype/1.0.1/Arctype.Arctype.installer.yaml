@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Arctype.Arctype
+PackageVersion: 1.0.1
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: 9e34f072-be25-582b-8d76-598a732e69b1
+ReleaseDate: 2023-02-24
+AppsAndFeaturesEntries:
+- ProductCode: 9e34f072-be25-582b-8d76-598a732e69b1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\arctype'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://arctype-downloads.s3-us-west-2.amazonaws.com/updates/Arctype-1.0.1.exe
+  InstallerSha256: 4E5C31C41C21CFF3A10CD3203A32129668B11303AD0E56C2B1AB435D662F0945
+ManifestType: installer
+ManifestVersion: 1.28.0
