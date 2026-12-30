@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AndreaAzzarello.Baton
+PackageVersion: 1.5.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{27469723-AE14-4420-B2B4-189B8BE709AB}_is1'
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- ProductCode: '{27469723-AE14-4420-B2B4-189B8BE709AB}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Baton'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/AndreaAzzarello/baton/releases/download/v1.5.1/Baton-Setup-1.5.1.exe
+  InstallerSha256: 70B07681BD46BD02132E6C29B6EE46E63E78005B5D5B86DBDC7FDFB819EE2298
+ManifestType: installer
+ManifestVersion: 1.28.0
