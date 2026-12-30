@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Paryx.RobloxManager
+PackageVersion: 2.10.2
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Silent: /s
+ProductCode: Roblox Manager
+ReleaseDate: 2026-12-20
+AppsAndFeaturesEntries:
+- Publisher: Paryx Labs
+  ProductCode: Roblox Manager
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Roblox Manager'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Paryx-games/roblox-manager/releases/download/v2.10.2/roblox-manager-v2.10.2-windows-x64-setup.exe
+  InstallerSha256: 5429E95B40545D6CE20EFE0427C0E1C8489F1461457F64BBE8AE106D5291DA2B
+ManifestType: installer
+ManifestVersion: 1.28.0
