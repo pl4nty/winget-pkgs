@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Maretron.N2KAnalyzer
+PackageVersion: 3.4.2.5
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2010.x86
+    MinimumVersion: 10.0.40219
+ProductCode: Maretron N2KAnalyzer_is1
+ReleaseDate: 2026-06-24
+AppsAndFeaturesEntries:
+- DisplayName: Maretron N2KAnalyzer 3.4.2.5
+  Publisher: Teledyne Technologies, Inc.
+  ProductCode: Maretron N2KAnalyzer_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Maretron N2KAnalyzer'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.maretron.com/files/N2KAnalyzer_3.4.2.5.exe
+  InstallerSha256: 1ADCAFF890B34440C2B814A29CBA40DCDD3BC961B85BC37B31FDED11FA55BF7A
+ManifestType: installer
+ManifestVersion: 1.28.0
