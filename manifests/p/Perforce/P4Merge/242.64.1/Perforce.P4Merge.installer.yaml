@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Perforce.P4Merge
+PackageVersion: 242.64.1
+MinimumOSVersion: 10.0.0.0
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Custom: REMOVEAPPS=P4ADMIN P4V P4
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- DisplayName: P4 Apps
+  ProductCode: '{DDD6FE93-7FC3-4504-B569-C6D20FD281FF}'
+  UpgradeCode: '{AE554B2A-CA7C-4DA4-8A4E-BC6085DFACE4}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdist2.perforce.com/perforce/r26.4/bin.ntx64/p4vinst64.exe
+  InstallerSha256: 70A06C55487F6158BFE04AB78AB31BEC7F6BE05D8C3EB2345F90F3A732F8165C
+ManifestType: installer
+ManifestVersion: 1.28.0
