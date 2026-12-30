@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Vromans.ChordPro
+PackageVersion: 6.111.1.1
+PackageLocale: en-US
+Publisher: ChordPro.ORG
+PublisherUrl: https://www.chordpro.org/
+PublisherSupportUrl: https://github.com/ChordPro/chordpro/issues
+Author: Johan Vromans and Adam Monsen
+PackageName: ChordPro
+PackageUrl: https://github.com/ChordPro/chordpro
+License: GNU General Public License
+LicenseUrl: https://github.com/ChordPro/chordpro/blob/HEAD/LICENSE
+CopyrightUrl: https://raw.githubusercontent.com/ChordPro/chordpro/master/LICENSE
+ShortDescription: ChordPro creates elegant, stafless lead sheets for musicians needing only chords and lyrics. It processes plain text input in ChordPro format and it is a rewrite of the old though still popular Chord/Chordii programs.
+Moniker: chordpro
+Tags:
+- chord
+- lead
+- lyrics
+- names
+- sheets
+- songbook
+ReleaseNotes: |-
+  ───────┬──────────┬───────────
+  Version│Date      │Description
+  ───────┼──────────┼───────────
+  6.111.0│2026-12-13│Release
+  ───────┼──────────┼───────────
+  6.111.1│2026-12-16│Bugfixes
+  ───────┴──────────┴───────────
+  This is a bug fix release.
+  Known Issues
+  - The first HTML preview may occasionally say that it cannot open the preview file. Just try again.
+  - (Linux only) The built-in PDF preview may sometimes look garbeled. In the preview window, change 'Page Width' to 'Page Fit' to fix it.
+  - When switching columns in a song, some images produced by delegates (e.g. ABC) may come out too small. You can avoid this by adding {columns:1} at the end of your song.
+
+  Bug Fixes
+  - Fix crash with some ABC songs. Packaged ChordPro only.
+  - Fix for macOS ARM missing Font::TTF modules.
+
+  Social and support
+  User community for feedback and help.
+  Please use the issue tracker for bugs reports.
+ReleaseNotesUrl: https://github.com/ChordPro/chordpro/releases/tag/R6.111.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
