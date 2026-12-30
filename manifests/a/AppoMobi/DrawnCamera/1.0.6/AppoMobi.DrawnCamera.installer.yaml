@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AppoMobi.DrawnCamera
+PackageVersion: 1.0.6
+MinimumOSVersion: 10.0.22000.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{B8D3F4C1-6A2E-4F0B-9C7D-2E5A1D3F8B64}_is1'
+ReleaseDate: 2026-11-14
+AppsAndFeaturesEntries:
+- ProductCode: '{B8D3F4C1-6A2E-4F0B-9C7D-2E5A1D3F8B64}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\DrawnCamera'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://get.drawncamera.com/DrawnCamera-1.0.6-Setup.exe
+  InstallerSha256: EA3AB779B975D4EB305D0C6A3E08D830630CC6F96F991B90F835FD9F8A231A6E
+ManifestType: installer
+ManifestVersion: 1.28.0
