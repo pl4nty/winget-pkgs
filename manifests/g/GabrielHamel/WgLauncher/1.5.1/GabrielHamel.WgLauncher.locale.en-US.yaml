@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GabrielHamel.WgLauncher
+PackageVersion: 1.5.1
+PackageLocale: en-US
+Publisher: Gabriel Hamel
+PublisherUrl: https://github.com/gabrielhamel
+PublisherSupportUrl: https://github.com/gabrielhamel/wg-launcher/issues
+PackageName: wg-launcher
+PackageUrl: https://github.com/gabrielhamel/wg-launcher
+License: MIT
+LicenseUrl: https://github.com/gabrielhamel/wg-launcher/blob/main/crates/wg-launcher-cli/LICENSE
+ShortDescription: Command-line launcher for Wargaming game assets
+Description: Discover, download, install, and update Wargaming game assets. Player login and launching the game are outside its scope.
+Tags:
+- cli
+- launcher
+- wargaming
+ReleaseNotes: |-
+  Install wg-launcher-cli 1.5.1
+
+  Install prebuilt binaries via shell script
+  curl --proto '=https' --tlsv1.2 -LsSf https://github.com/gabrielhamel/wg-launcher/releases/download/1.5.1/wg-launcher-cli-installer.sh | sh
+
+  Install prebuilt binaries via powershell script
+  powershell -ExecutionPolicy Bypass -c "irm https://github.com/gabrielhamel/wg-launcher/releases/download/1.5.1/wg-launcher-cli-installer.ps1 | iex"
+
+  Install prebuilt binaries via Homebrew
+  brew install gabrielhamel/tap/wg-launcher
+
+  Download wg-launcher-cli 1.5.1
+  ────────────────────────────────────────────────────┬───────────────────┬─────────────
+  File                                                │Platform           │Checksum
+  ────────────────────────────────────────────────────┼───────────────────┼─────────────
+  wg-launcher-cli-aarch64-apple-darwin.tar.gz         │Apple Silicon macOS│checksum
+  ────────────────────────────────────────────────────┼───────────────────┼─────────────
+  wg-launcher-cli-x86_64-apple-darwin.tar.gz          │Intel macOS        │checksum
+  ────────────────────────────────────────────────────┼───────────────────┼─────────────
+  wg-launcher-cli-x86_64-pc-windows-msvc.zip          │x64 Windows        │checksum
+  ────────────────────────────────────────────────────┼───────────────────┼─────────────
+  wg-launcher-cli-x86_64-unknown-linux-gnu.tar.gz     │x64 Linux          │checksum
+  ────────────────────────────────────────────────────┴───────────────────┴─────────────
+ReleaseNotesUrl: https://github.com/gabrielhamel/wg-launcher/releases/tag/1.5.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
