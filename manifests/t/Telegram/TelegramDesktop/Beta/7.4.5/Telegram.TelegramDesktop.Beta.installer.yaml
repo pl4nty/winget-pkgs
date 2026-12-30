@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Telegram.TelegramDesktop.Beta
+PackageVersion: 7.4.5
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- tg
+ProductCode: '{53F49750-6209-4FBF-9CA8-7A333C87D1ED}_is1'
+ReleaseDate: 2026-11-19
+AppsAndFeaturesEntries:
+- DisplayName: Telegram Desktop
+  ProductCode: '{53F49750-6209-4FBF-9CA8-7A333C87D1ED}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%AppData%\Telegram Desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.5/td-setup-win-x64-7.4.5-beta.exe
+  InstallerSha256: BAFF3D76DB48BE823A303FF5D8AE1B5F8DCFB8AEEF9E82D8164EECCE170C2E55
+ManifestType: installer
+ManifestVersion: 1.28.0
