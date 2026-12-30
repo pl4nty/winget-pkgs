@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EaseUS.TodoPCTrans
+PackageVersion: 14.2.4
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: EaseUS Todo PCTrans_is1
+ReleaseDate: 2026-07-16
+AppsAndFeaturesEntries:
+- ProductCode: EaseUS Todo PCTrans_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EaseUS\EaseUS Todo PCTrans'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d1.easeus.com/pctrans/free/pct14.2.4_free.exe
+  InstallerSha256: D5183D9773D9E85371D856B5834E5041B3F19533FCA3CED65E9EE9270FAD8B5C
+ManifestType: installer
+ManifestVersion: 1.28.0
