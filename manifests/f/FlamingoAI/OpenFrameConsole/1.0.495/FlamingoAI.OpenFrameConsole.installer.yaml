@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FlamingoAI.OpenFrameConsole
+PackageVersion: 1.0.495
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Protocols:
+- openframe-console
+ProductCode: OpenFrame Console
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: OpenFrame Console
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\OpenFrame Console'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.495/OpenFrame-Console_1.0.495_x64-setup.exe
+  InstallerSha256: 0ADC0C98B4B69F3564873884A48D7AF34170CB94CC362B4C9FD9D773856F5038
+- Architecture: arm64
+  InstallerUrl: https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.495/OpenFrame-Console_1.0.495_arm64-setup.exe
+  InstallerSha256: 848276F1463898A8317FE70C5EA8D4237392AD7A11E470EA5E441775839E01DE
+ManifestType: installer
+ManifestVersion: 1.28.0
