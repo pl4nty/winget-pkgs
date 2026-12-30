@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Authpass.Authpass
+PackageVersion: 1.9.14_2385
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{5083967D-6871-4C02-9015-ACF70795300F}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{5083967D-6871-4C02-9015-ACF70795300F}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/authpass/authpass/releases/download/v1.9.14/AuthPass-setup-1.9.14_2385.exe
+  InstallerSha256: 046CF754D9AE6806B14101C567C6A66874804417EEFBFD751B88123B13A2FA50
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\AuthPass'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/authpass/authpass/releases/download/v1.9.14/AuthPass-setup-1.9.14_2385.exe
+  InstallerSha256: 046CF754D9AE6806B14101C567C6A66874804417EEFBFD751B88123B13A2FA50
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\AuthPass'
+ManifestType: installer
+ManifestVersion: 1.28.0

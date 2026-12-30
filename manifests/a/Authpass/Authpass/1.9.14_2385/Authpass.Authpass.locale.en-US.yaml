@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Authpass.Authpass
+PackageVersion: 1.9.14_2385
+PackageLocale: en-US
+Publisher: CodeUX.design e.U.
+PublisherUrl: https://authpass.app/
+PublisherSupportUrl: https://github.com/authpass/authpass/issues
+Author: CodeUX.design e.U.
+PackageName: AuthPass
+PackageUrl: https://github.com/authpass/authpass
+License: GPL-3.0
+LicenseUrl: https://github.com/authpass/authpass/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2007 Free Software Foundation, Inc.
+CopyrightUrl: https://raw.githubusercontent.com/authpass/authpass/master/LICENSE
+ShortDescription: Free and Open Source password manager for Android, iOS, MacOS, Linux and Windows. Compatible with KeePass.
+Moniker: authpass
+Tags:
+- authpass
+- kdbx
+- keepass
+- password
+ReleaseNotes: |-
+  AuthPass 1.9.14 improves how the app handles unsaved changes and fills passwords. This release brings the direct downloads up to date with the vault and sync fixes in 1.9.13.
+  - Discarding edits leaves the saved entry intact. Renaming a protected field keeps its value hidden.
+  - Refreshing a cached vault preserves drafts. If someone deletes an entry on another device, you can still copy your edits.
+  - The password generator respects your character selection, and copying a one-time code works after editing an entry.
+  - On Android, AutoFill checks the requesting app or browser and asks before filling an unverified destination.
+  Mac users need macOS 13 Ventura or later. The ZIP supports both Intel and Apple silicon.
+  Full changelog
+ReleaseNotesUrl: https://github.com/authpass/authpass/releases/tag/v1.9.14
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
