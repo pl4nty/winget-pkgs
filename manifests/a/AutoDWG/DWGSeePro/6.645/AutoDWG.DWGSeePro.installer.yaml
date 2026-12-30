@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AutoDWG.DWGSeePro
+PackageVersion: '6.645'
+InstallerType: msi
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- dwf
+- dwg
+- dxf
+ProductCode: '{3BDC6D47-4F70-43EE-A73B-C4740656B665}'
+ReleaseDate: 2026-10-15
+AppsAndFeaturesEntries:
+- DisplayName: DWGSee Pro 2027
+  ProductCode: '{3BDC6D47-4F70-43EE-A73B-C4740656B665}'
+  UpgradeCode: '{24E979A9-3E3A-4561-B4BE-42E523ED7F28}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\AutoDWG\DWGSee Pro 2027'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.autodwg.com/DWGSeePro2027.msi
+  InstallerSha256: 70EEAC585C6D2C8D6626D7CBC1798A28A9F57034ECD9BCBDB6A0C7C5570380D0
+ManifestType: installer
+ManifestVersion: 1.28.0
