@@ -1,0 +1,155 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MarcScheffer.HelmBoySynthesizer
+PackageVersion: 1.1.2
+PackageLocale: en-US
+Publisher: Marc Scheffer
+PublisherUrl: https://github.com/Hans45
+PublisherSupportUrl: https://github.com/Hans45/HelmBoy_Public/issues
+PackageName: HelmBoy Synthesizer
+PackageUrl: https://github.com/Hans45/HelmBoy_Public
+License: GPL v3
+LicenseUrl: https://github.com/Hans45/HelmBoy_Public/blob/HEAD/LICENSE
+ShortDescription: A substractive open source synthesizer running as a standalone app or as a VST3 / LV2 plugin.
+ReleaseNotes: |-
+  - Expanded modulation destinations to include tempo divisions and synchronization
+    modes for frequency controls, plus retrigger modes for LFOs and the step
+    sequencer. Discrete mode selections are rounded before routing so modulation
+    can select each available mode. Added polyphonic Legato modulation support.
+  - Improved modulation feedback across controls: destination highlighting is
+    consistent for switches and buttons, modulated buttons show a translucent
+    green active-state overlay, and tempo/retrigger selectors display their
+    effective modulated modes. Corrected modulation meter sizing and scaling for
+    frequency controls, and fixed the doubled right edge on section switches.
+  - Updated the volume context menu to list its active modulation routes and
+    allow individual or complete disconnection.
+  - Implemented host tail reporting (21.4) from atomic parameter snapshots and
+    relevant modulation flags, with a documented -100 dB release/effect model,
+    retained previous finite estimates and explicit non-decaying cases. VST3
+    receives its verified infinite-tail convention; other wrappers use a safe
+    finite sample-count ceiling. DSP behavior, parameters and latency are unchanged.
+    Added formula and plugin snapshot tests. Conservative reports may extend
+    automatic exports. The project owner confirms successful Windows compilation
+    and Windows standalone tests (2026-11-04). Automated tests, other platforms
+    and host/render validation remain unconfirmed.
+  - Implemented the JUCE host reset contract (21.3): serialized plugin reset
+    immediately retires voices, clears arp scheduling and effect tails, and
+    cancels an active patch fade without changing parameters, routes, preset
+    identity or queued automation. Existing processors and voice reserves are
+    reused; arp velocity storage now retains its allocation during reset.
+    Keyboard events are invalidated immediately with message-thread cleanup.
+    Overlapping audio callbacks use a pending boundary reset without waiting.
+    Added focused host reset tests. The project owner confirms successful Windows
+    compilation and standalone tests (2026-11-04). Automated HostResetTests,
+    allocation checks, other platforms and plugin/host lifecycle validation remain
+    unconfirmed; standalone tests do not validate the host reset callback itself.
+  - Implemented automation notification improvements (21.2): stable parameter
+    names, thread-local feedback guards, atomic snapshot reads and prepared
+    explicit queue producers for host changes. Per-control sequences prevent
+    stale packets from reverting newer values; atomic overflow retains the last
+    host value, with intermediate updates coalesced only on saturation/contention.
+    GUI delivery and Undo/Redo bookkeeping stay outside host callbacks. Added
+    focused notification/concurrency tests. The project owner confirms successful
+    Windows compilation and Windows standalone behaviour tests (2026-11-04).
+    Owner-supplied CTest output also confirms 50/50 consecutive notification-test
+    passes in Windows Release, with zero failures and 10.40 s total wall time.
+    Plugin/host validation, other platforms and runtime allocation/contention
+    measurements remain unconfirmed; test-process time is not audio callback
+    latency or a whole-engine real-time safety guarantee.
+  - Corrected host parameter text conversion (21.1): format the supplied
+    normalized value without reading DSP state, expose declared units and
+    existing choice labels, and invert the display transforms on text entry.
+    Invalid text returns the normalized default; valid values are clamped and
+    stepped without changing automation mappings or parameter definitions.
+    Numeric entry shares metadata-only conversions with the GUI. Added focused
+    parameter-text tests. The project owner confirms successful compilation and
+    tests for 21.1 (2026-11-04); the platform, host and test matrix was not specified.
+  - Removed the unused legacy mopo comb/all-pass reverb, its helper sources and
+    build switch. Reverb now always uses JUCE, retaining the existing JUCE
+    parameter mappings, stereo handling, wet/dry mix and reset behaviour.
+    Replaced the legacy-only test with a JUCE-reference comparison across sample
+    rates, block sizes, control changes and reset. Build and runtime validation
+    of this removal remain pending owner verification.
+  - Completed section 2 (Patch Switching) with an effect reset transition for
+    Init and patch changes: a 10 ms output fade-out, effect-state reset at a
+    silent block boundary, then a 10 ms fade-in. The reset targets the active
+    chorus, delay, DC filters, reverb and limiter through the existing engine
+    and processor reset hooks. The project owner confirms successful Windows
+    compilation and behavioural tests for Init and patch changes (2026-11-04).
+  - Simplified standalone startup (section 17): removed exponential startup
+    retries and the forced watchdog while retaining peer/audio-device checks,
+    saved-device fallback and callback lifetime protections. GUI failures are
+    reported without closing the application; headless failures exit cleanly.
+    The project owner reports successful runtime validation, including device
+    fallback, slow initialization and shutdown during startup (2026-11-04).
+  - Added a fixed 256-step linear Undo/Redo history for UI parameter edits. Each
+    completed gesture stores the parameter index and its start/end values;
+    composite controls aggregate changes per parameter. Undo/Redo availability
+    follows the history cursor, new edits discard the redo tail, and history is
+    cleared when a patch is loaded or Init is restored. Replay uses the existing
+    parameter and host-notification path; history bookkeeping stays outside the
+    audio thread. Added focused tests for ordering, boundaries, redo truncation,
+    reset and capacity.
+  - Replaced the patch selector's Save, Export and Browse labels with embedded
+    SVG icons, and added Save As, Undo and Redo controls plus an Edit state icon.
+    Save confirms before overwriting the active patch; Save As reuses the existing
+    save dialog. The six actions span the existing selector width with adaptive
+    equal button widths and unchanged bar height. Undo/Redo controls reflect the
+    section 14 history state.
+  - Added oscillator, Sub and LFO phase controls from -180° to +180°, the
+    SuperSaw oscillator waveform, and the Smooth Random LFO waveform. Waveform
+    previews now reflect phase and use the same random-waveform model as the DSP.
+  - Added Init reset and A/B comparison controls. Each A/B slot stores its own
+    synthesizer parameter snapshot and modulation routes; Init restores defaults
+    for the active slot without changing the other slot.
+  - Added Mod Envelopes 2–4 as DAHDSR modulation sources with the existing
+    envelope editing and routing behaviour. Reorganised the envelope layout and
+    added defaults for the 18 new parameters to all 1,322 tracked presets.
+  - Added a continuous Noise Color control spanning Brown, Pink, White, Blue and
+    Violet noise, with smoothed spectral transitions and an exact neutral default
+    that preserves legacy noise output. Integrated modulation and automation,
+    updated all 1,322 bundled patches, documented the model and added spectral and
+    neutral-compatibility tests.
+  - Extended synchronized LFO divisions from 64/1 through 1/128. Existing LFO
+    divisions retain their ordering and are remapped in bundled presets and
+    migrated when loading older presets; the normalized host-automation mapping
+    change was explicitly accepted.
+  - Added a modulatable and automatable Delay LP Cutoff with a fully-open default
+    that preserves the legacy delay path. A cascaded fourth-order Butterworth
+    low-pass filters the delay tap and feedback path, with coefficient smoothing
+    over 10 ms; focused tests cover open-path equivalence, attenuation, dry signal
+    preservation and cutoff/sample-rate stability.
+  - Expanded bank export to multiple selected folders and presets while retaining
+    hierarchy. Import supports .helm, .helmboy, .helmbank and
+    .helmBoyBank; legacy conversion reuses active defaults and metadata rules,
+    while versioned migrations remain centralized in LoadSave::prepareState.
+    Focused tests cover conversion, deterministic export, conflicts, unsafe paths
+    and export/import round trips.
+  - Added modulation-aware waveform target feedback and effective waveform
+    previews for Osc, Sub and LFO selectors. Target geometry follows the
+    selector's rows and coordinate system while preserving Osc/Sub rounding and
+    LFO truncation. The user confirmed compilation and standalone/VST3 usage
+    tests for this feature.
+  - Separated oscillator and LFO waveform selector families, label tables and
+    shape generation, with explicit family-specific mappings. Added Saw Möbius
+    for oscillator and Sub using y = sin(2*pi*phi + m*sin(4*pi*phi)), where
+    m = 2*phi - 1, through a band-limited lookup. Its selector and viewer use
+    matching phase and phase-stretch behavior, and waveform-selection modulation
+    uses the existing path. Existing waveform indices and raw preset values are
+    preserved; extending the oscillator range changes normalized host-automation
+    mapping. The user confirmed compilation and tests.
+  - Replaced the modulation-source bitmap with directly drawn JUCE CPU circles.
+    The filled disk reflects whether the source has active routes, the outline
+    uses the established modulation color, and the central symbol and interactions
+    are preserved. The user confirmed compilation and tests.
+  - Envelope and filter-envelope displays now show the effective modulated
+    contour while retaining the base contour and live position marker. The
+    filter response graph follows effective cutoff and resonance, and the formant
+    pad shows its effective position using thread-safe telemetry at 30 Hz.
+  - Enabled bipolar modulation for eligible destinations and updated 46 legacy
+    Poly LFO destination aliases in 43 presets without changing their modulation
+    amounts.
+ReleaseNotesUrl: https://github.com/Hans45/HelmBoy_Public/releases/tag/v1.1.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
