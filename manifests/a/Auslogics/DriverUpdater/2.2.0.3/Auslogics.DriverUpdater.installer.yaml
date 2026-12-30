@@ -1,9 +1,8 @@
-# Created with komac v2.16.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.DriverUpdater
-PackageVersion: 2.1.0.0
-InstallerLocale: en-US
+PackageVersion: 2.2.0.3
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -12,7 +11,7 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: '{23BB1B18-3537-48F7-BEF7-42BC65DBF993}_is1'
-ReleaseDate: 2025-12-08
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
 - Publisher: Auslogics Labs Pty Ltd
   ProductCode: '{23BB1B18-3537-48F7-BEF7-42BC65DBF993}_is1'
@@ -22,6 +21,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloads.auslogics.com/en/driver-updater/auslogics-driver-updater-setup.exe
-  InstallerSha256: 8F3D629618AA21A23ACBFE4640D8FFDC96B5D6E3240849F8F5EC47018F2E2F76
+  InstallerSha256: 4D169004DD2EFECFD8D6FE68B1D7FC148B29D48CA576BCD6A3838A1E880B8481
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
