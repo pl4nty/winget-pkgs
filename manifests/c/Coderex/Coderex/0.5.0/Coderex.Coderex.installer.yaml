@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Coderex.Coderex
+PackageVersion: 0.5.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{8C0B1E2D-4F7A-4B7E-9C3D-5A6E7F8091A2}_is1'
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: '{8C0B1E2D-4F7A-4B7E-9C3D-5A6E7F8091A2}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Coderex'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://releases.coderex.com/0.5.0/Coderex-0.5.0-Setup.exe
+  InstallerSha256: 2C1A3A4747D4CFDDCFA9627D2EE0D2B5BB751E8CEF6080950CBF6ACFE0A7E6A0
+ManifestType: installer
+ManifestVersion: 1.28.0
