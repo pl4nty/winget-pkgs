@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Natdal.Natdal
+PackageVersion: 0.806.0
+PackageLocale: en-US
+Publisher: Natdal
+PublisherUrl: https://natdal.app/
+PublisherSupportUrl: https://github.com/natdal-works/natdal-releases/issues
+PrivacyUrl: https://natdal.app/legal/natdal/privacy/
+PackageName: natdal
+PackageUrl: https://natdal.app/
+License: Proprietary
+LicenseUrl: https://natdal.app/legal/natdal/terms/
+ShortDescription: Your natdal account and apps, in the tray.
+Description: One tray app that signs this PC into your natdal account and turns natdal's small apps on and off.
+Moniker: natdal
+Tags:
+- natdal
+- tray
+ReleaseNotes: |-
+  natdal 0.806.0
+  Record a meeting's sound with one key, send recordings to another computer, and receive from your phone.
+
+  Before you update
+  Computers on 0.790.0 and later share with each other. A computer on an older version does not: update it.
+  If your security software asks whether natdal-net.exe may use the network, allow it: that is the
+  program that shares between your devices.
+  This version changes the key natdal checks its updates with. Take it first: a version before it cannot
+  update straight to a later one.
+
+  New
+  - Record the sound alone. Alt+Shift+M (Option+Shift+M), or Record sound on the first screen, records
+    your microphone and the computer's sound, without the screen. The same key stops and saves an M4A file.
+    macOS 15 or later on a Mac.
+  - Send a recording on. When a recording ends, a small card sends the file to another of your computers.
+  - Files between your own computers arrive at once. Nobody has to press Accept on the other one. What
+    an AI agent sends is still asked first.
+  - Ready for natdal on your phone. This computer can take text, pictures and files from the phone app,
+    which is still being made. Receive from my phone in the clipboard settings turns it off.
+
+  Removed
+  - Dictation. Your recordings and settings of other features are not touched; the speech models it
+    downloaded are deleted.
+
+  Fixed
+  - The settings and shortcuts windows come to the front when the search box opens them.
+  - F and R work again in a capture after one that ended with Ctrl+C or Ctrl+S.
+  - Picking a window for a capture no longer stops at an invisible window lying over it.
+  - A menu of the app in front no longer opens after the search box closes.
+  - The eraser in presentation mode takes a line also when moved fast.
+  - "Record keys" listens at once, and the folder for captures can go back to the usual one.
+  - On a Mac, keys in the settings are named as on its keyboard.
+  - Pause sharing closes the links to your other devices. Before, they still showed this computer as
+    connected.
+  - Status lines are in Korean when natdal is.
+  - Windows: uninstalling after an update leaves no old program files behind.
+
+  Install
+  - Windows 10/11 (x64): natdal_0.806.0_x64-setup.exe. Not code-signed yet: Windows SmartScreen
+    shows a warning — choose More info → Run anyway.
+  - macOS 11+ (Apple silicon): natdal_0.806.0_aarch64.dmg, signed and notarized.
+ReleaseNotesUrl: https://github.com/natdal-works/natdal-releases/releases/tag/v0.806.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

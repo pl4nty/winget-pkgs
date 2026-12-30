@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Natdal.Natdal
+PackageVersion: 0.806.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: natdal
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: natdal
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\natdal'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/natdal-works/natdal-releases/releases/download/v0.806.0/natdal_0.806.0_x64-setup.exe
+  InstallerSha256: C8D10D641D29D5674396C641B9BAEC71CC9220CF0C001D5EC44B5A720584A8C5
+ManifestType: installer
+ManifestVersion: 1.28.0
