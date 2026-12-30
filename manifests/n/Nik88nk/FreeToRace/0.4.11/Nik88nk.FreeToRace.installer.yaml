@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nik88nk.FreeToRace
+PackageVersion: 0.4.11
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: '{0B5C5BA2-3FA6-43A8-9009-6E86EE4FD219}_is1'
+ReleaseDate: 2026-10-30
+AppsAndFeaturesEntries:
+- ProductCode: '{0B5C5BA2-3FA6-43A8-9009-6E86EE4FD219}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\FreeToRace'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Nik88nk/freetorace/releases/download/v0.4.11/FreeToRace-Setup.exe
+  InstallerSha256: 0A8EAF9BFE0367A61C935F3D1EE8FB4DDD0209D79333D6552268A6FC2B282463
+ManifestType: installer
+ManifestVersion: 1.28.0
