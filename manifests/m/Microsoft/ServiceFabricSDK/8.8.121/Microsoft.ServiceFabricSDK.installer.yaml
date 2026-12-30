@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.ServiceFabricSDK
+PackageVersion: 8.8.121
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet /qn
+  Custom: /norestart
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.ServiceFabricRuntime
+    MinimumVersion: 11.3.475.1
+ProductCode: '{9E63E569-CE4F-4798-85B7-262ADF0CA292}'
+ReleaseDate: 2026-09-02
+AppsAndFeaturesEntries:
+- DisplayVersion: 8.8.121.1
+  ProductCode: '{9E63E569-CE4F-4798-85B7-262ADF0CA292}'
+  UpgradeCode: '{47294815-2B47-4AB5-B37E-6BECE57E8A03}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.microsoft.com/download/b/8/a/b8a2fb98-0ec1-41e5-be98-9d8b5abf7856/MicrosoftServiceFabricSDK.8.8.121.msi
+  InstallerSha256: BD4570D6EE25AB99D111C5E83118CF1241A1360D410B3172E9470F05F8A0F598
+ManifestType: installer
+ManifestVersion: 1.28.0
