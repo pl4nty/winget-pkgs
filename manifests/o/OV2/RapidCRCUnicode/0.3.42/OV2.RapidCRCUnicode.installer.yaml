@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OV2.RapidCRCUnicode
+PackageVersion: 0.3.42
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-08-08
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.ov2.eu/programs/rapidcrc-unicode/RapidCRC-Setup-0.3.42.msi
+  InstallerSha256: 8C8B7226E82F649380BCCEB74EE3119523C8CF912CDCF92CA57A17070BFDC37E
+  ProductCode: '{3C253701-5AE4-4679-9C58-359593A7A7A2}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{3C253701-5AE4-4679-9C58-359593A7A7A2}'
+    UpgradeCode: '{F23F7724-AC87-4B4E-8F55-F908CCC0071A}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\RapidCRC'
+- Architecture: x64
+  InstallerUrl: https://dl.ov2.eu/programs/rapidcrc-unicode/RapidCRC-Setup-0.3.42-x64.msi
+  InstallerSha256: 0D863D957DA19FBDE0EE0E34DB106229305BFFA0CF515D9BBBD3C6066964E8B1
+  ProductCode: '{E09B6393-A87A-41FD-B598-8A7D880F88EF}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{E09B6393-A87A-41FD-B598-8A7D880F88EF}'
+    UpgradeCode: '{82B033AA-A311-40DC-BBF6-1544C2AE5480}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\RapidCRC'
+ManifestType: installer
+ManifestVersion: 1.28.0
