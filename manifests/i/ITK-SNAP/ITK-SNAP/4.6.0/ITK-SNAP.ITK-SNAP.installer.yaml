@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ITK-SNAP.ITK-SNAP
+PackageVersion: 4.6.0
+InstallerType: nullsoft
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: ITK-SNAP 4.6
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- Publisher: itksnap.org
+  ProductCode: ITK-SNAP 4.6
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ITK-SNAP 4.6'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/itk-snap/files/itk-snap/4.6.0/itksnap-4.6.0-windows-x64.exe/download
+  InstallerSha256: 2A9355B3142581F42944F85A696D327BEDE23A11B0F2424C36CAD2C284C57A97
+ManifestType: installer
+ManifestVersion: 1.28.0
