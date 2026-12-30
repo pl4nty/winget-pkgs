@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Flexense.DiskPulseEnterprise
+PackageVersion: 18.4.16
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Disk Pulse Enterprise
+ReleaseDate: 2026-11-10
+AppsAndFeaturesEntries:
+- ProductCode: Disk Pulse Enterprise
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.diskpulse.com/setups/diskpulseent_setup_v18.4.16.exe
+  InstallerSha256: 10E4AD3CD539BC0C8D43D2B36AE7B1C4A8B53752306C45B92C1E06838A7C2BA3
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Disk Pulse Enterprise'
+- Architecture: x64
+  InstallerUrl: https://www.diskpulse.com/setups_x64/diskpulseent_setup_v18.4.16_x64.exe
+  InstallerSha256: 3AB85E297D120E3E4FA61AA2DB2231FEE1D5CBF5816006415BD9A7573DC5D79E
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Disk Pulse Enterprise'
+ManifestType: installer
+ManifestVersion: 1.28.0
