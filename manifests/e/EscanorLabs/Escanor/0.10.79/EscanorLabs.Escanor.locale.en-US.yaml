@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EscanorLabs.Escanor
+PackageVersion: 0.10.79
+PackageLocale: en-US
+Publisher: Escanor Labs
+PublisherUrl: https://www.escanor.in/
+PublisherSupportUrl: https://www.escanor.in/support
+PrivacyUrl: https://www.escanor.in/privacy
+Author: Escanor Labs
+PackageName: Escanor
+PackageUrl: https://www.escanor.in/download
+License: Proprietary
+LicenseUrl: https://www.escanor.in/terms
+Copyright: Copyright (c) 2026 Escanor Labs
+ShortDescription: Desktop assistant for developers that watches your apps and helps fix what breaks.
+Description: |-
+  Escanor keeps your apps up. When a build or deploy breaks, it tells you what broke and why. After you approve, it fixes the problem on GitHub, Vercel, Netlify, Render or Google Cloud Run, checks the fix and shows you the proof.
+  It runs on the AI you already use: your own Claude Code or Codex on this computer, or your own AI key. A code editor and terminal are in the same window, and your chats follow you between this computer and the Escanor phone app.
+Moniker: escanor
+Tags:
+- ai
+- assistant
+- developer-tools
+- devops
+- monitoring
+- terminal
+ReleaseNotes: |-
+  Research, study, teaching and clients on your computer
+  - Research: lab notebook, folders, saved searches, followed papers, grants, data, tasks and reviews.
+  - Study and teaching: quizzes, share decks and notes, course calendar import, attendance and marks.
+  - Clients: log hours, make invoices and see whether each client's sites and computers are up.
+  - New: company Rooms, plus a Just me page for reminders and subscriptions.
+  - Downloaded Word, PDF and zip files now open correctly.
+  Escanor Desktop for Linux (AppImage, .deb), Windows (.exe) and macOS (.dmg, .zip; Apple silicon and Intel). Not yet signed with a certificate: Windows shows SmartScreen (More info > Run anyway) and macOS blocks the first open (System Settings > Privacy & Security > Open Anyway). Tested on Linux and Windows; not yet tested on a Mac.
+ReleaseNotesUrl: https://github.com/escanorlabs-source/escanor-releases/releases/tag/desktop-v0.10.79
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
