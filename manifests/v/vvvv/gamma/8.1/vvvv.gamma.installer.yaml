@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: vvvv.gamma
+PackageVersion: '8.1'
+InstallerType: inno
+Scope: machine
+InstallerSwitches:
+  Silent: /VERYSILENT
+  SilentWithProgress: /SILENT
+UpgradeBehavior: uninstallPrevious
+FileExtensions:
+- vl
+ProductCode: vvvv_gamma_8.1-win-x64_is1
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: vvvv_gamma_8.1-win-x64_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\vvvv\vvvv_gamma_8.1-win-x64'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://teamcity.vvvv.org/guestAuth/app/rest/builds/id:40646/artifacts/content/vvvv_gamma_8.1-win-x64_setup.exe
+  InstallerSha256: 9471CA0AC9ED65965FD1EA08C0DE6CC7426FAC8A5E89DCA71ED56DD9B451398E
+ManifestType: installer
+ManifestVersion: 1.28.0
