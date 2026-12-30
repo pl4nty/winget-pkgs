@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: smolmachines.smolvm
+PackageVersion: 1.46.5
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: smolvm-1.46.5-windows-x86_64\smolvm.exe
+Commands:
+- smolvm
+ReleaseDate: 2026-12-30
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/smol-machines/smolvm/releases/download/v1.46.5/smolvm-1.46.5-windows-x86_64.zip
+  InstallerSha256: EB50B221782CE68597582AD12FEE8E2EE6145309617668E507113974BAD6E185
+ManifestType: installer
+ManifestVersion: 1.28.0
