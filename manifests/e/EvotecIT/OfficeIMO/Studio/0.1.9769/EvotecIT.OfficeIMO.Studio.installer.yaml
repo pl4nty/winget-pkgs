@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EvotecIT.OfficeIMO.Studio
+PackageVersion: 0.1.9769
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ReleaseDate: 2026-12-27
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Evotec\OfficeIMO Studio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/EvotecIT/OfficeIMO/releases/download/Studio-v0.1.9769/OfficeIMO-Studio-0.1.9769-win-x64.msi
+  InstallerSha256: 3AF6CBF274F0724E917B45E359483FE84484A62F57FF37AEEAE10EE9897C44A4
+  ProductCode: '{6E5E5803-FB11-422F-A797-4EFF8F7315B3}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{6E5E5803-FB11-422F-A797-4EFF8F7315B3}'
+    UpgradeCode: '{C54BB967-362B-48C3-937E-CCBCDD1EA390}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/EvotecIT/OfficeIMO/releases/download/Studio-v0.1.9769/OfficeIMO-Studio-0.1.9769-win-arm64.msi
+  InstallerSha256: BBB67931BE9760917932B67E2F077978C7BCA9F44045307D368954B1C42150C3
+  ProductCode: '{40CAB3AC-CB41-43B3-9798-61E2FC9515F0}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{40CAB3AC-CB41-43B3-9798-61E2FC9515F0}'
+    UpgradeCode: '{C54BB967-362B-48C3-937E-CCBCDD1EA390}'
+ManifestType: installer
+ManifestVersion: 1.28.0

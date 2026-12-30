@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EvotecIT.OfficeIMO.Studio
+PackageVersion: 0.1.9769
+PackageLocale: en-US
+Publisher: Evotec
+PublisherUrl: https://evotec.xyz/
+PublisherSupportUrl: https://github.com/EvotecIT/OfficeIMO/issues
+PackageName: OfficeIMO Studio
+PackageUrl: https://officeimo.com/studio/
+License: MIT
+LicenseUrl: https://github.com/EvotecIT/OfficeIMO/blob/master/LICENSE
+ShortDescription: Desktop workspace for reading, editing, and converting documents locally.
+Moniker: officeimo-studio
+Tags:
+- documents
+- office
+- pdf
+ReleaseNotes: |-
+  OfficeIMO Studio 0.1.9769 for Windows and Linux. This release uses the same source as OfficeIMO-v4.1.0. Its release notes list the changes, including those in Studio.
+  - Windows x64 and Arm64: signed MSI installers and portable ZIPs. Windows files are signed by Evotec and timestamped.
+  - Linux x64 and Arm64: Debian packages and portable ZIPs.
+  The packages include .NET. Installing, starting, upgrading and removing were checked on both processors.
+  Studio guide
+ReleaseNotesUrl: https://github.com/EvotecIT/OfficeIMO/releases/tag/Studio-v0.1.9769
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
