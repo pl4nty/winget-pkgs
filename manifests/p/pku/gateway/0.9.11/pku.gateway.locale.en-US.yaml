@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: pku.gateway
+PackageVersion: 0.9.11
+PackageLocale: en-US
+Publisher: CCPKU
+Author: Peking University
+PackageName: PKU_Gateway
+PackageUrl: https://its.pku.edu.cn/download_ipgwclient.jsp
+License: copyright (c) Peking University
+ShortDescription: PKU Gateway is a free app that allows users in the campus of Peking University to easily access the campus network. It is developed and maintained by Computer Center of Peking University.
+Moniker: beijingdaxuewangguan
+Tags:
+- beidawangguan
+- edu
+- education
+- electron
+- netportal
+- network
+- peking-university
+- pku
+- vue
+ReleaseNotesUrl: https://its.pku.edu.cn/download_ipgwclient.jsp
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
