@@ -1,0 +1,137 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: nuetzliches.devstack
+PackageVersion: 0.62.0
+PackageLocale: en-US
+Publisher: nuetzliches
+PublisherUrl: https://github.com/nuetzliches
+PublisherSupportUrl: https://github.com/nuetzliches/devstack/issues
+PrivacyUrl: https://github.com/nuetzliches/devstack/blob/main/PRIVACY.md
+PackageName: devstack
+PackageUrl: https://github.com/nuetzliches/devstack
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/nuetzliches/devstack/blob/main/LICENSE-MIT
+ShortDescription: Local development orchestrator for a whole stack, its worktrees and its containers
+Description: |-
+  devstack runs a repository's whole stack on a developer machine: native
+  services, their Compose infrastructure and every git worktree beside it,
+  each from a build that compiled and passed its health check, so the running
+  stack never breaks on a broken save. One CLI, one dashboard in the browser
+  and one MCP server for coding agents; lanes can run on a team's server.
+Moniker: devstack
+Tags:
+- cli
+- compose
+- developer-tools
+- docker
+- git-worktree
+- mcp
+- orchestrator
+ReleaseNotes: |-
+  A pool's admin can make an MCP upstream exclusive: devstack mcp then tells
+  the agent to use only its tools for that service, not a duplicate from
+  another server or connector. A skill's tool hooks learn when a sub-agent
+  starts and ends, and get the session's token count, read on this machine.
+  devstack has a privacy policy. Fixed: the placement preview holds the need
+  the stack file declares, as the lease does; down and up build a changed
+  build definition, and a change that was not built yet; a save while a lane's
+  dev server prepares its start reaches it; a stopped lane closes its kept
+  connections, so another lane on its port is reached; a stopped command step
+  checks that its whole process tree is gone; a build after a failed one no
+  longer publishes outputs of an old source.
+  Added
+  - A privacy policy, PRIVACY.md: what devstack keeps on the
+    machine, every network connection it makes (the release check, a pool, its
+    telemetry, public links, the services a pool's administrator names), who
+    receives what and how to switch it off. The winget manifest names it as
+    PrivacyUrl.
+  - Two events for a skill's tool hooks, subagent-start and subagent-stop
+    (#752; ADR-0094,
+    addendum 2026-12-22): Claude Code's and Codex's SubagentStart and
+    SubagentStop, so an upstream learns when a sub-agent runs, also one that
+    works in the background after the answer that started it. The tool gets
+    the sub-agent's id and type besides the usual fields; nothing reaches the
+    agent. A hub before 0.62.0 skips these hooks and keeps the skill's others.
+  - A tool hook at the end of an answer, of a session or of a sub-agent gets
+    the token count (#744): the session's from its start, with Claude Code its
+    sub-agents' included (at a sub-agent's end that sub-agent's alone), as the
+    tags the session review writes (tokens-in:<n>, tokens-out:<n>, …,
+    tokens-out@<model>:<n>). devstack reads the transcript on this machine
+    and sends only the counts, never the transcript or a path; a session that
+    ends without its review still reports what it used. PRIVACY.md says what
+    such a hook sends.
+  - A pool's admin can make an MCP upstream exclusive (devstack pool upstreams add … --exclusive, or the checkbox on the pool's upstreams
+    page): the pool reaches that service only through devstack. For each such
+    upstream a member accepted, devstack mcp tells the agent in its
+    instructions to use its <prefix>__ tools only, never the same service's
+    tools from another MCP server or a connector (not even as a fallback), to
+    tell the user once per session which one is duplicated, and to remove an
+    entry it can edit only after the user agrees. The MCP upstreams page and
+    devstack doctor say so under a local duplicate. Off by default; a change
+    of the entry without the switch turns it off (#741).
+
+  Fixed
+  - A command's exec step that is stopped (its timeout, or a cancel) now
+    checks that its whole process tree is gone (#751). On Windows, the step's
+    descendants are noted before its job is ended; one that outlived it, or
+    one still in the job, is ended by itself, and the message says so: "…, and
+    was stopped with its 6 processes; 2 of them had outlived its job and were
+    ended by the process tree: node.exe (pid 4711), …", or that one could not
+    be ended and still runs. The command's log says the same for a cancel;
+    their command lines go to the daemon's diagnostic log only
+    (command_step_stopped), and not to an agent that reads it
+    (diagnostics). The case in #751, where a step's Playwright
+    workers kept running after its timeout, is not reproduced yet: in every
+    attempt the job ended the whole tree.
+  - The placement preview holds the floor the stack file declares (#731).
+    Once the pool had measured a repository's runs, devstack pool placement,
+    the MCP placement and the dashboard ranked by the measured need alone,
+    while the lease raised it to [lanes.need] or the profile's need (CPUs,
+    memory, disk): a node could be shown as able to take a lane its lease then
+    refused. The coordinator's GET /v1/placement takes floor_cpus,
+    floor_memory and floor_disk and applies them as the lease does; the
+    CLI, the MCP and the hub send the declared need. A coordinator before
+    0.62.0 ignores them and previews as before (GPUs were held already).
+  - A save made while a lane's dev server prepares its start reaches it (#736).
+    A start from the lane's copy syncs the copy, runs prepare (npm ci, a
+    minute for a large tree) and only then starts the process; a change that
+    reached the worktree in that time was left out of the copy, and nothing
+    brought it there later: the dev server served the code of before until the
+    next save or a restart, on a node as well as here. A start under way now
+    takes changes into the copy from its sync on, as a running dev server does.
+  - A stopped lane lets go of the HTTP connections its proxy had accepted.
+    They stayed open and answered 503 (devstack: `web` is stopped), so a
+    browser that kept its connection to the lane's port was still refused
+    after another lane took that port, while devstack status showed the
+    service healthy and a new connection (curl) got 200. Closing a proxy
+    now closes its kept connections; a request in flight is answered first,
+    with Connection: close.
+  - A changed build definition (build, output, cwd, prepare, watch)
+    is built after down and up. The first start after a daemon start runs
+    the build last promoted (ADR-0016) and makes a candidate only for files
+    that changed since the last daemon synced the tree; with the files as they
+    were, a static service kept serving the output of its old build command,
+    healthy, until a restart. devstack now keeps which state of the tree the
+    running build was chosen for, and a start on another one builds it as a
+    candidate (not yet active: building … in devstack status, then switched
+    in). That holds too for a change that down caught before its build was
+    done, which was forgotten until the next save. A build you went back to
+    with rollback stays. With hold_if_changed, such a candidate waits for
+    devstack promote: whether a schema input is among the changes is not
+    known then.
+  - A build that failed after one of its sources changed while it ran no longer
+    leaves an incremental build tool with outputs of the old source: the next
+    build could publish them under its new id, as one after a discarded build
+    could before 0.61.0.
+  Full changelog: https://github.com/nuetzliches/devstack/blob/v0.62.0/CHANGELOG.md
+ReleaseNotesUrl: https://github.com/nuetzliches/devstack/releases/tag/v0.62.0
+InstallationNotes: |-
+  `devstack doctor` checks the machine; `devstack init` drafts a devstack.toml
+  in a repository, `devstack up` starts it. `devstack update` updates through
+  winget.
+Documentations:
+- DocumentLabel: Stack file reference
+  DocumentUrl: https://github.com/nuetzliches/devstack/blob/main/docs/stack-file.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

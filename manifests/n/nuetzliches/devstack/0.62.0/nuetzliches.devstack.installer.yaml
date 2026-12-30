@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: nuetzliches.devstack
+PackageVersion: 0.62.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: devstack.exe
+  PortableCommandAlias: devstack
+Commands:
+- devstack
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nuetzliches/devstack/releases/download/v0.62.0/devstack-x86_64-pc-windows-msvc.zip
+  InstallerSha256: EC47C74A3DDA1441FB15C68F8CCB50D6265A780763D57754BB13E61BF0256369
+ManifestType: installer
+ManifestVersion: 1.28.0
