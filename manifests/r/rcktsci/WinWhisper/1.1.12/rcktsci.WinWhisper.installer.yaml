@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rcktsci.WinWhisper
+PackageVersion: 1.1.12
+InstallerType: portable
+Commands:
+- WinWhisper
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rcktsci/WinWhisper/releases/download/v1.1.12/WinWhisper.exe
+  InstallerSha256: D50FF31D461CA5691B5559E652F365243FCD818CD3E20E4B533085BC98577168
+ManifestType: installer
+ManifestVersion: 1.28.0

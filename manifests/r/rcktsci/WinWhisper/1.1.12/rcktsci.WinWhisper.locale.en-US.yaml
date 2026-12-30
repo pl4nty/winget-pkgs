@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rcktsci.WinWhisper
+PackageVersion: 1.1.12
+PackageLocale: en-US
+Publisher: rcktsci
+PublisherUrl: https://github.com/rcktsci
+PublisherSupportUrl: https://github.com/rcktsci/WinWhisper/issues
+PrivacyUrl: https://github.com/rcktsci/WinWhisper/blob/main/PRIVACY.md
+PackageName: WinWhisper
+PackageUrl: https://github.com/rcktsci/WinWhisper
+License: MIT
+LicenseUrl: https://github.com/rcktsci/WinWhisper/blob/main/LICENSE
+ShortDescription: Voice typing into any Windows input field through an OpenAI-compatible Whisper endpoint
+Description: Tray app for Windows 10/11. Press the hotkey, speak, and the recognised text is typed into whatever field has focus - browser, editor, terminal, messenger. Recognition goes through any OpenAI-compatible Whisper endpoint. One 2.8 MB exe, static MFC, no installer and no dependencies.
+Moniker: winwhisper
+Tags:
+- dictation
+- speech-to-text
+- tray
+- voice
+- whisper
+ReleaseNotes: |-
+  WinWhisper 1.1.12
+  Главное в релизе — детектор пауз переработан по реальным записям микрофона и Debug-журналам.
+
+  Детектор пауз (VAD)
+  - Шумовой пол больше не уползает к тихому голосу. Раньше каждый кадр громче пола подтягивал его вверх, и порог открытия догонял вашу же тихую речь: приходилось говорить всё громче, вплоть до крика. Теперь пол падает к тихим кадрам, растёт только на устойчивом апериодичном шуме (вентилятор, дыхание, наводка) и не поднимается на голосе.
+  - 50 Гц notch + ФВЧ 80 Гц применяются ко всему потоку, и к отправляемому в Whisper аудио. В ваших записях сетевая наводка была громче самого голоса (в 8 из 10 сегментов) — теперь она удаляется до отправки. Debug-полная запись по-прежнему сохраняет сырьё для сравнения.
+  - Кадр ровно 20 мс независимо от размера колбэков WASAPI (раньше реальность была ~10 мс, и все окна подтверждения работали вдвое быстрее, чем задумано).
+  - Порог открытия снижен под реальный уровень тихой речи (absFloorRms 0.001): тихие фразы, которые раньше вообще не открывали запись, теперь распознаются.
+  - Апериодичные кадры продлевают речь не дольше ~300 мс. Короткие согласные не считаются паузой, а длинное дыхание/шум больше не держит фразу открытой.
+  - Устойчивый шум поднимает пол, поэтому фантомные фразы от гула и вентилятора не появляются, а пауза закрывается сама.
+  - Pre-roll 500 мс, хвост до 200 мс, срез по maxSegment без дубля слов на стыке.
+  - В selftest добавлены сценарии: тихая речь с гулом и хвостовым /s/, НЧ-апериодичный шум в паузе.
+
+  Поздние ответы после клавиши
+  - После любой клавиши (раньше это не работало) распознанный хвост больше не вставляется в поле: он копируется в буфер обмена с уведомлением. Ошибки и пустые ответы пишутся в журнал. Хоткей и ESC работают как раньше.
+
+  Прочее
+  - Панель не скрывается таймером ошибки во время активной диктовки (раньше окно пропадало, а запись продолжалась с одним синим значком в трее).
+  - Prompt-контекст только для сегментов >= 1.7 с, чтобы один неверный обрывок не размножался в следующих запросах.
+  - Защита от выдумок: порог 3.5 слов/с для коротких сегментов, 5.5 для длинных (быстрая русская речь больше не отбрасывается как галлюцинация).
+
+  Debug-сборка
+  - Пишет полный поток микрофона (16 кГц mono WAV) и каждый отправленный сегмент в %APPDATA%\WinWhisper\debug — от появления панели до её исчезновения. Файлового I/O на аудио-потоке нет: PCM копится в памяти и сохраняется при скрытии панели.
+
+  Проверки
+  - --selftest --offline: PASS (Debug и Release).
+  - Прогон --inject на реальных Debug-записях: длинные сессии распознаются связно, тихие фразы не теряются.
+ReleaseNotesUrl: https://github.com/rcktsci/WinWhisper/releases/tag/v1.1.12
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
