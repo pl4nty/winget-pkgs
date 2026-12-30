@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YouCoded.YouCoded
+PackageVersion: 1.3.6
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: f1faeb4c-0674-5ee2-9115-c3a00916a1e6
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- Publisher: itsdestin
+  ProductCode: f1faeb4c-0674-5ee2-9115-c3a00916a1e6
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\youcoded'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/itsdestin/youcoded/releases/download/v1.3.6/YouCoded-Installer-1.3.6.exe
+  InstallerSha256: 84186CAFBF48A1FA13AFF4AA2E7C7BAC934C95110F3789CD4D8D401B34DFD6FB
+ManifestType: installer
+ManifestVersion: 1.28.0
