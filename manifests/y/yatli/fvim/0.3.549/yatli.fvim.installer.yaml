@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: yatli.fvim
+PackageVersion: 0.3.549
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: FVim.exe
+  PortableCommandAlias: fvim
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Neovim.Neovim
+ReleaseDate: 2024-03-24
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/yatli/fvim/releases/download/v0.3.549+ee4316c/fvim-win-x64-v0.3.548+g2e4087d-2-gee4316c.zip
+  InstallerSha256: 96BDAA15A7557DFC70B984777D15B05CAA25C1924847EA46BD7740F4FE4162C1
+- Architecture: arm64
+  InstallerUrl: https://github.com/yatli/fvim/releases/download/v0.3.549+ee4316c/fvim-win-arm64-v0.3.548+g2e4087d-2-gee4316c.zip
+  InstallerSha256: 2BC73D0D14A0D138A5A66FEAC15720C09E41FB5A813D9FE25453A6ADDE455D24
+ManifestType: installer
+ManifestVersion: 1.28.0
