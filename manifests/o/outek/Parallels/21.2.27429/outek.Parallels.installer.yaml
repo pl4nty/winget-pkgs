@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: outek.Parallels
+PackageVersion: 21.2.27429
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: TSClient.exe
+ReleaseDate: 2026-10-05
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.parallels.com/ras/v21/21.2.2.27429/RASClient_Basic-21.2.27429.zip
+  InstallerSha256: 14DF3F15D5A3EF5077BB9D1DD0BEB9F9FB02648D495F4F672CC84B2217CE1B1D
+- Architecture: x64
+  InstallerUrl: https://download.parallels.com/ras/v21/21.2.2.27429/RASClient_Basic-x64-21.2.27429.zip
+  InstallerSha256: EB1493DAC0EC8E2985E3DE5D5A6F04EFA0C3D87F5ABF3C20778BF890134A3F93
+- Architecture: arm64
+  InstallerUrl: https://download.parallels.com/ras/v21/21.2.2.27429/RASClient_Basic-ARM64-21.2.27429.zip
+  InstallerSha256: 2F0983BFA799655690CA92D1FD0CC698EBD523D96A0680436DF7CE1886E4C6DE
+ManifestType: installer
+ManifestVersion: 1.28.0
