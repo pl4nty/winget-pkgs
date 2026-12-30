@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YY.YYAnchor
+PackageVersion: 3.20.0.5632
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -silence
+  SilentWithProgress: -silence
+UpgradeBehavior: install
+ProductCode: YYAnchor
+ReleaseDate: 2026-11-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://yydl.yy.com/client/yyanchor/3.20.0.0/YYAnchorSetup_official-3.20.0.0.exe
+  InstallerSha256: CF5C6CDC3AE88A78BD5B5EB7B4C6FB8053B9BE3EC742ACA938E176BE8BE0D858
+ManifestType: installer
+ManifestVersion: 1.28.0

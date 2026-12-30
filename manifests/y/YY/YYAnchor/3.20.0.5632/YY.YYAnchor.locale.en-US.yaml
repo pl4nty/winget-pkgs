@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: YY.YYAnchor
+PackageVersion: 3.20.0.5632
+PackageLocale: en-US
+Publisher: 广州津虹网络传媒有限公司
+PublisherUrl: https://www.yy.com/
+PublisherSupportUrl: https://v.yy.com/userCourse.html
+PrivacyUrl: https://www.yy.com/web/duty/privacy.html
+Author: Guangzhou Jinhong Network Media Co., Ltd.
+PackageName: YYAnchor
+PackageUrl: https://v.yy.com/
+License: Freeware
+Copyright: Copyright - 2026 YY.com All right reserved
+ShortDescription: YY live streaming tool
+Tags:
+- broadcasting
+- live
+- live-streaming
+- livestreaming
+- screencasting
+- streaming
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
