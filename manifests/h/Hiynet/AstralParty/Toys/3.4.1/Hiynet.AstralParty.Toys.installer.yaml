@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hiynet.AstralParty.Toys
+PackageVersion: 3.4.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.8
+    MinimumVersion: 8.0.0
+ProductCode: '{8E9C6C61-5A60-4EF0-AD84-8F59E877A663}_is1'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: '{8E9C6C61-5A60-4EF0-AD84-8F59E877A663}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\AstralParty.Toys'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/higashitaniyume/AstralParty.Toys/releases/download/v3.4.1/AstralParty.Toys-v3.4.1-win-x64-framework-dependent-installer.exe
+  InstallerSha256: 736E93BB5643B068540A7DFC80E88A28017702A773079617D1A6917D2F715A25
+ManifestType: installer
+ManifestVersion: 1.28.0

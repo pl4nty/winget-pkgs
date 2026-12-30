@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Hiynet.AstralParty.Toys
+PackageVersion: 3.4.1
+PackageLocale: en-US
+Publisher: higashitaniyume
+PublisherUrl: https://github.com/higashitaniyume
+PublisherSupportUrl: https://github.com/higashitaniyume/AstralParty.Toys/issues
+Author: higashitaniyume
+PackageName: AstralParty.Toys
+PackageUrl: https://github.com/higashitaniyume/AstralParty.Toys
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/higashitaniyume/AstralParty.Toys/blob/master/LICENSE
+ShortDescription: Offline replay analyzer, skin manager, and mod manager for Astral Party.
+Description: Desktop companion tool for Astral Party featuring offline replay library and timeline analysis, character and card skin management, and CesiumLoader mod management.
+Moniker: astralparty-toys
+Tags:
+- astral-party
+- astralparty
+- game-utility
+- mod-manager
+- replay-analyzer
+- starengine
+ReleaseNotes: |-
+  快捷下载
+  > 国内高速下载：CNB 镜像（本版本） ｜ 全部版本
+  推荐（内置 .NET 8 运行时，开箱即用）
+  - Windows 安装包（推荐）：点这里下载
+  - Windows 便携压缩包：点这里下载
+  - Windows 单文件版：点这里下载
+  轻量版（需本机已安装 .NET 8 Desktop Runtime）
+  - Windows 安装包：点这里下载
+  - Windows 便携压缩包：点这里下载
+  - Windows 单文件版：点这里下载
+ReleaseNotesUrl: https://github.com/higashitaniyume/AstralParty.Toys/releases/tag/v3.4.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
