@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KingDasWinx.Dexo
+PackageVersion: 1.4.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: dexo.exe
+  PortableCommandAlias: dexo
+ReleaseDate: 2026-10-13
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/KingDasWinx/Dexo/releases/download/v1.4.3/dexo-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 57BF3363EF930D6CB725F2D1E305715EED667EE9C02A27E4182AC9C7005501B1
+ManifestType: installer
+ManifestVersion: 1.28.0
