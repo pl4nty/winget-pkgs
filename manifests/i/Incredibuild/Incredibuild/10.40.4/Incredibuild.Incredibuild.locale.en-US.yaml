@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Incredibuild.Incredibuild
+PackageVersion: 10.40.4
+PackageLocale: en-US
+Publisher: Incredibuild Software Ltd.
+PublisherUrl: https://www.incredibuild.com/
+PublisherSupportUrl: https://www.incredibuild.com/support
+PrivacyUrl: https://www.incredibuild.com/privacy-policy
+Author: Incredibuild Software Ltd.
+PackageName: Incredibuild
+PackageUrl: https://www.incredibuild.com/product/windows
+License: Proprietary
+LicenseUrl: https://www.incredibuild.com/eula
+Copyright: Copyright © 2001-2022 Incredibuild Software Ltd.
+CopyrightUrl: https://www.incredibuild.com/copyrights-notice
+ShortDescription: Incredibuild is a development acceleration platform that speeds up build times using caching and distributed processing, optimizing hardware and cloud resources.
+Moniker: incredibuild
+ReleaseNotesUrl: https://docs.incredibuild.com/windows/release-notes
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
