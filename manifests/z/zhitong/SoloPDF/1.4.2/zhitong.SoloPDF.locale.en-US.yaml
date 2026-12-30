@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: zhitong.SoloPDF
+PackageVersion: 1.4.2
+PackageLocale: en-US
+Publisher: zhitong
+PublisherUrl: https://github.com/zhitongblog
+PublisherSupportUrl: https://github.com/zhitongblog/solopdf/issues
+PrivacyUrl: https://solopdf.doaipm.com/privacy/
+PackageName: SoloPDF
+PackageUrl: https://solopdf.doaipm.com/
+License: MIT
+LicenseUrl: https://github.com/zhitongblog/solopdf/blob/main/LICENSE
+Copyright: Copyright (c) 2026 doaipm (Alex Lee)
+ShortDescription: Free, ad-free, local-first PDF reader & offline toolkit — highlights become Markdown notes
+Description: |-
+  SoloPDF is a free, open-source, local-first PDF reader and 20-tool offline document suite built with Tauri 2 + Vue 3 + Rust.
+  Every highlight, sticky note, and region snip is saved as a plain Markdown file (.annotations.md) next to your PDF — ready for SoloMD, Obsidian, VS Code, or Git.
+  Includes offline PP-OCRv4 OCR, scan auto-deskew & Sauvola binarization, visual pixel & blink comparison, math-to-LaTeX & table-to-Markdown snipping, 17-step batch pipelines, true content-stream redaction, and X.509 digital signature verification.
+Moniker: solopdf
+Tags:
+- annotations
+- ebook-reader
+- epub
+- markdown
+- ocr
+- pdf
+- pdf-reader
+- tauri
+ReleaseNotes: |-
+  SoloPDF v1.4.2 发布！
+  - Kindle 风格底部阅读进度条：PDF 视图底部新增 2.5px 纤细可点击进度条（适配 iOS 底部安全区），悬停显示页码与百分比，点击任意位置即可按比例快速跳页。
+  - 原生应用内评分引导（SKStoreReviewController）：仅在使用满 2 天且完成 ≥3 次有效批注后每版本轻提示一次系统评分框，不打扰阅读。
+  - App Store 元数据与多语言优化：完善 5 语关键词、副标题与次分类配置。
+ReleaseNotesUrl: https://github.com/zhitongblog/solopdf/releases/tag/v1.4.2
+Documentations:
+- DocumentLabel: Website
+  DocumentUrl: https://solopdf.doaipm.com/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
