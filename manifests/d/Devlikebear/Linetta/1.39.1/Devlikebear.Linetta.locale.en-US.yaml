@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Devlikebear.Linetta
+PackageVersion: 1.39.1
+PackageLocale: en-US
+Publisher: devlikebear
+PublisherUrl: https://github.com/devlikebear
+PublisherSupportUrl: https://github.com/devlikebear/linetta/issues
+PrivacyUrl: https://github.com/devlikebear/linetta/blob/v1.6.0/docs/privacy-policy.md
+Author: devlikebear
+PackageName: Linetta
+PackageUrl: https://github.com/devlikebear/linetta
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/devlikebear/linetta/blob/v1.6.0/LICENSE
+ShortDescription: Local-first desktop writing app for long-form fiction.
+Moniker: linetta
+Tags:
+- desktop
+- fiction
+- writing
+ReleaseNotes: |-
+  What's Changed
+  - fix: 종류를 빠뜨린 새 요소를 인물로 넘겨짚지 않는다 by @devlikebear in #487
+  - fix: 연결된 이름도 글자 수에 센다 by @devlikebear in #488
+  - chore: release v1.39.1 by @devlikebear in #489
+ReleaseNotesUrl: https://github.com/devlikebear/linetta/releases/tag/v1.39.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
