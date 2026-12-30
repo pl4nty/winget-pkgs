@@ -1,0 +1,141 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ACDSystems.ACDSee.Free
+PackageVersion: 2.7.0.1530
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /s /v"/qn /norestart" /v/qn /v/norestart
+  SilentWithProgress: /s /v"/qb /norestart" /v/qb /v/norestart
+  InstallLocation: /v"INSTALLDIR=""<INSTALLPATH>"""
+  Log: /v"/log ""<LOGPATH>"""
+  Custom: /clone_wait
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1150
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1201
+  ReturnResponse: diskFull
+- InstallerReturnCode: 1203
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1601
+  ReturnResponse: contactSupport
+- InstallerReturnCode: 1602
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1618
+  ReturnResponse: installInProgress
+- InstallerReturnCode: 1623
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1625
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1628
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1633
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1638
+  ReturnResponse: alreadyInstalled
+- InstallerReturnCode: 1639
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1640
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1641
+  ReturnResponse: rebootInitiated
+- InstallerReturnCode: 1643
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1644
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1649
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1650
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1654
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+UpgradeBehavior: install
+FileExtensions:
+- 3fr
+- 8bi
+- 8li
+- arw
+- avi
+- bmp
+- cr2
+- cr3
+- crw
+- cs1
+- dcr
+- dcs
+- dng
+- drf
+- dsc
+- dxf
+- emf
+- eps
+- erf
+- fff
+- gif
+- heic
+- heif
+- ico
+- iiq
+- j2k
+- jfi
+- jfif
+- jif
+- jpe
+- jpeg
+- jpg
+- jps
+- mef
+- mov
+- mp4
+- mpo
+- mrw
+- nef
+- nrw
+- orf
+- pef
+- pgm
+- png
+- ppm
+- ps
+- psb
+- psd
+- raf
+- raw
+- rif
+- rle
+- rw2
+- rwl
+- srf
+- srw
+- thm
+- tif
+- tiff
+- webp
+- wmf
+- x3f
+- xmp
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{3B8A463A-6802-4A24-AD7F-447E3434AD82}'
+ReleaseDate: 2026-06-24
+AppsAndFeaturesEntries:
+- ProductCode: '{3B8A463A-6802-4A24-AD7F-447E3434AD82}'
+  UpgradeCode: '{36DB4AA6-9942-46FA-89D1-5FFCFBE04696}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.acdsystems.com/acdsee-free/en/acdsee-free-win-x64.exe
+  InstallerSha256: 12BE1DB5807DBDE5AAF85ABED5B825B4496DDC2475554F696544725ED4679B27
+ManifestType: installer
+ManifestVersion: 1.28.0
