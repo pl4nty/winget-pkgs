@@ -1,0 +1,167 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Clovis500c.Legato
+PackageVersion: 1.3.113
+PackageLocale: en-US
+Publisher: Clovis500c
+PublisherUrl: https://github.com/Clovis500c
+PublisherSupportUrl: https://github.com/Clovis500c/legato/issues
+PrivacyUrl: https://clovis500c.github.io/legato/#privacy
+PackageName: Legato
+PackageUrl: https://clovis500c.github.io/legato/
+License: Source-available, free to use
+LicenseUrl: https://github.com/Clovis500c/legato/blob/master/LICENSE
+Copyright: Copyright (c) 2026 Clovis500c. All rights reserved.
+ShortDescription: One player for YouTube Music, Spotify, Apple Music and your files.
+Description: |-
+  Legato puts YouTube Music, Spotify, Apple Music and the files on your PC into one library and one player, with no account of its own.
+  Songs play in the official players (YouTube's own, the Spotify app) or, for your files and your own music server, in Legato's.
+  It keeps itself up to date between two songs.
+Moniker: legato
+Tags:
+- apple-music
+- lyrics
+- music
+- music-player
+- spotify
+- youtube-music
+ReleaseNotes: |-
+  What's Changed
+
+  Added
+  - A page says how many songs were never searched on YouTube, and Find full versions remembers the ones it missed by @Clovis500c
+  - A finished criterion or a picked playlist becomes a bubble in the search bar by @Clovis500c
+  - The search bar takes criteria such as in:playlist, artist: and year: by @Clovis500c
+  - The recap's profile shows five artists and the playlists played the most by @Clovis500c
+  - Add a pasted song link from any service by @claude
+  - Less text in Up next and Songs that fit (#86) by @Clovis500c
+  - Less text on Home, History and Stats (#78) by @Clovis500c
+  - A phone receives files into Download/Legato by @claude
+  - Pick where files from other devices land by @claude
+  - A .lmix that carries a local file's own audio by @claude
+  - Less text when sharing and in rooms (#70) by @Clovis500c
+  - The Search page comes back with its words by @Clovis500c
+  - Adaptive Sound's head start for YouTube songs by @claude
+  - Send picked songs' files to a paired device by @claude
+  - A song card's link names its Discord sender by @claude
+  - The ad blocker on the Privacy page, no Shield page by @claude
+  - Adaptive Sound starts a known local song on its own gain by @claude
+  - A Player page, the visualizer apart from sound processing by @claude
+  - Less text on the Accounts page (#67) by @Clovis500c
+  - Back in the app after Android ended it, page, scroll and queue as left by @Clovis500c
+  - A theme's code opens pages and runs the fixed actions by @claude
+  - A theme's code that covers Legato's logo loses its changes by @claude
+  - A theme's code adds its own parts beside the page by @claude
+  - A theme's code hears what plays, the lyrics, the page and the window by @claude
+  - A theme's own code restyles the app: its CSS, variables, classes and layout by @claude
+  - Less text on the Add music page (#56) by @Clovis500c
+  - Review a theme's code per PC, with a setting and a safe start by @claude
+  - Video or cover by itself on the phone, one tap to flip a song by @claude
+  - Pick your own music folders on the phone or its SD card by @claude
+  - A folder picked on the phone becomes its real path by @claude
+  - Find a pasted Spotify song link on YouTube, added only on a click by @Clovis500c
+  - Pace the loading mark on how long each wait usually lasts, and fade it out when the content comes by @Clovis500c
+  - Say on the recap that nothing impossible was found, and offer the Last.fm page on the picture by @Clovis500c
+  - The recap checks for plays a real history can't hold by @Clovis500c
+  - Say once that settings which couldn't be read won't keep changes by @Clovis500c
+  - Keep the A-B loop in the player's menu in Legato Lite, which has no Live Editor by @Clovis500c
+  - The loading mark also shows while a page waits for its data by @Clovis500c
+  - A page that is loading shows the mark filling itself like a liquid by @Clovis500c
+  - Move the A-B loop from the player's menu into the Live Editor panel by @Clovis500c
+  - Wait for Wi-Fi on a phone before copying, unless mobile data is allowed by @Clovis500c
+  - Keep a music server's playlist or album on the device by @Clovis500c
+  - A new launcher and notification icon on Android by @Clovis500c
+  - A new app icon on Windows, drawn for each small size by @Clovis500c
+  - The new logo in the app by @Clovis500c
+  - The empty search field says lyrics can be searched by @Clovis500c
+  - Local files' own lyrics are searchable without playing them by @Clovis500c
+  - A song's own lyrics are searchable once shown by @Clovis500c
+  - Keep a server's songs on the device, and serve the copy first by @Clovis500c
+  - Download a song's file from Subsonic and Jellyfin, with sizes by @Clovis500c
+  - A card on Home when a recap comes due by @Clovis500c
+  - The period's top song plays under the story, the queue given back at close by @Clovis500c
+  - A click pauses the story, and it waits while the window has lost focus by @Clovis500c
+  - Ask the output list again when a device is plugged in or out by @Clovis500c
+  - Cast a song of your music server, relayed by this PC by @Clovis500c
+  - Follow the speaker, with the time, its volume and the queue going on by @Clovis500c
+  - Spotify needs no app key any more: playlists come in through Exportify, and the app says so once by @Clovis500c
+  - A right-click menu on the recap story by @Clovis500c
+  - The recap story is everyone's, opened from a banner in Stats by @Clovis500c
+  - The recap story ends on a slide to take its cards away by @Clovis500c
+  - The biggest day, the days with music and the new artists ranked by @Clovis500c
+  - The Music and Downloads folders offered with their song counts by @Clovis500c
+  - The sleep timer shows where the player does by @Clovis500c
+  - Protect a shared playlist with a password by @Clovis500c
+  - Exportify's way in four pictures by @Clovis500c
+  - Turning Shuffle on draws the songs still to come again where the queue is no list of its own by @Clovis500c
+  - The export asks for the small .ltheme first and the plain .theme second by @Clovis500c
+  - A song merged into another keeps its resume point and audiobook speed by @Clovis500c
+  - Ask Android 17's local network permission as the user starts one by @Clovis500c
+  - Save a theme as a small .ltheme file, the plain one staying the default by @Clovis500c
+  - Say where each song was played from by @Clovis500c
+  - One Show menu for everything hidden by @Clovis500c
+  - One row for a song played several times in a row, with the count by @Clovis500c
+  - The authors and the full changelog in What's new, as links by @Clovis500c
+  - A colour aura for a playlist by @Clovis500c
+
+  Fixed
+  - A song not found a month ago is offered to Find full versions again by @Clovis500c
+  - A song change no longer closes the video it just opened by @Clovis500c
+  - The video window no longer stays as a black box over the app by @Clovis500c
+  - The icon refresh after an update no longer waits for Explorer by @Clovis500c
+  - An update refreshes Windows' icons, so the taskbar shows the new one by @Clovis500c
+  - The recap's playlist rows show the playlist's cover by @Clovis500c
+  - The A–B loop turns back on time with YouTube songs by @claude
+  - Every new YouTube song in the tray holds the page visible until it plays by @claude
+  - A phone skips to another upload at once, and blocks a video only for its owner's word by @claude
+  - A video waiting for data holds the bar, and pauses when the network is gone by @claude
+  - A scan keeps the songs and listens of your other PC's files, and each sync no longer shows a message by @claude
+  - Now Playing's words scroll in their row on a short window by @claude
+  - The Exportify guide's phone pictures fill their column by @claude
+  - A shorter Arabic Up next, so the side panel's tabs stay on one line by @claude
+  - Cut a long title at its end, not its beginning, right to left by @claude
+  - Scan QR codes in the page, without the native scanner that crashed by @claude
+  - Internet rooms meet despite clocks apart, through both relays (#55) by @Clovis500c
+  - Offer Remove from playlist however the playlist is sorted or searched, and from the player by @claude
+  - The header counts the songs its list shows, not the videos set aside by @Clovis500c
+  - A title ending only in bracketed tags no longer gives a wrong artist by @claude
+  - The unread-settings message no longer says they stay unkept until a restart by @Clovis500c
+  - Keep a looked-up Spotify song link for the session, so coming back asks nothing by @Clovis500c
+  - A search made from the player closes it and shows the results by @Clovis500c
+  - Say earlier and later in the A-B nudges, not words a player reads as skip by @Clovis500c
+  - Save nothing over a file that could not be read by @Clovis500c
+  - Keep what is held when the settings can't be read again by @Clovis500c
+  - One Escape leaves the search field when only its hint shows by @Clovis500c
+  - Show sizes of a gigabyte and more in GB by @Clovis500c
+  - Count only what Clear caches frees by @Clovis500c
+  - Forget a song's remembered lyrics once its file or server has none by @Clovis500c
+  - The watch page leaves dialogs, menus and the search list visible by @Clovis500c
+  - A day with music needs a listen by @Clovis500c
+  - The suggestions open above the video by @Clovis500c
+  - Songs, artists and streaks count listens only by @Clovis500c
+  - Every text sort follows the app's language by @Clovis500c
+  - The Now Playing title shrinks with a short window's height by @Clovis500c
+  - Read the last update old to new in right-to-left languages by @Clovis500c
+  - Keep the search hint's arrow keys in order in Arabic and Hebrew by @Clovis500c
+  - Keep karaoke's arrow keys in order in Arabic and Hebrew by @Clovis500c
+  - Stop Now Playing's cover and visualizer running over the seek bar by @Clovis500c
+  - Keep karaoke's timing offset reading left to right by @Clovis500c
+  - Lay picture-in-picture's sung line out in the song's own direction by @Clovis500c
+  - Open the language list upwards when there is no room under it by @Clovis500c
+  - Lay lyrics out in the song's own direction by @Clovis500c
+  - Keep a file extension's dot on its side in Arabic and Hebrew sentences by @Clovis500c
+  - Let the player's pages follow the text direction, media controls keep their sides by @Clovis500c
+  - Write dates and numbers in the app's language, not the system's by @Clovis500c
+  - Right-to-left languages mirror the whole layout, time axes and sliders kept as they are by @Clovis500c
+  - Forget a removed song's resume point and book speed by @Clovis500c
+  - A cast song ends on time even when the speaker says so late, and picking another speaker stops the first by @Clovis500c
+  - A radio group walked by arrows keeps a Tab stop with nothing picked by @Clovis500c
+  - A deleted playlist's plays keep its name by @Clovis500c
+  - Audiobooks give no recap by @Clovis500c
+  - A bare hour in the recap is written with its minutes by @Clovis500c
+  - An artist only skipped is not counted as heard, in Explorer or before the period by @Clovis500c
+  - An English recap writes hours as the system's English region does by @Clovis500c
+ReleaseNotesUrl: https://github.com/legato-app/legato/releases/tag/v1.3.113
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
