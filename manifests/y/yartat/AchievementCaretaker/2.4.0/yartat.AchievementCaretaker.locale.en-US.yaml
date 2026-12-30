@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: yartat.AchievementCaretaker
+PackageVersion: 2.4.0
+PackageLocale: en-US
+Publisher: Yaroslav V Tatarenko
+PublisherUrl: https://github.com/yartat
+PublisherSupportUrl: https://github.com/yartat/AchievementCaretaker/issues
+PrivacyUrl: https://github.com/yartat/AchievementCaretaker/blob/main/PRIVACY.md
+PackageName: Achievement Caretaker
+PackageUrl: https://github.com/yartat/AchievementCaretaker
+License: MIT and zlib
+LicenseUrl: https://github.com/yartat/AchievementCaretaker/blob/main/LICENSE.txt
+Copyright: Copyright (c) 2026 Yaroslav V Tatarenko
+ShortDescription: View and edit Steam achievements and statistics, and view Epic and GOG libraries and achievements.
+Description: 'Achievement Caretaker is a portable desktop tool for the achievements and statistics of your games. Steam: the library, and the achievement and statistics editor. Steam must be running and you must be logged in. Epic Games and GOG: your libraries and achievements. Epic is read-only; GOG achievements can be unlocked and locked.'
+Tags:
+- achievements
+- epic
+- games
+- gog
+- steam
+ReleaseNotes: |-
+  2.4.0 — 2026-12-28
+  A maintenance release: newer libraries, and the findings of a Semgrep scan. What the application does is unchanged.
+
+  Changed
+  - Updated libraries: Avalonia 12.1.4 to 12.2.2 and its WebView 12.1.1 to 12.1.2, gRPC 2.84.0 to 2.85.0,
+    Protobuf 3.36.2 to 3.37.1, Dapper 2.1.89 to 2.1.100.
+
+  Hardening
+  None of these could be reached by a user.
+  - The Ubisoft Connect spool is read only for a user id that is a GUID, which is how the launcher names it.
+  - The database upgrade no longer builds SQL text from a table name.
+  - Dependabot waits seven days before it proposes a new release of a GitHub Action.
+
+  Upgrading from 2.3.0
+  Install 2.4.0 over 2.3.0 as usual, with Achievement Caretaker closed. Settings, ratings, caches, saved libraries
+  and sign-ins in ~/.sac are kept.
+
+  Downloads
+  ────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────
+  If you are on           │Take
+  ────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────
+  64-bit Windows          │achievement-caretaker-2.4.0-win-x64-setup.exe to install, or …-win-x64-portable.zip to unzip and
+                          │run
+  ────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────
+  32-bit Windows          │…-win-x86-setup.exe or …-win-x86-portable.zip
+  ────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────
+  Debian or Ubuntu (amd64)│achievement-caretaker_2.4.0_amd64.deb, or from the APT repository (see the README)
+  ────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS (preview)         │achievement-caretaker-2.4.0-osx-x64.zip or …-osx-arm64.zip. Unsigned and untested on a Mac.
+  ────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows on Arm          │the x64 download
+  ────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────
+  Every download bundles the .NET runtime.
+
+  Verified
+  ────────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────
+  Check                                                                   │Result
+  ────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────
+  dotnet build on AnyCPU and x86 with warnings as errors                  │0 warnings, 0 errors
+  ────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────
+  dotnet test on Windows                                                  │all pass (a few skip off their operating system)
+  ────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────
+  Every window opened headless, light and dark, and the tile list scrolled│works
+  ────────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────
+
+  Not verified
+  - A live run against Steam and the stores after the library updates, including the sign-in page on the newer
+    WebView.
+  - The installer and the macOS app.
+ReleaseNotesUrl: https://github.com/yartat/AchievementCaretaker/releases/tag/v2.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
