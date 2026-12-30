@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JiroShimizu.Jw_cad
+PackageVersion: 10.4.0.0
+PackageLocale: ja-JP
+Publisher: Jw_cad
+PublisherUrl: https://www.jwcad.net/
+PackageName: Jw_cad
+License: Freeware
+LicenseUrl: https://www.jwcad.net/copyright.htm
+Copyright: Copyright (C)1997-2022 Jiro Shimizu & Yoshifumi Tanaka
+CopyrightUrl: https://www.jwcad.net/copyright.htm
+ShortDescription: 自由に線種をカスタマイズできる2次元汎用CADソフト。
+Moniker: jwcad
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
