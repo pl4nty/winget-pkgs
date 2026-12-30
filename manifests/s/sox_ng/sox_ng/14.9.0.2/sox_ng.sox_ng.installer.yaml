@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sox_ng.sox_ng
+PackageVersion: 14.9.0.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: sox_ng.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://codeberg.org/sox_ng/sox_ng/releases/download/sox_ng-14.9.0.2/sox_ng-14.9.0.2-win32-exe.zip
+  InstallerSha256: 67AD98ECBD4BB7F3FF4010B3485F5EDB7FCFF75B0794D95FF0C9F981045AF342
+- Architecture: x64
+  InstallerUrl: https://codeberg.org/sox_ng/sox_ng/releases/download/sox_ng-14.9.0.2/sox_ng-14.9.0.2-win64-exe.zip
+  InstallerSha256: 304794D61B268612BEA0FFF114815FF24491345E3F4A98A58743D21ADE3076FB
+ManifestType: installer
+ManifestVersion: 1.28.0
