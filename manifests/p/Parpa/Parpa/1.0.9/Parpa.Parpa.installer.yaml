@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Parpa.Parpa
+PackageVersion: 1.0.9
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{69656D3B-8A28-462D-9D42-35AD2663F018}_is1'
+ReleaseDate: 2026-11-19
+AppsAndFeaturesEntries:
+- ProductCode: '{69656D3B-8A28-462D-9D42-35AD2663F018}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Xzorez/Parpa/releases/download/v1.0.9/Parpa-Setup-1.0.9-x64.exe
+  InstallerSha256: 906B921BBF688512645F25FA5776D8875AEE6058AEDD6829C766F8F477173FDD
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Parpa'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Xzorez/Parpa/releases/download/v1.0.9/Parpa-Setup-1.0.9-x64.exe
+  InstallerSha256: 906B921BBF688512645F25FA5776D8875AEE6058AEDD6829C766F8F477173FDD
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Parpa'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/Xzorez/Parpa/releases/download/v1.0.9/Parpa-Setup-1.0.9-arm64.exe
+  InstallerSha256: 5349AB608E2DF77B0DEFBA7F4C2E4B3C96AC1EE1A5C7A502E3231BC0B2A3D5C1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Parpa'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/Xzorez/Parpa/releases/download/v1.0.9/Parpa-Setup-1.0.9-arm64.exe
+  InstallerSha256: 5349AB608E2DF77B0DEFBA7F4C2E4B3C96AC1EE1A5C7A502E3231BC0B2A3D5C1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Parpa'
+ManifestType: installer
+ManifestVersion: 1.28.0
