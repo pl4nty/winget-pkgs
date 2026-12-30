@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Santesoft.SanteWorklistServer
+PackageVersion: 2.5.4
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: sante_worklist_server.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{BC805A2F-C293-422F-9BA4-A3EBCA93452C}_is1'
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- ProductCode: '{BC805A2F-C293-422F-9BA4-A3EBCA93452C}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Santesoft\Sante Worklist Server'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.santesoft.com/files/win/sante_worklist_server.zip
+  InstallerSha256: 814B91FECD9F582CE734B61EFB109A45AF3D5F3460F5568962996D04B28B2418
+ManifestType: installer
+ManifestVersion: 1.28.0
