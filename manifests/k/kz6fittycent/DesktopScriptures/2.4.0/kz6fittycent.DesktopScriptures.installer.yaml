@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kz6fittycent.DesktopScriptures
+PackageVersion: 2.4.0
+MinimumOSVersion: 10.0.22000.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{6F1C2E4A-8B7D-4F3E-9A21-5C0D7E8B9F14}_is1'
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: '{6F1C2E4A-8B7D-4F3E-9A21-5C0D7E8B9F14}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/kz6fittycent/Desktop-Scriptures/releases/download/v2.4.0/Desktop-Scriptures-2.4.0-windows-x64-setup.exe
+  InstallerSha256: 16AFE959E721DBA78C7AA04D9A908E4FDEDA336666CC55F7ABD1A78DF23AAC3C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Desktop Scriptures'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/kz6fittycent/Desktop-Scriptures/releases/download/v2.4.0/Desktop-Scriptures-2.4.0-windows-x64-setup.exe
+  InstallerSha256: 16AFE959E721DBA78C7AA04D9A908E4FDEDA336666CC55F7ABD1A78DF23AAC3C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Desktop Scriptures'
+ManifestType: installer
+ManifestVersion: 1.28.0
