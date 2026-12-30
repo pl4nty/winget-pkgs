@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: feraxhp.cim
+PackageVersion: 0.3.0
+InstallerType: wix
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{475EFCA7-41C9-456B-B502-F538A7183B04}'
+ReleaseDate: 2026-08-16
+AppsAndFeaturesEntries:
+- ProductCode: '{475EFCA7-41C9-456B-B502-F538A7183B04}'
+  UpgradeCode: '{F56DA2B8-4CDB-47E1-B758-6B75E5BC50BC}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\cim\bin'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/feraxhp/cim/releases/download/v0.3.0-alpha/cim-cli-0.3.0-x86_64.msi
+  InstallerSha256: 1ADADCD7EC728BB84F6F1289BC986EA9A86A9D9EF5ACFBED3CA23EB06D65A3A0
+ManifestType: installer
+ManifestVersion: 1.28.0
