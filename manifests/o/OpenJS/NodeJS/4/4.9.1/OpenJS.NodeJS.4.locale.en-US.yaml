@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OpenJS.NodeJS.4
+PackageVersion: 4.9.1
+PackageLocale: en-US
+Publisher: Node.js Foundation
+PublisherUrl: https://openjsf.org/
+PublisherSupportUrl: https://github.com/nodejs/node/blob/HEAD/.github/SUPPORT.md
+PrivacyUrl: https://privacy-policy.openjsf.org/
+Author: OpenJS Foundation
+PackageName: Node.js 4
+PackageUrl: https://nodejs.org/
+License: MIT
+LicenseUrl: https://github.com/nodejs/node/blob/v4.8.7/LICENSE
+Copyright: Copyright Node.js contributors. All rights reserved.
+CopyrightUrl: https://trademark-policy.openjsf.org/
+ShortDescription: Run JavaScript Everywhere
+Description: Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.
+Moniker: nodejs-4
+Tags:
+- coding
+- cross-platform
+- develop
+- development
+- environment
+- javascript
+- js
+- lts
+- node
+- npm
+- programming
+- runtime
+- v8
+ReleaseNotes: |-
+  Notable Changes
+  No additional commits.
+  Due to incorrect staging of the upgrade to the GCC 4.9.X compiler, the latest releases for PPC little
+  endian were built using GCC 4.9.X instead of GCC 4.8.X. This caused an ABI breakage on PPCLE based
+  environments. This has been fixed in our infrastructure and we are doing this release to ensure that
+  the hosted binaries are adhering to our platform support contract.
+ReleaseNotesUrl: https://github.com/nodejs/node/releases/tag/v4.9.1
+Documentations:
+- DocumentLabel: About
+  DocumentUrl: https://nodejs.org/about/
+- DocumentLabel: Documentation
+  DocumentUrl: https://nodejs.org/docs/v4.8.7/api/
+- DocumentLabel: Learn
+  DocumentUrl: https://nodejs.org/learn/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
