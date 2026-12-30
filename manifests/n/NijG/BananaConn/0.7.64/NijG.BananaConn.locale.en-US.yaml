@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NijG.BananaConn
+PackageVersion: 0.7.64
+PackageLocale: en-US
+Publisher: NijG
+PublisherUrl: https://github.com/NijG
+PublisherSupportUrl: https://github.com/NijG/bananaconn/issues
+PrivacyUrl: https://github.com/NijG/bananaconn/blob/main/PRIVACY.md
+PackageName: BananaConn
+PackageUrl: https://github.com/NijG/bananaconn
+License: MIT
+LicenseUrl: https://github.com/NijG/bananaconn/blob/main/LICENSE
+ShortDescription: Safe all-in-one remote workspace for network and server operators (SSH, Telnet, Serial, SFTP, FTP/FTPS, TFTP, RDP, VNC).
+Description: |-
+  BananaConn. puts terminals, file transfer and remote desktops side by side in tabs and split panes.
+  Snippets and macros never change the clock and ask before risky commands (reload, write erase, rm -rf); it recognises
+  Cisco, Juniper, Huawei, FortiGate, Aruba, Linux, AIX, HP-UX and Solaris devices for monitoring and config backups,
+  includes TFTP/FTP/HTTP servers, imports sessions from SecureCRT, PuTTY, Xshell, mRemoteNG and more, keeps
+  passwords in the Windows Credential Manager and updates itself with signed releases.
+Moniker: bananaconn
+Tags:
+- ftp
+- network
+- rdp
+- serial
+- sftp
+- ssh
+- sysadmin
+- telnet
+- terminal
+- tftp
+- vnc
+ReleaseNotes: |-
+  - Connection history: "Reconnect" is no longer logged as a drop and attempts you cancel are not recorded; pick a period (today, yesterday, last 7 days), sort by any column, use a row menu, undo "Clear history", and jump to the tab of a connection that is still open.
+  - Home and tabs: reopen last time's tabs from the home screen, plus a Tools card and pinned-session cards; color a tab, show it beside the current one, close all disconnected tabs at once, and see a check mark on a tab when a long command finishes there.
+  - Search and quick connect: the command palette finds terminal commands, servers, network tool tabs and the display language, and runs commands such as "ping 10.0.0.1" directly; searches still match when typed in the wrong keyboard layout (Korean/English), and quick connect and the session editor understand "ssh -p 2222 admin@host", "telnet://…" and VNC "host:1".
+  - Sessions and terminal: mark a session as a production server, choose a character encoding (EUC-KR and more) for Telnet and serial, get jump host suggestions and per-line port forwarding hints; the terminal gains a "To bottom" button and find that continues from the chosen line, and the serial speed changes right from the status bar.
+  - File transfer: favorite folders on This PC too, Windows hidden files stay hidden, Upload and Download buttons show how many items and the target folder, SFTP tabs open a shell directly, folders no longer show as "0 B", and the remote editor's Save button is fixed.
+  - Network tools and servers: recently checked addresses are remembered, open ports open in a browser or connect straight away, DNS results lead to the next step, running SSH tunnels show in the status bar, the HTTP server and syslog receiver give device commands, and the FTP server copies its connection details.
+  - Settings and remote desktop: logs no longer get emptied at midnight when the file name has no date, Settings → Security lists trusted SSH servers to remove, triggers can be tested on a line of output, confirmations turned off with "Don't ask again" can be turned back on, and RDP and VNC get full screen (F11) and show why a login was refused.
+ReleaseNotesUrl: https://github.com/NijG/bananaconn/releases/tag/v0.7.64
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
