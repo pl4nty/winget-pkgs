@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: vividos.winLAME
+PackageVersion: 2.26.1.179
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: WinLame="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{58D5A671-8CF0-4FAC-B266-5D8D0B5B25FA}'
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- DisplayName: winLAME 2026 release 1
+  ProductCode: '{58D5A671-8CF0-4FAC-B266-5D8D0B5B25FA}'
+  UpgradeCode: '{F36DAD67-67A5-4D00-83FB-FE8A742C84F4}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\winLAME'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/vividos/winLAME/releases/download/winlame-2026-release-1/winLAME-Setup-2.26.1.179.msi
+  InstallerSha256: C96C10A095EAA8140FD3524942E463AAE033A07941F6C19D69A0B2F21B703B89
+ManifestType: installer
+ManifestVersion: 1.28.0
