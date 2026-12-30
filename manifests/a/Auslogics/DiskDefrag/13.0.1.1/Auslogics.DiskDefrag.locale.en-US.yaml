@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.DiskDefrag
-PackageVersion: 12.3.0.1
+PackageVersion: 13.0.1.1
 PackageLocale: en-US
 Publisher: Auslogics Labs Pty Ltd
 PublisherUrl: https://www.auslogics.com/en/about/
@@ -32,6 +32,7 @@ Description: |-
   Use Auslogics Disk Defrag at least once a week and your hard drive will always be in perfect shape.
 Tags:
 - disk-defrag
+ReleaseNotesUrl: https://www.auslogics.com/en/software/disk-defrag/ajax/history/
 PurchaseUrl: https://www.auslogics.com/en/software/disk-defrag/purchase/?coupon=ACTUAL15F
 Documentations:
 - DocumentLabel: User Manual in PDF
