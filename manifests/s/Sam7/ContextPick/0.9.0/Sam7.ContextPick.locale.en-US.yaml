@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sam7.ContextPick
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: contextpick
+PublisherUrl: https://github.com/Sam7
+PublisherSupportUrl: https://github.com/Sam7/ContentPick/issues
+PackageName: ContextPick
+PackageUrl: https://github.com/Sam7/ContentPick
+License: MIT
+LicenseUrl: https://github.com/Sam7/ContentPick/blob/HEAD/LICENSE
+ShortDescription: Select project files and export context for AI tools.
+Description: ContextPick is an offline desktop utility for selecting project files and exporting deterministic context for AI tools.
+Tags:
+- context
+- developer-tools
+- export
+- files
+ReleaseNotes: |-
+  ContextPick 0.9
+  The current Windows x64 desktop release.
+
+  Download
+  - ContextPick_0.9.0_x64-setup.exe — per-user Windows installer
+  - ContextPick_0.9.0_x64-setup.exe.sha256 — SHA-256 checksum
+  SHA-256: 5cdbda6f8e10de4d848b0cf2bdbe567e4c01a03b3a00c4b991a63e54a0cc03a6
+
+  Validation
+  Built from commit 8d43972. Local Windows verification passed Rust workspace tests, frontend tests and brand checks, typecheck, lint, production build, browser Playwright tests (16/16), and the Windows WebView2 suite (16/16). The release-mode app and NSIS installer were built with the repository's CI candidate commands and input timestamp normalization.
+  This installer is unsigned. If WebView2 Runtime is absent, its bootstrapper downloads it and requires network access. macOS installers are not included in this release; a current-version Mac candidate was not verified.
+ReleaseNotesUrl: https://github.com/Sam7/ContentPick/releases/tag/v0.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
