@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nethack.Nethack
+PackageVersion: 5.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: NetHack.exe
+  PortableCommandAlias: nethackcmd
+- RelativeFilePath: NetHackW.exe
+  PortableCommandAlias: nethackw
+ReleaseDate: 2026-12-23
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://nethack.org/download/5.0.1/nethack-501-win-x64.zip
+  InstallerSha256: C1953FE40252590F3AF39C556896F5FA8209CCCA6B3D22A71AF5B72490DD22A6
+- Architecture: arm64
+  InstallerUrl: https://nethack.org/download/5.0.1/nethack-501-win-arm64.zip
+  InstallerSha256: 3814B8355E6A0F019D9289B04846E292466339F5F683F6B14B7E7697517D40A3
+ManifestType: installer
+ManifestVersion: 1.28.0
