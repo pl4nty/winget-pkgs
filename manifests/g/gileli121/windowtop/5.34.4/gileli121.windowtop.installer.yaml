@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gileli121.windowtop
+PackageVersion: 5.34.4
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.4.x64.-.setup.exe
+  InstallerSha256: 6CC2BAE20340945D93ACD40315BA0B89EAE9C7805D45948643586CB20A319320
+  UpgradeBehavior: install
+  ProductCode: '{CE6D6727-0A03-46C0-8C23-C997906F0A1E}_is1'
+  AppsAndFeaturesEntries:
+  - Publisher: github.com/gileli121
+    ProductCode: '{CE6D6727-0A03-46C0-8C23-C997906F0A1E}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowTop'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: WindowTop.exe
+  InstallerUrl: https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.4.x64.-.portable.zip
+  InstallerSha256: FCA4D57BC74EB4C9DA16EF48F2B19989E7F78FA2D2850E18EA92005C5279D74F
+- Architecture: arm64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.4.arm64.-.setup.exe
+  InstallerSha256: 8ED43B0B0AF5B7856B7331D00E91AD70B80625B31FD3320D86CBF2791EA5B552
+  UpgradeBehavior: install
+  ProductCode: '{CE6D6727-0A03-46C0-8C23-C997906F0A1E}_is1'
+  AppsAndFeaturesEntries:
+  - Publisher: github.com/gileli121
+    ProductCode: '{CE6D6727-0A03-46C0-8C23-C997906F0A1E}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowTop'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: WindowTop.exe
+  InstallerUrl: https://github.com/WindowTop/WindowTop-App/releases/download/5.34/WindowTop.5.34.4.arm64.-.portable.zip
+  InstallerSha256: 6D2AA9DF8687B10B5559901A9B3A3CC87888DF6347766F4F45D1924486BB53A5
+ManifestType: installer
+ManifestVersion: 1.28.0
