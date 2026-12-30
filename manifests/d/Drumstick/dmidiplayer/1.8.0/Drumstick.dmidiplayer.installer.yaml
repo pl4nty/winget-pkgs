@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Drumstick.dmidiplayer
+PackageVersion: 1.8.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- kar
+- mid
+- midi
+- rmi
+- wrk
+ProductCode: dmidiplayer-1.8.0
+ReleaseDate: 2026-11-05
+AppsAndFeaturesEntries:
+- DisplayName: Drumstick MIDI File Player
+  Publisher: dmidiplayer.sourceforge.net
+  ProductCode: dmidiplayer-1.8.0
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\dmidiplayer-1.8.0'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/dmidiplayer/files/v1.8.0/dmidiplayer-v1.8.0-Windows-x64.exe/download
+  InstallerSha256: D9C577ABC6E21EFC1744C3E88FED36FC4EDEB65C2F743C02C26F12BF7FD6A561
+ManifestType: installer
+ManifestVersion: 1.28.0
