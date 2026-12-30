@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: keif888.SSISMHash
+PackageVersion: 1.7.7.0
+InstallerType: wix
+Scope: machine
+ReleaseDate: 2026-04-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/keif888/SSISMHash/releases/download/v1.7.7.0/MultipleHashInstallerx32.msi
+  InstallerSha256: 44F10F23B4C8856284D2DABED916F6184F3CE92913549249AF687BDC4A05DF9D
+  ProductCode: '{F3163658-7B55-4DEE-961D-D63C75E92A58}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Multiple Hash x86
+    ProductCode: '{F3163658-7B55-4DEE-961D-D63C75E92A58}'
+    UpgradeCode: '{BFC7691B-A537-410A-AAB9-B9CCBC7958C7}'
+- Architecture: x64
+  InstallerUrl: https://github.com/keif888/SSISMHash/releases/download/v1.7.7.0/MultipleHashInstallerx64.msi
+  InstallerSha256: 3CCC95D8A2CE74F84CB2FA4E2368745FFC3250145A48063559A54E07796573DF
+  ProductCode: '{8A375627-75F0-4617-BFAF-B2A4DC0E1E0A}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Multiple Hash x64
+    ProductCode: '{8A375627-75F0-4617-BFAF-B2A4DC0E1E0A}'
+    UpgradeCode: '{8E49EA91-5400-4782-B9C2-DBA091F563D4}'
+ManifestType: installer
+ManifestVersion: 1.28.0
