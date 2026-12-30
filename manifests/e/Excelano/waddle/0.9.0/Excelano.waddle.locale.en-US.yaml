@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Excelano.waddle
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: Excelano LLC
+PublisherUrl: https://excelano.com/
+PublisherSupportUrl: https://github.com/excelano/waddle/issues
+Author: David M. Anderson
+PackageName: waddle
+PackageUrl: https://github.com/excelano/waddle
+License: MIT
+LicenseUrl: https://github.com/excelano/waddle/blob/HEAD/LICENSE
+Copyright: Copyright (c) Excelano LLC
+ShortDescription: Write ODT and DOCX from a docling DoclingDocument, in pure Rust
+Tags:
+- cli
+- doclang
+- docling
+- document-conversion
+- docx
+- odf
+- office-documents
+- opendocument
+- pandoc-alternative
+- rust
+ReleaseNotes: |-
+  - ODT and DOCX get the page header, the footer and the reviewer comments
+  - Keep a backslash that is part of the text, and an underscore in code
+  - Write a transcript's caption, cover picture and cues, and name a recording left out
+ReleaseNotesUrl: https://github.com/excelano/waddle/releases/tag/v0.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
