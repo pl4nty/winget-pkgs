@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NordicSemiconductor.JLink
+PackageVersion: 9.24a
+PackageLocale: en-US
+Publisher: Nordic Semiconductor ASA
+PackageName: J-Link
+License: SEGGER Microcontroller GmbH proprietary
+Copyright: SEGGER Microcontroller GmbH
+ShortDescription: J-Link software and documentation pack setup
+ReleaseNotesUrl: https://www.segger.com/downloads/jlink/ReleaseNotes_JLink.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
