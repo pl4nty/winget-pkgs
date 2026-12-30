@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SENPRINTS.WorldTivi
+PackageVersion: 1.0.9
+PackageLocale: en-US
+Publisher: SENPRINTS LLC
+PublisherUrl: https://worldtivi.vercel.app/
+PublisherSupportUrl: https://worldtivi.vercel.app/
+PrivacyUrl: https://worldtivi.vercel.app/privacy/
+Author: SENPRINTS LLC
+PackageName: World Tivi
+PackageUrl: https://worldtivi.vercel.app/
+License: Freeware
+Copyright: © SENPRINTS LLC
+ShortDescription: Simple, fast IPTV player for your own M3U playlists, Xtream Codes and Stalker portals. Provides no channels or content.
+Description: |-
+  World Tivi plays live TV from your own IPTV sources: M3U playlists, Xtream Codes accounts and Stalker portals, with a TV-style guide (XMLTV), favourites, recently watched and a picture that floats on top of other apps.
+  World Tivi does not provide any channels or content; you add your own playlist.
+  The app is free; World Tivi Plus is an optional paid upgrade.
+Moniker: worldtivi
+Tags:
+- iptv
+- m3u
+- player
+- stalker
+- tv
+- xmltv
+- xtream
+ReleaseNotes: |-
+  World Tivi for macOS, Windows and Linux. Add your own M3U playlist, Xtream Codes account or Stalker portal; World Tivi does not provide any channels or content.
+  Downloads
+  - macOS 11 or later, Apple silicon and Intel (one app for both): WorldTivi-1.0.9-mac-universal.dmg (7 MB). Signed with Developer ID (SENPRINTS LLC) and notarized by Apple. Homebrew: brew install --cask ptrinh/tap/worldtivi.
+  - Windows 10/11 x64: WorldTivi-1.0.9-windows-setup.exe (3 MB). Windows on Arm (11): WorldTivi-1.0.9-windows-arm64-setup.exe (2 MB, native Arm64; the x64 installer also runs there, emulated). The installers are signed by SENPRINTS LLC. They use Microsoft Edge WebView2, which Windows 11 and an up-to-date Windows 10 already have (the installers add it if it's missing).
+  - Linux x64:
+    - Debian, Ubuntu and derivatives: worldtivi_1.0.9_amd64.deb (sudo apt install ./worldtivi_1.0.9_amd64.deb; it brings the GStreamer plugins it needs), or the apt repository at https://dl.trinh.uk/apt.
+    - Any distribution: WorldTivi-1.0.9-linux-x86_64.AppImage (chmod +x it, then run it; GStreamer included).
+  - Linux Arm64 (aarch64):
+    - Debian, Ubuntu and derivatives: worldtivi_1.0.9_arm64.deb (sudo apt install ./worldtivi_1.0.9_arm64.deb).
+    - Any distribution: WorldTivi-1.0.9-linux-aarch64.AppImage.
+  Checksums: SHA256SUMS.
+  In this version
+  - Float on Top: point at the window buttons (top left on Mac, top right on Windows and Linux) and the window turns 90% see-through, so you can see what is behind it.
+  - Float on Top: push the pointer into that corner and the window shrinks to 100 px wide; move away and it comes back to its size.
+ReleaseNotesUrl: https://github.com/ptrinh/worldtivi-public/releases/tag/v1.0.9
+PurchaseUrl: https://worldtivi.vercel.app/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

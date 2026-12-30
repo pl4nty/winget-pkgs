@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SENPRINTS.WorldTivi
+PackageVersion: 1.0.9
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+FileExtensions:
+- m3u
+- m3u8
+ProductCode: World Tivi
+ReleaseDate: 2026-11-30
+AppsAndFeaturesEntries:
+- ProductCode: World Tivi
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\World Tivi'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ptrinh/worldtivi-public/releases/download/v1.0.9/WorldTivi-1.0.9-windows-setup.exe
+  InstallerSha256: 918A117A5DC019B25F812D6DB90393E9E41F207B8B7D9B02EAD502488EE70B9E
+- Architecture: arm64
+  InstallerUrl: https://github.com/ptrinh/worldtivi-public/releases/download/v1.0.9/WorldTivi-1.0.9-windows-arm64-setup.exe
+  InstallerSha256: FB5465350257FA9C2FBD61E836147FEE885C15A2FF8D97A560672EEBE6531DCB
+ManifestType: installer
+ManifestVersion: 1.28.0
