@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ktsu.BlastMerge
+PackageVersion: 1.13.3
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ktsu.BlastMerge.Cli.exe
+  PortableCommandAlias: blastmerge
+InstallModes:
+- interactive
+- silent
+Commands:
+- BlastMerge.ConsoleApp
+- blastmerge
+FileExtensions:
+- c
+- config
+- cpp
+- cs
+- h
+- hpp
+- java
+- js
+- json
+- md
+- py
+- txt
+- xml
+- yaml
+- yml
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.9
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/ktsu-dev/BlastMerge/releases/download/v1.13.3/BlastMerge.Cli-1.13.3-win-x86.zip
+  InstallerSha256: C4A7AB8700D558204691816586F9F04B2B72AD282898B70A103B1DBBF1C47A1D
+- Architecture: x64
+  InstallerUrl: https://github.com/ktsu-dev/BlastMerge/releases/download/v1.13.3/BlastMerge.Cli-1.13.3-win-x64.zip
+  InstallerSha256: 3EA0CAE59B7B6F1E70D884B09A8CFC32C0E2F3760D26D5949B967D5E0DF78A8D
+- Architecture: arm64
+  InstallerUrl: https://github.com/ktsu-dev/BlastMerge/releases/download/v1.13.3/BlastMerge.Cli-1.13.3-win-arm64.zip
+  InstallerSha256: 829D38668299C61205F9E2F0B776D050B063A91157B66301128EE907EB3BDBD2
+ManifestType: installer
+ManifestVersion: 1.28.0
