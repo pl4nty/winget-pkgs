@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Spatie.Ray
+PackageVersion: 3.3.0
+InstallerType: nullsoft
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: 0f56a87e-a1c5-5514-b070-eed0c89e2acf
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- ProductCode: 0f56a87e-a1c5-5514-b070-eed0c89e2acf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v3/stable/ray-3.3.0-latest-win32-x64-setup.exe
+  InstallerSha256: 85797CEE4F0CBD30D9650A417CDF107D4F783401C2A611D7EBA477074E91C947
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Ray'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v3/stable/ray-3.3.0-latest-win32-x64-setup.exe
+  InstallerSha256: 85797CEE4F0CBD30D9650A417CDF107D4F783401C2A611D7EBA477074E91C947
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0

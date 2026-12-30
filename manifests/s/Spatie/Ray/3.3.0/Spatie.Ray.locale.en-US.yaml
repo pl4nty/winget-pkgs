@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Spatie.Ray
+PackageVersion: 3.3.0
+PackageLocale: en-US
+Publisher: Spatie
+PublisherUrl: https://spatie.be/
+PublisherSupportUrl: https://spatie.be/docs
+PrivacyUrl: https://myray.app/privacy
+PackageName: Ray
+PackageUrl: https://spatie.be/products/ray
+License: MIT
+LicenseUrl: https://github.com/spatie/ray/blob/main/LICENSE.md
+Copyright: Copyright (c) Spatie
+CopyrightUrl: https://github.com/spatie/ray/blob/main/LICENSE.md
+ShortDescription: Ray is a desktop app that vastly improves your debugging experience. It is a dedicated window to send debugging information to.
+Moniker: ray
+Tags:
+- debug
+- debugger
+- development
+- tool
+- web
+- web-development
+ReleaseNotesUrl: https://myray.app/changelog
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
