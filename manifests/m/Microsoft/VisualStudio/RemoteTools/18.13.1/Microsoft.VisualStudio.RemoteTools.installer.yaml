@@ -1,0 +1,102 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.VisualStudio.RemoteTools
+PackageVersion: 18.13.1
+MinimumOSVersion: 10.0.0.0
+InstallerType: burn
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  Log: /log <LOGPATH>
+ReleaseDate: 2026-12-11
+InstallationMetadata:
+  DefaultInstallLocation: ''
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/63efda99-decd-4594-9f6d-d1d71a90de1b/f6f40f7325d1b96867bbf2dde502fab08c88011de8acd17b1d6df9fc1906327b/VS_RemoteTools.exe
+  InstallerSha256: F6F40F7325D1B96867BBF2DDE502FAB08C88011DE8ACD17B1D6DF9FC1906327B
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 18.0.12510.0
+    ProductCode: '{7AEEB38B-ABDE-401C-A07F-34B89E3A917B}'
+    UpgradeCode: '{700BE967-7AD0-30EC-BC07-9D44E51F7EF4}'
+    InstallerType: burn
+  - DisplayName: Microsoft Visual Studio 2026 Diagnostic Tools - x86
+    ProductCode: '{30CC1A51-DB2E-44B2-9D93-4D20E680DAD0}'
+    UpgradeCode: '{A72DE660-9228-3999-8883-E925D1FCEBC4}'
+    InstallerType: wix
+  - DisplayName: Visual Studio Graphics Analyzer (x64)
+    ProductCode: '{55ADB37E-AFE5-34F6-B670-90A424236B62}'
+    UpgradeCode: '{06B9C3A4-7DC4-3CE1-AE0E-F59754057E3B}'
+    InstallerType: wix
+- Architecture: x64
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/63efda99-decd-4594-9f6d-d1d71a90de1b/c5333509db4ddb0503b00d8501f249283156a21a8f5886879eb7caf2d63a7e1e/VS_RemoteTools.exe
+  InstallerSha256: C5333509DB4DDB0503B00D8501F249283156A21A8F5886879EB7CAF2D63A7E1E
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 18.0.12510.0
+    ProductCode: '{16A6E9FD-E9EB-47A1-B996-03E12971BBD9}'
+    UpgradeCode: '{700BE967-7AD0-30EC-BC07-9D44E51F7EF4}'
+    InstallerType: burn
+  - DisplayName: Microsoft Visual Studio 2026 Remote Debugger
+    ProductCode: '{BC4146F7-12BD-3704-AE53-1858DAD1E049}'
+    UpgradeCode: '{B7BD28A1-316E-3EE3-91F9-ABD7A9AE875E}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 2026 Remote Debugger
+    ProductCode: '{A409DDF3-2BDB-3B6E-A0FC-77EE83EAFA02}'
+    UpgradeCode: '{3608C653-3127-302E-8E5D-CC6EDAD50595}'
+    InstallerType: wix
+  - DisplayName: VS Script Debugging Common
+    ProductCode: '{F5796163-6EC6-488A-B2DE-E1E94477F6AD}'
+    UpgradeCode: '{7FE0DD7B-18C6-4891-B2EE-694DC70B3C43}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 2026 Diagnostic Tools - amd64
+    ProductCode: '{BD0C9DE0-CB7F-4999-B06A-603D606B4BB4}'
+    UpgradeCode: '{C2B9DCFA-A13F-396B-B39D-D911C6AAE846}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 18 VsGraphics Remote Dependencies
+    ProductCode: '{4279220B-0BFA-39DD-B5D7-D66BAA94661E}'
+    UpgradeCode: '{2AF75A23-B39B-37C3-9D56-0EC65584611F}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 18 VsGraphics Remote Dependencies- ENU
+    ProductCode: '{7727C327-5E27-331A-8BF1-B5E02CDE2B50}'
+    UpgradeCode: '{7CB38ECC-2FE4-3E5B-84A3-29F3986B1218}'
+    InstallerType: wix
+  - DisplayName: Visual Studio Graphics Analyzer (x64)
+    ProductCode: '{55ADB37E-AFE5-34F6-B670-90A424236B62}'
+    UpgradeCode: '{06B9C3A4-7DC4-3CE1-AE0E-F59754057E3B}'
+    InstallerType: wix
+- Architecture: arm64
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/63efda99-decd-4594-9f6d-d1d71a90de1b/2664001dd705194863df1f769247a2a6298678de9060f772ef7c13b86c301454/VS_RemoteTools.exe
+  InstallerSha256: 2664001DD705194863DF1F769247A2A6298678DE9060F772EF7C13B86C301454
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 18.0.12510.0
+    ProductCode: '{E25BBE33-4DB1-4E9E-886D-2DBCE4C79023}'
+    UpgradeCode: '{700BE967-7AD0-30EC-BC07-9D44E51F7EF4}'
+    InstallerType: burn
+  - DisplayName: Microsoft Visual Studio 2026 Remote Debugger
+    ProductCode: '{4514E287-8DEC-3AA3-AEC2-D6805EFD1B32}'
+    UpgradeCode: '{B7BD28A1-316E-3EE3-91F9-ABD7A9AE875E}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 2026 Remote Debugger
+    ProductCode: '{592E9243-6088-3034-9ADD-0B457BAC6F09}'
+    UpgradeCode: '{3608C653-3127-302E-8E5D-CC6EDAD50595}'
+    InstallerType: wix
+  - DisplayName: VS Script Debugging Common
+    ProductCode: '{649B443D-A70A-4E98-A9EB-9FF0DF79F7E5}'
+    UpgradeCode: '{7FE0DD7B-18C6-4891-B2EE-694DC70B3C43}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 2026 Diagnostic Tools - ARM64
+    ProductCode: '{06BEFA33-76E6-4490-8A76-598AA0D044C5}'
+    UpgradeCode: '{613D8841-8A04-3701-B22D-BFDC0FBE33EA}'
+    InstallerType: wix
+  - DisplayName: Remote Tools Registration for Visual Studio 2026
+    ProductCode: '{6BC724F8-96C9-4EDF-B403-5FC0AD3C9ABD}'
+    UpgradeCode: '{63E30A6A-1974-34B9-A999-83B387155644}'
+    InstallerType: wix
+ManifestType: installer
+ManifestVersion: 1.28.0
