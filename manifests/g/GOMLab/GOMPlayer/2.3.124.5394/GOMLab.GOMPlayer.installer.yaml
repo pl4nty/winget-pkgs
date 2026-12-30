@@ -1,10 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: GOMLab.GOMPlayer
-PackageVersion: 2.3.123.5393
-Platform:
-- Windows.Desktop
+PackageVersion: 2.3.124.5394
 InstallerType: nullsoft
 Scope: machine
 InstallModes:
@@ -12,7 +10,7 @@ InstallModes:
 - silent
 UpgradeBehavior: install
 ProductCode: GOM Player
-ReleaseDate: 2026-10-19
+ReleaseDate: 2026-12-24
 AppsAndFeaturesEntries:
 - ProductCode: GOM Player
 InstallationMetadata:
@@ -20,6 +18,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://cdn2.gomlab.com/gretech/player/edge/GOMPLAYERGLOBALSETUP_NEW.EXE
-  InstallerSha256: 194A7C6A76BBB88973D9BB4B187153EBBC42ABA79053D4C1BE354AEEA6DF2696
+  InstallerSha256: EE8BC97AA482CD4A826F41ED3A5A6A04BCECC2EDFF2E8F3728EA425329D6478D
 ManifestType: installer
 ManifestVersion: 1.28.0
