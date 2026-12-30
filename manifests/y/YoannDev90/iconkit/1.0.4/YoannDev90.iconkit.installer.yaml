@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YoannDev90.iconkit
+PackageVersion: 1.0.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: iconkit.exe
+  PortableCommandAlias: iconkit
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-12-10
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/iconkit-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 3740CB5D7F1BF4D9CB0118A8F91AE903DB30DFB701434CB8573F96FAD76AEF0E
+ManifestType: installer
+ManifestVersion: 1.28.0
