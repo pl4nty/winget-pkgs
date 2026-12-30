@@ -1,0 +1,59 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ThioJoe.DynamicLightingKeyIndicator
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: ThioJoe
+PublisherUrl: https://github.com/ThioJoe
+PublisherSupportUrl: https://github.com/ThioJoe/Dynamic-Lighting-Key-Indicator/issues
+PackageName: Dynamic Lighting Key Indicator
+PackageUrl: https://github.com/ThioJoe/Dynamic-Lighting-Key-Indicator
+License: GPLv3
+LicenseUrl: https://github.com/ThioJoe/Dynamic-Lighting-Key-Indicator/blob/HEAD/LICENSE.txt
+ShortDescription: An app that uses the Windows 11 «Dynamic Lighting» API to change the color of the Num Lock, Caps Lock, and Scroll Lock keyboard keys based on their toggle status.
+Moniker: dlki
+Tags:
+- dynamic-lighting-api
+- dynamic-lighting-key-indicator
+- dynamiclightingapi
+- key-lighting-indicator
+- keyboard-key-lights
+- keyboardkeylights
+- keylightingindicator
+ReleaseNotes: |-
+  ✅ [1.2] No more missed toggles from elevated apps
+  - Now works even if a toggle key was changed from within an elevated app
+  - Before for example, it wouldn't be able to detect if Num Lock changed while using an app running as admin, including when using Hyper-V virtual machines
+  - Note: This requires installing with the regular release package (not the UserOnly one), which requires running the installer once as admin. The app itself never needs to run as admin, only the initial install.
+    - If you don't have admin access on the system, you can use the "UserOnly" installer instead, but it won't detect key changes from apps running as admin.
+
+  🥳 [1.2] Change colors for entire keyboard regions
+  - The new "Color Applies To" settings column lets you optionally:
+    - Caps Lock: Change the full keyboard's color, or just the left side keys
+    - Num Lock: Change all numpad keys colors
+    - Scroll Lock: Change the navigation cluser and arrow keys colors
+  - These options make it more obvious when the keys are toggled, like if you often accidentally enable caps lock
+
+  ☑️ [1.2] Wooting keyboard support
+  - Adds native support for wooting keyboards, as an alternative to Windows Dynamic Lighting
+  - Since Wootility already lets you set toggle key colors based on state right on the keyboard firmware, this only matters for when you set one of the "color applies to" options mentioned above, such as to change the whole numpad for num lock.
+  - It never changes your saved keyboard color profiles, all changes are temporary.
+  - It works with animated RGB color profiles too. Though animations will appear temporarily frozen while a toggle key is active if you've set it to change only part of the keyboard, like the numpad or left half of the keyboard. After the key is toggled off, it releases control back to your keyboard's profile.
+
+  🛠️ [1.2] Bug Fixes
+  - Bring the settings window forward when the tray icon is clicked. Before, if the settings window was already open but not on top, clicking the tray icon would do nothing
+  - Hovering over the tray icon now shows the app name tooltip
+  - The settings now always properly display whether or not the app has been set correctly for background control in the Windows Settings. Before it would incorrectly say "Good" if the settings menu was focused.
+
+  🧐 [1.2] Other Changes
+  - Minor adjustments to settings layout, such as moving Debug Logging into the advanced section
+
+  Which .msix installer below should you choose?:
+  - ✅ Most people will want the regular installer (*_x64.msix), not the UserOnly version.
+    - UserOnly is only if you do not have admin access on the computer and therefore can't install the normal version.
+    - The UserOnly version CANNOT detect toggle key changes made within an elevated app
+    - Note: The app itself never needs to be run as admin. The regular installer only needs to be run once as admin when initially installing so it can be installed to Program Files.
+ReleaseNotesUrl: https://github.com/ThioJoe/Dynamic-Lighting-Key-Indicator/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
