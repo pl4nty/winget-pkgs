@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HetoAndrade.OfficeCerto
+PackageVersion: 1.12.2601
+PackageLocale: pt-BR
+Publisher: Hetoandrade
+PublisherUrl: https://www.hetoandrade.com.br/
+PublisherSupportUrl: https://github.com/hetoandrade/hetoandrade.github.io/issues
+PrivacyUrl: https://hetoandrade.com.br/privacidade-officecerto/
+PackageName: OfficeCerto
+PackageUrl: https://www.hetoandrade.com.br/
+License: Proprietary
+ShortDescription: Edicao de documentos e planilhas e leitura de PDF no Windows.
+ReleaseNotes: Abra a pasta da imagem ou nota atual pelo menu da aba ou pela barra de ferramentas. A opção Abrir pasta Windows abre o Explorador de Arquivos.
+ReleaseNotesUrl: https://github.com/hetoandrade/hetoandrade.github.io/releases/tag/officecerto-v1.12.2601
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
