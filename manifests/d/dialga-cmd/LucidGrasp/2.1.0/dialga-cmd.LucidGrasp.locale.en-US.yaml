@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dialga-cmd.LucidGrasp
+PackageVersion: 2.1.0
+PackageLocale: en-US
+Publisher: dialga-cmd
+PublisherUrl: https://github.com/dialga-cmd
+PublisherSupportUrl: https://github.com/dialga-cmd/LucidGrasp/issues
+PackageName: LucidGrasp
+PackageUrl: https://github.com/dialga-cmd/LucidGrasp
+License: MIT
+LicenseUrl: https://github.com/dialga-cmd/LucidGrasp/blob/main/LICENSE
+ShortDescription: Semantic and pixel-perfect image search that runs entirely on your machine.
+Tags:
+- image
+- opencv
+- qt
+- search
+- vision
+ReleaseNotes: |-
+  What's new in v2.1.0
+  - Voluntary donation reminder. LucidGrasp stays free under the MIT License — no license key, no trial expiry, no paid tier, and no locked features. After a few days of use, a dismissible WinRAR-style nag invites you to support development on Ko-fi; choose Don't ask again to silence it, or launch with --reset-donation-nag to bring it back.
+  - Help → Support LucidGrasp… opens the same donation dialog on demand, and the About dialog now includes the support link.
+  - Updated README.md and TERMS.md to document that donations are optional gifts and do not change the MIT License or grant extra rights.
+  - Added scheduling regression tests (grace period, cooldown, opt-out, clock rollback).
+
+  Assets
+  [x] lucidgrasp-linux-x64.tar.gz (Linux)
+  [x] LucidGrasp-x86_64.AppImage
+  [x] LucidGrasp_Setup_x64.exe (Windows installer)
+  [x] lucidgrasp-macos-2.1.0.dmg (macOS)
+  [x] install.sh / install.ps1 (curl installers)
+ReleaseNotesUrl: https://github.com/dialga-cmd/LucidGrasp/releases/tag/v2.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
