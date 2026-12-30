@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TFC.Keyware
+PackageVersion: 1.4.4
+InstallerType: portable
+Commands:
+- keyware
+ReleaseDate: 2026-11-27
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/notomar2014-ui/keyware/releases/download/v1.4.4/Keyware.exe
+  InstallerSha256: FDE40C8EE789BC3FF411A809502226D2B09912243E4E8885D76FD52FFD645FE0
+ManifestType: installer
+ManifestVersion: 1.28.0

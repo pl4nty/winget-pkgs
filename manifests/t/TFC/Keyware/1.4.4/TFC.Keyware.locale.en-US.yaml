@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TFC.Keyware
+PackageVersion: 1.4.4
+PackageLocale: en-US
+Publisher: TFC
+PublisherUrl: https://keyware-app.vercel.app/
+PublisherSupportUrl: https://github.com/notomar2014-ui/keyware/issues
+PrivacyUrl: https://keyware-app.vercel.app/privacy
+Author: TFC
+PackageName: Keyware
+PackageUrl: https://keyware-app.vercel.app/
+License: MIT
+LicenseUrl: https://github.com/notomar2014-ui/keyware/blob/main/LICENSE
+Copyright: Copyright (c) 2026 TFC
+ShortDescription: Remap any key or mouse button with tap/hold actions, app-specific profiles and an AI binder.
+Description: Free Windows app that remaps any key or mouse button. Tap and hold actions on any key, Copilot key remapping, F13-F24 for macropads, per-app profiles and an AI binder.
+Moniker: keyware
+Tags:
+- hotkeys
+- keyboard
+- macros
+- mouse
+- remap
+- remapper
+ReleaseNotes: |-
+  Keyware 1.4.4
+  This release includes everything from 1.4.3. The in-app update check reads this release.
+  1.4.4 — Opening Keyware again shows the window
+  - Clicking Keyware in the Start menu, or launching Keyware.exe again, while it is already in the tray, minimized, or behind other windows now brings that window forward.
+  - The new process exits after asking the running instance to restore and focus the window.
+  - --background and --minimized still start silently in the tray. That includes Start with Windows for the portable exe and the Microsoft Store startup task.
+  Store package
+  - Keyware-1.4.4.0.msixupload is the x64 and ARM64 bundle for Partner Center. It is attached to this release and is not submitted to Partner Center from here. Keyware.exe remains the unsigned portable build. Windows SmartScreen may warn on first run.
+  SHA-256 (Keyware.exe): FDE40C8EE789BC3FF411A809502226D2B09912243E4E8885D76FD52FFD645FE0
+  SHA-256 (Keyware-arm64.exe): 45A019818A38E00FF4A2056078D2873B71DD5C919FB08F4C1810D1A783E26EC1
+  Native ARM64 portable build of this same version. The x64 Keyware.exe is unchanged.
+ReleaseNotesUrl: https://github.com/notomar2014-ui/keyware/releases/tag/v1.4.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
