@@ -1,8 +1,8 @@
-# Created with komac v2.12.1
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: AutoDWG.DWGSeePro
-PackageVersion: '6.52'
+PackageVersion: '6.645'
 PackageLocale: en-US
 Publisher: AutoDWG
 PublisherUrl: https://www.autodwg.com/
@@ -34,4 +34,4 @@ Documentations:
 - DocumentLabel: User Guide
   DocumentUrl: https://www.autodwg.com/dwg-viewer/user_guide.html
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
