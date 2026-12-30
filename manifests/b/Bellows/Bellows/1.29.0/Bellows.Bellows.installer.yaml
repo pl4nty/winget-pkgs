@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Bellows.Bellows
+PackageVersion: 1.29.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 51497fcf-2bf2-5ef7-bdb0-0c135380dee3
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: 51497fcf-2bf2-5ef7-bdb0-0c135380dee3
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/bellowsai/bellows-releases/releases/download/v1.29.0/Bellows-1.29.0-setup.exe
+  InstallerSha256: 7AAC287D6EBE30B5602AD33BA88BF8D851935275C59EE1CF648AE0AE7360658F
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Bellows'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/bellowsai/bellows-releases/releases/download/v1.29.0/Bellows-1.29.0-setup.exe
+  InstallerSha256: 7AAC287D6EBE30B5602AD33BA88BF8D851935275C59EE1CF648AE0AE7360658F
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
