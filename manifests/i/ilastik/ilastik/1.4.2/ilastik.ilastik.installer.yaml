@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ilastik.ilastik
+PackageVersion: 1.4.2
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: uninstallPrevious
+ProductCode: ilastik-1.4.2_is1
+ReleaseDate: 2026-09-29
+AppsAndFeaturesEntries:
+- ProductCode: ilastik-1.4.2_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ilastik-1.4.2'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files.ilastik.org/ilastik-1.4.2-win64.exe
+  InstallerSha256: 02AC9B93208B205E57FC3C6DF02A1529A2D7EC5FBCCF23EFDCB35BCD6A345EF2
+ManifestType: installer
+ManifestVersion: 1.28.0
