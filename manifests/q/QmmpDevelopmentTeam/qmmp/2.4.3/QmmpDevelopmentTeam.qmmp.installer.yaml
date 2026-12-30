@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: QmmpDevelopmentTeam.qmmp
+PackageVersion: 2.4.3
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: Qmmp
+ReleaseDate: 2026-11-01
+AppsAndFeaturesEntries:
+- ProductCode: Qmmp
+Installers:
+- Architecture: x86
+  InstallerUrl: https://qmmp.ylsoftware.com/files/windows/2.4/qmmp-2.4.3-win32.exe
+  InstallerSha256: 6E5EA0F79C525DFC4930A42343C29B2E1EF3E0D3FBA5DEB6896E534F4583C254
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Qt-based Multimedia Player'
+- Architecture: x64
+  InstallerUrl: https://qmmp.ylsoftware.com/files/windows-64/2.4/qmmp-2.4.3-win64.exe
+  InstallerSha256: 581D62AFDDE8ABCDF72E74B5C92B81339FF49937DD81D53CCF3D0AB0E8DEB790
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Qt-based Multimedia Player'
+ManifestType: installer
+ManifestVersion: 1.28.0
