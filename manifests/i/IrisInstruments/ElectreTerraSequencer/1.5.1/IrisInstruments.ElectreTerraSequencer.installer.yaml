@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IrisInstruments.ElectreTerraSequencer
+PackageVersion: 1.5.1
+InstallerType: nullsoft
+ProductCode: IrisInstruments.ElectreTerraSequencer
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- Publisher: IRIS INSTRUMENTS SAS
+  ProductCode: IrisInstruments.ElectreTerraSequencer
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\IRIS INSTRUMENTS SAS\Electre Terra Sequencer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.iris-instruments.com/Download/ElectreTerraSequencer/v1.5.1/SetupElectreTerraSequencer.exe
+  InstallerSha256: B009994B9A8B9ACC6E1F9848A735F96D599C2E71272D3978E4CB0D1757760212
+ManifestType: installer
+ManifestVersion: 1.28.0
