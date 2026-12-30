@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NicolasConstant.sengi
+PackageVersion: 1.9.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: d7ba52ca-f309-5eab-9e35-a9c0b55bdb18
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: d7ba52ca-f309-5eab-9e35-a9c0b55bdb18
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\sengi'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/NicolasConstant/sengi-electron/releases/download/v1.9.0/Sengi-1.9.0-win.exe
+  InstallerSha256: 6F2D695BC358E37886EF7B0E530758A4F211FD3E0E932B792A2A0341939844FC
+ManifestType: installer
+ManifestVersion: 1.28.0
