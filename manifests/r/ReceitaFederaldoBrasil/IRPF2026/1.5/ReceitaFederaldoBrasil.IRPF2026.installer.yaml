@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ReceitaFederaldoBrasil.IRPF2026
+PackageVersion: '1.5'
+InstallerType: exe
+InstallerSwitches:
+  Silent: -q
+  SilentWithProgress: -q -splash "Instalação do IRPF 2026"
+ReleaseDate: 2026-06-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloadirpf.receita.fazenda.gov.br/irpf/2026/irpf/arquivos/IRPF2026Win64v1.5.exe
+  InstallerSha256: 0468D81D347504C0A58E16BDB875D6C2259C1D7DBD85E36FFF1A361CD521C958
+ManifestType: installer
+ManifestVersion: 1.28.0
