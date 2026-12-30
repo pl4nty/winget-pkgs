@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Asus.BIOSConfigTool
+PackageVersion: 1.4.18
+InstallerType: exe
+InstallerSwitches:
+  Silent: /verysilent /norestart
+  SilentWithProgress: /verysilent /norestart
+ProductCode: '{85B63384-47AD-454C-9EB8-15D037DBB33E}'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: '{85B63384-47AD-454C-9EB8-15D037DBB33E}'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dlcdnets.asus.com/pub/ASUS/Commercial_NB/Image/Software/SoftwareandUtility/18334/ASUSBIOSConfigTool_ASUS_Z_V1.4.18.0_18334.exe
+  InstallerSha256: 8F76A4BB4FA59FBE20F1821E5CA13EFEB36D208F4E7389EB989B1C854276024E
+ManifestType: installer
+ManifestVersion: 1.28.0
