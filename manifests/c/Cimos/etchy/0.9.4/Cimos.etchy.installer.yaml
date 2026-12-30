@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cimos.etchy
+PackageVersion: 0.9.4
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+Commands:
+- etchy
+- etchy-gui
+ProductCode: '{11BB7233-23DF-4127-BA41-F119F56A6E2F}'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: '{11BB7233-23DF-4127-BA41-F119F56A6E2F}'
+  UpgradeCode: '{797C2D6C-50FA-5F24-8BDB-AAC25C2C80BE}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\etchy'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Cimos/etchy/releases/download/v0.9.4/etchy-viewer-v0.9.4-windows-x86_64.msi
+  InstallerSha256: 2CA83F95D0A822263640FFD6EEAEF6DC3238080C7C6F717BE7455F4D0167FD03
+ManifestType: installer
+ManifestVersion: 1.28.0
