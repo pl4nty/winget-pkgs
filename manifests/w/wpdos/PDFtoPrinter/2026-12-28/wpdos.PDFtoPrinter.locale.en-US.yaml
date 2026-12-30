@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: wpdos.PDFtoPrinter
+PackageVersion: 2026-12-28
+PackageLocale: en-US
+Publisher: WPDOS.org
+PublisherUrl: https://mendelson.org/pdftoprinter.html
+PackageName: PDFtoPrinter
+License: Freeware
+ShortDescription: PDFtoPrinter sends PDFs to a printer from the command line
+Moniker: pdftoprinter
+ReleaseNotesUrl: https://mendelson.org/pdftoprinter.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
