@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: nebinfra.nebcli
+PackageVersion: 6.91.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: nebcli.exe
+  PortableCommandAlias: nebcli
+Commands:
+- nebcli
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nebinfra/nebcli-dist/releases/download/v6.91.0/nebcli_6.91.0_windows_amd64.zip
+  InstallerSha256: 6312488F3347A47FB6CB1089C9BDA476A61FF44CF9AD943A61E57EF38E49CD86
+- Architecture: arm64
+  InstallerUrl: https://github.com/nebinfra/nebcli-dist/releases/download/v6.91.0/nebcli_6.91.0_windows_arm64.zip
+  InstallerSha256: 7AA9EB7FD3F5D988F729FAF6D3AFBE9592D7A784AC10607664BEDC8397EB87AB
+ManifestType: installer
+ManifestVersion: 1.28.0
