@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ExBinProject.BinEd
+PackageVersion: 0.2.5
+PackageLocale: en-US
+Publisher: ExBin Project
+PublisherSupportUrl: https://github.com/exbin/bined/issues
+PackageName: BinEd
+PackageUrl: https://github.com/exbin/bined
+License: Apache License 2.0
+ShortDescription: Free and open source binary/hex viewer/editor and component written in Java
+ReleaseNotesUrl: https://bined.exbin.org/?p=news
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
