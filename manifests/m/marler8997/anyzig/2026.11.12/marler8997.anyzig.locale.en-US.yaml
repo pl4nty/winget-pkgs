@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: marler8997.anyzig
+PackageVersion: 2026.11.12
+PackageLocale: en-US
+Publisher: marler8997
+PublisherUrl: https://github.com/marler8997
+PublisherSupportUrl: https://github.com/marler8997/anyzig/issues
+Author: Jonathan Marler
+PackageName: anyzig
+PackageUrl: https://github.com/marler8997/anyzig
+License: MIT
+LicenseUrl: https://github.com/marler8997/anyzig/blob/HEAD/LICENSE
+ShortDescription: A zig executable that runs any version of zig, picked per project.
+Description: |-
+  anyzig is a zig version manager, not zig itself. It installs as `zig` and runs the version of zig
+  each project asks for: the version comes from the `build.zig.zon` in the current or a parent
+  directory (`.minimum_zig_version`, or `.zig_version` if present), or from the first argument,
+  e.g. `zig 0.13.0 build`. Versions are downloaded on first use. `zig any ...` runs anyzig's own
+  commands.
+Moniker: anyzig
+Tags:
+- compiler
+- version-manager
+- zig
+ReleaseNotes: |-
+  Main user-facing changes
+  - Downloads no longer hang on a stalled server: a mirror (or network path) that stops sending data used to hang anyzig forever, without ever trying another mirror. Downloads now fail after 30 seconds with no data, and anyzig moves on to the next mirror. std has no read timeout, so anyzig applies a small std patch to add one. By @marler8997 in #119
+  - Windows crash reports without the PDB: when anyzig crashes on Windows without its zig.pdb, it now prints a small stack trace (module + offset) using wintrace, instead of a trace with no information. With the PDB present you get the same symbolized trace as before. By @marler8997 in #116 and #117
+  - anyzig is now built with zig 0.17.1 by @marler8997 in #118
+ReleaseNotesUrl: https://github.com/marler8997/anyzig/releases/tag/v2026_11_12
+InstallationNotes: |-
+  anyzig provides the `zig` command. If the zig.zig package is also installed, the two packages
+  replace each other's `zig`: uninstall zig.zig first. Any other `zig` earlier in PATH takes
+  precedence over anyzig.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
