@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Bennewitz.Ninja.ClaudeForge
+PackageVersion: 2026.4.1221
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ClaudeForge.exe
+  PortableCommandAlias: claudeforge
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/JanusMael/ClaudeForge/releases/download/v2026.4.1221/ClaudeForge-win-x64.zip
+  InstallerSha256: C35B56E769A6B0224360D892BA1AEF11F90B4810C8FF3636A819D3025F358272
+- Architecture: arm64
+  InstallerUrl: https://github.com/JanusMael/ClaudeForge/releases/download/v2026.4.1221/ClaudeForge-win-arm64.zip
+  InstallerSha256: 074323271F55E6303B76308B934F04145BF65FA23B71C0CA425AB167FD8404E9
+ManifestType: installer
+ManifestVersion: 1.28.0
