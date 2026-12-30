@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: basmulder03.repo-keeper
+PackageVersion: 0.1.0-beta.14
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: repo-keeper-tray.exe
+  PortableCommandAlias: repo-keeper-tray
+- RelativeFilePath: repo-keeper.exe
+  PortableCommandAlias: repo-keeper
+ReleaseDate: 2026-11-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/basmulder03/repo-keeper/releases/download/v0.1.0-beta.14/repo-keeper_0.1.0-beta.14_windows_amd64.zip
+  InstallerSha256: E6462F7091825BF1F1A4D029E092E1DE8611D0BEDADC79AB42140B947BEBDD81
+- Architecture: arm64
+  InstallerUrl: https://github.com/basmulder03/repo-keeper/releases/download/v0.1.0-beta.14/repo-keeper_0.1.0-beta.14_windows_arm64.zip
+  InstallerSha256: F28EF3061138FB0D4301AEB0D27BCF00F5A4B42A1A4528310961C3DF2B4650E5
+ManifestType: installer
+ManifestVersion: 1.28.0
