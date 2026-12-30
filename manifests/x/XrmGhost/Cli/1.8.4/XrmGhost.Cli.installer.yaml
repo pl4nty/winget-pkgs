@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: XrmGhost.Cli
+PackageVersion: 1.8.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: xg.exe
+ReleaseDate: 2026-12-18
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/xrmghost/xrmghost/releases/download/v1.8.4/xrmghost-cli-1.8.4-full.zip
+  InstallerSha256: 9C7798066305112ED710553074CD3FACF5106C3231763A8F47E2432D9E6C2733
+ManifestType: installer
+ManifestVersion: 1.28.0

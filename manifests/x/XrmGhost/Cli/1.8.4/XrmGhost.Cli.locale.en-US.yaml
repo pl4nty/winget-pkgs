@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: XrmGhost.Cli
+PackageVersion: 1.8.4
+PackageLocale: en-US
+Publisher: XrmGhost
+PublisherUrl: https://www.xrmghost.tech/
+PublisherSupportUrl: https://github.com/xrmghost/xrmghost/issues
+PackageName: XrmGhost CLI
+PackageUrl: https://docs.xrmghost.tech/cli/
+License: Proprietary
+LicenseUrl: https://www.xrmghost.tech/legal/xrmghost-license
+Copyright: Copyright (c) XrmGhost. All Rights Reserved.
+ShortDescription: Command-line interface for XrmGhost plugin execution and environment management.
+Moniker: xg
+Tags:
+- ai
+- ai-agents
+- ai-tools
+- claude-code
+- codex-cli
+- dataverse
+- dotnet
+- dynamics-365
+- dynamics365
+- github-copilot-cli
+- local-first
+- net-framework
+- opencode
+- plugin-development
+- plugins
+- power-platform
+ReleaseNotes: |-
+  [1.8.4] - 2026-12-18
+
+  Fixed
+  - deps: System.Text.Json 10.0.5 -> 10.0.16 (GHSA-jhxf-6qff-p2jg, GHSA-mr7c-36pq-2g89)
+  - deps: Chiude GHSA-447r-wph3-92pm (System.Formats.Asn1) e GHSA-cmhx-cq75-c4mj (System.Text.RegularExpressions)
+
+  Miscellaneous Tasks
+  - Merge-back main -> dev after v1.8.3 (NativeConfig stays on the dev alpha lane)
+  - release: Surface merge-back PR creation failures instead of swallowing them
+  - deps: Stable host payload pin 1.1.6 (System.Text.Json 10.0.16)
+ReleaseNotesUrl: https://github.com/xrmghost/xrmghost/releases/tag/v1.8.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
