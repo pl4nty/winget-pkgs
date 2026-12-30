@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jvz-devx.encore-yt
+PackageVersion: 1.0.0-beta.4
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Custom: /CLOSEAPPLICATIONS /NORESTARTAPPLICATIONS
+UpgradeBehavior: install
+ProductCode: '{6F1C2B8E-4D1A-4B7E-9A55-2D3F1E0C7A91}_is1'
+ReleaseDate: 2026-10-13
+AppsAndFeaturesEntries:
+- ProductCode: '{6F1C2B8E-4D1A-4B7E-9A55-2D3F1E0C7A91}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\encore-yt'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jvz-devx/encore-yt/releases/download/v1.0.0-beta.4/encore-yt-1.0.0-beta.4-windows-x86_64-setup.exe
+  InstallerSha256: 08E030A33E1B085A28D0876CF90F2EDF47FE46E959A6E6AC14B7833B7F03F4DC
+ManifestType: installer
+ManifestVersion: 1.28.0

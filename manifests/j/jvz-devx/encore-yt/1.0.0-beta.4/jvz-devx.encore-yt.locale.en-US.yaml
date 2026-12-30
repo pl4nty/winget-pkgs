@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: jvz-devx.encore-yt
+PackageVersion: 1.0.0-beta.4
+PackageLocale: en-US
+Publisher: jvz-devx
+PublisherUrl: https://github.com/jvz-devx
+PublisherSupportUrl: https://github.com/jvz-devx/encore-yt/issues
+PackageName: Encore
+PackageUrl: https://github.com/jvz-devx/encore-yt
+License: MIT
+LicenseUrl: https://github.com/jvz-devx/encore-yt/blob/main/LICENSE
+ShortDescription: A native YouTube Music client, with no browser engine and no telemetry.
+Description: |-
+  Encore plays YouTube Music in a native app: Home, Explore, Library, search, albums, artists and playlists, gapless playback, timed lyrics, an equalizer and a mini player. It signs in with your browser's YouTube Music session or a cookies file, or plays public YouTube Music signed out.
+  This is a test build (pre-release). The app updates itself from GitHub Releases.
+Moniker: encore-yt
+Tags:
+- music
+- music-player
+- youtube
+- youtube-music
+ReleaseNotes: |-
+  This beta improves edge handling in animated backgrounds and visualisers.
+  - Add a duplicated pixel border around effect frames to prevent edge sampling from picking up neighbouring images.
+  - Keep scene backgrounds filling the current window or panel while resized frames are prepared.
+  Validated with all 57 app tests, compilation, linting, and shader checks. The reported flicker still needs visual confirmation on the affected desktop.
+  Full changelog: v1.0.0-beta.3…v1.0.0-beta.4
+ReleaseNotesUrl: https://github.com/jvz-devx/encore-yt/releases/tag/v1.0.0-beta.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
