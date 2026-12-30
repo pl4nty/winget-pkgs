@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MicroGlow.MicroGlowRelay
+PackageVersion: '2.1'
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{6C96581B-6584-4AE6-BAAD-07103B833E4C}_is1'
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: '{6C96581B-6584-4AE6-BAAD-07103B833E4C}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MicroGlow Relay'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.microglow.com.cn/updates/relay/2.1/MicroGlow-Relay-2.1-Setup.exe
+  InstallerSha256: BEE108F6A5C8CE3EB3A44DE1257266276F9560D159A0937F5CD41A8FB2BE809C
+ManifestType: installer
+ManifestVersion: 1.28.0
