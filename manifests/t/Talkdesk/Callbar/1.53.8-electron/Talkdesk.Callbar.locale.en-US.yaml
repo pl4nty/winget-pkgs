@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Talkdesk.Callbar
+PackageVersion: 1.53.8-electron
+PackageLocale: en-US
+Publisher: Talkdesk
+PublisherUrl: https://www.talkdesk.com/
+PublisherSupportUrl: https://www.talkdesk.com/support/
+PrivacyUrl: https://www.talkdesk.com/terms-of-service/privacy-policy/
+Author: Talkdesk
+PackageName: Callbar
+PackageUrl: https://callbar.talkdeskapp.com/
+License: MIT
+ShortDescription: Talkdesk Callbar is an application that allows users to make and receive calls via Talkdesk.
+Description: Talkdesk Callbar is an application that allows users to make and receive calls via Talkdesk from their desktop or with an integrated product's CTI, giving agents the power and the context needed to communicate with customers in real time.
+Tags:
+- call
+- calls
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
