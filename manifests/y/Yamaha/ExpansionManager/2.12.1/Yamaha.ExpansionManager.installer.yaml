@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Yamaha.ExpansionManager
+PackageVersion: 2.12.1
+InstallerType: zip
+NestedInstallerType: nullsoft
+NestedInstallerFiles:
+- RelativeFilePath: ExpansionManager\Setup.exe
+Scope: machine
+Protocols:
+- cpf
+- ppf
+- rcy
+- rex
+- rx2
+- sf2
+- uvd
+- uvi
+- uvn
+ProductCode: Yamaha Expansion Manager
+AppsAndFeaturesEntries:
+- ProductCode: Yamaha Expansion Manager
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Yamaha\Expansion Manager'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://data.yamaha.com/en/download/files/3247979/
+  InstallerSha256: FD45E250B09734BB928370E10B0488F8AF8676FF2870A0604AB304737A282558
+ManifestType: installer
+ManifestVersion: 1.28.0
