@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rohde&Schwarz.SDC.IETDViewAutarkBw
+PackageVersion: '8.2'
+InstallerType: exe
+InstallerSwitches:
+  Silent: -q -nosplash
+  SilentWithProgress: -q
+ReleaseDate: 2026-11-03
+Installers:
+- Architecture: x64
+  InstallerUrl: https://ietdview-online.rohde-schwarz.com/downloads/R&S%C2%AE%20IETDView%20Autark%20Bw%208.2.exe
+  InstallerSha256: B904D4A680030437362B0703D66F53F88B1C3AC6AE3EB50ECA01CB6D2BA4743A
+ManifestType: installer
+ManifestVersion: 1.28.0

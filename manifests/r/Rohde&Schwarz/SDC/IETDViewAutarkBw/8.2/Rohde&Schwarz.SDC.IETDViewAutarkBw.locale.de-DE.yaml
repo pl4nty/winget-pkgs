@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rohde&Schwarz.SDC.IETDViewAutarkBw
+PackageVersion: '8.2'
+PackageLocale: de-DE
+Publisher: Rohde & Schwarz GmbH & Co. KG
+PackageName: R&S® IETDView Autark Bw
+License: Standard-Lizenz
+ShortDescription: Anzeigeumgebung für S1000D-Dokumentationen (im Bw-Kontext)
+ReleaseNotesUrl: https://ietdview-online.rohde-schwarz.com/downloads/IETDView%20Autark%20Bw%20-%20Release%20Notes%20-%20English.pdf?v=8.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
