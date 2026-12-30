@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TBLgGamin.piikey
+PackageVersion: 0.5.1
+PackageLocale: en-US
+Publisher: TBLgGamin
+PublisherUrl: https://github.com/TBLgGamin
+PublisherSupportUrl: https://github.com/TBLgGamin/piikey/issues
+PrivacyUrl: https://github.com/TBLgGamin/piikey/blob/main/docs/privacy.md
+PackageName: piikey
+PackageUrl: https://github.com/TBLgGamin/piikey
+License: MIT
+LicenseUrl: https://github.com/TBLgGamin/piikey/blob/HEAD/LICENSE
+ShortDescription: Find, flag and mask your personal data, everywhere on your PC. Local, fast, always in the background.
+Description: |-
+  piikey is a personal-data manager that runs in the background on your PC. It finds names, emails, phone numbers, IBANs, card numbers, addresses and other personal data, in four ways:
+  - Mask what you send: for the sites and programs you choose, each value is swapped for a believable stand-in before it leaves your PC, and your real values are put back into the answer.
+  - Flag what you type: the field you are typing in gets an outline when it holds personal data.
+  - Map what you store: scan files and folders and see which of them hold personal data.
+  - Manage what is kept: search, forget, export or wipe the vault, and gate scripts and CI with the CLI and the API.
+  Detection, the stand-ins and the vault stay on your machine.
+Moniker: piikey
+Tags:
+- anonymization
+- data-masking
+- data-protection
+- dlp
+- gdpr
+- personal-data
+- pii
+- privacy
+- pseudonymization
+- redaction
+ReleaseNotes: |-
+  Dependencies
+  - (deps) bump lopdf from 0.45.0 to 0.46.0 (#11)
+  - (deps) bump global-hotkey from 0.7.0 to 0.9.0 (#13)
+  - (deps) bump the cargo group across 1 directory with 4 updates (#14)
+  - (deps) bump the actions group with 4 updates (#12)
+
+  Documentation
+  - new README hero and social preview; drop Dependabot and CodeQL
+  - redesign the README
+
+  Download
+  ────────────────────────────┬───────────────────────────────────────────────────────────────────
+  File                        │What
+  ────────────────────────────┼───────────────────────────────────────────────────────────────────
+  piikey-0.5.1-setup-x64.exe  │Installer: per user, no admin rights, Start-menu entry, uninstaller
+  ────────────────────────────┼───────────────────────────────────────────────────────────────────
+  piikey-0.5.1-windows-x64.zip│Portable: unzip anywhere and run piikey.exe
+  ────────────────────────────┼───────────────────────────────────────────────────────────────────
+  SHA256SUMS.txt              │SHA-256 of both files
+  ────────────────────────────┴───────────────────────────────────────────────────────────────────
+  The builds are not code-signed yet: Windows SmartScreen asks once (More info, Run anyway).
+  Verify a download: gh attestation verify <file> --repo TBLgGamin/piikey.
+ReleaseNotesUrl: https://github.com/TBLgGamin/piikey/releases/tag/v0.5.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

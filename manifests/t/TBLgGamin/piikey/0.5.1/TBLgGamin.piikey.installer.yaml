@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TBLgGamin.piikey
+PackageVersion: 0.5.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{8F0C2B6E-5D4A-4C1B-9E37-2A6F1D9B7C55}_is1'
+ReleaseDate: 2026-11-05
+AppsAndFeaturesEntries:
+- ProductCode: '{8F0C2B6E-5D4A-4C1B-9E37-2A6F1D9B7C55}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\piikey'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/TBLgGamin/piikey/releases/download/v0.5.1/piikey-0.5.1-setup-x64.exe
+  InstallerSha256: 1CE68CC6F234A670745DF9728B0702326E1C18DFA83AB370B4FE6CF5EDC906D8
+ManifestType: installer
+ManifestVersion: 1.28.0
