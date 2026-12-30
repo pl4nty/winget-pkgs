@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HighkeepLabs.Highkeep
+PackageVersion: 0.25.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: Highkeep
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: Highkeep
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Highkeep'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://highkeeplabs.com/downloads/HighkeepSetup.exe
+  InstallerSha256: 795F142633015A78968C0CA46094E7DA5A2207F9AE36FBF4350099A22DB92277
+ManifestType: installer
+ManifestVersion: 1.28.0

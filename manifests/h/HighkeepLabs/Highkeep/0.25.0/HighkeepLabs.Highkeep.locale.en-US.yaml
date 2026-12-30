@@ -1,15 +1,15 @@
-# Created using wingetcreate 1.28.1.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: HighkeepLabs.Highkeep
-PackageVersion: 0.21.17
+PackageVersion: 0.25.0
 PackageLocale: en-US
 Publisher: Highkeep Labs
-PublisherUrl: https://highkeeplabs.com
+PublisherUrl: https://highkeeplabs.com/
 PublisherSupportUrl: https://highkeeplabs.com/report/
 PrivacyUrl: https://highkeeplabs.com/privacy/
 PackageName: Highkeep
-PackageUrl: https://highkeeplabs.com
+PackageUrl: https://highkeeplabs.com/
 License: Freeware
 LicenseUrl: https://highkeeplabs.com/terms/
 Copyright: Copyright (c) 2026 Highkeep Labs
@@ -20,12 +20,12 @@ Description: |-
   and its browser extension marks links safe or dangerous before you click. An optional paid Pro plan adds extra guards.
 Moniker: highkeep
 Tags:
-- antivirus
-- anti-malware
-- security
-- phishing
 - ad-blocker
+- anti-malware
+- antivirus
 - link-checker
+- phishing
 - ransomware
+- security
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
