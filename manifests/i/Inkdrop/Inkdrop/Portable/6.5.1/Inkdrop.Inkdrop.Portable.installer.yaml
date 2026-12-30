@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Inkdrop.Inkdrop.Portable
+PackageVersion: 6.5.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Inkdrop.exe
+  PortableCommandAlias: Inkdrop
+Commands:
+- inkdrop
+ReleaseDate: 2026-12-22
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dist.inkdrop.app/releases/inkdrop-6.5.1-x64-windows.zip
+  InstallerSha256: E6BE06CF990961DC4162D028CA1B6EF184FF4F0B4D694BD55E453488F53AC5C9
+ManifestType: installer
+ManifestVersion: 1.28.0
