@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ghimiresdp.furl
+PackageVersion: 0.11.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: furl.exe
+  PortableCommandAlias: furl
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ghimiresdp/furl-cli/releases/download/v0.11.0/furl-v0.11.0-windows-x86_64.zip
+  InstallerSha256: 9F0A2CFB66279490F5770328B68A17F8CE6EF2D9096A180DD4A92CBEEA1D8922
+ManifestType: installer
+ManifestVersion: 1.28.0
