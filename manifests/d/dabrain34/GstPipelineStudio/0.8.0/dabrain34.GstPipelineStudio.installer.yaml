@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dabrain34.GstPipelineStudio
+PackageVersion: 0.8.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{17B02AA2-4290-4703-9606-AC15E9764EFD}'
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: '{17B02AA2-4290-4703-9606-AC15E9764EFD}'
+  UpgradeCode: '{9B87C8FF-599C-4F20-914E-AF5E68CB3DC0}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\GstPipelineStudio'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://gitlab.freedesktop.org/api/v4/projects/12908/packages/generic/gst-pipeline-studio/0.8.0/GstPipelineStudio-0.8.0.msi
+  InstallerSha256: E4CA41788F1D2D259272EA56B8CAB2C0853C5A30E8EB38B22ACABCB5C743650E
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+- Architecture: x64
+  InstallerUrl: https://gitlab.freedesktop.org/api/v4/projects/12908/packages/generic/gst-pipeline-studio/0.8.0/GstPipelineStudio-0.8.0.msi
+  InstallerSha256: E4CA41788F1D2D259272EA56B8CAB2C0853C5A30E8EB38B22ACABCB5C743650E
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ManifestType: installer
+ManifestVersion: 1.28.0
