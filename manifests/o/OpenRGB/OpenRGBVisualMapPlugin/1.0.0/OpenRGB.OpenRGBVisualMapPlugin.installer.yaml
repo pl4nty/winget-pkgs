@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenRGB.OpenRGBVisualMapPlugin
+PackageVersion: 1.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: OpenRGB.OpenRGB
+    MinimumVersion: 0.9.1646
+ProductCode: '{0EF8FC1E-C08B-4F83-9866-C9F5FB630AAC}'
+ReleaseDate: 2026-09-12
+AppsAndFeaturesEntries:
+- ProductCode: '{0EF8FC1E-C08B-4F83-9866-C9F5FB630AAC}'
+  UpgradeCode: '{7AD97F14-D8D3-53E1-9257-427852615E0C}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OpenRGB\plugins'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://codeberg.org/OpenRGB/OpenRGBVisualMapPlugin/releases/download/release_1.0/OpenRGBVisualMapPlugin_1.0_Windows_64_1dde279.msi
+  InstallerSha256: 39D843679354C7768C94C5195B0F2CB82B8E249EE74BA187561737673C23A520
+ManifestType: installer
+ManifestVersion: 1.28.0
