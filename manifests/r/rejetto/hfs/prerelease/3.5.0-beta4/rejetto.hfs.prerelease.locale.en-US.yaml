@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rejetto.hfs.prerelease
+PackageVersion: 3.5.0-beta4
+PackageLocale: en-US
+Publisher: rejetto
+PublisherUrl: https://github.com/rejetto
+PublisherSupportUrl: https://github.com/sponsors/rejetto
+Author: rejetto
+PackageName: HFS
+PackageUrl: https://github.com/rejetto/hfs
+License: GPL-3.0
+LicenseUrl: https://github.com/rejetto/hfs#GPL-3.0-1-ov-file
+ShortDescription: HFS is a web file server to run on your computer. Share folders or even a single file thanks to the virtual file system.
+Moniker: hfs
+Tags:
+- file-server
+- file-sharing
+- http-server
+- nodejs
+- typescript
+- web
+ReleaseNotes: |-
+  - faster downloads, directory listings and searches
+  - standalone executables now use Bun instead of Node.js, resulting in lower memory usage and better performance (in our tests on macOS, 60% less RAM and 50% more requests per second)
+  - blocked IPs are now rejected as soon as they connect, when possible
+  - improved security
+  - fix: inconsistent application of VFS masks across file operations. Thanks to @inanna-malick
+  - fix: Let's Encrypt certificate requests and renewals could fail #1333
+  - fix: ZIP downloads via Share Links could be empty
+  - other minor improvements and bug fixes
+ReleaseNotesUrl: https://github.com/rejetto/hfs/releases/tag/v3.5.0-beta4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
