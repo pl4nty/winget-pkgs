@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: obteknoloji.UToolbox
+PackageVersion: 0.0.8
+PackageLocale: en-US
+Publisher: obteknoloji
+PublisherUrl: https://github.com/obteknoloji
+PublisherSupportUrl: https://github.com/obteknoloji/u-toolbox/issues
+PackageName: Ü Toolbox
+PackageUrl: https://github.com/obteknoloji/u-toolbox
+License: GPL-3.0 License
+LicenseUrl: https://github.com/obteknoloji/u-toolbox/blob/HEAD/LICENSE
+Copyright: Copyright © 2026 obteknoloji
+ShortDescription: An advanced system optimization and performance toolkit for Windows 11.
+Tags:
+- toolbox
+- tweaks
+- windows-11
+ReleaseNotes: |-
+  Caution
+  Ü-Toolbox'ın tek resmi dağıtım depo adresi obteknoloji/u-toolbox adresidir. Tarayıcıdan indirmeden önce daima indirme linkini kontrol ediniz. Güncelleme işlemleri için uygulama içi güncelleyiciyi kullanınız. (Hakkında > Güncellemeleri Denetle)
+  ⚡ Yeni Özellikler & Performans
+  - Kişiselleştirilebilir Hızlı Erişim Kısayolları: Sistem Özeti ekranının altına, tek satırda en fazla 4 aracın sabitlenebildiği Hızlı Erişim paneli eklendi. Özelleştirme penceresinde sürükle-bırak ile sıralama yapılabilir ve seçilen kısayollar canlı olarak Sistem Tepsisi (Tray) menüsüne de (üstte Ü Toolbox logolu Göster ve sabit Belleği Optimize Et ile birlikte) yansıtılır.
+  - Modüler Mimari Dönüşümü: Arka uç (main.js) ve ön yüz (src/main.js) kod tabanı, sorumluluklarına göre ayrılmış 19 arka uç (ipc/) ve 23 ön yüz (src/utils/, src/modules/) modülüne bölünerek uygulamanın sürdürülebilirliği, okunabilirliği ve kararlılığı artırıldı.
+  - Gereksiz Dosya Temizliği Paralel Tarama Motoru: Klasör boyut hesaplamaları 32'li paralel gruplar (batch) halinde çalışacak şekilde yenilendi; tüm sistem konumları ve kurulu tarayıcı önbellekleri birbirini beklemeden aynı anda taranıyor.
+  - Akıllı Tarama Önbelleği: Gereksiz Dosya Temizliği sayfasından çıkıp kısa süre içinde geri dönüldüğünde gereksiz disk taramasını önleyen 25 saniyelik önbellek mekanizması eklendi (temizlik sonrası otomatik yenilenir).
+  - Donanım Tabanlı Ses Aygıtı Tanıma (Çoklu Ses Çıkışı): AudioBridge artık Windows Core Audio donanım özelliklerini (FormFactor ve arayüz adı) doğrudan okuyarak monitör/HDMI, kulaklık, Bluetooth, mikrofon, hoparlör ve dijital/optik çıkışları marka bağımsız olarak doğru ikon ve kategoriyle eşleştiriyor.
+  - OLED Ekran Koruyucu: OLED panellerde yanmayı azaltmak için tıklamaları tamamen geçiren şeffaf vinyet katmanı eklendi; yoğunluk (%0–100), dört kenar mesafesi (Üst / Sağ / Alt / Sol), sürüklenebilir tutamaçlı canlı önizleme, hedef monitör seçimi ve arka plan çalışma uyarısı içerir.
+
+  🎨 Arayüz & Deneyim İyileştirmeleri
+  - Anında Kart Gösterimi & Canlı Boyut Akışı: Gereksiz Dosya Temizliği açıldığı anda tüm sistem ve uygulama kartları beklemeden ekrana gelir; her konumun boyut rozeti kendi taraması tamamlandığı anda canlı olarak güncellenir.
+  - Gereksiz Dosya Temizliği Hızlı Eylem Çubuğu: Temizlik Geçmişi butonu sağ üst başlığa taşındı; seçili boyut ve temizliği başlatma çubuğu ekranın altına sabitlenerek kaydırma yapmadan erişilebilir hale getirildi.
+  - Temizlik Geçmişi Konum Bazlı Boyut Kırılımı: Temizlik Geçmişi ekranındaki her konum etiketinin yanında o konumdan açılan alan miktarı (KB / MB / GB) gösterilmeye başlandı (eski kayıtlarla tam uyumludur).
+  - Temizlik Geçmişi & Boş Öğe İyileştirmeleri: Tarih ve saat ayrı rozetlerle belirginleştirildi, geçmiş listesi tam sayfa kaydırılabilir hale getirildi, 0.00 MB öğelerin seçilmesi ve 0 MB işlemlerin geçmişe eklenmesi engellendi; tüm boyut birimleri tutarlı 2 ondalık formatta eşitlendi.
+  - Akıllı DNS Aktif Sağlayıcı Önceliği: Akıllı DNS sayfası açıldığında sistemde o an kullanımda olan DNS sağlayıcısı listenin en üstünde gösterilir; hız testi sonrası liste gecikme sırasına göre sıralanır.
+  - Klasör Sıkıştırıcı & Sıkıştırma Geçmişi Görünümü: Klasör adı, monospace dosya yolu rozeti, ayrıştırılmış tarih/saat rozetleri, algoritma etiketi ve yeşil tasarruf yüzdesi (-%) ile her iki ekranda da daha okunaklı ve bütünleşik bir görünüm sağlandı.
+
+  🐛 Hata Düzeltmeleri
+  - DirectX Önbelleği Boyut Tutarlılığı: DirectX Gölgelendirici Önbelleği ölçümünde GPU üretici klasörlerinin tamamı yerine temizleme mantığıyla birebir aynı olacak şekilde yalnızca cache alt klasörlerinin ölçülmesi sağlandı.
+  - Sembolik Bağlantı (Symlink) Koruması: Gereksiz dosya boyut hesaplamasında sembolik bağlantıların taranması engellenerek olası boyut şişmelerinin ve döngülerin önüne geçildi.
+  - Çoklu Ses Çıkışı (AudioBridge) Kararlılık Düzeltmeleri: Uygulama beklenmedik kapandığında arka planda yetim süreç kalması engellendi; test sesi ve yayın motoruna 16-bit/32-bit format ile buffer boyutu koruması, varsayılan cihaz geri besleme (feedback) engeli ve thread-safe ses kontrolü eklendi.
+  - Eksiksiz TR/EN Çeviri Desteği: Kapatma zamanlayıcısı, Masaüstü Düzeni, Görev Zamanlayıcı, Akıllı DNS, Çoklu Ses Çıkışı, Monitör Karartıcı, Otomatik RAM, Klasör Sıkıştırıcı ve Toplu Program Kurucu modüllerinde sabit kalmış dinamik bildirim, başlık ve durum metinleri her iki dilde de tam uyumlu hale getirildi.
+  - Fare İleri/Geri Navigasyon Tutarlılığı: Farklı alt araçlar, Hakkında ekranı ve sol menü sekmeleri arasında geçiş yaparken oluşabilen ileri/geri yığın çakışmaları giderildi; sekme değişikliklerinde aktif alt araç kapatma kancalarının (closeHooks) eksiksiz çalışması sağlandı.
+ReleaseNotesUrl: https://github.com/obteknoloji/u-toolbox/releases/tag/v0.0.8
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/obteknoloji/u-toolbox/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
