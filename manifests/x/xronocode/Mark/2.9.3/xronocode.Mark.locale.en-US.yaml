@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: xronocode.Mark
+PackageVersion: 2.9.3
+PackageLocale: en-US
+Publisher: xronocode
+PublisherUrl: https://github.com/xronocode/mark
+PublisherSupportUrl: https://github.com/xronocode/mark/issues
+PrivacyUrl: https://github.com/xronocode/mark/blob/main/PRIVACY.md
+Author: xronocode
+PackageName: Mark
+PackageUrl: https://xronocode.com/
+License: MIT
+LicenseUrl: https://github.com/xronocode/mark/blob/main/LICENSE
+Copyright: Copyright (c) 2017+ Jocs and the Mark Text contributors; Copyright (c) 2025 Teo Kai Xiang; Copyright (c) 2026+ xronocode
+ShortDescription: Lightweight native WYSIWYG Markdown editor built with Tauri and Rust.
+Description: |-
+  Mark is a fast, lightweight (~30 MB) native WYSIWYG Markdown editor for Windows built with Tauri and Rust, continuing the legacy of MarkText.
+  Designed to read and edit documents alongside AI coding agents, it features live disk reload that preserves your scroll position, inline diff view, Split View, folder sidebar, inline Mermaid diagrams, KaTeX math formulas, themes, PDF and Word export, and a built-in updater.
+Moniker: mark
+Tags:
+- ai-agents
+- editor
+- katex
+- markdown
+- marktext
+- mermaid
+- notes
+- tauri
+- writing
+- wysiwyg
+ReleaseNotes: |-
+  What's new
+  - Save errors that explain. When a save fails, Mark says why and what to do, from a read-only location or a full disk to a file held by another program. In the Mac App Store edition, a file opened on its own now saves.
+  - Stable window closing. Closing an editor window on macOS no longer crashes Mark. This was the known issue in 2.9.2.
+  - mark cli for scripts and agents. Ask a running Mark what is open and move it to a file, heading or line, with JSON output and documented exit codes. Not available in the Mac App Store edition.
+  - No network listener. The local live server, live push from agents and the extension gallery are removed. Mark still reloads files as agents write them, and the update check is its only network activity.
+  Also in 2.9.3: a notice when a link points to a local file Mark cannot open, Recent opens files in every window, and diagram output is cleaned before it is shown.
+  Automated release from 397f6c1868cc819d14b2038c627d64593bbef268.
+  Verification:
+  Build provenance (SLSA-3):
+  gh attestation verify Mark_2.9.3_aarch64.dmg --owner xronocode
+  Cosign keyless signature:
+  cosign verify-blob --bundle Mark_2.9.3_aarch64.dmg.bundle Mark_2.9.3_aarch64.dmg
+  DMG SHA-256, CycloneDX SBOMs, attribution notices, and the ed25519-signed updater feed are published as release assets.
+  brew upgrade --cask mark
+  Windows (x64): NSIS installer Mark_2.9.3_x64-setup.exe is included in the updater feed.
+ReleaseNotesUrl: https://github.com/xronocode/mark/releases/tag/v2.9.3
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://xronocode.com/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
