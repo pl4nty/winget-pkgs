@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Canokeys.Ckman
+PackageVersion: 0.2.4
+PackageLocale: en-US
+Publisher: Canokeys
+PublisherUrl: https://github.com/canokeys
+PublisherSupportUrl: https://github.com/canokeys/canokey-manager/issues
+PrivacyUrl: https://github.com/canokeys/canokey-manager/blob/main/docs/privacy.md
+Author: Canokeys
+PackageName: ckman
+PackageUrl: https://github.com/canokeys/canokey-manager
+License: Apache-2.0
+LicenseUrl: https://github.com/canokeys/canokey-manager/blob/v0.2.0/LICENSE
+ShortDescription: CanoKey management CLI
+Moniker: ckman
+ReleaseNotes: |-
+  - Support CanoKey 4.0.x firmware, including PIV Ed448 and ML-DSA-44/87 signatures, X448 key agreement, and ML-KEM-512/1024 decapsulation.
+  - Generate, import, and export Ed448 and X448 OpenPGP keys on 4.0.x.
+  - Show ES384 and Ed448 in ckman fido info and identify COSE -48 as ML-DSA-44 on 4.0.x while retaining the legacy SM2 label on older firmware.
+  - Display device and PIV certificate serial numbers in decimal, including long certificate serial numbers.
+ReleaseNotesUrl: https://github.com/canokeys/canokey-manager/releases/tag/v0.2.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
