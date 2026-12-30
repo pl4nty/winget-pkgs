@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Fiji.ImageJ
+PackageVersion: 20261215-1817
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-15
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: Fiji\fiji-windows-x64.exe
+  InstallerUrl: https://downloads.imagej.net/fiji/archive/latest/20261215-1817/fiji-latest-portable-nojava.zip
+  InstallerSha256: 8EE1719E42B49ED9861187EE4C586D93DECB320640EBED8ACA0B490B0817CF93
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: Fiji\fiji-windows-arm64.exe
+  InstallerUrl: https://downloads.imagej.net/fiji/archive/latest/20261215-1817/fiji-latest-portable-nojava.zip
+  InstallerSha256: 8EE1719E42B49ED9861187EE4C586D93DECB320640EBED8ACA0B490B0817CF93
+ManifestType: installer
+ManifestVersion: 1.28.0
