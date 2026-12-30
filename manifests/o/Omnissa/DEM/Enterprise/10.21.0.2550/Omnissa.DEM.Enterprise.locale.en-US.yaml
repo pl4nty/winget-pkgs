@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Omnissa.DEM.Enterprise
+PackageVersion: 10.21.0.2550
+PackageLocale: en-US
+Publisher: Omnissa, LLC
+PackageName: Omnissa Dynamic Environment Manager Enterprise
+License: Proprietary
+ShortDescription: Omnissa DEM Enterprise Edition is the full-featured version of Dynamic Environment Manager.
+ReleaseNotesUrl: https://docs.omnissa.com/category/DEM
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
