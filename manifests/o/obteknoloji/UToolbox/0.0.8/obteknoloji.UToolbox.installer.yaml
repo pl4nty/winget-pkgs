@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: obteknoloji.UToolbox
+PackageVersion: 0.0.8
+InstallerType: nullsoft
+ProductCode: c632aff7-d385-5b0f-928b-6a567a23d216
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: c632aff7-d385-5b0f-928b-6a567a23d216
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/obteknoloji/u-toolbox/releases/download/v0.0.8/u-toolbox-setup-0.0.8.exe
+  InstallerSha256: EB04BA7147DD6F2095B7CBF8D07F293223525872ABBD8CDC48FE59ABCFCDA96B
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\u-toolbox'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/obteknoloji/u-toolbox/releases/download/v0.0.8/u-toolbox-setup-0.0.8.exe
+  InstallerSha256: EB04BA7147DD6F2095B7CBF8D07F293223525872ABBD8CDC48FE59ABCFCDA96B
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
