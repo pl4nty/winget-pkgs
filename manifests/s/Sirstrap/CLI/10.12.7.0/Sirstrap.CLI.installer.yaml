@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sirstrap.CLI
+PackageVersion: 10.12.7.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Sirstrap.exe
+  PortableCommandAlias: Sirstrap.CLI
+ReleaseDate: 2026-10-13
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/massimopaganigh/Sirstrap/releases/download/v10.12.7.0-beta/Sirstrap.CLI.zip
+  InstallerSha256: 45E5F790C8F31949DDB79F08C1923D234A343BF545F607DB1DFDAE411027F0FB
+ManifestType: installer
+ManifestVersion: 1.28.0
