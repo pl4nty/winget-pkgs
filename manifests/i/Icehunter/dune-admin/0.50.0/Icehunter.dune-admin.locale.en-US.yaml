@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Icehunter.dune-admin
+PackageVersion: 0.50.0
+PackageLocale: en-US
+Publisher: Icehunter
+PublisherUrl: https://github.com/Icehunter
+PublisherSupportUrl: https://github.com/Icehunter/dune-admin/issues
+PackageName: dune-admin
+PackageUrl: https://github.com/Icehunter/dune-admin
+License: MIT
+LicenseUrl: https://github.com/Icehunter/dune-admin/blob/main/LICENSE
+ShortDescription: Local-first, provider-aware terminal agent.
+Description: dune-admin is a local-first, provider-aware terminal agent that maintains Claude Code wire compatibility while innovating on behavior and architecture.
+Moniker: dune-admin
+ReleaseNotes: |-
+  Changelog
+
+  Bug Fixes
+  - 9e4773e: fix(security): clear open Go and npm advisories (@Icehunter)
+  - 9ca8bc0: fix(web): make the Settings modal scroll again (@Icehunter)
+
+  Other
+  - 23957a2: chore(data): refresh item, tags and fillables data for the new release (@Icehunter)
+  - 48987f4: chore(web): drop eslint-plugin-react-compiler (@Icehunter)
+ReleaseNotesUrl: https://github.com/Icehunter/dune-admin/releases/tag/v0.50.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

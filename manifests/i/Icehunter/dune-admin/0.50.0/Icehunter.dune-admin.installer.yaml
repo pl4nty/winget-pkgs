@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Icehunter.dune-admin
+PackageVersion: 0.50.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: dune-admin.exe
+  PortableCommandAlias: dune-admin
+ReleaseDate: 2026-12-06
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Icehunter/dune-admin/releases/download/v0.50.0/dune-admin_windows_amd64.zip
+  InstallerSha256: A373A04F8FF6E181E86A1F6B00F0409D62C9D41BB4DD3E492E547691280858B8
+ManifestType: installer
+ManifestVersion: 1.28.0
