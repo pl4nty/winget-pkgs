@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TopazLabs.TopazSharpenAI
+PackageVersion: 4.1.1
+PackageLocale: en-US
+Publisher: Topaz Labs LLC
+PackageName: Topaz Sharpen AI
+License: (c) 2009-2022 Topaz Labs, All rights reserved
+Copyright: Copyright Topaz Labs LLC
+ShortDescription: A more intelligent image sharpener.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
