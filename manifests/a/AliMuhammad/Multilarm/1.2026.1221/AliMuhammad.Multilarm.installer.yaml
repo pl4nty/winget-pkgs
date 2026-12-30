@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AliMuhammad.Multilarm
+PackageVersion: 1.2026.1221
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{F400674E-985E-431A-85B0-76E4B35331CB}'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- DisplayVersion: 1.26.1221
+  ProductCode: '{F400674E-985E-431A-85B0-76E4B35331CB}'
+  UpgradeCode: '{B7F4C9D2-3E1A-4B6C-9D5E-2F8A1C4B7D9E}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Multilarm'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://multilarm.com/multilarm/windows_installer/MultilarmSetup-1.2026.1221.msi
+  InstallerSha256: B745CDCDC9F4A47A0ADB87D9C5693BF46F940A1A34CBAA53CF666A47BC9780BE
+ManifestType: installer
+ManifestVersion: 1.28.0
