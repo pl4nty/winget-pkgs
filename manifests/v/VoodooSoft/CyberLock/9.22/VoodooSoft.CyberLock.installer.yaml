@@ -2,11 +2,11 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: VoodooSoft.CyberLock
-PackageVersion: '9.20'
+PackageVersion: '9.22'
 InstallerType: inno
 Scope: machine
 ProductCode: '{2C5A38DA-386D-43F3-B979-A5AA8A772E59}_is1'
-ReleaseDate: 2026-11-23
+ReleaseDate: 2026-12-12
 AppsAndFeaturesEntries:
 - ProductCode: '{2C5A38DA-386D-43F3-B979-A5AA8A772E59}_is1'
 ElevationRequirement: elevatesSelf
@@ -15,6 +15,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://cyberlock.global/downloads/InstallCyberLock.exe
-  InstallerSha256: A758DDE9B4F3D78A0AB2255DADC40E259CD4E604FF9533C1902EFDEAB0BFF89B
+  InstallerSha256: C76B0836695A39CF1588A1514A0630B7702CCAE8E920B0B47E1A6DB2BE72C79C
 ManifestType: installer
 ManifestVersion: 1.28.0
