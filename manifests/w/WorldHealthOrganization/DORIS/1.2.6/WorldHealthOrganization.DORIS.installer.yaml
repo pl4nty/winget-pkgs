@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WorldHealthOrganization.DORIS
+PackageVersion: 1.2.6
+FileExtensions:
+- csv
+- json
+- xlsx
+PackageFamilyName: DorisDesktop_bazv918wqzfgr
+ReleaseDate: 2026-05-05
+Installers:
+- Platform:
+  - Windows.Desktop
+  - Windows.Universal
+  MinimumOSVersion: 10.0.19041.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://icdcdn.who.int/doris/DorisDesktop_1.2.6.0_x64.msix
+  InstallerSha256: 767B5C46127D01CC978A508AA81DC5EB437F81D750C85BD383AF8C499734D1F2
+  SignatureSha256: F2EF0A689608E8634AE0E39BB703167C8192F8A8DA5F79CCCC10E9207B212EB9
+  UpgradeBehavior: install
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\DorisDesktop_1.2.6.0_x64__bazv918wqzfgr'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: DorisDesktop.exe
+  InstallerUrl: https://icdcdn.who.int/doris/DorisDesktop_1.2.6.0_x64.msix?p
+  InstallerSha256: 767B5C46127D01CC978A508AA81DC5EB437F81D750C85BD383AF8C499734D1F2
+  ArchiveBinariesDependOnPath: true
+- Platform:
+  - Windows.Desktop
+  - Windows.Universal
+  MinimumOSVersion: 10.0.19041.0
+  Architecture: arm64
+  InstallerType: msix
+  InstallerUrl: https://icdcdn.who.int/doris/DorisDesktop_1.2.6.0_arm64.msix
+  InstallerSha256: B3475E5F9A0DBD60A640D8DE246C793AD3B3E50B3BEE5450C7306ABD4713EBA8
+  SignatureSha256: DBB1C47C1E72B225EB475676AF158E5B94B39BD3F8DC8F65D0DC6B498DD1C754
+  UpgradeBehavior: install
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\DorisDesktop_1.2.6.0_arm64__bazv918wqzfgr'
+ManifestType: installer
+ManifestVersion: 1.28.0

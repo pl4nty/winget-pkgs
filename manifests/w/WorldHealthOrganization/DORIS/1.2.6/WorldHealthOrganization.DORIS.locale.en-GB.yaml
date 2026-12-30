@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: WorldHealthOrganization.DORIS
+PackageVersion: 1.2.6
+PackageLocale: en-GB
+Publisher: World Health Organisation Classifications and Terminologies Team
+Tags:
+- cause-of-death-selection-tool
+- digital-open-rule-integrated-cause-of
+- digitalopenruleintegratedcauseofdeath
+- doris-desktop
+- dorisdesktop
+- icd-11
+- icd11
+- international-classification-of-diseases
+- internationalclassificationofdiseases
+- ruleintegratedcauseofdeathselectiontool
+- united-nations
+- unitednations
+- who-doris
+- world-health-organisation
+ManifestType: locale
+ManifestVersion: 1.28.0
