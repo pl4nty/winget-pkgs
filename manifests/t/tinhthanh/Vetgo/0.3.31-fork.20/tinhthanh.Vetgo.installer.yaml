@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tinhthanh.Vetgo
+PackageVersion: 0.3.31-fork.20
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- berth
+ProductCode: Vetgo
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- Publisher: berth
+  ProductCode: Vetgo
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Vetgo'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/tinhthanh/shipyard/releases/download/v0.3.31-fork.20/Vetgo-windows-x64-setup.exe
+  InstallerSha256: 57E6C11E1EE107049FB1AA356B7E5A78B6F4814F851ECADC5BBE42F6ADD7F133
+ManifestType: installer
+ManifestVersion: 1.28.0
