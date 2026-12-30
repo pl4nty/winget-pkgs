@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JimBeebe.WallpaperSplitter
+PackageVersion: 1.0.1
+MinimumOSVersion: 10.0.22000.0
+InstallerType: portable
+Commands:
+- WallpaperSplitter
+ReleaseDate: 2026-11-06
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jimjohnbeebe-jpg/Wallpaper_Splitter/releases/download/v1.0.1/WallpaperSplitter-1.0.1.exe
+  InstallerSha256: BE28E43D8EDE062F41E109A4C21F48249BFE8FAFBE09CD388878B619097837AD
+ManifestType: installer
+ManifestVersion: 1.28.0
