@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gyldendal.OrdnettPluss
+PackageVersion: 3.7.6
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{1321FFAF-40D8-32FE-9FE6-807F6AA4EF17}'
+ReleaseDate: 2026-09-21
+AppsAndFeaturesEntries:
+- ProductCode: '{1321FFAF-40D8-32FE-9FE6-807F6AA4EF17}'
+  UpgradeCode: '{A2341E09-010E-44EF-8974-59C0722CF7FA}'
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Gyldendal\Ordnett Pluss'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://stordnettplussprod.blob.core.windows.net/updates/ordnettpluss-3.7.6.msi
+  InstallerSha256: E261801FEC556403EEF4CED5705A76690048624531DE7041E62E82A82F3DAE8E
+ManifestType: installer
+ManifestVersion: 1.28.0
