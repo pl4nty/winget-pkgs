@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Grisbix.JobHunter
+PackageVersion: 3.107.0
+PackageLocale: en-US
+Publisher: Grisbix
+PublisherUrl: https://github.com/Grisbix
+PublisherSupportUrl: https://github.com/Grisbix/JobHunter/issues
+PrivacyUrl: https://github.com/Grisbix/JobHunter/blob/main/docs/PRIVACY.md
+PackageName: JobHunter
+PackageUrl: https://github.com/Grisbix/JobHunter
+License: MIT
+LicenseUrl: https://github.com/Grisbix/JobHunter/blob/main/LICENSE
+ShortDescription: Assisted job search - collects offers, ranks them against your profile, prepares a tailored CV and cover letter.
+Description: |-
+  JobHunter collects job offers from company career pages, official job APIs and
+  job boards, scores each one against your own profile and prepares a tailored CV
+  and cover letter for the best ones. Everything stays on your computer: no
+  account, no server, no telemetry. It never sends an application on its own.
+Moniker: jobhunter
+Tags:
+- career
+- cover-letter
+- cv
+- job-search
+- resume
+ReleaseNotes: |-
+  The careers sites read in the browser bring their offers again.
+  - Nothing found is lost any more. While it is open, JobHunter reads the careers sites you follow in the background. It added their offers only after the last site, and was stopped after 30 minutes, long before: on a list of 64 sites, 15 offers were read and none reached the list. Each site's offers now enter as soon as they are read.
+  - Every site has its turn. Each run started again from the top, so the end of a long list was never read. The site read the longest ago now comes first, and a run cut short is taken up where it stopped.
+  - Less waiting. A company whose own feed already brings its offers is not read a second time, a site is read once a day, and once a week when it has given nothing three times. The page where the offers were found is tried first the next time; then the site's own « Careers » link, before any guessed address.
+  - A refusal is seen as one. Welcome to the Jungle now refuses the browser: its error page was read as « 0 offers » for each company in turn, and used up most of the run. A site that refuses access is left at once, and for several days.
+  - Caisse des Dépôts, in the list « Finance et ESG », read at its own careers site. The type of contract heads the description: « Fonctionnaire » alone is a post kept for civil servants.
+ReleaseNotesUrl: https://github.com/Grisbix/JobHunter/releases/tag/v3.107.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
