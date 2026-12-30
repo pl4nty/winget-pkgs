@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Arsentev.Arsminal
+PackageVersion: 1.0.5
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 22c71000-ebd5-572b-9052-5fbcdefbd257
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: 22c71000-ebd5-572b-9052-5fbcdefbd257
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/arsentev-ai/arsminal/releases/download/v1.0.5/Arsminal-Setup-1.0.5.exe
+  InstallerSha256: BC900FD9B47F9E220EE7984FA32965727C3823108EE2664C58D9E773BA1BAD67
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Arsminal'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/arsentev-ai/arsminal/releases/download/v1.0.5/Arsminal-Setup-1.0.5.exe
+  InstallerSha256: BC900FD9B47F9E220EE7984FA32965727C3823108EE2664C58D9E773BA1BAD67
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
