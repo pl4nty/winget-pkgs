@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gajim.Gajim
+PackageVersion: 2.8.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: install
+Protocols:
+- xmpp
+ProductCode: Gajim
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: Gajim
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Gajim'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gajim.org/downloads/2.8/Gajim-2.8.0.exe
+  InstallerSha256: 6C82F7E558D55B78C5C665659B5C744E42C8E75527220774151F1DBAD89B1203
+ManifestType: installer
+ManifestVersion: 1.28.0
