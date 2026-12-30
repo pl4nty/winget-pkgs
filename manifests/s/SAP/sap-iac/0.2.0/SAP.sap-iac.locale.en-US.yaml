@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SAP.sap-iac
+PackageVersion: 0.2.0
+PackageLocale: en-US
+Publisher: SAP SE
+PublisherUrl: https://sap.github.io/iac-spec-kit-for-sap-business-ai-platform/
+PublisherSupportUrl: https://github.com/SAP/iac-spec-kit-for-sap-business-ai-platform/issues
+PrivacyUrl: https://www.sap.com/about/legal/privacy.html
+PackageName: sap-iac
+PackageUrl: https://sap.github.io/iac-spec-kit-for-sap-business-ai-platform/
+License: Apache-2.0
+LicenseUrl: https://github.com/SAP/iac-spec-kit-for-sap-business-ai-platform/blob/HEAD/LICENSE
+Copyright: Copyright © 2026
+ShortDescription: A toolkit to generate necessary project structure and skills for AI agents to help generate IaC(Terraform) configuration for SAP Business AI Platform.
+Description: |-
+  The Infrastructure-as-Code Specification Toolkit for SAP Business AI Platform is an open-source CLI tool that will help SAP Business AI Platform administrators and practitioners manage their infrastructure efficiently.
+  The IaC Spec Kit for SAP Business AI Platform (sap-iac CLI) is a tool that helps you generate the necessary project structure and skills for AI agents to create IaC(Terraform) configurations for SAP Business AI Platform.
+  It will provide an easy entry point for new administrators who may be new to SAP best practices and to following the right approaches when using IaC (Terraform) scripts.
+Tags:
+- SAP
+- ai
+- btp
+- cf
+- cloudfoundry
+- iac
+- iac-spec-kit
+- infrastructure-as-code
+- opentofu
+- sap
+- sap-business-ai-platform
+- terraform
+- tf
+ReleaseNotes: |-
+  What's Changed
+
+  Exciting New Features 🚀
+  - feat: merge development after TechEd freeze by @lechnerc77 in #128
+  - feat: extend govern with optional naming conventions for subdomain and other resources by @ravi-ydv in #130
+  - feat: support Gemini CLI by @lechnerc77 in #129
+  - feat: add project setup model (subaccount vs space per project) to accounts and govern by @ravi-ydv in #134
+  - feat: detail account setup with guided directory topology and shared … by @sachinprajapat06 in #135
+  - refactor: rename "BTP IaC" to "SAP IaC" across skills, docs, and specs by @ravi-ydv in #153
+
+  Dependencies 🔗
+  - chore(deps): bump golang.org/x/term from 0.46.0 to 0.47.0 by @dependabot[bot] in #121
+  - chore(deps): bump modernc.org/sqlite from 1.60.1 to 1.61.0 by @dependabot[bot] in #126
+  - chore(deps): bump github.com/pelletier/go-toml/v2 from 2.2.4 to 2.4.3 by @dependabot[bot] in #131
+  - chore(deps): bump modernc.org/sqlite from 1.61.0 to 1.61.1 by @dependabot[bot] in #132
+  - chore(deps): bump modernc.org/sqlite from 1.61.1 to 1.62.0 by @dependabot[bot] in #137
+  - chore(deps): bump charm.land/lipgloss/v2 from 2.0.6 to 2.1.0 by @dependabot[bot] in #142
+  - chore(deps): bump golang.org/x/term from 0.47.0 to 0.48.0 by @dependabot[bot] in #141
+  - chore(deps): bump charm.land/lipgloss/v2 from 2.1.0 to 2.1.1 by @dependabot[bot] in #144
+  - chore(deps): bump modernc.org/sqlite from 1.62.0 to 1.63.0 by @dependabot[bot] in #148
+  - chore(deps): bump modernc.org/sqlite from 1.63.0 to 1.64.0 by @dependabot[bot] in #155
+
+  Other Changes
+  - docs: fix broken links by @lechnerc77 in #112
+  - feat(govern): add governance baseline references support by @ravi-ydv in #143
+  - feat(govern): add guided subaccount labeling strategy (#49) by @sachinprajapat06 in #145
+  - docs: add FAQ page addressing responsibility model and team handoff (#28) by @ravi-ydv in #147
+
+  New Contributors
+  - @github-actions[bot] made their first contribution in #114
+ReleaseNotesUrl: https://github.com/SAP/iac-spec-kit-for-sap-business-ai-platform/releases/tag/v0.2.0
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://sap.github.io/iac-spec-kit-for-sap-business-ai-platform/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
