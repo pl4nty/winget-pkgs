@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GhayyurAbbas.KeepAlive
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: KeepAlive contributors
+PublisherUrl: https://github.com/GhayyurAbbas
+PublisherSupportUrl: https://github.com/GhayyurAbbas/KeepAlive/issues
+PackageName: KeepAlive
+PackageUrl: https://github.com/GhayyurAbbas/KeepAlive
+License: MIT
+LicenseUrl: https://github.com/GhayyurAbbas/KeepAlive/blob/main/LICENSE
+ShortDescription: Stay Available in Teams, Slack and Zoom when you step away from your Windows PC.
+Description: |-
+  KeepAlive is a tray app that keeps your status Available in Microsoft Teams, Slack, Zoom and other apps
+  while you're away from your PC. It resets Windows' idle time with a mouse movement of zero pixels, so the
+  cursor never moves and no key is pressed. Rules for work hours, breaks, a time limit and low battery make
+  sure it's only on when you want it to be. No account, no network, no admin rights.
+Tags:
+- available
+- away
+- idle
+- keep-awake
+- microsoft-teams
+- mouse-jiggler
+- presence
+- slack
+- status
+- teams
+- tray
+- zoom
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
