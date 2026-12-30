@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RavenProject.RavenCore
+PackageVersion: 4.8.0
+PackageLocale: en-US
+Publisher: Raven Core project
+PublisherUrl: https://github.com/RavenProject
+PublisherSupportUrl: https://github.com/RavenProject/Ravencoin/issues
+PackageName: Raven Core
+PackageUrl: https://ravencoin.org/wallet/
+License: MIT
+LicenseUrl: https://github.com/RavenProject/Ravencoin/blob/master/COPYING
+Copyright: Copyright © Ravencoin
+ShortDescription: Ravencoin Core is the original Ravencoin client and it builds the backbone of the network.
+Description: Ravencoin Core is the original Ravencoin client and it builds the backbone of the network. It downloads and, by default, stores the entire history of Ravencoin transactions; depending on the speed of your computer and network connection, the synchronization process is typically complete in under an hour.
+Moniker: ravencore
+Tags:
+- ravencoin
+- ravencore
+ReleaseNotes: |-
+  V4.8.0
+  This is the latest version of Ravencoin core. All node operators should upgrade to this.
+  This is the same code which was released last week by 2miners. Note that the commit hash in the name of the binaries matches the v4.8.0 tag in the source code.
+  Full source code is included here as the debug branch.
+  Compared to v4.6.1, two major bugs are patched in v4.8.0 as well as two minor bugs
+  1. The asset transfer qty overflow bug
+     -this lets a malicious actor who has at least qty 1 of an asset create 2^64-qty copies of the asset for himself
+     -the raven-4.7.0-0b91b62a2 binaries released June 13th also had the patch for this bug
+     -however, v4.7.0 never activated on mainnet because BIP9 voting did not complete befor v4.8.0 became necessary
+     -the source code has been released in this repository as PR #1287
+  2. On Aug 7th a self-titled "security researcher" exploited a mining bug on mainnet, "disclosing" only after his own attack was copied by another attacker
+     -the bug makes it possible for the miner to bypass the DAG/GPU requirements to easily mine a block
+     -a side-effect of the bug is that nodes can no longer sync or restart
+     -the source code has been released in this repository as PR #1289
+  3. and 4) RPC calls sendmany and sendtoaddress now work properly
+ReleaseNotesUrl: https://github.com/RavenProject/Ravencoin/releases/tag/v4.8.0
+PurchaseUrl: https://ravencoin.org/buy-ravencoin/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
