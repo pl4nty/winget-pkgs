@@ -1,0 +1,149 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LastSaveApp.LastSave
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: LastSave
+PublisherUrl: https://lastsave.app/
+PublisherSupportUrl: https://github.com/LastSaveApp/lastsave/issues
+PrivacyUrl: https://lastsave.app/privacy
+Author: Miguel Velez
+PackageName: LastSave
+PackageUrl: https://lastsave.app/
+License: Freeware
+LicenseUrl: https://lastsave.app/terms
+Copyright: Copyright (c) 2026 LastSave
+ShortDescription: Your game library, backlog and a gaming journal that fills itself while you play.
+Description: |-
+  LastSave is a free Windows app for PC gamers. It brings every game you own into one library and launcher (Steam, Epic Games, GOG, Xbox, installed games and emulators), keeps your backlog on a board, and logs your sessions on its own while you play, with screenshots, clips and notes saved from an in-game overlay.
+  Your library is stored on your own PC, and the app updates itself.
+Moniker: lastsave
+Tags:
+- backlog
+- game-launcher
+- game-library
+- gaming
+- gaming-journal
+- playtime
+- steam
+ReleaseNotes: |-
+  Added
+  - A notebook for every game. Codes, builds, mod commands, the list of things to do before
+    the next boss: each game now has a notebook of notes, at the bottom of its page. Notes take
+    headings, lists, tasks you tick off, code with a Copy button, links and pictures, and save as you
+    type. Paste or drop a picture, or add one of your screenshots with "Add to a note" from a log or
+    the gallery; a screenshot you take while playing can go to a note instead of your memories. Notes are for working with, not memories, so they never show in your journal.
+  - Your notes while you play. Shift+F3 opens the game's notebook over the game, right where your
+    note is, so you write in the note you see over the game; moving or resizing the notebook moves or
+    resizes the note. The note you leave open is the one that stays over the game, without taking your
+    clicks, as see-through as you like and with or without ruled lines. The game dims a little behind
+    the notebook, and one button turns that off. Pin notes to the top of the list to keep them first. In your way for a moment? Shift+F4 hides it and brings it back,
+    apart from the overlay, which keeps Shift+F5. The notebook is right there when a session ends, to
+    leave yourself a last line for next time.
+  - The notebook with a controller. It takes the half of the screen where your note is, and you
+    write inside the note: Enter goes on to the next line, so a whole list is written in one go, with
+    tasks, bullets, headings and bold a button away. Place on screen clears the view so you can move the
+    note with the D-pad and choose its size and how see-through it is. View + LT opens the
+    notebook, held it files the last capture, and View + Up hides the note.
+  - Screenshots straight into a note. With the notebook open, its camera or Shift+F11 puts the
+    screenshot in the note. Already took it? Press Shift+F3 right after and it goes in with you. Then
+    crop it to the part that matters, a code or a corner of the map: the whole picture is kept, so you
+    can change the crop or undo it whenever you want.
+  - Try the notebook over a game. Help has a Notebook section now, with a "Show me" on a game's
+    page that ends over the game: a practice on that game, three steps over the screen with the
+    button for each one lit, and nothing is saved. New things in Help say "New" until you open them,
+    and the ? in the title bar has a dot while there are any. Playthroughs have their own Show me
+    too, on a game's page. The first time you play after updating,
+    the overlay tells you which keys open the notebook.
+  - Playthroughs. Replaying a game? Start a playthrough and keep each run's history apart: its
+    hours, its dates, how it ended. Name it whatever you like (Blind, Hard mode, New Game+) and every
+    log you add from then on joins it. Played it on a console, or years ago? Give that playthrough
+    the hours and the days you played outside LastSave, and the hours add to the game's total.
+    A playthrough kept from another store remembers when you last played it there. On the game's page you
+    can look at one run or all of them together, and when you log a status you pick the playthrough
+    first, so the form starts from where that run stands. Your past logs stay as they are unless you
+    move them into a run. Nothing changes for games you never replay. A game's page lists its
+    playthroughs in the side panel, and so does Game Mode; pick a DLC and it lists only the
+    playthroughs that played it. In a collection like the Dark Souls Trilogy, each game has
+    playthroughs of its own. Found a game on several stores? When you import or check for new games,
+    each store's hours become their own playthrough unless you choose to add them up or leave them
+    out, and every choice shows the hours it leaves.
+  - Pros and cons in your reviews. Next to the rating and the words, a review can now list what
+    you liked and what you didn't, a short line each. Start typing and the next line is already
+    waiting; paste a list with + and − and each line goes where it belongs. Your review card on the
+    game's page shows the first few, the review opens them all in two columns, and a shared review
+    card draws them beside your words. "Copy as text" puts the whole review on your clipboard, ready
+    for Steam, Backloggd or a chat. Suggestions (Story, Combat, Soundtrack…) open under the line
+    you're writing, to take as they are or carry on from, and you can hide them; in Game Mode, pick
+    one or write your own.
+  - Say how you completed a game. Marking a game Completed now offers an optional completion
+    type: the main story, the main story and its extras, or 100%. The cover's status badge shows its
+    icon (a trophy for 100%), the timeline says "Moved to Completed · 100%", and once you pick
+    Completed in the Library's filters you can narrow it by completion type. When every achievement
+    is already unlocked, LastSave picks 100% for you, and a game you finished before that can be
+    marked 100% from its achievements card. Each playthrough keeps its own, editing a log starts on
+    the type you chose, and every game you already finished stays exactly as it was.
+  - Four new milestone types: Character, Moment, Choice and Ending. Log the person you just
+    recruited, the scene that stayed with you, the choice the story turned on, and the ending you
+    reached. Fourteen types now, in two rows of seven, and the one you point at says what it is for
+    right under them.
+  - Log milestones from Game Mode. Log on a game's page now asks what to log: a milestone, a
+    journal entry, or a session you played without the timer. While a game runs, Log adds a
+    milestone or a note to that session. Every list of types shows each one's icon, name and what it
+    means.
+  - Your stores, right where you pick the launcher. Adding or editing a game, LastSave checks
+    Steam, Epic, Xbox and GOG for it, and the launcher list puts the stores you have it on first, with
+    your hours and achievements on each. Pick another store you own, or press Sync, and a window lets you choose where it syncs from and what happens to the other
+    stores' hours: a playthrough of their own, added to the game's, or left out, with the sum written
+    out ("Steam 90 h + Xbox 24 h = 114 h"). Hours already counted are never counted twice, and when
+    your choice changes the game's total, the window shows it before you confirm. Your store
+    accounts can be connected from the same settings as the search folders, and the game's hours and
+    its achievements on the store you pick show under its title.
+  - Turn a store's hours sync off in one place. Settings → Games & scanning has a switch for Steam,
+    Epic, Xbox and GOG, so you no longer have to go game by game. Games you turned off yourself stay
+    off when you turn the store back on; LastSave tells you which, and can turn them on too.
+  - Share straight to Discord, X, Reddit or WhatsApp. The icons at the bottom of every share window
+    are buttons now: one click copies the card and opens the network, with your description already
+    written where it can be. Press Ctrl+V there to add the picture.
+  - Filter your library by journey. Filter → More filters → Journeys shows only the games on the
+    journeys you pick.
+  - File a capture without leaving the game, with Shift+F2. Right after a screenshot or a clip it
+    opens that capture over the game, so you can make it a journal entry or a milestone. The old
+    shortcut, Shift+F12, never worked because Windows keeps it for itself; if you still had it, it
+    changes on its own. Shortcuts you picked yourself stay as they are. To write something down while
+    you play there is now one button, Note, instead of Log.
+  - Show more results when searching for a game. A big series like Assassin's Creed has more
+    games than the first page of a search could show. Searches in Explore, Add game, Edit game,
+    import review and your favorites now end with "Show more results", which brings up to 150 at
+    once, and the games already on screen stay where they were.
+  - A shorter Add and Edit. What an edition includes, a game's DLC and its mods are now cards in
+    one row that open their own window, so the form stays in view however much a game carries.
+  - Savvy takes a coffee break on Discord. Your status has a new line, "Coffee break ☕", with
+    Savvy holding a steaming mug.
+  - LastSave in Portuguese. The whole app, Game Mode, Help and the Terms of Use and Privacy Policy,
+    in one Portuguese written for Brazil and Portugal. Pick Português in Settings → General →
+    Language. It's marked Beta while native speakers go through it: if something reads oddly, tell
+    us from the feedback window.
+  - Your default shelves follow your language. Shelf of honor and Archive take their name in the
+    language you use, unless you renamed them.
+
+  Changed
+  - Back skips the games you jumped through. Going from one game to another with Ctrl+K, Back used
+    to take you through each of them. It now goes to where you were before the first one, usually your
+    Library.
+  - Shelves no longer add up your hours. A shelf's page shows how many games it has and how they're
+    going, without a total of hours on top.
+  - Your name, ready when you send a report. Under Contact you can use your Discord name or your
+    LastSave name with one click.
+  - The Spanish welcome reads better. The first screens no longer break their lines in odd places,
+    and a couple of buttons and titles say things the way you'd say them.
+  - More of LastSave in Polski. wczorajszy sent a new batch from the Language Studio: about 1,300
+    more strings, achievements included, and a pass over the ones already there. Thank you!
+  - Collections are played like one game. A collection of several games, like Mass Effect
+    Legendary Edition or ICO & Shadow of the Colossus, can have a status of its own again, so a
+    wishlisted collection stays in your wishlist. Sessions, logs and the hours your store reports
+    land on the collection unless you pick one of its games, like a game with its DLC. Its page shows
+ReleaseNotesUrl: https://github.com/LastSaveApp/lastsave/releases/tag/v0.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
