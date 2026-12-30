@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: XINGInc.AkasakiMinato
+PackageVersion: 1.1.3
+InstallerType: msi
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: CeVIO.CeVIOCS7
+ProductCode: '{C20601A4-FBC0-4A21-8EDA-ED4FC8F0289C}'
+ReleaseDate: 2019-11-27
+AppsAndFeaturesEntries:
+- ProductCode: '{C20601A4-FBC0-4A21-8EDA-ED4FC8F0289C}'
+  UpgradeCode: '{834D06B7-75B1-4677-A25B-3BEDFE88559D}'
+InstallationMetadata:
+  DefaultInstallLocation: モジュールの再ターゲット可能フォルダー\Configuration
+Installers:
+- Architecture: x86
+  InstallerUrl: http://storage.cevio.jp/product/CeVIO_Voice_Akasaki_Minato_Setup_(1.1.3).msi
+  InstallerSha256: AAE394FCFDBD38216D5255373E430CAFA55FAEAB5F09B5E213C4C37B9D8B9B87
+ManifestType: installer
+ManifestVersion: 1.28.0
