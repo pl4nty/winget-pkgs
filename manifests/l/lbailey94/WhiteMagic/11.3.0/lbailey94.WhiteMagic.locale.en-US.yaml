@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lbailey94.WhiteMagic
+PackageVersion: 11.3.0
+PackageLocale: en-US
+Publisher: lbailey94
+PublisherUrl: https://github.com/lbailey94
+PublisherSupportUrl: https://github.com/lbailey94/whitemagic/issues
+PackageName: WhiteMagic
+PackageUrl: https://whitemagic.dev/
+License: MIT
+LicenseUrl: https://github.com/lbailey94/whitemagic/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 Lucas Bailey and WhiteMagic Contributors
+ShortDescription: Local-first memory, recall, and continuity engine for AI agents (MCP).
+Description: |-
+  WhiteMagic is a local-first memory and continuity engine exposed over the Model Context Protocol (MCP): durable memory creation, lexical and vector recall, session record/replay, and a complete backup, verification, and restore path. No telemetry by default and no required cloud service.
+
+  The package installs the `wm` CLI and MCP server (`wm serve`, JSON-RPC over stdio) plus diagnostics (`wm doctor`, `wm stats`). An optional hosted lane is available at https://mcp.whitemagic.dev/mcp.
+Moniker: whitemagic
+Tags:
+- agents
+- ai
+- continuity
+- llm
+- local-first
+- mcp
+- memory
+- recall
+ReleaseNotes: |-
+  WhiteMagic 11.3.0
+  Local-first memory and continuity for MCP agents. Full history:
+  CHANGELOG.md.
+
+  Install
+  curl -fsSL https://www.whitemagic.dev/install.sh | sh -s -- --version v11.3.0
+  Or: npx -y whitemagic-mcp@11.3.0 --store /absolute/path/to/gen3 serve --profile cyberbrain (npm) · docker run -i --rm -v whitemagic-gen3:/data lbailey94/whitemagic:11.3.0 --store /data serve --profile cyberbrain (Docker Hub).
+
+  Platforms
+  The current Gen 3 build matrix covers Linux x86-64, Linux arm64, macOS arm64, and pure-Rust zero-DLL builds for Intel macOS x86_64 and Windows x86_64 (BM25 + System 0.5 + 32B qFHRR recall without ONNX Runtime DLLs). Check the signed release manifest and release health record for the assets and install certifications actually published.
+
+  What changed in 11.3.0
+
+  Added
+  - ghrr_algebra algebraic retrieval & canonicalization: Added Qfhrr64 quantized Fourier HRR phase fingerprints, non-commutative SO(4)^16 (GhrrBlockSo4x16) ordered phrase/causal binding, AGMI zero-width and confusable-homoglyph canonicalization (canonicalize_for_noise_check), and Catuṣkoṭi (E+, E-) preference polarity scoring (evaluate_preference_polarity).
+  - adversarial_guard stuffing defense: Added median + 2 term-frequency stuffing cap (stuffing_cap_from_tf_counts) and log-quadratic dampening (dampen_stuffed_tf, score_with_stuffing_cap) to resist adversarial keyword-stuffing bursts.
+  - rerank_spore CPU late-interaction scorer: Added WM7D (WM7D\x02–WM7D\x04) quantized CPU ColBERT MaxSim + bi-encoder reranker loaded via WM_GEN3_RERANK_SPORE.
+  - ops.rs + static-scout static semantic scout: Added optional model2vec-rs (potion-base-8M / 32M) pure-Rust CPU semantic scout forwarded through wm-gen3-harness default features while keeping --no-default-features --features system05 pure-Rust zero-DLL compatible.
+  - McpProfile::CodeMode 2-tool PRAY profile: Added "codemode" | "code-mode" | "pray" exposing wm_perceive and wm_execute with $prev/$vars pipeline substitution, compact=true output flag, and strict readonly + legion.summon peer enforcement.
+  - session_checkpoint bijective UUID & HTTP profile negotiation: Bound session_checkpoint records bijectively via get_or_create_uuid and added zero-RAM single-process HTTP per-request profile negotiation (/mcp/codemode, ?profile=, X-WM-Profile, fail-closed 400 on invalid or conflicting profile overrides).
+  Release assets are checksummed: verify with sha256sum -c (Linux/macOS) or
+  the matching .sha256 file, then move the binary to ~/.local/bin/wm.
+  After installing, wm --store "$HOME/.local/share/whitemagic/gen3" grimoire --plan checks the environment and previews detected client config targets. It may initialize the selected store, but it does not write client configs. Add wm --store "$HOME/.local/share/whitemagic/gen3" serve --profile cyberbrain to your MCP client configuration.
+ReleaseNotesUrl: https://github.com/lbailey94/whitemagic/releases/tag/v11.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: lbailey94.WhiteMagic
+PackageVersion: 11.3.0
+InstallerType: portable
+Commands:
+- wm
+ReleaseDate: 2026-11-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/lbailey94/whitemagic/releases/download/v11.3.0/wm-windows-x86_64.exe
+  InstallerSha256: 9E6D3CDD59D65EBAEAFFE0DE31E74CBC9B0A9E41C20D98B3A3DEB3E369576DF0
+ManifestType: installer
+ManifestVersion: 1.28.0
