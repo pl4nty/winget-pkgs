@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Ruqola.AppX
+PackageVersion: 2.902.13903.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: KDEe.V.Ruqola_02277gyd3vs50
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-15
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.Ruqola_2.902.13903.0_x64__02277gyd3vs50'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/network/ruqola/2.9/windows/ruqola-2.9-13903-windows-cl-msvc2026-x86_64-sideload.appx
+  InstallerSha256: 49AFAB8C834F879F4D2F91C06617E2CC8427E14306F8E50B025FE18802950BDA
+  SignatureSha256: 7F2E13E482A0F2F5702B14B71CAF95BA1E13335A60694448C99557F1FF2C7A56
+ManifestType: installer
+ManifestVersion: 1.28.0
