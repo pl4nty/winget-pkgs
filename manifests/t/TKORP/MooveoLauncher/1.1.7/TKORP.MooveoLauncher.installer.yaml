@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TKORP.MooveoLauncher
+PackageVersion: 1.1.7
+InstallerType: nullsoft
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+ProductCode: Mooveo
+ReleaseDate: 2026-09-22
+AppsAndFeaturesEntries:
+- DisplayName: Mooveo
+  Publisher: mooveo
+  ProductCode: Mooveo
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://mooveo-cdn-dev.s3.fr-par.scw.cloud/launcher/v1.1.7/Mooveo_1.1.7_x64-setup.exe
+  InstallerSha256: 78DBA4DD7CF599B75FE8D13B069C341CEEF4876076510FE165584F0CA4C31059
+  InstallerSwitches:
+    Custom: /CurrentUser
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://mooveo-cdn-dev.s3.fr-par.scw.cloud/launcher/v1.1.7/Mooveo_1.1.7_x64-setup.exe
+  InstallerSha256: 78DBA4DD7CF599B75FE8D13B069C341CEEF4876076510FE165584F0CA4C31059
+  InstallerSwitches:
+    Custom: /AllUsers
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Mooveo'
+ManifestType: installer
+ManifestVersion: 1.28.0
