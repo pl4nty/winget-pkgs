@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tabulens.Tabulens
+PackageVersion: 1.22.8
+MinimumOSVersion: 10.0.17763.0
+InstallerType: portable
+Commands:
+- tabulens
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://tabulens.com/download/Tabulens-1.22.8.exe
+  InstallerSha256: CDB59BC7960ABEB96820028374061DB6428D2D53CEC55707C0FD16974EFBAF4C
+ManifestType: installer
+ManifestVersion: 1.28.0
