@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RavenProject.RavenCore
+PackageVersion: 4.8.0
+InstallerType: nullsoft
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: Raven Core (64-bit)
+ReleaseDate: 2026-08-18
+AppsAndFeaturesEntries:
+- ProductCode: Raven Core (64-bit)
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Raven'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RavenProject/Ravencoin/releases/download/v4.8.0/raven-4.8.0-225491298-win64-setup-unsigned.exe
+  InstallerSha256: C5A487A08912E66DD66732C171E116FEFEFA822540215B5AA57187A7D9A04810
+ManifestType: installer
+ManifestVersion: 1.28.0
