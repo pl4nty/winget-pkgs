@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Exo-dread.Tack
+PackageVersion: 1.11.1
+PackageLocale: en-US
+Publisher: Exo-dread
+PublisherUrl: https://github.com/Exo-dread
+PublisherSupportUrl: https://github.com/Exo-dread/tack/issues
+PrivacyUrl: https://tackfocus.app/privacy/
+Author: Tack contributors
+PackageName: Tack
+PackageUrl: https://github.com/Exo-dread/tack
+License: MIT
+LicenseUrl: https://github.com/Exo-dread/tack/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Tack contributors
+ShortDescription: "A tiny, always-on-top home for what you're doing right now: tasks and quick notes in a panel that folds into an orb."
+Description: Tack keeps your tasks and quick notes in a frosted-glass panel that folds into a small orb, always on top of your other windows. Open it with a click or Ctrl+Alt+Space, type a task, press Enter, then Esc, and you're back at work. One task can be in focus, spaces keep work and personal tasks apart, and Tack Focus (tackfocus.app) puts the same tasks on your phone, kept in step through your own OneDrive or Google Drive folder. No account, no telemetry, and Tack itself never connects to anything.
+Moniker: tack
+Tags:
+- always-on-top
+- focus
+- notes
+- productivity
+- tasks
+- todo
+ReleaseNotes: |-
+  - Every space in reach. When the space pills don't all fit across the panel, a chevron beside +
+    lists All and every space, the one on show ticked: pick one to show it, and the strip scrolls to it.
+ReleaseNotesUrl: https://github.com/Exo-dread/tack/releases/tag/v1.11.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
