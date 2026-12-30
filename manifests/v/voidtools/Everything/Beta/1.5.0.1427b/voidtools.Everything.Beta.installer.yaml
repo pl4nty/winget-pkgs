@@ -1,0 +1,82 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: voidtools.Everything.Beta
+PackageVersion: 1.5.0.1427b
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+FileExtensions:
+- efu
+Installers:
+- Architecture: x86
+  InstallerType: exe
+  Scope: machine
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.x86-Setup.exe
+  InstallerSha256: 09F84F5D228F34565C6F10ECD63944B76E058421B614E816A5E881CFD3055F6B
+  InstallerSwitches:
+    Silent: /S
+  UpgradeBehavior: install
+  ReleaseDate: 2026-12-22
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Everything.exe
+    PortableCommandAlias: everything
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.x86.zip
+  InstallerSha256: 44EEDD521487DD9876CE141CD438899A618690786E7DFAB6EE77856583FA125C
+  ReleaseDate: 2026-12-22
+- Architecture: x64
+  InstallerType: exe
+  Scope: machine
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.x64-Setup.exe
+  InstallerSha256: 6E0EBF4C8DA277032F879B47A6D0E3C24ABCEEC6E05121B2B552AB190DA783A7
+  InstallerSwitches:
+    Silent: /S
+  UpgradeBehavior: install
+  ReleaseDate: 2026-12-22
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Everything.exe
+    PortableCommandAlias: everything
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.x64.zip
+  InstallerSha256: A51793F7B6795AC450C8BCC13ABB13877A89A598AD69F08FCC071C82855CC7A2
+  ReleaseDate: 2026-12-22
+- Architecture: arm
+  InstallerType: exe
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.ARM-Setup.exe
+  InstallerSha256: AE7E88716FB1B54CE503E7603F666C10F5DF25B8107652678A96066B580D4D42
+  InstallerSwitches:
+    Silent: /S
+  UpgradeBehavior: install
+  ReleaseDate: 2026-12-23
+- Architecture: arm
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Everything.exe
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.ARM.zip
+  InstallerSha256: 279AFCE0FD9282B22489B15A7826A5A1C23BFFF1B6D45D5D9821E0A1FE6A1C1B
+  ReleaseDate: 2026-12-23
+- Architecture: arm64
+  InstallerType: exe
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.ARM64-Setup.exe
+  InstallerSha256: 753652F43B62C8223FA2FD5DA479EBEAEF5C4C3D234E731D982AD5C50BC6CA9C
+  InstallerSwitches:
+    Silent: /S
+  UpgradeBehavior: install
+  ReleaseDate: 2026-12-23
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Everything.exe
+  InstallerUrl: https://www.voidtools.com/Everything-1.5.0.1427b.ARM64.zip
+  InstallerSha256: 8A3FB96AB01D7393033B29D16BBB1E872EEB337C69D7E99080935EF154046522
+  ReleaseDate: 2026-12-23
+ManifestType: installer
+ManifestVersion: 1.28.0
