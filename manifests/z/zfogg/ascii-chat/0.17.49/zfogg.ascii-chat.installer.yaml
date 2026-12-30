@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: zfogg.ascii-chat
+PackageVersion: 0.17.49
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+ProductCode: '{591E0EC2-58DD-4564-A0AC-B62F47221BAF}'
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- Publisher: zfogg
+  ProductCode: '{591E0EC2-58DD-4564-A0AC-B62F47221BAF}'
+  UpgradeCode: '{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ascii-chat'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/zfogg/ascii-chat/releases/download/v0.17.49/ascii-chat-0.17.49-Windows-amd64.msi
+  InstallerSha256: 1F110F8024C43CE4EF91C67AC5B44337A483548C9B184DF0F5CBEB44ECA7F4EE
+ManifestType: installer
+ManifestVersion: 1.28.0
