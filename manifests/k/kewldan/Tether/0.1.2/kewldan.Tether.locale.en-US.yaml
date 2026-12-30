@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: kewldan.Tether
+PackageVersion: 0.1.2
+PackageLocale: en-US
+Publisher: kewldan
+PublisherUrl: https://github.com/kewldan
+PublisherSupportUrl: https://github.com/kewldan/tether/issues
+PrivacyUrl: https://github.com/kewldan/tether/blob/main/PRIVACY.md
+Author: kewldan
+PackageName: Tether
+PackageUrl: https://github.com/kewldan/tether
+License: MIT
+LicenseUrl: https://github.com/kewldan/tether/blob/main/LICENSE
+Copyright: Copyright (c) 2026 kewldan
+ShortDescription: A quiet, fast desktop GUI for Android Debug Bridge
+Description: |-
+  Tether puts devices, screen mirroring, files, apps, logcat and shell for Android Debug Bridge in one keyboard-first window.
+  It finds an existing adb or downloads the official platform-tools for you.
+Moniker: tether
+Tags:
+- adb
+- android
+- android-debug-bridge
+- developer-tools
+- logcat
+- scrcpy
+- screen-mirroring
+ReleaseNotes: |-
+  Added
+  - Settings › About › Check for updates automatically: turn off the automatic checks for new versions of Tether (GitHub) and platform-tools (Google). On by default; "Check for updates" still works when it is off.
+  - Privacy policy: what Tether stores, every network request and how to delete your data.
+
+  Fixed
+  - The screenshots and recordings folder from Settings now applies to every capture and to the gallery, not only to the Devices page. The gallery shows the selected folder; captures in the previous folder stay on disk.
+  - The downloads folder from Settings is now used by the file manager. A folder you chose in the file manager before is kept.
+ReleaseNotesUrl: https://github.com/kewldan/tether/releases/tag/v0.1.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
