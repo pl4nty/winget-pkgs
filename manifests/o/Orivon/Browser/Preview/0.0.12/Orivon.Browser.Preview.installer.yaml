@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Orivon.Browser.Preview
+PackageVersion: 0.0.12
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 66a0f2ec-9802-5297-a4fe-8f0f11feed75
+ReleaseDate: 2026-10-28
+AppsAndFeaturesEntries:
+- DisplayName: Orivon 0.0.12
+  ProductCode: 66a0f2ec-9802-5297-a4fe-8f0f11feed75
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/OrivonBrowser/orivon-mvp/releases/download/v0.0.12/Orivon-Setup-0.0.12-x64.exe
+  InstallerSha256: 9523ECBB72BC5D2F94A477FF264391F16EF9595A42E59BF134CC763A672C1F38
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Orivon'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/OrivonBrowser/orivon-mvp/releases/download/v0.0.12/Orivon-Setup-0.0.12-x64.exe
+  InstallerSha256: 9523ECBB72BC5D2F94A477FF264391F16EF9595A42E59BF134CC763A672C1F38
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
