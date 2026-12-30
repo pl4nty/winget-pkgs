@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: FastCopy.IPMsg
+PackageVersion: 5.9.4
+PackageLocale: ja-JP
+Publisher: H.Shirouzu & FastCopy Lab, LLC.
+PackageName: IP Messenger for Win
+PackageUrl: https://github.com/FastCopyLab/IPMsgDist
+License: Freeware
+ShortDescription: Serverless lightweight Messenger for LAN.
+Moniker: ipmsg
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
