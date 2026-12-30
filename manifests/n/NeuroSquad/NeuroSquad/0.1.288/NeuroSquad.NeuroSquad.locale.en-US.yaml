@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NeuroSquad.NeuroSquad
+PackageVersion: 0.1.288
+PackageLocale: en-US
+Publisher: NeuroSquad
+PublisherUrl: https://neurosquad.ai/
+PublisherSupportUrl: https://docs.neurosquad.ai/en/help/troubleshooting
+PrivacyUrl: https://neurosquad.ai/en/privacy/
+Author: NeuroSquad
+PackageName: NeuroSquad
+PackageUrl: https://neurosquad.ai/
+License: Freeware
+Copyright: Copyright (c) NeuroSquad
+ShortDescription: A desktop canvas for AI coding agents — run agent CLIs side by side, wire them to browsers, terminals and notes.
+Description: |-
+  NeuroSquad is a free desktop app that runs AI agent CLIs as cards on one canvas, each with its own live terminal.
+  Draw an arrow from an agent to a browser, a terminal, a note or another agent, and the agent gets tools for it.
+  Agents signal when they finish a turn or need you, and a lead agent can start and brief its own helpers.
+  The agents run on your computer with your own subscriptions and API keys; your code stays on your machine.
+  Requires a free NeuroSquad account. The app keeps itself up to date.
+Moniker: neurosquad
+Tags:
+- ai
+- ai-agents
+- canvas
+- cli
+- coding-agent
+- developer-tools
+- llm
+- mcp
+- terminal
+ReleaseNotes: |-
+  A wide note card's text now fills the card instead of a narrow column in the middle (suggested on the ideas board). Claude Code cards wear an orange "CC" tile. Fixes for Claude Code: a "finished" that Claude reports late no longer marks your next turn as finished; Claude Code on OpenRouter models that are not Anthropic's gets plain Messages requests and answers instead of failing.
+  Changelog: https://neurosquad.ai/en/changelog/#v0.1.288
+  Windows installer NeuroSquad-Setup.exe — SHA-256: 5d6eedf32fc8348d55395a513a5a09729bfac58e1be071bf677de2d9e3c8ab9b
+  macOS: this release is Windows-only; the latest macOS build is 0.1.230.
+ReleaseNotesUrl: https://github.com/glmn-ai/neurosquad-releases/releases/tag/v0.1.288
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://docs.neurosquad.ai/en/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
