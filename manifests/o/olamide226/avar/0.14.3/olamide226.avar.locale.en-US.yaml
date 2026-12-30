@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: olamide226.avar
+PackageVersion: 0.14.3
+PackageLocale: en-US
+Publisher: olamide226
+PublisherUrl: https://github.com/olamide226
+PublisherSupportUrl: https://github.com/olamide226/avar/issues
+PrivacyUrl: https://olamide226.github.io/avar/privacy
+Author: Ola Adebayo
+PackageName: avar
+PackageUrl: https://github.com/olamide226/avar
+License: Apache-2.0
+LicenseUrl: https://github.com/olamide226/avar/blob/main/LICENSE
+ShortDescription: Run your current directory in Linux
+Description: |
+  avar runs the directory you are standing in inside Linux, with nothing to
+  configure: `avr` opens a Linux shell there, and `avr <command>` runs one
+  command. On Windows each environment is a WSL 2 distribution avar creates
+  and manages; the same commands work on macOS through Lima.
+Moniker: avar
+Tags:
+- cli
+- developer-tools
+- linux
+- wsl
+ReleaseNotes: |-
+  Changelog
+
+  Fixes
+  - e766371: fix(e2e): keep avar's logs when the WSL suite fails (#124) (@olamide226)
+  - c91758a: fix(test): copy the stand-in editor launcher on Windows instead of linking (#120) (@olamide226)
+  - f54efb4: fix(wsl2): report unrecorded avr- distributions instead of hiding them (#125) (@olamide226)
+
+  Other changes
+  - 00cb4aa: spec: tick 58, and record how the winget submission is kept current (#118) (@olamide226)
+
+  Installation
+  macOS
+  brew install --cask olamide226/tap/avar
+  Lima is installed automatically as a dependency.
+  Windows
+  winget install olamide226.avar
+  winget receives minor releases (x.y.0), each once Microsoft merges its
+  manifest, which can lag the release by a day or two. Or download the windows_amd64 or
+  windows_arm64 archive below, unzip it, and put the whole folder somewhere
+  on your PATH: avr.exe is the command, avar.exe is the same program under
+  the longer name, and avrw.exe runs the background idle check without
+  opening a window. avar needs WSL 2 and offers to set it up the first time
+  you run it.
+  Binaries are unsigned. Windows SmartScreen may warn on first run.
+ReleaseNotesUrl: https://github.com/olamide226/avar/releases/tag/v0.14.3
+InstallationNotes: avar needs WSL 2. The first time you run `avr` it checks for WSL and offers to set it up, saying before it acts whether that needs administrator approval or a restart. avar also registers a scheduled task, avar-idle-check, that stops idle environments. Before `winget uninstall`, remove it with `schtasks /Delete /TN avar-idle-check /F`.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

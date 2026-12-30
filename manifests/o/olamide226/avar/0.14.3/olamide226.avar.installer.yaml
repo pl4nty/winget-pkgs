@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: olamide226.avar
+PackageVersion: 0.14.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: avar.exe
+  PortableCommandAlias: avar
+- RelativeFilePath: avr.exe
+  PortableCommandAlias: avr
+- RelativeFilePath: avrw.exe
+  PortableCommandAlias: avrw
+ReleaseDate: 2026-11-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/olamide226/avar/releases/download/v0.14.3/avar_0.14.3_windows_amd64.zip
+  InstallerSha256: 229E68925ECBB47D3525A0FE0F08B4A9A3736F35B5B3ADBA51C87FF6003C5208
+- Architecture: arm64
+  InstallerUrl: https://github.com/olamide226/avar/releases/download/v0.14.3/avar_0.14.3_windows_arm64.zip
+  InstallerSha256: A2D5E7DE04DE799D09AFD2654E41A4890A5BE805C82660788875A8324C5AF69B
+ManifestType: installer
+ManifestVersion: 1.28.0
