@@ -1,0 +1,196 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AdrienCros.Avash
+PackageVersion: 0.25.3
+PackageLocale: en-US
+Publisher: Adrien Cros
+PublisherUrl: https://github.com/AdrienAvalon
+PublisherSupportUrl: https://github.com/AdrienAvalon/avash/issues
+PackageName: Avash
+PackageUrl: https://github.com/AdrienAvalon/avash
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/AdrienAvalon/avash/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Adrien Cros
+CopyrightUrl: https://github.com/AdrienAvalon/avash/blob/main/LICENSE
+ShortDescription: Native, fast and secure SSH, RDP and VNC connection manager
+Description: Avash brings your SSH terminals, your Windows remote desktops (RDP), your VNC desktops, your serial consoles and your file transfers (SFTP) into a single native application. It reads and writes your ~/.ssh/config as it is, keeps passwords in the system credential store, verifies host keys for SSH and RDP before any credential leaves, shares a local folder as a drive on the remote desktop, and imports PuTTY and MobaXterm sessions. Built with Tauri 2 and Rust; requires the WebView2 runtime, shipped with Windows 10 and 11.
+Moniker: avash
+Tags:
+- mobaxterm
+- putty
+- rdp
+- rdp-client
+- remote-desktop
+- rust
+- sftp
+- ssh
+- ssh-client
+- tauri
+- terminal
+- vnc
+- vnc-client
+ReleaseNotes: |-
+  Avash 0.25.3
+
+  Sécurité
+  - La clé convertie d'un import PuTTY ne s'écrit plus à travers un lien
+    symbolique sans cible posé sous son nom dans ~/.ssh.
+  - Un UserKnownHostsFile qui remplace ~/.ssh/known_hosts l'emporte sur lui,
+    comme avec ssh : une clé que seul known_hosts connaît se refuse si une autre
+    est épinglée, ou sous StrictHostKeyChecking yes.
+  - La mise à jour intégrée ne prend plus une préversion signée pour la version
+    finale du même numéro.
+  - La copie directe entre deux hôtes n'écrit que sur la machine de l'onglet
+    choisi. L'hôte source pouvait joindre une autre machine à la même adresse.
+    Avash lui donne maintenant la clé d'hôte vérifiée, et il n'en accepte pas
+    d'autre ; il lui faut OpenSSH 8.5 ou suivant. Sinon, ou vers une adresse locale,
+    elle se refuse et propose la copie par le poste.
+  - Accepter la nouvelle clé d'un serveur n'accepte que celle dont vous avez vu
+    l'empreinte. Après l'oubli de l'ancienne, n'importe quelle clé était apprise.
+    Sous StrictHostKeyChecking yes, elle se remplace à la main.
+  - L'accord de prêt de l'agent SSH vaut pour une machine, rebonds et HostKeyAlias
+    compris : deux serveurs de même adresse privée se demandent chacun le leur.
+  - Un téléchargement en cours ou interrompu n'est lisible que de votre compte, comme
+    le fichier fini quand l'original est privé.
+  - Un envoi ne crée plus la cible d'un lien symbolique posé sous le nom du fichier :
+    il se refuse.
+  - « Aller ici dans le terminal » cite les noms à apostrophe d'une façon que
+    PowerShell et Nushell sous Linux lisent aussi, et refuse les autres.
+  - Journal des commandes : les mots de passe de wmic, cmdkey, mongo, zip,
+    7z, ssh-keygen -N, az login, twine, psexec, ipmitool, mysqladmin,
+    enable secret, curl -b et --authkey se masquent.
+  - Un hôte sous ProxyCommand n'est plus joint en direct quand la commande suit
+    un ProxyJump none, se trouve sous un Host entre guillemets, ou vient d'un
+    Include à crochets ([0-9]*.conf) ou d'un fichier en Latin-1.
+  - Un Include qui lit plusieurs fichiers applique chacun à l'hôte qu'il faut : un
+    ProxyCommand, un compte ou un port écrit en tête du deuxième n'allait qu'au
+    dernier hôte du premier, et les autres se joignaient en direct.
+  - Un fichier inclus par ~/.ssh/config qu'Avash ne peut pas lire est nommé sous la
+    liste, et les hôtes qu'il peut concerner sont refusés : leur route s'y trouve
+    peut-être.
+  - Une copie cachée (.web.conf.sauve) n'est plus lue par un Include à joker : elle
+    l'emportait sur le vrai fichier.
+  - Connexion directe : l'onglet ne prend plus le nom, le dossier et la protection
+    d'une première adresse tapée puis corrigée.
+  - Un dossier protégé qui garde un hôte d'un bloc à plusieurs noms reste protégé
+    après avoir été renommé ou supprimé, et Avash nomme ces hôtes.
+
+  Ajouté
+  - Un hôte renommé emmène ce qui le cite : rebonds des autres hôtes et des
+    dossiers, Host * !nom, tunnels, onglets ouverts. « Annuler » remet tout. Les lignes
+    d'un fichier inclus, qu'Avash ne réécrit pas, sont données.
+  - Supprimer un hôte dit d'abord quels hôtes, dossiers et tunnels passent par lui.
+  - Une valeur saisie qu'un réglage lu plus haut remplace est signalée, avec celle qui
+    vaut. Un hôte ajouté se place devant un Host * de tête, qui l'emportait sur lui.
+
+  Corrigé
+  - Fermer un onglet pendant que le trousseau demande son mot de passe annule la
+    connexion, au lieu de la laisser ouverte sans onglet. De même pour un tunnel
+    arrêté ou supprimé à ce moment, ou relancé pendant qu'il tourne.
+  - Un serveur qui n'ouvre pas le terminal, le panneau des fichiers ou un tunnel
+    distant ne fait plus attendre sans fin : l'échec se dit au bout d'une minute, et
+    fermer l'onglet déconnecte tout de suite.
+  - Un serveur sans SFTP se dit aussitôt, et non au bout de 30 s comme une session
+    tombée.
+  - Un dossier de petits fichiers dont le téléchargement a été coupé net se
+    reprend, au lieu d'échouer à chaque relance.
+  - Télécharger le même dossier de deux serveurs de même adresse, derrière deux
+    bastions, ne mêle plus leurs fichiers. Un transfert coupé en 0.25.2 peut repartir
+    de zéro (serveur déclaré deux fois, connexion directe, envoi depuis macOS).
+  - Une seconde copie directe dans le même onglet n'est plus refusée au motif que le
+    serveur n'accepterait pas l'agent.
+  - Copier un dossier d'un hôte à l'autre continue quand la cible refuse un
+    sous-dossier, et le dit.
+  - Tunnel distant : une destination qui ne répond pas ne fige plus les autres
+    connexions du tunnel.
+  - Une clé d'hôte épinglée par le fichier commun du poste ne propose plus un
+    remplacement sans effet : le message nomme ce fichier.
+  - Un commentaire en Latin-1 dans ~/.ssh/known_hosts n'empêche plus toutes les
+    connexions, et ne fait plus ignorer le fichier commun du poste. Une clé que
+    PowerShell y a ajoutée en UTF-16 compte.
+  - Un nom de fichier distant ne change plus l'état affiché de son transfert, et le
+    bilan d'un transfert se lit entièrement en anglais dans l'interface anglaise.
+  - Envoyer un dossier là où Avash ne peut pas lire ce qui existe déjà demande avant
+    de fusionner.
+  - Installer une clé avec un mauvais mot de passe le dit clairement.
+  - Windows : un réglage s'enregistre même si l'antivirus ou une synchronisation tient
+    le fichier un instant.
+  - macOS : deux Mac du même compte ne partagent plus le fichier provisoire d'un
+    même envoi.
+  - Enregistrer une fiche ne réécrit plus les lignes qu'on n'a pas changées : clé
+    écrite ~/ma\ cle, chemin réseau, guillemets, valeur répétée.
+  - Host "web" et Host web sont le même hôte, partout.
+  - Sans trousseau, ou avec un folders.yaml illisible, un hôte écrit n'est plus
+    annoncé comme un échec : la fiche se ferme et un avis dit ce qui n'a pas suivi.
+  - « Supprimer le dossier et ses hôtes » n'oublie plus un hôte dont le bloc porte un
+    Include : l'opération est refusée et nomme la ligne.
+  - Renommer un dossier refuse quand un fichier inclus y range un hôte aussi déclaré
+    dans ~/.ssh/config, au lieu de lui retirer ses réglages.
+  - Supprimer ou renommer un hôte aussi nommé avec d'autres (Host web db) est refusé,
+    au lieu de laisser un hôte sans adresse.
+  - Changer la casse d'un nom ne fusionne plus deux hôtes (prod et Prod).
+  - Port https n'est plus ignoré ni effacé : Avash demande un numéro. User %u-adm se
+    développe comme avec ssh.
+  - ProxyJump ssh://compte@hôte:port se lit comme avec ssh.
+  - La fiche d'un hôte écrit en plusieurs blocs montre l'adresse de la connexion, et
+    l'enregistrer n'en écrit plus une autre.
+  - Annuler une suppression garde un mot de passe mémorisé depuis, et un seul bouton
+    « Annuler » se montre, celui de la dernière opération.
+  - Vider la clé d'un hôte ou d'un dossier dit laquelle prend sa place.
+  - Deux enregistrements simultanés (bureaux, dossiers, snippets, tunnels) ne
+    s'effacent plus l'un l'autre.
+  - Un fichier qui commence par une marque d'ordre (BOM) ne cache plus son premier
+    hôte ; une note dit que ssh le refuse.
+  - Modifier un hôte dont le bloc contient un Include n'efface plus les lignes
+    écrites après lui (compte, port, clé, dossier). La fiche montre le bloc tel
+    qu'il est écrit, et l'Include garde sa place : ce qu'un enregistrement ne
+    change pas garde son effet.
+  - Modifier un hôte déclaré dans plusieurs blocs part du bloc réécrit, et ne perd
+    plus le dossier écrit dans un autre.
+  - Choisir comme première clé d'un hôte celle qui suivait ne l'écrit plus deux fois.
+  - Journal des commandes : une valeur JSON masquée qui finit par \
+   ou \\t
+    n'emporte plus la suite de la commande.
+  - En anglais, les messages d'erreur s'affichent en anglais (connexion,
+    transferts, trousseau, tunnels, bureaux distants, journaux) ; ils restaient en
+    français.
+  - En vue partagée, un fichier déposé va au volet sous le pointeur, qui devient
+    l'actif. Il partait à l'autre session, bureau ou serveur SSH. Il arrive dans le
+    dossier de cette session, même si son panneau SFTP n'a jamais été ouvert.
+  - Un très grand texte dans le presse-papiers ne ferme plus un bureau distant,
+    RDP ou VNC. Copié sur le poste (plus de 16 Mio), il n'est pas transmis ; copié
+    là-bas (plus de 8 Mio), il n'est pas repris. Avash le dit, et la session
+    continue, sauf en VNC au-delà de 256 Mio.
+  - Copier dans un bureau puis changer d'onglet aussitôt donne bien ce texte à
+    coller ailleurs, et revenir sur ce bureau n'écrase plus un texte copié depuis.
+  - Copier d'autres fichiers sur un bureau distant n'interrompt plus la réception
+    en cours : ils se proposent quand elle est finie.
+  - Ctrl+V transmet le texte du poste aussi en bépo, en Dvorak et sur les autres
+    claviers où le V n'est pas à sa place habituelle.
+  - RDP, poste Linux : la variante du clavier compte (bépo, Dvorak, Colemak,
+    tchèque QWERTY, turc F). Le serveur la prenait pour de l'AZERTY ou du QWERTY,
+    mot de passe compris. Sans équivalent sous Windows, Avash le dit.
+  - Un serveur RDP qui limite la définition ne reçoit plus de demandes de
+    redimensionnement sans fin.
+  - VNC : un grand collage pendant une grande image ne fige plus le bureau.
+  - Bureau RDP au-delà de la 4K : des zones pouvaient rester à l'ancienne image.
+  - Lecteur partagé : un fichier temporaire que le bureau ouvre pour le supprimer à
+    la fermeture ne reste plus dans le dossier.
+  - Déposer un fichier sur un bureau VNC dit que ce n'est pas possible, et la
+    palette ne le propose plus.
+  - Ce qu'on tape pendant la reprise d'une connexion RDP ne se rejoue plus dans la
+    session qui s'ouvre, et Ctrl ou Maj enfoncé avant de cliquer dans un bureau
+    accompagne le clic.
+  - À la connexion d'un bureau RDP, un presse-papiers vide sur le poste ne s'annonce
+    plus comme un texte : il pouvait vider celui d'une session xrdp reprise.
+  - Un nom ou une adresse écrits en entier ouvrent cet hôte, et non un autre qui
+    a servi plus récemment, dans la recherche comme dans la palette.
+  - La ligne que F2, F6, F8, la barre du bas et, dès qu'on cherche, Entrée
+    visent se voit dans le tableau des hôtes, et c'est la même pour tous.
+ReleaseNotesUrl: https://github.com/AdrienAvalon/avash/releases/tag/v0.25.3
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/AdrienAvalon/avash/blob/main/README.en.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
