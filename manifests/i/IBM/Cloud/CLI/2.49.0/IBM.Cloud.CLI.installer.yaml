@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IBM.Cloud.CLI
+PackageVersion: 2.49.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: IBM_Cloud_CLI\ibmcloud.exe
+  PortableCommandAlias: ibmcloud
+ReleaseDate: 2026-11-05
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.clis.cloud.ibm.com/ibm-cloud-cli-dn/2.49.0/binaries/IBM_Cloud_CLI_2.49.0_windows_386.zip
+  InstallerSha256: 0425852F9FC25EA1400A7074CD47182BFC289FB463B63C2E97442D3257D9F4C6
+- Architecture: x64
+  InstallerUrl: https://download.clis.cloud.ibm.com/ibm-cloud-cli-dn/2.49.0/binaries/IBM_Cloud_CLI_2.49.0_windows_amd64.zip
+  InstallerSha256: AAD0B9328D36CAFAB5D3068A84C8854E4BA508D1775D79153C952033C4CE14F1
+ManifestType: installer
+ManifestVersion: 1.28.0
