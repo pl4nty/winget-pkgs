@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Picorims.wav2bar
+PackageVersion: 0.3.5
+PackageLocale: en-US
+Publisher: Picorims
+PublisherUrl: https://github.com/Picorims
+PublisherSupportUrl: https://github.com/Picorims/wav2bar/issues
+Author: Picorims
+PackageName: Wav2Bar
+PackageUrl: https://github.com/Picorims/wav2bar
+License: GPL-3.0
+LicenseUrl: https://github.com/Picorims/wav2bar/blob/HEAD/LICENSE
+CopyrightUrl: https://github.com/Picorims/wav2bar/blob/main/LICENSE
+ShortDescription: Wav2Bar is a tool to make custom audio visualization and export production videos for the audio and music industry.
+Tags:
+- audio
+- electron
+- ffmpeg
+- video
+- visualization
+ReleaseNotes: |-
+  Changelog
+
+  Security
+  - Fixed text objects text content allowing any HTML, being a vector for XSS attacks and Node API access.
+ReleaseNotesUrl: https://github.com/Picorims/wav2bar/releases/tag/v0.3.5-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
