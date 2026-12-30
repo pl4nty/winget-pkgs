@@ -9,6 +9,7 @@ NestedInstallerFiles:
 - RelativeFilePath: install-dir\bambu-studio.exe
   PortableCommandAlias: bambu-studio
 ReleaseDate: 2026-06-24
+ArchiveBinariesDependOnPath: true
 Installers:
 - Architecture: x64
   Dependencies:
