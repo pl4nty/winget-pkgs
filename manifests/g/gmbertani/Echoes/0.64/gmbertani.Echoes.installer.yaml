@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gmbertani.Echoes
+PackageVersion: '0.64'
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-11-23
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\GABB\echoes'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/echoes/files/Windows%20binaries/Install-echoes-0.64-Win64.exe/download
+  InstallerSha256: AC6944C2CA8A98740F276BD07E726E183004E18DC5F9ABDE9D7FB09F526D3AC6
+ManifestType: installer
+ManifestVersion: 1.28.0
