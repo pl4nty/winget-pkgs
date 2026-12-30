@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JacobHuemmer.m365
+PackageVersion: 0.11.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: m365.exe
+ReleaseDate: 2026-11-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/masonhuemmer/m365/releases/download/v0.11.0/m365_0.11.0_windows_amd64.zip
+  InstallerSha256: DDAE29EF3669B174BAE3C0D54F0ED398429ADE56CD5675E8205AF9017754A0EA
+- Architecture: arm64
+  InstallerUrl: https://github.com/masonhuemmer/m365/releases/download/v0.11.0/m365_0.11.0_windows_arm64.zip
+  InstallerSha256: E141158195D52CC66D3AB884B2D1BFE915A2ED3A93644078C693972F73598A36
+ManifestType: installer
+ManifestVersion: 1.28.0

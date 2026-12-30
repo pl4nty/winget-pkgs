@@ -1,0 +1,69 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JacobHuemmer.m365
+PackageVersion: 0.11.0
+PackageLocale: en-US
+Publisher: Jacob Huemmer
+PublisherUrl: https://github.com/masonhuemmer
+PublisherSupportUrl: https://github.com/masonhuemmer/m365/issues
+PackageName: m365
+PackageUrl: https://github.com/masonhuemmer/m365
+License: MIT
+LicenseUrl: https://github.com/masonhuemmer/m365/blob/HEAD/LICENSE
+ShortDescription: Microsoft 365 CLI for one signed-in user
+Tags:
+- cli
+- mail
+- microsoft-365
+- outlook
+- teams
+ReleaseNotes: |-
+  Changelog
+  - c04989e Merge origin/main into docs/saved-sesami-recipients
+  - 9af9bdf Merge pull request #51 from masonhuemmer/docs/saved-sesami-recipients
+  - ef0465a Merge pull request #57 from masonhuemmer/010-acceptance-example-mutation
+  - 3dbb13d Merge pull request #58 from masonhuemmer/011-teams-message-reactions
+  - 6c2f89e chore(acceptance): SCAFFOLD IR runtime signatures (010 T001)
+  - 554d04c chore(acceptance): SCAFFOLD generator metadata signatures (010 T004)
+  - c84d9ff chore(acceptance): SCAFFOLD mutation runner worker signatures (010 T007)
+  - c698a2c chore(crap): drop the generator's run from the baseline (now 14.4)
+  - 612bb2c docs(mail): reuse saved Sesami recipient groups
+  - 61c8a4c docs(spec): 011 live check log
+  - 8a86940 docs(spec): 011 task log through the gates
+  - a39c07c docs(spec): acceptance-example mutation gate (010)
+  - 4fbd93c docs(spec): record the CI fixes (010)
+  - b3e48b9 docs(spec): retire EX-EC-002; record the 010 gate (010 T012-T014)
+  - 4913af6 docs(spec): teams message reactions spec, plan and tasks (011)
+  - 48bfd67 docs: teams react in README, teams-write recipe and skill (011)
+  - 60f58fe feat(acceptance): generator writes APS metadata to build/acceptance/metadata (010 T006)
+  - 00e5fa9 feat(acceptance): make acceptance-mutation runs gherkin-mutator on features with examples (010 T011)
+  - f88fdbc feat(acceptance): run the parser IR with examples, background and placeholders (010 T003)
+  - de5a79e feat(acceptance): runner is the persistent APS mutation worker (010 T009)
+  - ba23609 feat(acceptance): step checks the JSON error's class and message (010 T010)
+  - 17d8167 feat(domain): reaction names and emoji checks (011)
+  - c38ed5a feat(graph): setReaction, unsetReaction and reactions on chat messages (011)
+  - 357fb7f feat(teams): react use case, --last pick and reaction names (011)
+  - a49a5b6 feat(teams): teams react verb, help, fake reactions and MCP write guard (011)
+  - 53b1015 fix(acceptance): RunFeature reads the feature text when it has no IR (010)
+  - 84d4ca1 fix(teams): refuse --last in Notes with a usage error (011)
+  - 4b9e98b refactor: exact-recipient checks in their own function (011)
+  - ef2c796 scaffold: Graph reactions adapter (011)
+  - 2fdbeaf scaffold: reaction domain types (011)
+  - 8ecc3fc scaffold: teams react CLI verb and fake reactions (011)
+  - df0bb97 scaffold: teams react use case and reaction names (011)
+  - 2f47b20 test: --human for teams react is indented JSON like every command
+  - a735a47 test: RED --last is refused in Notes before any Graph call (011)
+  - 016d33e test: RED Graph setReaction, unsetReaction and reaction mapping (011)
+  - 5ddeaf9 test: RED RunFeature without an IR file reads the feature text (010)
+  - 3acb90a test: RED acceptance outline for unknown namespaces and verbs (010 T010)
+  - 7443c9a test: RED acceptance runtime runs the parser IR with examples and background (010 T002)
+  - 12f9e15 test: RED generator writes APS metadata per feature (010 T005)
+  - 9da7202 test: RED mutation runner worker speaks the APS job protocol (010 T008)
+  - c137d29 test: RED reaction names and emoji checks (011)
+  - 10fc24d test: RED teams react CLI, MCP guard and acceptance feature (011)
+  - 0d86d6e test: RED teams react use case and reaction names (011)
+  - 1bfc63c test: worker tests use an absolute IR path when no relative one exists
+ReleaseNotesUrl: https://github.com/masonhuemmer/m365/releases/tag/v0.11.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
