@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Multifactor.Multifactor
+PackageVersion: 1.6.1
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: Multifactor
+AppsAndFeaturesEntries:
+- ProductCode: Multifactor
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Multifactor'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.multifactor.com/latest/Multifactor_x64-setup.exe
+  InstallerSha256: D0C393A76DF68A8A6049E9CC6A6EFC65D1FBEEB0439689022BA0FA57849B6AC1
+ManifestType: installer
+ManifestVersion: 1.28.0
