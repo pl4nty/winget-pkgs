@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Airodonack.VODscribe
+PackageVersion: 0.7.4
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: VODscribe
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: VODscribe
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\VODscribe'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.vodscribe.com/releases/0.7.4/VODscribe-0.7.4-windows-x64-setup.exe
+  InstallerSha256: 4E89A2AA93DA66FBDF87AD927B7735162B074C70098A0E1762E7F7FED4D24A35
+ManifestType: installer
+ManifestVersion: 1.28.0
