@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Highercomve.GhostPen
+PackageVersion: 0.7.2
+PackageLocale: en-US
+Publisher: Sergio Marin
+PublisherUrl: https://highercomve.github.io/GhostPen/
+PublisherSupportUrl: https://github.com/highercomve/GhostPen/issues
+PackageName: GhostPen
+PackageUrl: https://highercomve.github.io/GhostPen/
+License: MIT
+LicenseUrl: https://github.com/highercomve/GhostPen/blob/main/LICENSE
+ShortDescription: AI text editing anywhere on your desktop
+Description: 'Select text in any app, press a hotkey and pick an action (proofread, rewrite, translate, ...): the result is pasted back in place. Also a Playground, live captions and voice dictation. Works with any OpenAI-compatible endpoint, or runs AI models itself (llama.cpp, whisper.cpp) on the GPU.'
+Moniker: ghostpen
+Tags:
+- ai
+- captions
+- dictation
+- llm
+- productivity
+- proofreading
+- whisper
+- writing
+ReleaseNotes: |-
+  GhostPen 0.7.2
+  Quitting GhostPen no longer crashes.
+  - Fixed: GhostPen could crash while quitting when another program was still
+    using its model service.
+  - Built on Oriel 0.22.3, whose zigward 0.2.0 catches more memory mistakes: a
+    resize after the free, two threads freeing the same memory, and writes to
+    larger blocks after they were freed.
+ReleaseNotesUrl: https://github.com/highercomve/GhostPen/releases/tag/v0.7.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
