@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LukeWeaver.sshc
+PackageVersion: 0.7.1
+InstallerType: portable
+Commands:
+- sshc
+ReleaseDate: 2026-10-05
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/W-Industries-Luke/sshc/releases/download/v0.7.1/sshc-windows-amd64.exe
+  InstallerSha256: 21123BF58B32A221C07BD957C9AE4F0B6E395C232DFB590A230C4146C9F0D598
+- Architecture: arm64
+  InstallerUrl: https://github.com/W-Industries-Luke/sshc/releases/download/v0.7.1/sshc-windows-arm64.exe
+  InstallerSha256: F6664C69D6D226C405DA331ADF2F9AC057F967DE6C09FC3596C2B2B9D8CCD2EE
+ManifestType: installer
+ManifestVersion: 1.28.0
