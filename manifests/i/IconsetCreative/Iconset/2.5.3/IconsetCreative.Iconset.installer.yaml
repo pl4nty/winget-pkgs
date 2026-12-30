@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IconsetCreative.Iconset
+PackageVersion: 2.5.3
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 6f1d5b43-7fae-56ed-9c8d-384ca189758c
+ReleaseDate: 2026-10-14
+AppsAndFeaturesEntries:
+- ProductCode: 6f1d5b43-7fae-56ed-9c8d-384ca189758c
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\iconset'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/IconsetApp/iconset/releases/download/v2.5.3/Iconset-Setup-2.5.3.exe
+  InstallerSha256: 58195B0BAC17704712FF662E4CECEE544923A930866B60BA7AC3232ADD777959
+ManifestType: installer
+ManifestVersion: 1.28.0
