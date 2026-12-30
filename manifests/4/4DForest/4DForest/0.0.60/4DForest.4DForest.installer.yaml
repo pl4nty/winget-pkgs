@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: 4DForest.4DForest
+PackageVersion: 0.0.60
+InstallerType: exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --dir "<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: 3d_fm
+AppsAndFeaturesEntries:
+- DisplayVersion: 0.0.59
+  ProductCode: 3d_fm
+InstallationMetadata:
+  DefaultInstallLocation: '%LOCALAPPDATA%\Programs\3d_fm'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://4dforest.com/download/4dforest-setup-0.0.60.exe
+  InstallerSha256: 05B6AB8FFA693E660271873764A8D9134AE8CE598BF6432D7E3944337F36B246
+ManifestType: installer
+ManifestVersion: 1.28.0
