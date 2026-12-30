@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: W3IR.Browser
+PackageVersion: 1.45.6
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: b34667a1-fbbf-5ed2-9d20-3b7154cdcd62
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: b34667a1-fbbf-5ed2-9d20-3b7154cdcd62
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/ech2corrosionrrd/w3ir-browser/releases/download/v1.45.6/W3IR-Browser-Setup-1.45.6.exe
+  InstallerSha256: 354F3E78592958781A6F34A483AF707018E69CDF76195D1E11F0E018BE315358
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\W3IR Browser'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/ech2corrosionrrd/w3ir-browser/releases/download/v1.45.6/W3IR-Browser-Setup-1.45.6.exe
+  InstallerSha256: 354F3E78592958781A6F34A483AF707018E69CDF76195D1E11F0E018BE315358
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0

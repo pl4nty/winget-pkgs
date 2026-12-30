@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: W3IR.Browser
+PackageVersion: 1.45.6
+PackageLocale: en-US
+Publisher: W3IR
+PublisherUrl: https://github.com/ech2corrosionrrd
+PublisherSupportUrl: https://github.com/ech2corrosionrrd/w3ir-browser/issues
+PrivacyUrl: https://github.com/ech2corrosionrrd/w3ir-browser/blob/main/docs/PRIVACY.md
+PackageName: W3IR Browser
+PackageUrl: https://github.com/ech2corrosionrrd/w3ir-browser
+License: Freeware
+LicenseUrl: https://github.com/ech2corrosionrrd/w3ir-browser/blob/HEAD/LICENSE
+ShortDescription: Chromium-based browser with built-in ad blocking, password manager, Web3 wallet, profiles and encrypted bookmark sync.
+Description: W3IR Browser is a privacy-focused Windows browser built on Chromium. It includes ad and tracker blocking, HTTPS-first browsing, an encrypted password manager, a Web3 (EVM) wallet, profiles, reader mode, a command palette, GitHub integration, encrypted bookmark sync through a folder you choose, and signed automatic updates.
+Moniker: w3ir
+Tags:
+- adblock
+- browser
+- chromium
+- electron
+- password-manager
+- privacy
+- web3
+ReleaseNotes: |-
+  W3IR Browser 1.45.6
+  > Особиста збірка автора для власного користування, «як є», без підтримки. Інсталятор не підписано сертифікатом видавця, тож SmartScreen покаже невідомого видавця; це свідоме рішення. Цілісність перевіряйте за SHA-256 і attestations нижче.
+  Підпис випускача: fb850ffc878fa972
+  Контрольні суми SHA-256:
+  - W3IR-Browser-1.45.6-portable.exe: 02e2b3da4e6bd7d5864a4070ef778516015d818d0db3d334bef6cb63164d6085
+  - W3IR-Browser-Setup-1.45.6.exe: 354f3e78592958781a6f34a483af707018e69cdf76195d1e11f0e018be315358
+  Браузер працює повністю локально та не збирає жодної телеметрії.
+  Перевірка походження збірки: gh attestation verify <інсталятор> --repo ech2corrosionrrd/w3ir-browser
+ReleaseNotesUrl: https://github.com/ech2corrosionrrd/w3ir-browser/releases/tag/v1.45.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
