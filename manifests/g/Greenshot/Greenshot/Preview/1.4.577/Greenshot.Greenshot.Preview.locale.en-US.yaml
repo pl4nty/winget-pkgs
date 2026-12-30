@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Greenshot.Greenshot.Preview
+PackageVersion: 1.4.577
+PackageLocale: en-US
+Publisher: Greenshot
+PublisherUrl: https://getgreenshot.org/
+PublisherSupportUrl: https://greenshot.atlassian.net/browse/SUPPORT
+PrivacyUrl: https://getgreenshot.org/privacy-policy/
+Author: Greenshot
+PackageName: Greenshot Preview
+PackageUrl: https://getgreenshot.org/
+License: GNU General Public License v3.0
+LicenseUrl: https://www.gnu.org/licenses/gpl-3.0.html
+Copyright: Copyright (C) 2007-2021 Thomas Braun, Jens Klingen, Robin Krom. Absolutely no warranty.
+ShortDescription: Greenshot is a light-weight screenshot software tool for Windows.
+Description: Greenshot is an open source screenshot tool for capturing a selected region, window, or desktop, and even complete (scrolling) web pages. With its integrated editor you can easily annotate, highlight, or obfuscate parts of the screenshot.
+Moniker: greenshot-preview
+Tags:
+- foss
+- open-source
+- screen-capture
+- screenshot
+ReleaseNotes: |-
+  What's Changed
+  - Text capture: show OCR lines while they are read, take text without waiting by @Lakritzator in #1871
+  - Bump Microsoft.Bcl.AsyncInterfaces and System.Text.Json by @dependabot[bot] in #1869
+  - Bump Microsoft.Bcl.AsyncInterfaces and System.Text.Json by @dependabot[bot] in #1870
+  - Editor: don't crash on a negative minimum size after standby by @Lakritzator in #1874
+
+  New Contributors
+  - @dependabot[bot] made their first contribution in #1869
+ReleaseNotesUrl: https://github.com/greenshot/greenshot/releases/tag/v1.4.577-gc51715c05e
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

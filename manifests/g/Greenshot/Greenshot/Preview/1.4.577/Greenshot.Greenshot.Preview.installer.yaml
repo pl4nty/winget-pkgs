@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Greenshot.Greenshot.Preview
+PackageVersion: 1.4.577
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /NORESTART
+  SilentWithProgress: /SILENT
+ProductCode: Greenshot_is1
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- DisplayName: Greenshot
+  ProductCode: Greenshot_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/greenshot/greenshot/releases/download/v1.4.577-gc51715c05e/Greenshot-INSTALLER-1.4.577-gc51715c05e-UNSTABLE-UNSIGNED.exe
+  InstallerSha256: 42DEC31CABB4A1945DA8F1C10F9E9D32740A625B81C1ADBBF3BA7BE1D423D566
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Greenshot'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/greenshot/greenshot/releases/download/v1.4.577-gc51715c05e/Greenshot-INSTALLER-1.4.577-gc51715c05e-UNSTABLE-UNSIGNED.exe
+  InstallerSha256: 42DEC31CABB4A1945DA8F1C10F9E9D32740A625B81C1ADBBF3BA7BE1D423D566
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Greenshot'
+ManifestType: installer
+ManifestVersion: 1.28.0
