@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AhmedRagab.FreeVideoEditor
+PackageVersion: 3.3.0
+PackageLocale: en-US
+Publisher: Ahmed Ragab
+PublisherUrl: https://github.com/Ahmed41022
+PublisherSupportUrl: https://github.com/Ahmed41022/free-video-editor/issues
+PackageName: Free Video Editor
+PackageUrl: https://ahmed41022.github.io/free-video-editor/
+License: MIT
+LicenseUrl: https://github.com/Ahmed41022/free-video-editor/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Ahmed Ragab
+CopyrightUrl: https://github.com/Ahmed41022/free-video-editor/blob/main/LICENSE
+ShortDescription: A free, offline video editor for Windows.
+Description: |-
+  Free Video Editor trims, cuts, joins and reshapes videos, for example to fit a phone screen for Stories, Reels,
+  TikTok or Shorts. It also changes speed, adds fades, adjusts and steadies the picture, removes silences,
+  improves sound, and turns videos into MP3 audio. Everything runs locally on your computer and no files are
+  uploaded anywhere.
+Moniker: free-video-editor
+Tags:
+- audio
+- converter
+- crop
+- cut
+- editor
+- ffmpeg
+- mp3
+- mp4
+- offline
+- trim
+- video
+- video-editor
+ReleaseNotes: |-
+  Free Video Editor 3.3.0 gives you control over what a folder adds, and fixes thumbnails that stalled while an export was running.
+  New: choose what a folder adds
+  Add folder, or dropping a folder on the window, now shows the files it would add before adding them:
+  - Include files in subfolders looks in every folder inside it too. The app remembers your choice. Hidden folders and links to other folders are skipped.
+  - Name contains takes only the files with that text in their name.
+  - Name doesn't contain leaves files out. For example, (phone-ready) skips the copies you already made.
+  The list changes as you type. Capital letters don't matter, commas separate several words, and * stands for any text: *_final finds names that end in _final.
+
+  Fixed
+  - Thumbnails and waveforms could stall when you added files while an export was running.
+  - Smooth previews no longer give way to a running export, so they shouldn't have to wait for it to finish. Playback can be less smooth while both are being made.
+
+  Download
+  - FreeVideoEditor-Setup-3.3.0.exe: installer (for just you, no admin needed). It opens much faster than the portable version.
+  - FreeVideoEditor.exe: portable single file
+  Windows SmartScreen may say "Windows protected your PC" the first time because the files aren't code-signed. Click More info → Run anyway.
+
+  SHA-256
+  4b7c78b5b6654b3ff92fb7da91b5efbe708ea861c386845cd0945ecedf704f1b *FreeVideoEditor-Setup-3.3.0.exe
+  3f810d870b428549bd94d56639e9c7f0ef6fea6811cefc727a2112fc8c081abf *FreeVideoEditor.exe
+  The app bundles FFmpeg (GPLv3), Qt for Python (LGPLv3) and the faster-whisper speech engine (MIT); see licenses/.
+ReleaseNotesUrl: https://github.com/Ahmed41022/free-video-editor/releases/tag/v3.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

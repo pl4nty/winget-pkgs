@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AhmedRagab.FreeVideoEditor
+PackageVersion: 3.3.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{6B1F6C0E-3A52-4C8E-9D43-7E5B2A9C1F84}_is1'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: '{6B1F6C0E-3A52-4C8E-9D43-7E5B2A9C1F84}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Ahmed41022/free-video-editor/releases/download/v3.3.0/FreeVideoEditor-Setup-3.3.0.exe
+  InstallerSha256: 4B7C78B5B6654B3FF92FB7DA91B5EFBE708EA861C386845CD0945ECEDF704F1B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Free Video Editor'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Ahmed41022/free-video-editor/releases/download/v3.3.0/FreeVideoEditor-Setup-3.3.0.exe
+  InstallerSha256: 4B7C78B5B6654B3FF92FB7DA91B5EFBE708EA861C386845CD0945ECEDF704F1B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Free Video Editor'
+ManifestType: installer
+ManifestVersion: 1.28.0
