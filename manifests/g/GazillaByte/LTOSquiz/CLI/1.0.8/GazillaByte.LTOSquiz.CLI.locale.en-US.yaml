@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GazillaByte.LTOSquiz.CLI
+PackageVersion: 1.0.8
+PackageLocale: en-US
+Publisher: GazillaByte
+PublisherUrl: https://gazillabyte.com/
+PublisherSupportUrl: https://github.com/gazillabyte/lto-squiz/issues
+PackageName: LTO Squiz CLI
+PackageUrl: https://github.com/gazillabyte/lto-squiz
+License: MIT
+LicenseUrl: https://github.com/gazillabyte/lto-squiz/blob/main/LICENSE
+Copyright: Copyright (c) 2026 GazillaByte
+ShortDescription: Read LTO cartridge memory with a tape drive and save JSON reports.
+Description: Command-line tool for scanning LTO tapes in standalone drives and media libraries. Save cartridge identity, usage and LTFS metadata locally or send reports over HTTPS. CM updates require explicit opt-in.
+Tags:
+- backup
+- cli
+- ltfs
+- lto
+- tape
+ReleaseNotes: |-
+  - Decode cartridge memory, create reports and validate them with the separate libsquiz Rust library, pinned to version 1.2.0. The report format is unchanged.
+  - Remove the bundled libsquiz C++ library, its SDK component and the LIBSQUIZ_USE_RUST option. C++ programs can link the separate library instead. It does not interpret SCSI MAM attributes without a raw CM image.
+  - Move the Squiz record encoding and CM update planning into the application sources. The update rules are unchanged.
+  - Require Rust and Git to build. The library is linked statically, so packages gain no extra files apart from license notices.
+  - Show scan progress on the ACR122/Kmoon reader itself. The LED is amber during a full read or CM update, green with one beep on success, and blinks red with three beeps on failure. It returns to its original state when the tape is removed. Feedback never changes a scan result and turns itself off on readers that reject the command.
+  - Configure one API URL, user ID and password, then enable Upload reports and List unassigned tapes separately. The CLI uses http.api_url, http.upload_reports and http.unassigned_tapes. Existing desktop connections and CLI YAML keep working.
+  Windows desktop
+  - Keep the discovery log when it reaches its size limit. The desktop, reader worker and reader DLL each held the file open, which could block rotation and empty the log. They now share it safely, with up to four files of 5 MB each. Repeated polls with the same result are no longer logged.
+  - Retry straight away, up to three times, when a chip gives the ACR122/Kmoon reader only a partial answer. If it still cannot be identified, show "Tape not read. Reposition it." Partial answers no longer cause the scanner problem notification.
+  - Read a tape again after a failed read once it is lifted and put back, up to five times. Polling speeds up to once a second for up to a minute after a failure so that a brief lift is noticed. A tape that was read successfully still needs Check now.
+  - Show a notification when the scanner disappears or fails two polls in a row, and another when it recovers. The notification-area icon's tooltip shows the scanner state.
+  - Show the barcode prompt on top of other windows and on the taskbar, because scanning waits for the answer.
+  - Finish a CM write before Windows signs out or shuts down. Windows shows the reason if the write takes more than a few seconds. Choosing to shut down anyway can still interrupt it.
+  - Publish the scanner status, last tape and scan events to an MQTT broker, with automatic Home Assistant discovery. Set the broker under MQTT in Connection settings. It is off by default, sends tape identity only and never affects scanning. See the Home Assistant guide.
+  - Post successful and failed scans to a Slack channel through an incoming webhook. Set it under Slack in Connection settings. It is off by default, sends tape identity only and never affects scanning. See the Slack guide.
+  - Retry failed desktop uploads in the background without rescanning the tape. Pending uploads survive a restart, and Retry failed uploads in the tray menu sends them immediately. The CLI still makes one attempt per scan.
+
+  Packaging
+  - Sign the RPMs with the GazillaByte key that LTO TMS also uses. The public key is in each release as RPM-GPG-KEY-lto-squiz.
+  - Add RPMs for RHEL 8, RHEL 10 and Fedora 45, beside RHEL 9 and Fedora 44. Each is installed and checked on its own system before release.
+  - Sign the MSIX as GazillaByte Pty Ltd. It has the same publisher as the signed packages of 1.0.3 to 1.0.6, so it upgrades them.
+  The RPMs are signed with the GazillaByte key in RPM-GPG-KEY-lto-squiz. The WinGet bundle contains manifests for the CLI-only ZIP; publishing it does not submit to the WinGet catalog.
+ReleaseNotesUrl: https://github.com/gazillabyte/lto-squiz/releases/tag/v1.0.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
