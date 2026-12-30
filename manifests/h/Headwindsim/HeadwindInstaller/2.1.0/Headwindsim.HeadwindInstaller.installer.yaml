@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Headwindsim.HeadwindInstaller
+PackageVersion: 2.1.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: 5a23a500-53c7-5e39-adc4-89e573684217
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- DisplayName: Headwind Simulations Installer 2.1.0
+  Publisher: Headwind Simulations
+  ProductCode: 5a23a500-53c7-5e39-adc4-89e573684217
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\headwind-installer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/headwindsim/installer/releases/download/v2.1.0/Headwind_Installer_Setup.exe
+  InstallerSha256: 538957BB9D0BEAA0BB34B624BE2E50729D45F7D716788476E61C61954A638C66
+ManifestType: installer
+ManifestVersion: 1.28.0
