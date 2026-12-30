@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: tastyworks.tastyworks
+PackageVersion: 2.4.1
+PackageLocale: en-US
+Publisher: tastyworks
+PackageName: tastyworks
+License: Proprietary
+ShortDescription: tastyworks is built to be one of the fastest, most reliable, and most secure trading platforms in the world.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
