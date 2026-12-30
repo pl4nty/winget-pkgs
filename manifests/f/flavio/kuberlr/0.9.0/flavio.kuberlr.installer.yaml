@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: flavio.kuberlr
+PackageVersion: 0.9.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-10-26
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: kuberlr_0.9.0_windows_amd64\kuberlr.exe
+    PortableCommandAlias: kuberlr
+  InstallerUrl: https://github.com/flavio/kuberlr/releases/download/v0.9.0/kuberlr_0.9.0_windows_amd64.zip
+  InstallerSha256: 6058A79679E3A2E911DC0E0B9CBCD2FA4BD7D28F2C839F975108B106BFDAEF62
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: kuberlr_0.9.0_windows_arm64\kuberlr.exe
+    PortableCommandAlias: kuberlr
+  InstallerUrl: https://github.com/flavio/kuberlr/releases/download/v0.9.0/kuberlr_0.9.0_windows_arm64.zip
+  InstallerSha256: D0C0D8E05311BF7E6C26F8B0DAF75AD176B2D9465EA49BD14C76A4D1EB85D9F4
+ManifestType: installer
+ManifestVersion: 1.28.0
