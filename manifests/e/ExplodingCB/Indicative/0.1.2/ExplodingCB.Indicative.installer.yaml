@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ExplodingCB.Indicative
+PackageVersion: 0.1.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{8F3C2A51-6B7E-4D2A-9C41-2E5B7A9D3F10}_is1'
+ReleaseDate: 2026-10-02
+AppsAndFeaturesEntries:
+- ProductCode: '{8F3C2A51-6B7E-4D2A-9C41-2E5B7A9D3F10}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/ExplodingCB/indicative/releases/download/v0.1.2/indicative-setup-0.1.2.exe
+  InstallerSha256: E85E91F95BD714D900718359F191AEBCA8384B578A784A835C62BAB20E9A5C65
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Indicative'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/ExplodingCB/indicative/releases/download/v0.1.2/indicative-setup-0.1.2.exe
+  InstallerSha256: E85E91F95BD714D900718359F191AEBCA8384B578A784A835C62BAB20E9A5C65
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Indicative'
+ManifestType: installer
+ManifestVersion: 1.28.0
