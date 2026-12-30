@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BitPlatform.Todo
+PackageVersion: 325.35.4
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: TodoSample.Client.Windows
+ReleaseDate: 2026-12-29
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- DisplayName: TodoSample
+  Publisher: TodoSample.Client.Windows
+  ProductCode: TodoSample.Client.Windows
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\TodoSample.Client.Windows'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://windows-todo.bitfabric.co/TodoSample.Client.Windows-win-Setup.exe
+  InstallerSha256: C05A2F35ECEFB7E9F673615C0EDFBABC2A1DBCFBA430795EE92B8F85A9CF2A0F
+ManifestType: installer
+ManifestVersion: 1.28.0
