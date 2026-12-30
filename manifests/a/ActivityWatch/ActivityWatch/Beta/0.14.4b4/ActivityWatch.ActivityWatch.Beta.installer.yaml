@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ActivityWatch.ActivityWatch.Beta
+PackageVersion: 0.14.4b4
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{F226B8F4-3244-46E6-901D-0CE8035423E4}_is1'
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: '{F226B8F4-3244-46E6-901D-0CE8035423E4}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b4/activitywatch-v0.14.4b4-windows-x86_64-setup.exe
+  InstallerSha256: 0102342BBF2E58820768A1C273C3A30BC9C62C5F796ADE3B0E22DBA75DAAA97E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\ActivityWatch'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b4/activitywatch-v0.14.4b4-windows-x86_64-setup.exe
+  InstallerSha256: 0102342BBF2E58820768A1C273C3A30BC9C62C5F796ADE3B0E22DBA75DAAA97E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ActivityWatch'
+ManifestType: installer
+ManifestVersion: 1.28.0
