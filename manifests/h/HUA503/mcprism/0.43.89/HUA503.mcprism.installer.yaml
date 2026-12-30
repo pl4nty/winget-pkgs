@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HUA503.mcprism
+PackageVersion: 0.43.89
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: mcprism.exe
+  PortableCommandAlias: mcprism
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/HUA503/mcprism/releases/download/v0.43.89/mcprism_windows_amd64.zip
+  InstallerSha256: 31B1F4C5A4B308D1FE168F3DE427053056968EFCD56799D3CF4296EAF1723B04
+- Architecture: arm64
+  InstallerUrl: https://github.com/HUA503/mcprism/releases/download/v0.43.89/mcprism_windows_arm64.zip
+  InstallerSha256: C73BC918ADE79DC938576241E1F5DA42F958E750758196E7E692583413FAD91E
+ManifestType: installer
+ManifestVersion: 1.28.0
