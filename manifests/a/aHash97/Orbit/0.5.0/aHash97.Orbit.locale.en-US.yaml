@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: aHash97.Orbit
+PackageVersion: 0.5.0
+PackageLocale: en-US
+Publisher: aHash97
+PublisherUrl: https://github.com/aHash97
+PublisherSupportUrl: https://github.com/aHash97/orbit-desktop/issues
+Author: aHash97
+PackageName: Orbit
+PackageUrl: https://github.com/aHash97/orbit-desktop
+License: MIT
+LicenseUrl: https://github.com/aHash97/orbit-desktop/blob/main/LICENSE
+Copyright: Copyright (c) 2026 aHash97
+CopyrightUrl: https://github.com/aHash97/orbit-desktop/blob/main/LICENSE
+ShortDescription: Desktop hub orbs for launching shortcuts
+Description: Orbit places lightweight hub orbs on the Windows desktop for organizing and launching shortcuts through a radial menu.
+Moniker: orbit
+Tags:
+- desktop
+- launcher
+- productivity
+- radial-menu
+- shortcuts
+ReleaseNotes: |-
+  Halo v0.5.0
+  - Rebranded Orbit to Halo with a new split-ring glass app icon, updated terminology, and automatic %APPDATA%\Orbit -> %APPDATA%\Halo config migration.
+  - Added Unified desktop dock mode (horizontal & vertical) with smooth slot expansion around the opened halo.
+  - Added corner/edge-adaptive pie menus supporting up to 12 items via concentric multi-ring fanning (3-4-5 in corners).
+  - Redesigned the Settings control center, radial pie menu, and all 71 built-in icons with three selectable themes (Vibrant, Cyber, Glyph).
+ReleaseNotesUrl: https://github.com/aHash97/orbit-desktop/releases/tag/v0.5.0
+InstallationNotes: Launch Orbit from the Start menu. Right-click an orb to add shortcuts.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
