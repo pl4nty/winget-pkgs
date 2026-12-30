@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Filegram.FilegramDesktop
+PackageVersion: 0.2.14
+InstallerType: inno
+ProductCode: '{7F4D2B8C-9A3E-4F1B-B8D5-2C6E1A9F4D73}_is1'
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: '{7F4D2B8C-9A3E-4F1B-B8D5-2C6E1A9F4D73}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/filegram/filegram-desktop/releases/download/v0.2.14/filegram-windows-i686-setup.exe
+  InstallerSha256: 435B96AA1F993DCD46CE20B961BC53B380297C33BA51C40C4C1924A24BDAA32E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Filegram'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/filegram/filegram-desktop/releases/download/v0.2.14/filegram-windows-i686-setup.exe
+  InstallerSha256: 435B96AA1F993DCD46CE20B961BC53B380297C33BA51C40C4C1924A24BDAA32E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Filegram'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/filegram/filegram-desktop/releases/download/v0.2.14/filegram-windows-x86_64-setup.exe
+  InstallerSha256: 4F415E38F5A8DCA151D772FF58705F806B0FFC0EFEBB3715C24FC1C983D8443B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Filegram'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/filegram/filegram-desktop/releases/download/v0.2.14/filegram-windows-x86_64-setup.exe
+  InstallerSha256: 4F415E38F5A8DCA151D772FF58705F806B0FFC0EFEBB3715C24FC1C983D8443B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Filegram'
+ManifestType: installer
+ManifestVersion: 1.28.0
