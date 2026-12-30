@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Dcouple.Grain
+PackageVersion: 0.4.10
+PackageLocale: en-US
+Publisher: Dcouple Inc
+PublisherUrl: https://dcouple.ai/
+PackageName: Grain
+PackageUrl: https://rungrain.com/
+License: AGPL-3.0-or-later
+Copyright: Copyright © Dcouple Inc
+ShortDescription: Desktop workspace for building with AI agents
+Description: Grain is an artifact hub for coding agents. Anything Claude Code, Codex, Cursor or another CLI agent builds gets a real URL, a database and people to share it with. It includes the grain CLI and MCP server.
+Moniker: grain
+Tags:
+- agents
+- ai
+- claude-code
+- codex
+- cursor
+- mcp
+ReleaseNotesUrl: https://rungrain.com/changelog#0.4.10
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
