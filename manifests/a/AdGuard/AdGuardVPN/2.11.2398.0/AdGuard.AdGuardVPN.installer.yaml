@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AdGuard.AdGuardVPN
+PackageVersion: 2.11.2398.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: burn
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -quiet
+  SilentWithProgress: -quiet
+UpgradeBehavior: install
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: '{A28A763C-EC69-4931-A8F4-8FBD245192ED}'
+  UpgradeCode: '{EC8B6D76-8E51-4BEB-9602-718BE78EB058}'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/AdguardTeam/AdGuardVPNForWindows/releases/download/v2.11.2/AdGuardVpn-2.11.2.2398.exe
+  InstallerSha256: F79D98CA9CF42E2F8924F12010C5DE11D54B9C4F5A1794F0E682631E0B2331DB
+- Architecture: x64
+  InstallerUrl: https://github.com/AdguardTeam/AdGuardVPNForWindows/releases/download/v2.11.2/AdGuardVpn-2.11.2.2398.exe
+  InstallerSha256: F79D98CA9CF42E2F8924F12010C5DE11D54B9C4F5A1794F0E682631E0B2331DB
+ManifestType: installer
+ManifestVersion: 1.28.0
