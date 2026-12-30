@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PavloRybchenko.PakkoCLI
+PackageVersion: 1.14.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pakko.exe
+Commands:
+- pakko
+ReleaseDate: 2026-12-27
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/pakkoapp-oss/pakko/releases/download/v1.14.4/pakko-win-x64.zip
+  InstallerSha256: 5192A4DFED151FDD3BCBF3FC079D405D670F00BE079127D303D0A011C9BF2F8F
+- Architecture: arm64
+  InstallerUrl: https://github.com/pakkoapp-oss/pakko/releases/download/v1.14.4/pakko-win-arm64.zip
+  InstallerSha256: 5DA9A8A3BC8D8702AD33A9FC1204092DE697606984A516ED0B878CE8D662C13E
+ManifestType: installer
+ManifestVersion: 1.28.0
