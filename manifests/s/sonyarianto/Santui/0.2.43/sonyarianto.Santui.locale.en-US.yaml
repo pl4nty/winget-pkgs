@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sonyarianto.Santui
+PackageVersion: 0.2.43
+PackageLocale: en-US
+Publisher: Sony Arianto
+PublisherUrl: https://github.com/sonyarianto
+PublisherSupportUrl: https://github.com/sonyarianto/santui/issues
+Author: Sony Arianto
+PackageName: Santui
+PackageUrl: https://github.com/sonyarianto/santui
+License: AGPL-3.0
+LicenseUrl: https://github.com/sonyarianto/santui/blob/HEAD/LICENSE
+ShortDescription: Your terminal home base — a keyboard-driven TUI launcher for plugins.
+Moniker: santui
+Tags:
+- keyboard-driven
+- launcher
+- ratatui
+- terminal
+- tui
+ReleaseNotes: |-
+  ⚙️ Miscellaneous
+  - Update changelog for v0.2.42
+  - Relicense from AGPL-3.0-only to MIT OR Apache-2.0
+  - Update changelog for v0.2.43
+
+  🐛 Bug Fixes
+  - Suggest npm update in unsupported platform errors
+  - Remove shared-env race in radio stations tests via base-url injection
+
+  🚀 Features
+  - Serve radio station catalog from santui-server with plugin fallback
+  - Containerize santui-server and add k3s manifests for api3
+  - Conditional station catalog fetch via ETag
+ReleaseNotesUrl: https://github.com/sonyarianto/santui/releases/tag/v0.2.43
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

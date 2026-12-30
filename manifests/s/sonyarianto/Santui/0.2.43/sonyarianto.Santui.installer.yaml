@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sonyarianto.Santui
+PackageVersion: 0.2.43
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{4976E2FC-FBE5-432D-91CD-B9EBB436B684}_is1'
+ReleaseDate: 2026-09-09
+AppsAndFeaturesEntries:
+- ProductCode: '{4976E2FC-FBE5-432D-91CD-B9EBB436B684}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\santui\current'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sonyarianto/santui/releases/download/v0.2.43/santui-setup.exe
+  InstallerSha256: BA635E265197A117AC5EA39AE12F7467E9FB996821E3E14CE1D28BCD3EE20299
+ManifestType: installer
+ManifestVersion: 1.28.0
