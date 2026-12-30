@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Glarysoft.FileRecoveryFree
+PackageVersion: 1.30.0.30
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: Glarysoft File Recovery
+ReleaseDate: 2026-01-19
+AppsAndFeaturesEntries:
+- ProductCode: Glarysoft File Recovery
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Glarysoft\Glarysoft File Recovery'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.glarysoft.com/FileRecovery_Free.exe
+  InstallerSha256: 5D9625BB2C2236192002FB0F0766F189A33C20A31B7AD9E11C530C27223D889B
+ManifestType: installer
+ManifestVersion: 1.28.0
