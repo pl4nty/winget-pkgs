@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActiveKillDisk
+PackageVersion: 27.0.5
+InstallerType: inno
+Scope: machine
+ProductCode: '{0218BA4B-0594-40E2-B3C6-40A859A348FF}_is1'
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- DisplayName: Active@ KillDisk 27
+  DisplayVersion: '27'
+  ProductCode: '{0218BA4B-0594-40E2-B3C6-40A859A348FF}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LSoft Technologies\Active@ KillDisk 27'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.lsoft.net/KillDisk-Freeware-Setup.exe
+  InstallerSha256: 9E352D42E3F2053CB79CE7222B4ADB0DE565CE76DA00C5CF7AB090EA94BDDC15
+ManifestType: installer
+ManifestVersion: 1.28.0
