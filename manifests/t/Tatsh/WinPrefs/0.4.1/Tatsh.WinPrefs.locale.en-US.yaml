@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tatsh.WinPrefs
+PackageVersion: 0.4.1
+PackageLocale: en-US
+Publisher: Tatsh
+PublisherUrl: https://github.com/Tatsh
+PublisherSupportUrl: https://github.com/Tatsh/winprefs/issues
+Author: Tatsh
+PackageName: WinPrefs
+PackageUrl: https://github.com/Tatsh/winprefs
+License: MIT License
+LicenseUrl: https://github.com/Tatsh/winprefs/blob/master/LICENSE.txt
+Copyright: Copyright 2025 WinPrefs authors
+ShortDescription: Tool to export registry paths to script and code formats (native component only).
+Description: Developer tool to dump a registry path to equivalent reg commands, C#, C, or PowerShell code. It can filter based on depth and based on configurable wildcard strings. This is the native component only and does not include the PowerShell module.
+Moniker: winprefs
+Tags:
+- backup
+- batch
+- c
+- csharp
+- powershell
+- registry
+- win32
+- windows
+ReleaseNotes: |-
+  Added
+  - Pre-built native binaries for ARM64 (Windows on ARM) and 32-bit i686, in addition to the existing 64-bit x86 build.
+
+  Changed
+  - NSIS installer no longer requires administrator privileges; it installs per-user under %LOCALAPPDATA% and the version is no longer included in the install path.
+  - NSIS installer embeds version metadata so the file's properties reflect the release.
+  - 32-bit native builds (MinGW) now target Windows 2000 and newer (_WIN32_WINNT=0x500) by default, matching the README's compatibility claim.
+
+  Fixed
+  - Corrected the version recorded in the PowerShell module manifest (WinPrefs.psd1).
+ReleaseNotesUrl: https://github.com/Tatsh/winprefs/releases/tag/v0.4.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
