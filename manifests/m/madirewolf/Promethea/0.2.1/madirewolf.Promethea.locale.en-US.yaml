@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: madirewolf.Promethea
+PackageVersion: 0.2.1
+PackageLocale: en-US
+Publisher: Promethea
+PublisherUrl: https://github.com/madirewolf
+PublisherSupportUrl: https://github.com/madirewolf/promethea/issues
+PrivacyUrl: https://github.com/madirewolf/promethea/blob/main/PRIVACY.md
+PackageName: Promethea
+PackageUrl: https://github.com/madirewolf/promethea
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/madirewolf/promethea/blob/main/LICENSE
+ShortDescription: A fast, uncluttered BitTorrent client for Windows, built on libtorrent.
+Description: |-
+  Promethea is a free and open-source BitTorrent client built on libtorrent. It opens in a simple layout that shows what's running and what's stopped; a Detailed layout adds every status filter, tags, trackers, peers and a speed graph.
+  It has built-in search through qBittorrent-compatible search plugins, RSS feeds with download rules, a torrent creator, sequential download, file priorities, categories and tags, scheduled speed limits, an IP filter and a web UI. No ads, accounts or telemetry.
+Moniker: promethea
+Tags:
+- bittorrent
+- libtorrent
+- magnet
+- p2p
+- rss
+- torrent
+ReleaseNotes: |-
+  Magnet links and .torrent files now open in Promethea every time.
+  Fixed
+  - Magnet links kept working only once. If a second copy of Promethea started, for example from a browser, it could leave the running copy unable to take new links, and clicks showed "Promethea is already running but isn't responding." A new launch now always asks the running copy first, and two full copies can no longer run on the same profile.
+  Changed
+  - Promethea shows up in Settings → Apps → Default apps and in "Open with" for .torrent files and magnet links, so you can make it the default there.
+  - The installer installs for all users by default, like other torrent clients, which asks for admin rights. The first screen still offers your account only.
+  - Until you pick a default download folder in Settings, the last folder you save to becomes the default.
+  - Trackers and peers now see the real version in Promethea's client name.
+  Upgrading from 0.2.0 or 0.1.0 keeps your torrents and settings.
+  Install: download Promethea-0.2.1-Setup.exe below and run it. It can make Promethea open .torrent files and magnet links.
+  The installer isn't code-signed yet, so Windows SmartScreen will say it "protected your PC". Choose More info → Run anyway. To check the download, compare its SHA-256 with Get-FileHash Promethea-0.2.1-Setup.exe:
+  F94CB37A80870C70CC4460BCDA099E807247B980B3228168AF7721E5274515F5
+  Needs Windows 10 or 11 (64-bit) and the Microsoft Edge WebView2 Runtime, which Windows 11 always has.
+  Privacy: Promethea has no accounts, ads or telemetry. See PRIVACY.md.
+ReleaseNotesUrl: https://github.com/madirewolf/promethea/releases/tag/v0.2.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

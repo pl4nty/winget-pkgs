@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: madirewolf.Promethea
+PackageVersion: 0.2.1
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- magnet
+FileExtensions:
+- torrent
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ProductCode: '{6F1C9E52-3A4B-4D8E-9C7A-5B2E1F0D8A3C}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{6F1C9E52-3A4B-4D8E-9C7A-5B2E1F0D8A3C}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/madirewolf/promethea/releases/download/v0.2.1/Promethea-0.2.1-Setup.exe
+  InstallerSha256: F94CB37A80870C70CC4460BCDA099E807247B980B3228168AF7721E5274515F5
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Promethea'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/madirewolf/promethea/releases/download/v0.2.1/Promethea-0.2.1-Setup.exe
+  InstallerSha256: F94CB37A80870C70CC4460BCDA099E807247B980B3228168AF7721E5274515F5
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Promethea'
+ManifestType: installer
+ManifestVersion: 1.28.0
