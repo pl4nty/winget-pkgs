@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: IFOKNR.FastbootStudio
+PackageVersion: 3.2.0
+PackageLocale: en-US
+Publisher: IFOKNR
+PublisherUrl: https://github.com/ifoknr
+PublisherSupportUrl: https://github.com/ifoknr/FastbootStudio/issues
+Author: IFOKNR
+PackageName: Fastboot Studio
+PackageUrl: https://github.com/ifoknr/FastbootStudio
+License: MIT
+LicenseUrl: https://github.com/ifoknr/FastbootStudio/blob/master/LICENSE
+Copyright: Copyright (c) 2021 LibXZR, (c) 2026 IFOKNR
+ShortDescription: The Android toolbox for Windows - fastboot, OTA flashing, payload dumper, super images and backups.
+Description: |-
+  Fastboot Studio is a modern rewrite of Fastboot Enhance. It flashes full OTAs with every
+  image checked before anything is written, dumps payload.bin, converts and unpacks sparse
+  and super images, builds super images like lpmake, backs up partitions and files over adb,
+  and guards risky actions: slot switches, critical partitions and room in super.
+  adb and fastboot are included; nothing else to install.
+Moniker: fastbootstudio
+Tags:
+- adb
+- android
+- backup
+- fastboot
+- flashing
+- payload-dumper
+- rom
+- super-image
+ReleaseNotes: |-
+  - الكمبيوتر ما ينام وهو يكتب على الجوال
+  - يتأكد إن حزمة التحديث لنفس الجوال
+  - الروت يفحص الصورة ويرفض لو فيه أكثر من جوال
+  - سؤال أودين صار تحذير يذكر الجوال
+  - سجل لكل تفليش، والنسخ ما يترك ملف ناقص
+  - إصلاحات: الطرفية، الإيقاف، الترجمات
+  English
+  - The PC stays awake while writing to a phone
+  - An OTA is checked against the phone
+  - Root checks the image; refuses with two phones
+  - Odin's last question is a warning naming the phone
+  - A log for every flash; no half-written copies
+  - Fixes: Terminal, Stop, translations
+  التحميل: FastbootStudio-v3.2.0-win-x64.zip، فك الضغط في أي مكان وشغّل FastbootStudio.exe. ما يحتاج تثبيت: .NET و adb و fastboot موجودة معه.
+  Download FastbootStudio-v3.2.0-win-x64.zip, unzip it anywhere and run FastbootStudio.exe. Nothing to install: .NET, adb and fastboot are included.
+  Code signing policy: CODE_SIGNING.md
+  Full changelog: CHANGELOG.md · README · العربية
+ReleaseNotesUrl: https://github.com/ifoknr/FastbootStudio/releases/tag/v3.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
