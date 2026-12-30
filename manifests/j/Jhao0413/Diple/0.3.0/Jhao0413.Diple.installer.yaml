@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Jhao0413.Diple
+PackageVersion: 0.3.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: diple.exe
+  PortableCommandAlias: diple
+ReleaseDate: 2026-09-10
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jhao0413/diple/releases/download/v0.3.0/diple-x86_64-pc-windows-msvc.zip
+  InstallerSha256: A3676E262343CAC7D35AAD87E49ADA2081DCC0329B2849D5F9D1A1F119D344F5
+ManifestType: installer
+ManifestVersion: 1.28.0
