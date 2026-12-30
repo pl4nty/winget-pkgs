@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rock-zhang.Shui
+PackageVersion: 0.7.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  Custom: /CHANNEL=winget
+UpgradeBehavior: install
+ProductCode: Shui
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- Publisher: shui
+  ProductCode: Shui
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Shui'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/rock-zhang/Shui/releases/download/v0.7.0/Shui_0.7.0_x86-setup.exe
+  InstallerSha256: 4BD5E0CA3AC9579B267FCD2B437C9470E851676876A097695DCB01DA04D61FCB
+- Architecture: x64
+  InstallerUrl: https://github.com/rock-zhang/Shui/releases/download/v0.7.0/Shui_0.7.0_x64-setup.exe
+  InstallerSha256: CDFE030C638CA5BF9D317D5CAA9233EDCBDE0CA97C7E98C17590C0C94683FC5F
+- Architecture: arm64
+  InstallerUrl: https://github.com/rock-zhang/Shui/releases/download/v0.7.0/Shui_0.7.0_arm64-setup.exe
+  InstallerSha256: BA14AD1909C741DE6C6CB2193312042AD386E7F161BB7F1766C348608DA2F897
+ManifestType: installer
+ManifestVersion: 1.28.0
