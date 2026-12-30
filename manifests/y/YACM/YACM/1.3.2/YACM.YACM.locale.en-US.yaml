@@ -1,0 +1,100 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: YACM.YACM
+PackageVersion: 1.3.2
+PackageLocale: en-US
+Publisher: The YACM Authors
+PublisherUrl: https://yacm.app/
+PublisherSupportUrl: https://github.com/yacm-app/yacm/issues
+PrivacyUrl: https://github.com/yacm-app/yacm/blob/main/docs/code-signing-policy.md#privacy
+Author: The YACM Authors
+PackageName: YACM
+PackageUrl: https://yacm.app/
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/yacm-app/yacm/blob/main/LICENSE
+Copyright: Copyright (C) 2026 The YACM Authors
+ShortDescription: Connection manager for SSH, telnet and serial consoles.
+Description: |-
+  YACM (Yet Another Connection Manager) keeps your SSH, telnet and serial sessions in one tree,
+  with an encrypted vault for passwords and keys, credential profiles, jump hosts, tunnels,
+  file transfer over SFTP and SCP, TFTP, HTTP and SCP file servers, session logs and team libraries.
+  It imports sessions from SecureCRT, MobaXterm, mRemoteNG, PuTTY, Xshell, Ásbrú, ssh config, CSV/Excel and NetBox.
+Moniker: yacm
+Tags:
+- cisco
+- connection-manager
+- network
+- scp
+- serial
+- sftp
+- ssh
+- telnet
+- terminal
+ReleaseNotes: |-
+  YACM 1.3.2.
+  What is new in 1.3.2 and 1.3.1 and 1.3.0, for updates from older versions.
+  What is new in 1.3.2
+  - Signed for Windows: YACM.exe and the demo device in the Windows downloads are signed with a code signing certificate from Certum, so Windows names the publisher instead of an unknown one. For a while after a release SmartScreen may still ask before it starts.
+
+  What is new in 1.3.1
+  - Web pages in a tab on Windows and macOS: Web sessions now open in a tab on Windows (WebView2) and macOS too, as on Linux: with the session's own cookies, Fill login, certificates accepted once like a host key, and through jump hosts (on a Mac from macOS 14).
+  - Report an AI reply: Report under a reply in the AI chat tells the YACM authors about a harmful or inappropriate one, by email that you can edit before sending.
+  - The AI chat keeps to "AI assistants may run": The setting now means the same for the AI chat as for agents and the AI connector. Nothing: the chat reads the tab and gives commands to insert. Show commands only: it runs show commands and nothing else. Show commands, other commands after I approve them: as before, with Run and Skip. A command that was not run says why, with a button to the setting.
+
+  What is new in 1.3.0
+  - AI agents beside a session: The AI panel runs Claude Code, Codex, Gemini CLI, GitHub Copilot CLI or Grok Build right there, next to the session, several at once, each on its own tab in the panel, with the model you choose, signed in with your own subscription. They work on the session you look at through YACM's AI connector, with the group's rules and your approval.
+  - AI chat beside the terminal: The AI button on the left or Ctrl+Shift+I (Cmd+I on a Mac) opens a chat next to the tab, as in VS Code: the AI sees what the session shows, runs show commands where the group lets it, and asks before anything else, with Run in the chat. Your own API keys for Anthropic (Claude), OpenAI and servers with the OpenAI API (GitHub Models, Azure OpenAI, Ollama …), kept in the vault, and a switch between their models below the message: Settings > AI. YACM asks once before a service first gets what a session shows.
+  - AI assistants (MCP): Claude Desktop and other MCP assistants can open your sessions in a tab you see, run show commands and read the output, without ever seeing a password. Each group, or a single session, decides: nothing (the default), show commands only, or other commands after you approve them; show commands include those that only read on Linux and Windows (ps, top -b, ipconfig /all, Get-…), also in local sessions. Every action goes into an audit log. Settings > AI, where Add to Claude Desktop sets it up.
+  - AI help with YACM itself: The AI chat, agents and MCP assistants can look things up in the user guide built into YACM (yacm_help), so they can tell you where an option is or why something does not work.
+  - Windows Hello and Touch ID: The vault can open with Windows Hello or Touch ID instead of typing the master password: Settings > Security. The key stays on this computer, encrypted by Windows or in the Mac's keychain; the master password keeps working.
+  - Web pages in a tab: A session of type Web page opens the web page of a device (a firewall, iDRAC, a controller) in a tab, with its own cookies, through jump hosts if needed, and Fill login from the vault. On Linux for now; Windows and macOS open the browser.
+  - RDP remote desktops: A session of type RDP opens Windows (with Network Level Authentication or TLS) or xrdp in a tab, with YACM's own client, also on macOS and Linux. The certificate is checked on first use, the clipboard works both ways, the desktop takes the size of the tab, and RDP and VNC sessions are imported from mRemoteNG, Royal TS and Ásbrú. Sign-in > Windows login screen is for Microsoft Entra ID accounts (AzureAD\user@domain on the screen), which NLA cannot take from a computer outside their organization.
+  - VNC over TLS: VNC sessions use VeNCrypt with the server's certificate (X.509) when the server offers it, as TigerVNC and Proxmox can: encrypted, with the certificate accepted once like a host key, and a VNC password or a user name and password inside.
+  - VNC remote desktops: A session of type VNC opens a desktop in a tab, with YACM's own client: TigerVNC, TightVNC (also its own Tight login), UltraVNC and RealVNC with a VNC password, x11vnc and macOS Screen Sharing, also through jump hosts. Ctrl+Alt+Del, the clipboard both ways, Type the clipboard for login screens, and view only.
+  - FTP server: For old devices that know only copy ftp:, next to TFTP, HTTP and SCP: a generated login, passive and active mode and a data port range for a firewall; the command helper writes the copy command. Not encrypted, so for lab and management networks.
+  - File servers in a tab: File servers and tunnels open in a tab instead of a window, with more room: the session stays usable while you build the copy command, and the servers keep running when the tab is closed.
+  - NetBox synchronisation: Right click a folder > Synchronise with NetBox: new devices become sessions, changed addresses follow, and sessions whose device is gone are tagged, after a preview. Older folders can be linked; their sessions are matched by name or address.
+  - X11 forwarding: Graphical programs started on an SSH server open their windows here, as with ssh -X (Edit > Authentication). Needs an X server on this computer; the real X cookie never leaves it.
+  - Middle click: both: A fourth choice for the middle click in the terminal: it pastes the selection, and Shift + middle click the clipboard (Settings > Terminal).
+  - Split view panes resize: Drag the bar between panes, or use the arrow keys on it, to give a session more room; a double click puts it back in the middle.
+
+  Downloads
+  ───────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────
+  YACM                                                                                           │
+  ───────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────
+  Windows 10 and 11, x64 (most PCs)                                                              │yacm-1.3.2-windows-x64.zip
+  ───────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────
+  Windows 10 and 11 on ARM                                                                       │yacm-1.3.2-windows-arm64.zip
+  ───────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────
+  macOS 13 or newer, Apple silicon and Intel (signed and notarised)                              │YACM-1.3.2-macos.dmg
+  ───────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────
+  Linux x64, Ubuntu 22.04+ and Debian 12+ (updates with apt from pkg.yacm.app)                   │yacm-1.3.2-linux-amd64.deb
+  ───────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────
+  Linux x64, Fedora and other RPM systems with WebKitGTK 4.1 (updates with dnf from pkg.yacm.app)│yacm-1.3.2-linux-amd64.rpm
+  ───────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────
+  Linux x64, any distribution with WebKitGTK 4.1                                                 │yacm-1.3.2-linux-amd64.tar.gz
+  ───────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────
+  ───────────┬──────────────────────────────────────────────
+  Demo device│
+  ───────────┼──────────────────────────────────────────────
+  Windows    │yacm-demo-device-1.3.2-windows.zip
+  ───────────┼──────────────────────────────────────────────
+  macOS      │yacm-demo-device-1.3.2-macos.zip
+  ───────────┼──────────────────────────────────────────────
+  Linux x64  │yacm-demo-device-1.3.2-linux-amd64.tar.gz
+  ───────────┴──────────────────────────────────────────────
+  The demo device is a pretend router that runs on your computer, with example sessions for it, to try YACM without network devices. YACM itself does not need it.
+  ─────────────────────────────────┬───────────────────────────────────────
+  Verification                     │
+  ─────────────────────────────────┼───────────────────────────────────────
+  Checksums                        │SHA256SUMS.txt
+  ─────────────────────────────────┼───────────────────────────────────────
+  Software bill of materials (SPDX)│yacm-1.3.2-sbom.spdx.json
+  ─────────────────────────────────┼───────────────────────────────────────
+  Build provenance                 │yacm-1.3.2-provenance.intoto.jsonl
+  ─────────────────────────────────┴───────────────────────────────────────
+  Check a file with gh attestation verify <file> --repo yacm-app/yacm. Code signing policy.
+ReleaseNotesUrl: https://github.com/yacm-app/yacm/releases/tag/v1.3.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

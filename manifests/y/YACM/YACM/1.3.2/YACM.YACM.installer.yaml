@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YACM.YACM
+PackageVersion: 1.3.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: yacm-1.3.2-windows-x64\YACM.exe
+    PortableCommandAlias: yacm
+  InstallerUrl: https://github.com/yacm-app/yacm/releases/download/v1.3.2/yacm-1.3.2-windows-x64.zip
+  InstallerSha256: FE44F33D6FC33243EE0E4CAC49317683644007C470A2E15AC3948C221E886C03
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: yacm-1.3.2-windows-arm64\YACM.exe
+    PortableCommandAlias: yacm
+  InstallerUrl: https://github.com/yacm-app/yacm/releases/download/v1.3.2/yacm-1.3.2-windows-arm64.zip
+  InstallerSha256: E00574C6DF52F78DF9AEB8DF5E7EF368027E2D49428681802F78810B499A5080
+ManifestType: installer
+ManifestVersion: 1.28.0
