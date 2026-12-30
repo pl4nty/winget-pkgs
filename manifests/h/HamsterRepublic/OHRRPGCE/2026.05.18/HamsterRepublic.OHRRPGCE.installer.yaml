@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HamsterRepublic.OHRRPGCE
+PackageVersion: 2026.05.18
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Official Hamster Republic RPG Construction Engine_is1
+ReleaseDate: 2026-05-18
+AppsAndFeaturesEntries:
+- DisplayName: OHRRPGCE magniloquent 20260518
+  ProductCode: Official Hamster Republic RPG Construction Engine_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: \OHRRPGCE
+Installers:
+- Architecture: x86
+  InstallerUrl: https://hamsterrepublic.com/ohrrpgce/archive/ohrrpgce-win-installer-2026-05-18-magniloquent.exe
+  InstallerSha256: 2A59489855F08159E6FFA46F1F053DA570D204F49CCCFB432AFF0DCF5E97DD01
+ManifestType: installer
+ManifestVersion: 1.28.0
