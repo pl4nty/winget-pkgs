@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: phoseinq.BS1Cooler
+PackageVersion: 2.0.18
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{973ADAFE-356C-4128-9C7A-05B99D0FA03D}_is1'
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- ProductCode: '{973ADAFE-356C-4128-9C7A-05B99D0FA03D}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\BS1Cooler'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/phoseinq/flydigi-bs1-controller/releases/download/v2.0.18/BS1Cooler-Setup-2.0.18.exe
+  InstallerSha256: 16954F30749E850D7FCAB910E53E1ED6DFD6576F78CB35C0B25EF46CA166D584
+ManifestType: installer
+ManifestVersion: 1.28.0
