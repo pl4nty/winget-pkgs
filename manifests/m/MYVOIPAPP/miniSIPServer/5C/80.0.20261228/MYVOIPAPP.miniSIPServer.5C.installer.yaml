@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MYVOIPAPP.miniSIPServer.5C
+PackageVersion: 80.0.20261228
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: miniSIPServer_is1
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: miniSIPServer_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\miniSIPServer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.myvoipapp.com/download/mss_v80/mss_v80_u5.exe
+  InstallerSha256: 0602828724AB1A188835DD1FD7D598EDA772E63692B1C2DF226F244AAF307BFF
+ManifestType: installer
+ManifestVersion: 1.28.0
