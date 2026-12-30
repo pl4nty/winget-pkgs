@@ -1,9 +1,8 @@
-# Automatically updated by the winget bot at 2026/May/07
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: StellarDataRecovery.StellarExtractorforWindowsBackup
-PackageVersion: 7.0.0.0
-InstallerLocale: en-US
+PackageVersion: 8.0.0.0
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -11,7 +10,7 @@ InstallModes:
 - silent
 - silentWithProgress
 ProductCode: Stellar Extractor for Windows Backup_is1
-ReleaseDate: 2021-11-25
+ReleaseDate: 2026-12-23
 AppsAndFeaturesEntries:
 - ProductCode: Stellar Extractor for Windows Backup_is1
 ElevationRequirement: elevatesSelf
@@ -20,6 +19,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://cloud.stellarinfo.com/StellarExtractorforWindowsBackup.exe
-  InstallerSha256: 7A556FFF50971B86BC6AF690284EA65C8C27772F5DE6B83B7121EFBFFD99950E
+  InstallerSha256: ED36F8F65A15B4CC378B77963CD8159D0C8D2818875CA58B6C94770536FCE4C3
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0

@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/May/07
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: StellarDataRecovery.StellarExtractorforWindowsBackup
-PackageVersion: 7.0.0.0
+PackageVersion: 8.0.0.0
 PackageLocale: en-US
 Publisher: Stellar Information Technology Pvt Ltd.
 PublisherUrl: https://www.stellarinfo.com/
@@ -24,11 +24,11 @@ Description: |-
   - Saves the scanned output in a .DAT file format for later use
 Tags:
 - NTBackup
-- WindowsBackup
 - Recovery
+- WindowsBackup
 PurchaseUrl: https://www.stellarinfo.com/windows-backup-recovery/buy-now.php
 Documentations:
 - DocumentLabel: User Manual
   DocumentUrl: https://www.stellarinfo.com/help/stellar-extractor-for-windows-backup-6-windows-en-about-stellar-extractor-for-windows-backup.html
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
