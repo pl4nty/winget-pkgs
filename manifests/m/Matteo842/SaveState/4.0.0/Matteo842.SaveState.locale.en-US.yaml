@@ -1,0 +1,105 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Matteo842.SaveState
+PackageVersion: 4.0.0
+PackageLocale: en-US
+Publisher: Matteo842
+PublisherUrl: https://github.com/Matteo842
+PublisherSupportUrl: https://github.com/Matteo842/SaveState/issues
+Author: Matteo Cioffi
+PackageName: SaveState
+PackageUrl: https://github.com/Matteo842/SaveState
+License: GPL-3.0
+LicenseUrl: https://github.com/Matteo842/SaveState/blob/HEAD/LICENSE
+ShortDescription: |
+  A versatile game save backup manager, featuring Steam detection, Minecraft support, drag & drop, desktop shortcuts and emulator compatible.
+Description: |
+  A user-friendly GUI application for Windows and Linux to easily back up and restore video game save files. Perfect for games without cloud saves, managing multiple save locations, or syncing your progress across devices.
+Tags:
+- automation
+- backup
+- desktop-app
+- game
+- games
+- gui
+- minecraft
+- open-source
+- pyside6
+- python
+- save
+- save-manager
+- savegame
+- steam
+- video-game
+- windows
+ReleaseNotes: |-
+  Windows — SaveState.exe
+  SaveState has been rewritten from zero in Rust. It is the same program you know, now in one small file that opens at once.
+
+  Faster and smaller
+  ──────────────────────────────────────────┬──────────────────────────────────┬───────┬───────────────
+  Windows                                   │3.4                               │4.0    │
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  Start                                     │1.8 s                             │0.6 s  │3 times faster
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  First start after the download            │5.2 s                             │2.8 s  │
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  Finding the saves of 1 game               │3.8 s                             │1.1 s  │3 times faster
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  of 10 games together                      │10.3 s                            │1.2 s  │8 times faster
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  of a folder with 55 games                 │56 s                              │3.2 s  │17 times faster
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  Backup from a desktop shortcut, small save│0.6 s                             │0.2 s  │
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  Backup of 300 MB in 600 files             │8.3 s                             │7.4 s  │
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  Download                                  │95.5 MB                           │12.1 MB│8 times smaller
+  ──────────────────────────────────────────┼──────────────────────────────────┼───────┼───────────────
+  Space on the disk                         │326 MB + 313 MB of temporary files│31 MB  │
+  ──────────────────────────────────────────┴──────────────────────────────────┴───────┴───────────────
+  On Linux the AppImage goes from 111.5 MB to 92.6 MB.
+  Median of several runs on the same Windows 10 PC, with the same games and the same settings. The search was timed without the window. Your numbers depend on your disks.
+
+  New
+  - Themes: a new pure black OLED theme, and an editor to make your own, export it and share it as one small file. Guide.
+  - A new Cloud Sync window: each profile says in words if it is up to date, to upload or to download, and the buttons work on the profiles you select.
+  - New settings: sections on the left, one row for each option, and every option explains itself.
+  - At a glance: the list says how many backups a game has and how long ago the last one was made.
+  - Search with Ctrl+F, besides just starting to type.
+  - Backup shortcuts show the icon of the game, inside a small floppy disk.
+  ──────────────────────────────────────────┬───────────────────────────────
+  OLED theme                                │Cloud Sync
+  ──────────────────────────────────────────┼───────────────────────────────
+  Choose a theme                            │Or make your own
+  ──────────────────────────────────────────┴───────────────────────────────
+
+  Safer
+  - Signed updates: from this version on, SaveState installs an update only after checking its signature, and goes back to the old version if the new one does not start.
+  - Passwords in the right place: cloud passwords and the Google sign-in are kept by the password store of your system, not in a file.
+  - Nothing unpacked in the temporary folder: SaveState is one real program file. The old way made some antivirus programs complain.
+  - A save folder that disappears: automatic backup now tells you with a notification.
+
+  Fixes
+  - Two backups of a game made in the same second are both kept. Before, the second replaced the first.
+  - A new profile can no longer end up in the backup folder of a renamed one.
+  - xemu: a game restored on another Xbox disk now shows up in the console.
+  - Cemu and RPCS3: the saves of every user are found, not only those of the first one.
+  - Nintendo 3DS: the extra data of a game is backed up together with its save.
+  - SameBoy: the games themselves are no longer offered as saves.
+  - Links to websites no longer become profiles when you drop them.
+
+  Coming from SaveState 3
+  Your profiles, groups, notes, backups and settings are kept. Before changing anything SaveState makes a copy of the old settings (the folder backup-v3) and tells you where it is.
+  - Close SaveState 3 first, also from the icon near the clock, and then use only SaveState 4.
+  - Google Drive: sign in once more. Your backups in the cloud are still there.
+  - Windows: needs WebView2, which is part of Windows 11 and of almost every Windows 10. If it is missing SaveState tells you where to get it.
+  - Linux: the AppImage needs glibc 2.35 or newer (Ubuntu 22.04, Fedora 36, ...).
+
+  Need Help?
+  Having trouble with SaveState, found a bug, or have an idea for a new feature? Join the SaveState Discord server. It's the fastest way to get help and talk directly with me and the community.
+  Every file comes with a .minisig signature, used by the updater inside SaveState; SHA256SUMS.txt has the checksums.
+ReleaseNotesUrl: https://github.com/Matteo842/SaveState/releases/tag/v4.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

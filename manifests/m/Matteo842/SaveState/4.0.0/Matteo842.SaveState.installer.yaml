@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Matteo842.SaveState
+PackageVersion: 4.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: SaveState.exe
+InstallModes:
+- silent
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Matteo842/SaveState/releases/download/v4.0.0/SaveState_v4.0.0_Win.zip
+  InstallerSha256: 11CF5384CB7C1035B6DC5E8515E0DCA3DC2E524123B1AF8EE67009174525B93F
+ManifestType: installer
+ManifestVersion: 1.28.0
