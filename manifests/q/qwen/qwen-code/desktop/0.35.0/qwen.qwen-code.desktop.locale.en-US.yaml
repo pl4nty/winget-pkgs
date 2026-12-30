@@ -1,0 +1,135 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: qwen.qwen-code.desktop
+PackageVersion: 0.35.0
+PackageLocale: en-US
+Publisher: QwenLM
+PublisherUrl: https://github.com/QwenLM
+PublisherSupportUrl: https://github.com/QwenLM/qwen-code/issues
+PrivacyUrl: https://qwenlm.github.io/qwen-code-docs/en/users/support/tos-privacy/
+PackageName: Qwen Code Desktop
+PackageUrl: https://github.com/QwenLM/qwen-code
+License: Apache-2.0
+LicenseUrl: https://www.apache.org/licenses/LICENSE-2.0
+ShortDescription: Official desktop app for Qwen Code
+Description: Official desktop app for Qwen Code, an open-source AI coding agent.
+Moniker: qwen-code-desktop
+Tags:
+- agentic
+- ai
+- ai-agent
+- ai-coding
+- cli
+- coding-agent
+- developer-tools
+- llm
+- mcp
+- qwen
+- terminal
+- typescript
+ReleaseNotes: |-
+  What's Changed
+  - test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in #22801
+  - feat(serve): let create_sub_session specify reasoning effort by @callmeYe in #22558
+  - feat(managed): Cache verified workspace pull request lists and revalidate stale results by @wenshao in #22717
+  - feat(web-shell): Run approved plans in a fresh sub-session by @callmeYe in #22386
+  - chore(codeowners): Add protocol maintainers to the new child's conformance adapter by @qqqys in #22819
+  - refactor(acp-bridge): Type the turn control messages of the ACP protocol by @qqqys in #22447
+  - fix(core): isolate conditional rule reminders per subagent by @liuxuely0626 in #22403
+  - fix(release): keep the standalone Mem0 extension private by @yiliang114 in #22822
+  - feat(ci): add standalone fail-closed JS/TS comment-only diff detector by @yiliang114 in #22823
+  - fix(cli): show manifest name in /extensions list when displayName differs by @shuenrui in #22697
+  - feat(managed-agent): add platform packages to every new Session by @doudouOUC in #22786
+  - feat(web-shell): Allow cross-workspace access for the current AUTO session by @callmeYe in #22417
+  - fix(i18n): fill missing Japanese CLI translations by @callmeYe in #22826
+  - feat(desktop): Add a tray task center and guard active work during shutdown and updates by @wenshao in #22529
+  - fix(core): Ask when the parser hides part of a shell command by @qqqys in #22821
+  - refactor(acp-bridge): Type the context, status, mode and model messages of the ACP protocol by @qqqys in #22828
+  - fix(cli): show Windows project names in the /stats Activity tab by @nepoffo in #22579
+  - test(cli): verify capture-tui rejects invalid inputs before tmux starts by @Lambert-Jin in #22830
+  - fix(core): honor plan full access for local reads, web tools and text-only skills by @liuxuely0626 in #22820
+  - feat(cli): End every one-shot run with a result and its exit code by @qqqys in #22827
+  - fix(web-shell): guard remote session source lookups with latest-wins and view checks by @yiliang114 in #22836
+  - fix(opentui): Ask about calls of subagents, background agents and teammates by @qqqys in #22818
+  - feat(managed): Preview open pull requests and load CI checks on demand by @wenshao in #22684
+  - feat(serve): schedule encrypted directory backups on local daemons by @wenshao in #22782
+  - feat(mcp): Reconnect lost MCP servers in the daemon and ACP by @qqqys in #22461
+  - feat(web-shell): smooth sidebar transitions and unify navigation and footer controls by @callmeYe in #22305
+  - feat(qwen): add rewind, goal control, and side-action ACP ext methods by @sorrycc in #22746
+  - test(managed-agent): repair connector tests after the question control by @doudouOUC in #22843
+  - feat(managed-agent): inspect changes and export snapshot-bound patches for local sessions by @wenshao in #22802
+  - test(cli): pin capture-tui freeze stdin to /dev/null device identity by @yiliang114 in #22846
+  - test(serve): Keep storage restore tests off randomly assigned ports by @doudouOUC in #22845
+  - fix(qwen): normalize live ACP tool metadata, session context, and model/mode sync by @sorrycc in #22757
+  - fix(qwen): fail fast in qwen serve on 0.28 tool names in settings by @sorrycc in #22755
+  - perf(ci): scale Linux unit tests to 3 shards and add docs-only sparse checkout by @yiliang114 in #22840
+  - feat(qwen): add session tasks, task runtime, task cancel, and saved workflow ACP ext methods by @sorrycc in #22743
+  - fix(ci): isolate release workflow concurrency groups by tag by @sorrycc in #22695
+  - fix(qwen,acp-bridge): exit ACP child cleanly on SIGTERM and planned teardown by @sorrycc in #22760
+  - feat(serve): add single-slot standby mode, standby bind endpoint, and child-side TLS preconnect by @rockybot2026 in #22507
+  - feat(serve): Move sessions between linked daemons after verified delivery by @qqqys in #22287
+  - test(cli): pin capture-tui until-timeout reported poll window by @yiliang114 in #22854
+  - feat(serve): add a standalone Managed Git engine for branch and remote changes by @wenshao in #22789
+  - refactor(acp-bridge): Type the history messages of the ACP protocol by @qqqys in #22851
+  - perf(tests): split top 4 slowest monolithic unit test suites for parallel execution by @yiliang114 in #22838
+  - test(cli): pin version-adjusted capture-tui argv shapes by @yiliang114 in #22861
+  - fix(qwen,web-shell,core): return 404 on missing-session load, prune deleted split panes, and remove archive-generation sidecar by @sorrycc in #22759
+  - feat(review): teach briefs and path rules verification defect classes by @yiliang114 in #22852
+  - perf(ci): tighten TUI parity workflow script and action triggers by @yiliang114 in #22860
+  - docs(managed-agent): plan platform packages for embedding hosts by @doudouOUC in #22847
+  - feat(web-shell): expose snapshot-bound changes for eligible Managed sessions by @wenshao in #22797
+  - feat(serve): preview, stage and commit reviewed changes in the Managed Git engine by @wenshao in #22787
+  - feat(qwen): add session/continue and session/hooks ACP ext methods by @sorrycc in #22865
+  - test(cli): pin capture-tui probe failure branches and wordings by @yiliang114 in #22883
+  - feat(serve,core): add read-only compiled extension catalog, reload route, and L1 hydration by @rockybot2026 in #22625
+  - feat(qwen): add session team status and active-work heartbeat in QwenAcpServer by @sorrycc in #22869
+  - fix(core): isolate workflow and team rule reminders and match delegated worktree paths by @liuxuely0626 in #22871
+  - fix(core): restore conditional rule reminders when cancellation discards a tool result by @liuxuely0626 in #22872
+  - feat(qwen): add background_notification ext handler and sub-session plugin tools by @sorrycc in #22868
+  - feat(qwen): add VS Code direct ACP ext methods by @sorrycc in #22866
+  - fix(managed-agent): refuse to start when platform packages cannot be stored by @doudouOUC in #22848
+  - fix(core): Ask for nested subagents and forks in the terminal by @qqqys in #22817
+  - feat(release): mirror Bun AOT preview archives to Aliyun OSS with GitHub fallback by @yiliang114 in #22884
+  - feat(managed-agent): journal Git operation outcomes and recovery evidence by @wenshao in #22803
+  - test(cli): pin /tmp-found wedged orphan manual-reap note base by @yiliang114 in #22889
+  - fix(web-shell): make Event Inbox model settings directly accessible by @wenshao in #22853
+  - fix(web-shell): show top-level stack badges and let users choose an upstream session by @wenshao in #22792
+  - fix(core): keep Mods running when the host is busy after a cancel by @qqqys in #22887
+  - refactor(acp-bridge): Type the MCP messages of the ACP protocol by @qqqys in #22886
+  - fix(managed-agent): release user-shell hold on pre-start worker rejections by @yiliang114 in #22882
+  - perf(ci): Skip heavy PR checks for verified comment edits and scope no-AK tests by @yiliang114 in #22888
+  - feat(qwen): add mcp-app call/cancel and session feedback ACP ext methods by @sorrycc in #22873
+  - feat(qwen): add turn lifecycle, retry-status, and permission-cancelled ACP notifications by @sorrycc in #22870
+  - feat(managed-agent,web-shell): batch tool call detail queries by item ID by @doudouOUC in #22791
+  - feat(web-shell,acp-bridge): allow choosing model, effort, and approval mode on plan approval by @callmeYe in #22839
+  - perf(core): select standalone memory rules before sending previous topics by @callmeYe in #22443
+  - test(cli): pin remaining capture-tui and cleanup regression gaps by @yiliang114 in #22898
+  - fix(qwen): mark MCP App call and cancel as supported in ACP conformance by @liuxuely0626 in #22911
+  - fix(acp): share sub-session prompt and workspace limits across runtimes by @liuxuely0626 in #22901
+  - feat(cli): support offline Managed H2 backup and restore by @wenshao in #22783
+  - fix(acp-bridge,serve): allow caller idle eviction for queued sub-session approval guards by @wenshao in #22793
+  - feat(managed-agent): signal inline response eligibility for Managed Inbox actions by @wenshao in #22841
+  - feat(serve): record sanitized triage usage for Inbox observe suggestions by @wenshao in #22834
+  - feat(managed-agent): support dynamic host model catalog and sync session context on switches by @doudouOUC in #22790
+  - feat(web-shell): Clarify parent and child sessions in the sidebar by @callmeYe in #22905
+  - feat(web-shell): Move sessions between linked instances by @qqqys in #22862
+  - fix(web-shell): Align show more and collapse with sub-session titles by @wenshao in #22913
+  - fix(core): Ask when a shell token hides a word of the command by @qqqys in #22875
+  - feat(serve): inspect snapshot-bound Git changes for local Managed sessions by @wenshao in #22796
+  - fix(web-shell): stop long prompts flickering at fractional browser zoom by @callmeYe in #22919
+  - fix(auth): prevent background Qwen OAuth refresh from opening login tabs by @liuxuely0626 in #22858
+  - feat(daemon): add local access history, live connections and remote access alerts by @wenshao in #22814
+  - feat(core): Cap a turn at 1000 tool calls by default by @qqqys in #22857
+  - fix(serve): guard Managed local MySQL startup and pinned launcher updates by @wenshao in #22918
+  - feat(web-shell): add optional SQL execution metadata by @wenshao in #22778
+  - fix(managed-agent): distinguish ambiguous user-shell failures with user_shell_outcome_unknown by @yiliang114 in #22922
+  - fix(web-shell): Align child preview toggle with compact session titles by @wenshao in #22941
+  - feat(managed-agent): Replace an external Worker whose container is gone for good by @doudouOUC in #22864
+  - fix(release): raise npm package unpacked-size budget to 172 MiB by @wenshao in #22938
+  - feat(serve,core,cli): add non-worktree workingDir, fast git HEAD read, deferred watchers, and zero-turn fast paths by @rockybot2026 in #22626
+  - feat(serve): give Inbox event versions stable numbers and read-only history lookup by @wenshao in #22890
+  - test(serve): account for shared MySQL consent in the environment guard by @wenshao in #22946
+ReleaseNotesUrl: https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
