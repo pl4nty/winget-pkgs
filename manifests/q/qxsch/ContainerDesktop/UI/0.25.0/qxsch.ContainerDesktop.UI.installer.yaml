@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: qxsch.ContainerDesktop.UI
+PackageVersion: 0.25.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-30
+RequireExplicitUpgrade: true
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Container Desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/qxsch/ContainerDesktop/releases/download/v0.25.0/ContainerDesktop-0.25.0-x64-ui.msi
+  InstallerSha256: 084BD17D859E2CF04B74E554AB506C66B7A0A1A550FFDD32E37706436BD9EA20
+  ProductCode: '{871406C4-B700-4136-BD5B-4C083FD19BE0}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{871406C4-B700-4136-BD5B-4C083FD19BE0}'
+    UpgradeCode: '{5E6A1EE7-20C7-5B52-8460-DC4CCE3BB3B8}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/qxsch/ContainerDesktop/releases/download/v0.25.0/ContainerDesktop-0.25.0-arm64-ui.msi
+  InstallerSha256: F703209B8750BE8B759FC9F9B8830F4D4E5AB21EAFD3A5741C930FCA66639EC1
+  ProductCode: '{0C6F49A5-7FBC-4469-BC70-B687F4CAA097}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{0C6F49A5-7FBC-4469-BC70-B687F4CAA097}'
+    UpgradeCode: '{5E6A1EE7-20C7-5B52-8460-DC4CCE3BB3B8}'
+ManifestType: installer
+ManifestVersion: 1.28.0
