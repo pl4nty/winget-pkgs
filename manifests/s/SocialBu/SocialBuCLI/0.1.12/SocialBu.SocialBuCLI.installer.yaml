@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SocialBu.SocialBuCLI
+PackageVersion: 0.1.12
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: socialbu.exe
+  PortableCommandAlias: socialbu
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/socialbu/socialbu-cli/releases/download/v0.1.12/socialbu_0.1.12_windows_amd64.zip
+  InstallerSha256: 792373202450D95800C59594B250A1E537BFAA21E9D10BB5897C6386FACFD047
+- Architecture: arm64
+  InstallerUrl: https://github.com/socialbu/socialbu-cli/releases/download/v0.1.12/socialbu_0.1.12_windows_arm64.zip
+  InstallerSha256: 12AD1121D52C6F21B524B0141AF90E69EB95C1498E7745013B722085115CA515
+ManifestType: installer
+ManifestVersion: 1.28.0

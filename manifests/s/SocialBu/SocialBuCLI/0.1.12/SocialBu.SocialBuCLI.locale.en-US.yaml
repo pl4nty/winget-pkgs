@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SocialBu.SocialBuCLI
+PackageVersion: 0.1.12
+PackageLocale: en-US
+Publisher: SocialBu
+PublisherUrl: https://socialbu.com/
+PublisherSupportUrl: https://github.com/socialbu/socialbu-cli/issues
+PrivacyUrl: https://socialbu.com/about/privacy
+Author: SocialBu
+PackageName: SocialBu CLI
+PackageUrl: https://github.com/socialbu/socialbu-cli
+License: Proprietary
+LicenseUrl: https://socialbu.com/about/terms
+Copyright: Copyright SocialBu
+ShortDescription: Manage SocialBu accounts, posts, analytics, and more from the command line.
+Description: A command-line client for managing SocialBu accounts, posts, teams, analytics, notifications, curated content, media, and AI features.
+Moniker: socialbu
+Tags:
+- cli
+- social-media
+- socialbu
+ReleaseNotes: |-
+  Changelog
+  - 75deaa1 Agent-ready posting and CLI correctness fixes (#12)
+  - e7a3fd2 Brew cask update for socialbu version v0.1.11
+  - 1e1acc6 Scoop update for socialbu version v0.1.11
+ReleaseNotesUrl: https://github.com/socialbu/socialbu-cli/releases/tag/v0.1.12
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
