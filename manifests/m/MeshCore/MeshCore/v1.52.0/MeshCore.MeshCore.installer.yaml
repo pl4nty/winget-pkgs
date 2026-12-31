@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MeshCore.MeshCore
+PackageVersion: v1.52.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: MeshCore.exe
+  PortableCommandAlias: meshcore
+InstallModes:
+- interactive
+Commands:
+- meshcore
+ReleaseDate: 2026-11-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files.liamcottle.net/MeshCore/v1.52.0/MeshCore-v1.52.0-windows-x64.zip
+  InstallerSha256: 58CA3A1596A81D4A4F4833F3A13FFB40C909DC7CA3A2EC992CB316995E6C833A
+ManifestType: installer
+ManifestVersion: 1.28.0
