@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ManveerAnand.PinGleam
+PackageVersion: 0.1.1
+PackageLocale: en-US
+Publisher: Manveer Anand
+PublisherUrl: https://github.com/ManveerAnand
+PublisherSupportUrl: https://github.com/ManveerAnand/pingleam/issues
+PrivacyUrl: https://pingleam.manveer.live/privacy
+Author: Manveer Anand
+PackageName: PinGleam
+PackageUrl: https://pingleam.manveer.live/
+License: MIT
+LicenseUrl: https://github.com/ManveerAnand/pingleam/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Manveer Anand
+ShortDescription: Pin any window on top, fade it, click through it, and keep it out of screen shares.
+Description: |-
+  PinGleam is a small Windows 11 tray app for keeping notes, scripts or a reference on top while you record,
+  present or stream. Pin a window, set its opacity, make it click-through, hold a key to Peek behind every pin,
+  and remember apps to pin them automatically. Off-record asks Windows to leave the window out of screen shares
+  and recordings; cameras and phones still see it. Runs locally, no account, MIT licensed.
+Moniker: pingleam
+Tags:
+- always-on-top
+- click-through
+- opacity
+- pin-window
+- productivity
+- screen-recording
+- teleprompter
+- tray
+ReleaseNotes: |-
+  PinGleam 0.1.1
+  Off-record copies now take typing, clicks and scrolling, and Chromium apps update live as you type.
+
+  Added
+  - Off-record copies take typing, clicks, selection and scrolling. Some menus, tabs and pop-ups still need Touch.
+  - Chromium-based apps (ChatGPT, Claude, Chrome, Edge, VS Code): turning on Off-record restarts the app so the copy updates as you type. PinGleam asks once per app ("Live typing restarts ChatGPT"); Make live covers a "Not now".
+  - Remembered apps can be opened from their row, live for Chromium apps.
+  - Local diagnostics log in %LOCALAPPDATA%\dev.windowtools.pingleam\logs.
+
+  Fixed
+  - Unpin works after an app hides itself to the tray, and PinGleam never shows a window the app hid.
+  - Closing an app with its own X while Off-record no longer leaves an empty copy behind.
+  - Minimize, maximize and close work again after Off-record is turned off.
+  - Hardened against crashes inside Windows callbacks.
+
+  Install or update
+  Get PinGleam from Microsoft Store (recommended). The Store update follows after certification.
+  GitHub installs of 0.1.0 offer Update now in the app. Or download PinGleam_0.1.1_x64-setup.exe below. It installs for your user without administrator rights.
+  SHA-256: f4980d26b7c0100eb4bd1a5a82a0555708e4e7d41a93db61a0be717c87de3cde
+  The GitHub installer is not code-signed, so Windows may show a SmartScreen warning. PinGleam verifies signed in-app updates and restores pins before installing.
+ReleaseNotesUrl: https://github.com/ManveerAnand/pingleam/releases/tag/v0.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
