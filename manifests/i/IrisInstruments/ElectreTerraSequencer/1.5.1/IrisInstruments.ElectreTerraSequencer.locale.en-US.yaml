@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: IrisInstruments.ElectreTerraSequencer
+PackageVersion: 1.5.1
+PackageLocale: en-US
+Publisher: IRIS Instruments
+PackageName: Electre Terra Sequencer
+License: Proprietary
+ShortDescription: 2D/3D Sequence management for the Syscal / Elrec Switch
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
