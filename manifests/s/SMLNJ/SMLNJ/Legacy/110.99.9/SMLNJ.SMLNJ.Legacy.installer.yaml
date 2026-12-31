@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SMLNJ.SMLNJ.Legacy
+PackageVersion: 110.99.9
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{FABCE84D-7374-4D61-93BD-9DB7C91D3F4C}'
+ReleaseDate: 2025-11-05
+AppsAndFeaturesEntries:
+- ProductCode: '{FABCE84D-7374-4D61-93BD-9DB7C91D3F4C}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\SMLNJ'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://smlnj.cs.uchicago.edu/dist/working/110.99.9/smlnj-110.99.9.msi
+  InstallerSha256: 4B59C226C02B8D7CA361794A6A2D0DF678A650418642E0C894BE54FB46D197E1
+ManifestType: installer
+ManifestVersion: 1.28.0
