@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Jeon1691.ClipSync
+PackageVersion: 0.3.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: clipsync.exe
+  PortableCommandAlias: clipsync
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Jeon1691/clipsync/releases/download/v0.3.0/clipsync-x86_64-pc-windows-msvc.zip
+  InstallerSha256: E3D393F573FD04FE18D6469B93CF014C38CA65F5691D5DAF3D26794A1D874E74
+ManifestType: installer
+ManifestVersion: 1.28.0
