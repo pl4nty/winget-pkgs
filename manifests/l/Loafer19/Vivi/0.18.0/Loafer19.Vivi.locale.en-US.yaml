@@ -1,0 +1,80 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Loafer19.Vivi
+PackageVersion: 0.18.0
+PackageLocale: en-US
+Publisher: Loafer19
+PublisherUrl: https://github.com/Loafer19
+PublisherSupportUrl: https://github.com/Loafer19/vivi/issues
+PackageName: Vivi
+PackageUrl: https://github.com/Loafer19/vivi
+License: MIT
+LicenseUrl: https://github.com/Loafer19/vivi/blob/master/LICENSE
+ShortDescription: Fast, minimal media player built on mpv
+Description: Vivi is a fast, minimal media player built on mpv. It plays nearly any video or audio file, has a music and video library, equalizer, subtitles, playlists and downloadable plugins.
+Moniker: vivi
+Tags:
+- media-player
+- mpv
+- music
+- video
+ReleaseNotes: |-
+  Highlights: Vivi now speaks Russian (#157). Plugin shortcuts now work in every view (#147). Close media stops playback and returns to the library (#148).
+  Added
+  - Russian interface language (#157): choose Русский in Settings → General → Interface language.
+  - App-wide plugin shortcuts (#147):
+    - Plugins can declare default shortcuts, such as Alt+T, that work in every view.
+    - These shortcuts appear in the command palette and the ? overlay.
+    - Rebind or clear them in Settings → Controls → Keyboard Shortcuts.
+  - Close media (#148): stops playback, unloads the file and returns to the library. Use the player header button, Ctrl+W or the command palette.
+  - MCP magnet and .torrent support (#143): open and playlist_add now document these targets. They return a plugin_missing error when no torrent plugin is enabled.
+
+  Changed
+  - Cleaner header (#152, #154, #155):
+    - Removed the duplicate window close button under the native title bar.
+    - Settings is now at the bottom of the library sidebar, below Extensions. Fullscreen moved to the player control bar.
+    - Home hides the top bar when nothing is playing.
+  - Karaoke header (#144): the lyrics timing offset moved into the header, and pitch moved to the ⋯ menu.
+
+  Fixed
+  - Torrent streams without video (#149): video now appears as soon as a plugin starts a stream, and returns after restoring the window from the tray (Loafer19/vivi-plugins#8, Loafer19/vivi-plugins#9).
+  - Mouse cursor auto-hide (#156): the cursor hides during playback even after pausing and resuming with the mouse, both in a window and in fullscreen.
+  - Plugins and torrent links (#145, #146):
+    - A plugin you install is enabled immediately.
+    - Remote https .torrent links in Downloads go to the torrent plugin.
+    - Without an enabled torrent plugin, torrent links show a clear hint.
+  - Startup and window position (#150, #151): opening a video file no longer shows Home first, and the window stays at its saved position across launches.
+  - Ukrainian translation (#159): Network Streams hints now refer to the Search button, and Marketplace extension names stay in English.
+
+  Plugins
+  - Torrent Streaming (Loafer19/vivi-plugins#11): supports remote https .torrent links. Alt+T opens a torrent from the clipboard and Alt+Shift+T shows active torrents, from any view.
+
+  Security
+  - Updated zbus to 5.19.2 and zvariant to 5.15.2 (RUSTSEC-2026-0740, RUSTSEC-2026-0741).
+
+  Thanks
+  - @i5anin for the Russian localization (#157).
+  - @Heus-Sueh for reporting the cursor auto-hide bug (#156), the torrent video problems and the difficulty of closing a video (Loafer19/vivi-plugins#5).
+  - @abtxph01 for reporting the startup, window position and close button issues (#150, #151, #152) and suggesting the new header layout (#154).
+  - @veawho for the suggestions on magnet and .torrent support in vivi-mcp (#143).
+
+  Downloads
+  ──────────────────────────────────┬──────────────┬──────────────────────────────────────────────────────────────────────────────
+  System                            │Recommended   │Other
+  ──────────────────────────────────┼──────────────┼──────────────────────────────────────────────────────────────────────────────
+  Windows 10/11 x64                 │Installer     │Portable zip
+  ──────────────────────────────────┼──────────────┼──────────────────────────────────────────────────────────────────────────────
+  Windows 11 on Arm (arm64)         │Installer     │Portable zip
+  ──────────────────────────────────┼──────────────┼──────────────────────────────────────────────────────────────────────────────
+  Linux x64                         │AppImage      │Flatpak · tar.gz (needs mpv) · Arch PKGBUILD · install script
+  ──────────────────────────────────┼──────────────┼──────────────────────────────────────────────────────────────────────────────
+  Linux arm64                       │AppImage      │tar.gz (needs mpv) · install script
+  ──────────────────────────────────┼──────────────┼──────────────────────────────────────────────────────────────────────────────
+  macOS Apple Silicon (experimental)│App zip       │—
+  ──────────────────────────────────┴──────────────┴──────────────────────────────────────────────────────────────────────────────
+  Checksums: SHA256SUMS.
+  Plugins: plugins.viviplayer.app
+ReleaseNotesUrl: https://github.com/Loafer19/vivi/releases/tag/v0.18.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

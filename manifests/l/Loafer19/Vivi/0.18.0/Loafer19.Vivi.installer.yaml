@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Loafer19.Vivi
+PackageVersion: 0.18.0
+InstallerType: inno
+UpgradeBehavior: install
+Commands:
+- vivi
+ProductCode: '{B9287A0D-104B-47DD-A6DA-D9551641F5A7}_is1'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- Publisher: Popelyshyn Ruslan
+  ProductCode: '{B9287A0D-104B-47DD-A6DA-D9551641F5A7}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.18.0/vivi-0.18.0-windows-x64-setup.exe
+  InstallerSha256: 7CCDE43B195D8645A9715683A95E0BAC827A9968762EB38A7FDBD67E4C17E19C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Vivi'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.18.0/vivi-0.18.0-windows-x64-setup.exe
+  InstallerSha256: 7CCDE43B195D8645A9715683A95E0BAC827A9968762EB38A7FDBD67E4C17E19C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Vivi'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.18.0/vivi-0.18.0-windows-arm64-setup.exe
+  InstallerSha256: FF90E70F9B80026A834E40B3B735813CDEB9C2CD71904C597B8BDA9174C919ED
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Vivi'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.18.0/vivi-0.18.0-windows-arm64-setup.exe
+  InstallerSha256: FF90E70F9B80026A834E40B3B735813CDEB9C2CD71904C597B8BDA9174C919ED
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Vivi'
+ManifestType: installer
+ManifestVersion: 1.28.0
