@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PubStudio.PubStudio
+PackageVersion: 1.0.33
+InstallerType: nullsoft
+FileExtensions:
+- pubt
+- pubx
+ProductCode: a9b0c5e0-ed0c-59e7-a2bc-820099346b36
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: a9b0c5e0-ed0c-59e7-a2bc-820099346b36
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://downloads.pubstudioapp.com/installer/1.0.33/PubStudio-Setup-1.0.33.exe
+  InstallerSha256: D3496AA18FD021744C64CE6B928334B437B17167CD4CE84DBC944DDE91DE84C6
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PubStudio'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://downloads.pubstudioapp.com/installer/1.0.33/PubStudio-Setup-1.0.33.exe
+  InstallerSha256: D3496AA18FD021744C64CE6B928334B437B17167CD4CE84DBC944DDE91DE84C6
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
