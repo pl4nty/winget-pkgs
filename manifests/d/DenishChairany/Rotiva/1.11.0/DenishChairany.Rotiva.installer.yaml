@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DenishChairany.Rotiva
+PackageVersion: 1.11.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{8C1F5B7E-4D3A-4E0B-9C7A-2F6E1D9B3A51}_is1'
+ReleaseDate: 2026-11-09
+AppsAndFeaturesEntries:
+- ProductCode: '{8C1F5B7E-4D3A-4E0B-9C7A-2F6E1D9B3A51}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Rotiva'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/uncrownedk1ng2812/rotiva/releases/download/v1.11.0/Rotiva-Setup-1.11.0.exe
+  InstallerSha256: 8D02742B87E7565C0F9DDA1756CE2AA774AE2CC7EEE26C7F2951A0DE4485570A
+ManifestType: installer
+ManifestVersion: 1.28.0

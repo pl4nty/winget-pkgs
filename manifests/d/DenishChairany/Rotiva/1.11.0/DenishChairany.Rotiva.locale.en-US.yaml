@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DenishChairany.Rotiva
+PackageVersion: 1.11.0
+PackageLocale: en-US
+Publisher: Denish Chairany
+PublisherUrl: https://github.com/uncrownedk1ng2812
+PublisherSupportUrl: https://github.com/uncrownedk1ng2812/rotiva/issues
+Author: Denish Chairany
+PackageName: Rotiva
+PackageUrl: https://uncrownedk1ng2812.github.io/rotiva/
+License: Proprietary (freeware)
+LicenseUrl: https://github.com/uncrownedk1ng2812/rotiva/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Denish Chairany. All rights reserved.
+ShortDescription: Convert any file by dragging it and pressing Shift — images, video, audio, documents, spreadsheets and PDFs, fully offline.
+Description: |-
+  Rotiva lives in the system tray. While dragging a file, press Shift and a format wheel appears at the cursor;
+  point at a format and let go, and the converted file is saved next to the original. It also compresses images,
+  video and PDFs, merges files into one PDF, splits PDFs, extracts text with Windows OCR, and creates or extracts
+  ZIP/RAR/7Z archives. FFmpeg, ImageMagick, Ghostscript, LibreOffice, Pandoc and 7-Zip are bundled, so nothing is uploaded.
+Moniker: rotiva
+Tags:
+- audio-converter
+- compress
+- converter
+- file-converter
+- heic
+- image-converter
+- mp3
+- ocr
+- offline
+- pdf
+- video-converter
+ReleaseNotes: |-
+  Edit, burn in subtitles and lock files with a password, right on the wheel.
+  Downloads
+  ─────────────────────────────┬───────────────────────────────────────────────
+  File                         │For
+  ─────────────────────────────┼───────────────────────────────────────────────
+  Rotiva-Setup-1.11.0.exe      │Windows 10/11, 64-bit (engines included)
+  ─────────────────────────────┼───────────────────────────────────────────────
+  Rotiva-1.11.0-macos-arm64.dmg│Mac with Apple Silicon (M1, M2, M3, M4…)
+  ─────────────────────────────┼───────────────────────────────────────────────
+  Rotiva-1.11.0-macos-x64.dmg  │Mac with an Intel processor
+  ─────────────────────────────┼───────────────────────────────────────────────
+  Rotiva-1.11.0-x86_64.AppImage│Linux, 64-bit (Ubuntu, Fedora, Debian, Mint, …)
+  ─────────────────────────────┴───────────────────────────────────────────────
+
+  What's new
+  - EDIT. A second wheel page for images (rotate, flip, grayscale), videos (rotate, flip, reverse up to 30 s, 16-frame sheet) and audio (even out the loudness, reverse, save the cover art).
+  - BURN IN. Drag one video and one subtitle file together to put the subtitles on the picture.
+  - LOCK (Windows). An AES-256 ZIP with a password. Open it with 7-Zip or WinRAR.
+  - SHEET. Several photos in one picture.
+  - Convert the clipboard (Windows). Copy files or an image, or take a screenshot, then press Ctrl+Alt+Shift+V or use the tray menu.
+  - Guide (Windows). Step-by-step help from the tray menu.
+  - More formats. PSD, SVG, JPEG XL, camera RAW and more as inputs, plus many more video and audio inputs. New categories: E-books (EPUB, FB2), Subtitles (SRT, VTT, ASS, SSA, SMI, LRC) and Data (JSON, YAML, CSV).
+
+  Install
+  Windows: Rotiva 1.10.2 offers this update by itself. Otherwise run the installer. If SmartScreen appears, click More info → Run anyway. Installing over an older version keeps your settings.
+  macOS: open the .dmg and drag Rotiva into Applications. The app isn't notarized yet, so the first time open System Settings → Privacy & Security and click Open Anyway (or run xattr -dr com.apple.quarantine /Applications/Rotiva.app).
+  Linux: chmod +x Rotiva-*.AppImage and run it.
+  Rotiva is open source under GPL-3.0. Engines keep their own licenses (THIRD-PARTY-NOTICES.md).
+  Checksums: SHA256SUMS.txt.
+ReleaseNotesUrl: https://github.com/uncrownedk1ng2812/rotiva/releases/tag/v1.11.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
