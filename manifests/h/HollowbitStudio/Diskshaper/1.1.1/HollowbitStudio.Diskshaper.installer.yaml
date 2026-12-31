@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HollowbitStudio.Diskshaper
+PackageVersion: 1.1.1
+InstallerType: nullsoft
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: fbf2659c-946a-5668-afbb-934252f5c70b
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- ProductCode: fbf2659c-946a-5668-afbb-934252f5c70b
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/hollowbit-dev/diskshaper/releases/download/v1.1.1/Diskshaper-Setup-1.1.1-win-x64.exe
+  InstallerSha256: C2A9A9FE03C609F75CC759BD0AB0050329CA371AF62219D127406DFDA3577DCC
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Diskshaper'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/hollowbit-dev/diskshaper/releases/download/v1.1.1/Diskshaper-Setup-1.1.1-win-x64.exe
+  InstallerSha256: C2A9A9FE03C609F75CC759BD0AB0050329CA371AF62219D127406DFDA3577DCC
+  InstallerSwitches:
+    Custom: /allusers
+  ElevationRequirement: elevatesSelf
+ManifestType: installer
+ManifestVersion: 1.28.0
