@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Reelary.Reelary
+PackageVersion: 1.6.1
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: Reelary
+ReleaseDate: 2026-12-02
+AppsAndFeaturesEntries:
+- ProductCode: Reelary
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Reelary'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://models.reelary.app/downloads/Reelary_1.6.1_x64-setup.exe
+  InstallerSha256: 4880B31450B4BA32A97ADE91185449B9359D131D0C498F65148ABA707E3A232B
+ManifestType: installer
+ManifestVersion: 1.28.0
