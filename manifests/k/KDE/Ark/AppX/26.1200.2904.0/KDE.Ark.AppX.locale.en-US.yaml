@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KDE.Ark.AppX
+PackageVersion: 26.1200.2904.0
+PackageLocale: en-US
+Publisher: KDE e.V.
+PackageName: Ark
+License: GPL-2.0-or-later
+ShortDescription: Ark is a graphical file compression/decompression utility with support for multiple formats
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Ark.AppX
+PackageVersion: 26.1200.2904.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: KDEe.V.Ark_02277gyd3vs50
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-30
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.Ark_26.1200.2904.0_x64__02277gyd3vs50'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/utilities/ark/release-26.12/windows/ark-release_26.12-2904-windows-cl-msvc2026-x86_64-sideload.appx
+  InstallerSha256: 27B1D0AB15BD50A698891F1B50A064375AA67F48379D476A54A45939B06C7B9B
+  SignatureSha256: 4D390F2123902A45F47C0471839732389496DD1A57C792857E6D7200A0817B37
+ManifestType: installer
+ManifestVersion: 1.28.0
