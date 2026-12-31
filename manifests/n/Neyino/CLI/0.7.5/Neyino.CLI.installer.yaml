@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Neyino.CLI
+PackageVersion: 0.7.5
+InstallerType: portable
+Commands:
+- neyino
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://neyino.com/dl/0.7.5/neyino-windows-x64.exe
+  InstallerSha256: 1E1D7E1BDC022704C7F5144B4FB2521CFE19E48A6BE6C0057F4BE3CB8FBE196B
+ManifestType: installer
+ManifestVersion: 1.28.0
