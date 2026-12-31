@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dms137.GamingMonitor
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: dms137
+PublisherUrl: https://github.com/dms137
+PublisherSupportUrl: https://github.com/dms137/gamingMonitor/issues
+PackageName: GamingMonitor
+PackageUrl: https://github.com/dms137/gamingMonitor
+License: MIT
+LicenseUrl: https://github.com/dms137/gamingMonitor/blob/main/LICENSE
+ShortDescription: A lightweight Windows system-tray utility that keeps your PC awake while you are gaming, rendering, or downloading games — and lets it sleep otherwise.
+Moniker: gamingmonitor
+Tags:
+- gamepad
+- gaming
+- power-management
+- system-tray
+- utility
+ReleaseNotes: '- Version 0.9.0: video-aware shutdown, visible countdown, lighter GPU polling (f00c87b)'
+ReleaseNotesUrl: https://github.com/dms137/gamingMonitor/releases/tag/v0.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
