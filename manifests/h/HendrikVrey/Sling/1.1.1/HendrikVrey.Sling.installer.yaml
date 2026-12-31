@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HendrikVrey.Sling
+PackageVersion: 1.1.1
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- http
+- rest
+ProductCode: '{7C4E1B2A-9F63-4D18-A5E7-2B90C6F4A831}_is1'
+ReleaseDate: 2026-09-29
+AppsAndFeaturesEntries:
+- ProductCode: '{7C4E1B2A-9F63-4D18-A5E7-2B90C6F4A831}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Sling'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/HendrikVrey/Sling/releases/download/v1.1.1/Sling-Setup.exe
+  InstallerSha256: EB5D17F517F74E774CA33B27F4487784FB2DFC3F545759960261CB9CE1D7C783
+- Architecture: arm64
+  InstallerUrl: https://github.com/HendrikVrey/Sling/releases/download/v1.1.1/Sling-Setup.exe
+  InstallerSha256: EB5D17F517F74E774CA33B27F4487784FB2DFC3F545759960261CB9CE1D7C783
+ManifestType: installer
+ManifestVersion: 1.28.0
