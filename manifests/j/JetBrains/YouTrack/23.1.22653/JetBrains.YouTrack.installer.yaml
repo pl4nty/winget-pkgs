@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JetBrains.YouTrack
+PackageVersion: 23.1.22653
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: APPLICATIONFOLDER="<INSTALLPATH>"
+UpgradeBehavior: uninstallPrevious
+Commands:
+- youtrack
+ProductCode: '{E9D11CF2-F453-47F8-A139-AD08171F53D1}'
+ReleaseDate: 2024-01-03
+AppsAndFeaturesEntries:
+- ProductCode: '{E9D11CF2-F453-47F8-A139-AD08171F53D1}'
+  UpgradeCode: '{56096A0E-CF71-4C27-9966-7FC39BB687E8}'
+InstallationMetadata:
+  DefaultInstallLocation: YouTrack
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.jetbrains.com/charisma/youtrack-2023.1.22653.msi
+  InstallerSha256: FECE0551516DD3446476BCF83D329785B5C7BF8122873D30374EB775CA85277D
+ManifestType: installer
+ManifestVersion: 1.28.0
