@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KDE.KStars.AppX
+PackageVersion: 0.0.11146.0
+PackageLocale: en-US
+Publisher: KDE e.V.
+PackageName: KStars Desktop Planetarium (AppX)
+PackageUrl: https://kstars.kde.org/
+License: GPLv2-or-later
+ShortDescription: A freely licensed, open source Astronomy Software by KDE.
+Description: |-
+  A freely licensed, open source Astronomy Software by KDE.
+
+  Note that due to complexities with AppX files, the Winget package's version numbers do not line up with those of the otherwise near-identical .exe-based "KDE.KStars" package.
+Tags:
+- 9pprz2qhlxtg
+- astronomy
+- galaxy
+- kde-kstars-desktop-planetarium
+- kdekstarsdesktopplanetarium
+- nebulae
+- planetarium
+- sky
+- space
+- stars
+- telescope
+- universe
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
