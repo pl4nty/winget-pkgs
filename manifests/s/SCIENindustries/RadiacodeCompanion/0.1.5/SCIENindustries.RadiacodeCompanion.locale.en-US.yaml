@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SCIENindustries.RadiacodeCompanion
+PackageVersion: 0.1.5
+PackageLocale: en-US
+Publisher: SCIENindustries
+PublisherUrl: https://github.com/SCIEN-00
+PublisherSupportUrl: https://github.com/SCIEN-00/RadiacodeCompanion/issues
+PrivacyUrl: https://github.com/SCIEN-00/RadiacodeCompanion/blob/main/PRIVACY.md
+PackageName: Radiacode Companion
+PackageUrl: https://github.com/SCIEN-00/RadiacodeCompanion
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/SCIEN-00/RadiacodeCompanion/blob/main/LICENSE
+ShortDescription: Unofficial open-source companion app for RadiaCode radiation detectors.
+Description: |-
+  Radiacode Companion connects to RadiaCode radiation detectors (tested with the RadiaCode-110) over USB or Bluetooth LE.
+  It shows live dose rate, count rate, accumulated dose and hardness, an energy spectrum with isotope identification, background subtraction, history, alarms with notifications, and the detector's battery, temperature and settings.
+  Not affiliated with RadiaCode.
+Moniker: radiacode-companion
+Tags:
+- dosimeter
+- gamma-spectrometer
+- geiger-counter
+- radiacode
+- radiation
+- spectrum
+ReleaseNotes: |-
+  What's new in 0.1.5
+  - Spectrum minus background, per second: the difference to the saved background is now shown in counts per second per channel, so it no longer grows with the measuring time. The text states both count rates (now vs. background).
+  - Significance view (σ): shows the difference to the background in standard deviations. Noise stays within about ±2 σ around zero; a dashed line marks +3 σ, above which a line is most likely real.
+  - Chart axes and hover values show small numbers properly.
+ReleaseNotesUrl: https://github.com/SCIEN-00/RadiacodeCompanion/releases/tag/v0.1.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
