@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ascension.Launcher
+PackageVersion: 1.0.129
+InstallerType: nullsoft
+ProductCode: Ascension Launcher
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- ProductCode: Ascension Launcher
+InstallationMetadata:
+  DefaultInstallLocation: placeholder\Ascension Launcher
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn-launcher.ascension-patch.com/update-tauri/windows-x86_64/Ascension%20Launcher_1.0.129_x64-setup.exe
+  InstallerSha256: 7CBFF7E618FDACD4D3F3952B14AF625A22B907B4795E040F488037F202A69D22
+ManifestType: installer
+ManifestVersion: 1.28.0
