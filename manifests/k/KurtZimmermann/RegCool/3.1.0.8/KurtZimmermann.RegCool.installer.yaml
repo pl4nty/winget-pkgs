@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KurtZimmermann.RegCool
+PackageVersion: 3.1.0.8
+InstallerType: exe
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: /si /st /de
+  SilentWithProgress: /si /st /de
+UpgradeBehavior: install
+Commands:
+- regcool
+- regedit
+ReleaseDate: 2026-10-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://kurtzimmermann.com/files/RegCool.exe
+  InstallerSha256: AFFAF485D04DE848C23153D7797D9476B81E790A28D3D402954157F09E1FF268
+ManifestType: installer
+ManifestVersion: 1.28.0
