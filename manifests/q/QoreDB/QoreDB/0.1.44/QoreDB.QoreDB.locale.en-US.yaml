@@ -1,0 +1,110 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QoreDB.QoreDB
+PackageVersion: 0.1.44
+PackageLocale: en-US
+Publisher: QoreDB
+PublisherUrl: https://www.qoredb.com/
+PublisherSupportUrl: https://github.com/QoreDB/QoreDB/issues
+PrivacyUrl: https://www.qoredb.com/privacy
+Author: Raphaël Plassart
+PackageName: QoreDB
+PackageUrl: https://www.qoredb.com/
+License: Apache-2.0 and BUSL-1.1
+LicenseUrl: https://github.com/QoreDB/QoreDB/blob/main/LICENSE
+Copyright: Copyright (c) Raphaël Plassart
+ShortDescription: Desktop database client for SQL and NoSQL databases.
+Description: |-
+  QoreDB is a desktop database client built with Rust and Tauri.
+  It connects to PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, ClickHouse,
+  MongoDB, Redis, Cassandra, Elasticsearch and more from a single interface.
+  Credentials stay in the OS keychain and production connections are guarded against destructive queries.
+Moniker: qoredb
+Tags:
+- clickhouse
+- database
+- duckdb
+- mongodb
+- mysql
+- nosql
+- postgresql
+- redis
+- sql
+- sqlite
+ReleaseNotes: |-
+  QoreDB v0.1.44 - Release Notes
+  > A correctness release: PostgreSQL stores exactly what you typed, migrations run safely from the app or a terminal, and QoreDB starts on older processors. It includes everything planned for v0.1.43, which was not released separately.
+  > ⚠️ If you edit PostgreSQL data with QoreDB, please update. Earlier versions could store a wrong number in a numeric column without showing any error. Check the numeric cells you edited or imported with one: updating does not repair values already stored.
+  Highlights
+  - ✅ PostgreSQL edits are exact, and dates, enums, arrays and NULL can be edited
+  - 🚚 Migrations run one at a time and in order, with the new qore migrate command
+  - 🗂️ Databases can be hidden or marked as favorites, per connection
+  - 🖥️ Linux and Windows builds run on processors without AVX2
+  - 🦆 A DuckDB error no longer breaks the connection on Windows
+  - 🐘 CockroachDB works again
+
+  ✅ PostgreSQL Edits Store What You Typed
+  Typing 3 right after 1.5 in a numeric column could write a value close to zero, with no error. Cell edits, row forms, CSV imports, the sandbox and filters were all affected.
+  - Values now travel as text, and PostgreSQL converts them itself
+  - Dates, enums, arrays and other non-text columns can be edited, NULL included
+  - Infinite dates, ranges, intervals, composite types and enum arrays show as PostgreSQL prints them
+  - Binary values are read back from the base64 they are shown and exported in
+
+  🚚 Safer Migrations, Now From a Terminal
+  - Two people, or the app and a script, can no longer apply migrations to the same database at once
+  - Applying a version out of order is refused unless you accept it, and versions recorded without a file are listed
+  - PostgreSQL and DuckDB migrations can target a schema
+  - A file that Git checked out with Windows line endings no longer counts as edited
+  - Double-clicking Apply no longer blocks every later migration until a restart
+  The new command runs the migrations of a workspace from a terminal or a CI job:
+  qore migrate status <connection_id>
+  qore migrate plan <connection_id>
+  qore migrate apply <connection_id>
+  apply is off by default. Turn on Allow command-line migrations for each connection that needs it. Production connections also ask for --confirm-production.
+
+  🧱 Table Structure Read in Full
+  - Types keep their length and precision
+  - Composite foreign keys, checks, computed and identity columns, comments, and partial and expression indexes are all described
+  - Table dialogs show them, and no longer drop what they did not show
+  - Changing several properties of a MySQL column no longer undoes some of them, and SQL Server types keep their length
+  - Altering a table works on Supabase, Neon, TimescaleDB and MotherDuck
+  - Shortening a PostgreSQL text column is refused when a value does not fit, instead of cutting it
+  - Schema exports can be replayed: tables follow the order of their foreign keys. Views are now only listed
+  - Pro: generated migrations run as they are, and what QoreDB cannot compare is listed
+
+  🗂️ Hidden and Favorite Databases
+  - Right-click a database to hide it from the sidebar, the dashboard and full-text search
+  - Mark one as favorite to keep it on top and open it with the connection
+
+  📋 Grid, Imports & Search
+  - Sorting, filtering or refreshing a wide table keeps its horizontal position
+  - Postal codes such as 01234 keep their zero, and long numbers and decimals are no longer rounded in CSV imports and row forms
+  - Text typed into a number field is refused instead of being saved as NULL
+  - Full-text search results keep a stable order, and long previews with accents or non-Latin text no longer interrupt the search
+
+  🔌 Engines & Platforms
+  - Older processors: Linux and Windows builds crashed at launch without AVX2. They now need only SSE4.2 (about 2009 and later)
+  - DuckDB 1.5.5: on Windows, a cancelled query made the next one fail, and some errors could close the application
+  - SQLite 3.54: adds the end of month and end of year date modifiers, with a security fix. Rows returned by a PRAGMA are now shown
+  - CockroachDB: queries, tables and cancellation work again on current versions
+
+  ⚠️ Before You Update
+  - JSON diff exports (Pro) have a new shape. Each row is now { status, key, values, previous? } and the file carries formatVersion: 2. Scripts that read the previous shape need an update
+  - Schema baselines (Pro) should be captured again to benefit from the fuller comparison
+  - Renames still appear as a drop and a create in generated migrations. Review them before applying
+
+  🏗️ Under the Hood
+  - The test suite now runs on Linux, Windows and macOS, on Intel and Apple Silicon
+  - The desktop application itself is driven end to end on Linux and Windows: connections, cell edits, sorting, migrations and restart
+  - Both macOS builds are signed and notarized by Apple
+
+  🙏 Thank You
+  To the people whose reports led to these fixes:
+  - blucca: diff exports that lost columns (#84)
+  - TheOneWhoKnokks: horizontal position of the grid (#85), hidden and favorite databases (#86)
+  - Dialga: SQLite date modifiers (#88)
+  - vipoxin: crash on older processors (#89)
+ReleaseNotesUrl: https://github.com/QoreDB/QoreDB/releases/tag/v0.1.44
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
