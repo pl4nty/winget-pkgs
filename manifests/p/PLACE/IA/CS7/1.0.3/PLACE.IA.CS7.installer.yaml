@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PLACE.IA.CS7
+PackageVersion: 1.0.3
+InstallerType: msi
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: CeVIO.CeVIOCS7
+ProductCode: '{1D79BB95-8CFE-4F78-A123-6F055F8147F4}'
+ReleaseDate: 2019-11-27
+AppsAndFeaturesEntries:
+- ProductCode: '{1D79BB95-8CFE-4F78-A123-6F055F8147F4}'
+  UpgradeCode: '{93AC3452-3ECB-49A7-B405-9765217E9554}'
+InstallationMetadata:
+  DefaultInstallLocation: モジュールの再ターゲット可能フォルダー\Configuration
+Installers:
+- Architecture: x86
+  InstallerUrl: http://storage.cevio.jp/product/CeVIO_Voice_IA_Talk_Setup_(1.0.3).msi
+  InstallerSha256: F50949BD960E99EB08BA2AE053F1600A3235D081D0B9E4E17B9AE51CC5A47A07
+ManifestType: installer
+ManifestVersion: 1.28.0

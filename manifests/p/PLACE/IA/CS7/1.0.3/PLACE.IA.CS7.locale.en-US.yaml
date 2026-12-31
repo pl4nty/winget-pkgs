@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PLACE.IA.CS7
+PackageVersion: 1.0.3
+PackageLocale: en-US
+Publisher: 1st PLACE Co.,Ltd.
+PackageName: CeVIO Voice Package - IA TALK -ARIA ON THE PLANETES-
+License: Proprietary
+ShortDescription: 「CeVIO Creative Studio IA」は、透明感ある女性の歌声をAI技術でリアルに再現する次世代の歌声合成 ソフトです。
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
