@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LiteScribe.LiteScribe
+PackageVersion: 2.7.1
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 18814857-048a-5c56-9358-ec09b52f9e63
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: 18814857-048a-5c56-9358-ec09b52f9e63
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://desktop.litescribe.ai/releases/2.7.1/LiteScribe-Setup-2.7.1.exe
+  InstallerSha256: 8EA2355B966128DFD3100854E7BE18D5CBA9EED6B5FBDE039F732B4B68F02ED5
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\LiteScribe'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://desktop.litescribe.ai/releases/2.7.1/LiteScribe-Setup-2.7.1.exe
+  InstallerSha256: 8EA2355B966128DFD3100854E7BE18D5CBA9EED6B5FBDE039F732B4B68F02ED5
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
