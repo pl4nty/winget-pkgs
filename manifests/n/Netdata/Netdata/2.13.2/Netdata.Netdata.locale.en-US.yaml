@@ -1,0 +1,92 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Netdata.Netdata
+PackageVersion: 2.13.2
+PackageLocale: en-US
+Publisher: Netdata Inc.
+PublisherUrl: https://www.netdata.cloud/
+PublisherSupportUrl: https://github.com/netdata/netdata/issues
+PackageName: Netdata
+PackageUrl: https://www.netdata.cloud/
+License: GPL-3.0
+LicenseUrl: https://github.com/netdata/netdata/blob/HEAD/LICENSE
+Copyright: Copyright (c) Netdata Inc.
+ShortDescription: Real-time infrastructure monitoring agent with per-second metrics and a built-in web dashboard.
+Description: Netdata is an open-source, real-time infrastructure monitoring agent. It collects thousands of metrics per second from the local system with minimal configuration, stores them locally and visualizes them in a built-in web dashboard. On Windows it installs as a service and can optionally be connected to Netdata Cloud for centralized, multi-node monitoring.
+Moniker: netdata
+Tags:
+- alerting
+- cncf
+- data-visualization
+- database
+- devops
+- docker
+- grafana
+- influxdb
+- kubernetes
+- linux
+- machine-learning
+- monitoring
+- mysql
+- netdata
+- observability
+- prometheus
+ReleaseNotes: |-
+  Release notes
+  Netdata v2.13.2 is a patch release to address issues discovered since v2.13.1.
+  This release fixes crashes of parents that relay to another parent, fixes a parent crash when a chart outlives the archival of its host, fixes buffer handling and frame validation in the Netdata Cloud connection and brings nodes back online sooner after a dropped connection, fixes deadlocks on Windows and macOS, fixes missing history and detail in charts on 32-bit systems, keeps slow metadata queries from blocking the alert APIs, keeps the saved dynamic configuration when a save fails, restricts the content types and statuses that Functions can return, fixes MCP clients that saw no tools or a single alert transition, shows the SQL Server availability group charts, alerts on suspended ZFS pools, keeps disabled alerts off when their configuration is updated, fixes mixed-up labels with multiple Prometheus remote write instances, fixes an xenstat.plugin crash, hardens ndsudo, ebpf.plugin and cgroup-network, fixes upgrades of static installations on RHEL 6 and CentOS 6 and on hosts with noexec temporary directories, and updates the bundled SQLite and json-c.
+
+  Streaming and Netdata Cloud
+  - A parent that relays to another parent no longer stops with a fatal error when a child starts a chart update and ends the chart's scope without finishing the update. The parent now finishes the update itself and forwards the data it received (#25511, @stelfrag)
+  - A relaying parent no longer accesses freed memory when its connection to the upstream parent drops in the middle of a chart update. The unfinished update is discarded, and the samples stored locally can still be replicated after the reconnect (#25522, @stelfrag)
+  - Fixed a memory corruption when several threads publish to Netdata Cloud. The time a message was queued was written after the buffer lock was released, when the buffer could already have been moved or freed (#25544, @stelfrag)
+  - Fixed the space check for MQTT messages with a length of exactly 128, 16384 or 2097152 bytes, which could write one byte past the end of the buffer. The maximum packet size announced by Netdata Cloud is now cleared on reconnect, so an old limit no longer rejects messages on a new connection (#25480, @stelfrag)
+  - The Netdata Cloud connection now checks buffer space for every part of a subscription request, and refuses frames that the MQTT and WebSocket standards do not allow as soon as their header is read. Unsupported frames larger than the read buffer no longer stall the connection (#25852, @stelfrag)
+  - When the Agent drops its Netdata Cloud connection, for example on a protocol error, it now closes the socket right away. The socket stayed open during the next login, so Netdata Cloud could refuse it because the node still looked connected, which kept one test node offline for more than two minutes (#25867, @stelfrag)
+
+  Web server and APIs
+  - Replies of Functions are now always served as data. JSON, YAML and plain text keep their content type, and any other type is served as plain text. Statuses other than 200-299, 304 and 400-599 are replaced with 591. Function and configuration API responses now include X-Content-Type-Options: nosniff and Content-Security-Policy: sandbox. Third-party plugins whose Functions reply in HTML, XML or an image format are affected (#25898, @stelfrag)
+  - The web server no longer sends a body with 204, 205 and 304 responses, and closes the connection after them. Clients could read the extra bytes as the start of the next response. The logs Functions return 304 when there are no new entries, so clients that poll them directly now reconnect after each one (#25898, @stelfrag)
+  - /api/v2/alert_config and /api/v3/alert_config now return 400 when config is not a valid UUID. Such values were looked up as uninitialized memory and returned 404 (#25528, @stelfrag)
+
+  MCP
+  - GET /mcp now returns 405 Method Not Allowed, as the MCP specification requires from servers without an event stream. The Agent returned 400, after which clients such as MCP Inspector showed no tools (#25895, @stelfrag)
+  - list_alert_transitions now returns up to 100 transitions by default and accepts a cardinality_limit of up to 500, as it advertises. It returned a single transition by default and rejected limits above 100 (#25888, @stelfrag)
+  - execute_function now reads the metadata of a Function with the caller's own access, and refuses dynamic configuration (config) commands, as documented. Dynamic configuration commands with extra words at the end now return 400 (#25729, @stelfrag)
+
+  Agent core
+  - A failed save, for example on a full disk, no longer destroys the previously saved dynamic configuration. The new configuration is written to a temporary file that then replaces the saved one, and the Agent logs the error if any step fails. A save is now also refused when the Agent cannot create files in that directory or cannot keep the owner and group of the saved file (#25877, @stelfrag)
+  - Dynamic configurations loaded from disk now have the default view and edit access requirements until their owner registers them. Removing one before that now requires edit access (#25857, @stelfrag)
+  - Fixed a deadlock on macOS, where a thread could get a negative id and then wait for a lock it already held. The Agent stopped when the lock timed out after one hour (#25518, @stelfrag)
+  - Fixed a deadlock on Windows, where a stalled log write or plugin pipe could block plugin restarts and alert notifications. The Agent stopped when the lock timed out after one hour (#25075, @stelfrag)
+  - On Windows, the Agent no longer stops logging the error output of a plugin after the plugin writes a NUL byte, for example in UTF-16 text. The unread output also stayed in memory until the plugin exited. Lines longer than 8 KiB are now logged in pieces (#25530, @stelfrag)
+  - Corrected five field names in the Windows Event Log: SourcePort, SourceForwardedHost, SourceForwardedFor, AlertEventID and AlertTransitionID. Events carried the right values under the wrong names. If you filter on these fields, check your filters after the upgrade (#25910, @stelfrag)
+  - Fixed a gap that could appear after a restart when a collector was still storing samples while the database wrote its last pages to disk during shutdown (#25645, @stelfrag)
+  - On systems with a 32-bit time_t, such as older 32-bit ARM and x86 distributions, stored history no longer comes back empty after a restart. The database index was written with wrong page times. Index files already written this way are not corrected, so the history they hide stays hidden until it expires (#25901, @stelfrag)
+  - On 32-bit builds, charts longer than about 36 minutes are now served from the most detailed storage tier that fits the query, as on 64-bit. They could show far less detail than was available (#25902, @stelfrag)
+
+  Health
+  - Fixed a parent crash when a query still holds a chart of a disconnected child while the parent archives that child (#25841, @stelfrag)
+  - Adding an alert to a chart no longer blocks API requests such as /api/v1/info and /api/v1/alarms while the Agent looks up the alert's id in its database. On hosts with very slow disks, this could last until the lock timed out and stopped the Agent (#25649, @stelfrag)
+  - Updating an alert that you disabled, or whose template you disabled, no longer turns it on until the next restart. The new configuration is saved, the alert stays off, and the API answers 298 instead of 202 (#25904, @stelfrag)
+  - The critical ZFS pool alert zfs_pool_health_state_crit now also fires when ZFS suspends a pool because it lost access to its devices. No alert covered this state (#25780, @ilyam8)
+
+  Exporting
+  - With more than one Prometheus remote write instance configured, each instance now sends its own chart names, contexts and units. The metrics of one instance could be sent with those of another (#25710, @thebrownhuman)
+
+  Collectors
+  - go.d.plugin mssql: the Always On availability group charts now appear. SQL Server rejected the queries behind them, so none of the charts existed. Values that SQL Server does not report, such as the log send queue of a suspended replica, are shown as gaps instead of zeros (#25814, @ilyam8)
+  - go.d.plugin: when a restart of the plugin's jobs needs a new process, the plugin now always exits with status 0, so the Agent starts it again. In some cases it exited with an error, and the Agent could leave it disabled (#25866, @ilyam8)
+  - xenstat.plugin: fixed a crash when the first tracked domain is removed. The charts of a removed network interface are now marked obsolete once, not on every collection (#25663, @stelfrag)
+  - ebpf.plugin no longer uses a PID file and no longer kills a previous instance when it starts. Stop the Agent before running the plugin by hand (#25656, @stelfrag)
+  - cgroups.plugin: the helper that finds the network interfaces of containers and VMs now accepts only valid process ids, and skips cgroup.procs and tasks files that are symbolic links. The interfaces it detects do not change (#25884, @stelfrag)
+  - systemd-journal.plugin: monitored directory paths of 4096 bytes or more are now rejected. Such a path wrote one byte past the end of a buffer (#25909, @stelfrag)
+  - ndsudo now validates the varnish instance passed to varnishstat. Instance names work as before. An absolute path is accepted only when the netdata user cannot change the directory or any of its parents, and relative paths are rejected (#25342, #25698, @stelfrag)
+  - ndsudo now runs its commands from / with umask 022, instead of the working directory and umask of its caller (#25876, @stelfrag)
+  - freebsd.plugin: the size of the interrupt names is now initialized before it is queried. The collected metrics do not change (#25660, @stelfrag)
+
+  Installation and packaging
+ReleaseNotesUrl: https://github.com/netdata/netdata/releases/tag/v2.13.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
