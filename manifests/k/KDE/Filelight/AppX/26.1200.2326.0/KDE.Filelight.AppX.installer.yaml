@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Filelight.AppX
+PackageVersion: 26.1200.2326.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: KDEe.V.Filelight_02277gyd3vs50
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-30
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.Filelight_26.1200.2326.0_x64__02277gyd3vs50'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/utilities/filelight/release-26.12/windows/filelight-release_26.12-2326-windows-cl-msvc2026-x86_64-sideload.appx
+  InstallerSha256: 96A6A55D00A92FB1F2C33196CEC795A9520250B63F4D5117E61FAA9B2917CBF7
+  SignatureSha256: 6C0B7060ABCCE468F1984CFCCE6F804DB6F162110B26C4E0AFF26FBA5DF36585
+ManifestType: installer
+ManifestVersion: 1.28.0
