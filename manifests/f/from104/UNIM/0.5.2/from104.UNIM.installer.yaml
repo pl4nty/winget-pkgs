@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: from104.UNIM
+PackageVersion: 0.5.2
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{37468F28-9011-423F-A5D2-01F9C17F49D2}'
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- DisplayName: UNIM Korean IME
+  Publisher: atit.org
+  ProductCode: '{37468F28-9011-423F-A5D2-01F9C17F49D2}'
+  UpgradeCode: '{4F1A2B3C-5D6E-7F80-9A1B-2C3D4E5F6A7B}'
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\UNIM'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/from104/unim/releases/download/v0.5.2/unim-0.5.2-x64.msi
+  InstallerSha256: A9BBE511C73BC3EB621C5FC2EF85613A454357D985C62EA73A5ACD49C1D77015
+ManifestType: installer
+ManifestVersion: 1.28.0
