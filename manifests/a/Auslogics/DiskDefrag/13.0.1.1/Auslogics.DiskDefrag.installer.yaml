@@ -1,10 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Auslogics.DiskDefrag
-PackageVersion: 12.3.0.1
-Platform:
-- Windows.Desktop
+PackageVersion: 13.0.1.1
 MinimumOSVersion: 7.0.0.0
 InstallerType: inno
 Scope: machine
@@ -14,7 +12,7 @@ InstallModes:
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: '{DF6A13C0-77DF-41FE-BD05-6D5201EB0CE7}_is1'
-ReleaseDate: 2026-08-03
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
 - ProductCode: '{DF6A13C0-77DF-41FE-BD05-6D5201EB0CE7}_is1'
 ElevationRequirement: elevatesSelf
@@ -23,6 +21,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://downloads.auslogics.com/en/disk-defrag/auslogics-disk-defrag-setup.exe
-  InstallerSha256: 70DF633112AF4AD86602F69AB266FE8E57FB9873B8F60766FA5C55455C0E6F9E
+  InstallerSha256: C815982571795116283DFC5B1AA90E686BE2C80794FF11D679049550A93F63FA
 ManifestType: installer
 ManifestVersion: 1.28.0
