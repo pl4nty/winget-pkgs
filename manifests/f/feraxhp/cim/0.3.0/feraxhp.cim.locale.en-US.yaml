@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: feraxhp.cim
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: feraxhp
+PublisherUrl: https://github.com/feraxhp
+PublisherSupportUrl: https://github.com/feraxhp/cim/issues
+PackageName: cim
+PackageUrl: https://github.com/feraxhp/cim
+License: MIT
+ShortDescription: A simple CLI tool written in Rust for easily converting between various image formats. (SVG to PNG) (PNG to JPEG) (JPEG to png) (SVG to PNG custom size)
+Tags:
+- image-converter
+- png-converter
+- svg-converter
+- svg-png
+- svg-rendering-context-2d
+- webp-converter
+ReleaseNotes: |-
+  Whats new
+  - *+ add --size to resize any image.
+  - * now converting a big image to ico don't fail, it only shows a warning saying that it was resized.
+
+  Internal
+  - * migrate linux build action to ship-rs. this
+    allows to bundle linux packages for x86_64, arm64 and armv7. and future packages for archlinux.
+ReleaseNotesUrl: https://github.com/feraxhp/cim/releases/tag/v0.3.0-alpha
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/feraxhp/cim/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
