@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LookoutNVR.Server
+PackageVersion: 2026.12.10
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+  InstallLocation: /DIR="<INSTALLPATH>"
+  Log: /LOG="<LOGPATH>"
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.AspNetCore.10
+  - PackageIdentifier: Microsoft.DotNet.Runtime.10
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+    MinimumVersion: 14.40.0.0
+ProductCode: '{A7E3F4B1-9C2D-4E6A-B8F0-1D3E5A7C9B2F}_is1'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: '{A7E3F4B1-9C2D-4E6A-B8F0-1D3E5A7C9B2F}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LookoutNVR'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LookoutNVR/downloads/releases/download/v2026.12.10/LookoutNVR-Server-2026.12.10-x64.exe
+  InstallerSha256: 0BC92DF62D0D4CF69B856E1F75E535153BF907646A40A69B9240C216EBDB944C
+ManifestType: installer
+ManifestVersion: 1.28.0
