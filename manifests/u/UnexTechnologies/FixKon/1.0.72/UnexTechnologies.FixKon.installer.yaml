@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: UnexTechnologies.FixKon
+PackageVersion: 1.0.72
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+  Custom: /NOCANCEL
+UpgradeBehavior: install
+ProductCode: '{6F2E7C9A-6B0E-4B7A-9B36-2E7A5B7B1F2A}_is1'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: '{6F2E7C9A-6B0E-4B7A-9B36-2E7A5B7B1F2A}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\FixKon'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://api.fixkon.com/download/1.0.72
+  InstallerSha256: 3A6115CCA37FAD2356507DFF4063BE7040B180924D70CC2A42C1DD0D426830A8
+ManifestType: installer
+ManifestVersion: 1.28.0
