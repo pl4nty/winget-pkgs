@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FabricMC.FabricInstaller
+PackageVersion: 2.0.1
+InstallerType: portable
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://maven.fabricmc.net/net/fabricmc/fabric-installer/2.0.1/fabric-installer-2.0.1.exe
+  InstallerSha256: EFA27618F3A457B29E2304E0C791FC8B462ADFCBF6F93D197450EA61E9554C9D
+ManifestType: installer
+ManifestVersion: 1.28.0
