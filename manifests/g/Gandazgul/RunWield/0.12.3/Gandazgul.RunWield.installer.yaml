@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gandazgul.RunWield
+PackageVersion: 0.12.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: wld.exe
+  PortableCommandAlias: wld
+Commands:
+- wld
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Git.Git
+ReleaseDate: 2026-10-18
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RunWield/runwield/releases/download/v0.12.3/wld-v0.12.3-windows-x64.zip
+  InstallerSha256: AB3B6D9572838F548A377045CAA9A5DD0EE97BE219332FA8F70A8D6CBE3C7899
+ManifestType: installer
+ManifestVersion: 1.28.0
