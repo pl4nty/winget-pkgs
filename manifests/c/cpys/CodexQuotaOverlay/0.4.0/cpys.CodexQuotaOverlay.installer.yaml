@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: cpys.CodexQuotaOverlay
+PackageVersion: 0.4.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{D7DFEAB8-850E-40DD-8D73-AC9A73EC9E6C}_is1'
+ReleaseDate: 2026-08-23
+AppsAndFeaturesEntries:
+- ProductCode: '{D7DFEAB8-850E-40DD-8D73-AC9A73EC9E6C}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\CodexQuotaOverlay'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/cpys/codex-quota-overlay/releases/download/v0.4.0/CodexQuotaOverlay-Windows-Setup-0.4.0-x64.exe
+  InstallerSha256: 00B77B280E746518406A554D8AF1CB807363CAFB1922AA28FCC62A5EE66630CD
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/cpys/codex-quota-overlay/releases/download/v0.4.0/CodexQuotaOverlay-Windows-Setup-0.4.0-x64.exe
+  InstallerSha256: 00B77B280E746518406A554D8AF1CB807363CAFB1922AA28FCC62A5EE66630CD
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0

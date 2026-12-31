@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: cpys.CodexQuotaOverlay
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: cpys
+PublisherUrl: https://github.com/cpys
+PublisherSupportUrl: https://github.com/cpys/codex-quota-overlay/issues
+PrivacyUrl: https://github.com/cpys/codex-quota-overlay/blob/v0.1.0/PRIVACY.md
+Author: cpys
+PackageName: Codex Quota Overlay
+PackageUrl: https://github.com/cpys/codex-quota-overlay
+License: MIT
+LicenseUrl: https://github.com/cpys/codex-quota-overlay/blob/v0.1.0/LICENSE
+Copyright: Copyright (c) 2026 cpys
+ShortDescription: Privacy-friendly Codex Desktop quota overlay for Windows.
+Description: Shows the remaining Codex Desktop quota, reset time, and reset credits beside the conversation title, and only appears while Codex is active.
+Moniker: codex-quota-overlay
+Tags:
+- codex
+- codex-desktop
+- developer-tools
+- open-source
+- productivity
+- quota
+ReleaseNotes: |-
+  下载 / Downloads
+
+  🪟 Windows 10/11（x64）
+  - 推荐 / Recommended: 安装版 Setup EXE
+  - 便携版 Portable ZIP
+  - Windows SHA-256
+
+  供应链 / Supply chain
+  - CycloneDX SBOM
+  - GitHub build-provenance attestations are attached to every release asset.
+
+  验证状态 / Validation
+  - Windows: physical Windows 11 verification plus packaged and installed CI self-tests.
+  - macOS: source compatibility, dual-architecture packages, DMG structure, signature structure, and the host-architecture packaged self-test are validated on GitHub's macOS 14 environment. No macOS assets are distributed in this release.
+  - Linux: no package because there is no official Codex Desktop app for Linux.
+  > The Windows package is not commercially code-signed. Verify its checksum before opening.
+
+  What's Changed
+  - Bump actions/upload-artifact from 4.6.2 to 7.0.1 by @dependabot[bot] in #3
+  - Release v0.4.0: Quota Center and pace insights by @cpys in #13
+
+  New Contributors
+  - @dependabot[bot] made their first contribution in #3
+ReleaseNotesUrl: https://github.com/cpys/codex-quota-overlay/releases/tag/v0.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
