@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AbstractSpoon.ToDoList
+PackageVersion: 9.2.16
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ToDoList.exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/abstractspoon/ToDoList_Downloads/raw/e923d7e1e7938c5567df50541843701034b1d761/Latest/todolist_exe.zip
+  InstallerSha256: 03EBC4E358CE5BCA6B85EFBFB211F38F77D77649281900D3B2713DB438D9ED05
+ManifestType: installer
+ManifestVersion: 1.28.0
