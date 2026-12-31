@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SolimarkLLC.ScribeHold
+PackageVersion: 2.5.144.29090
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.19041.0
+InstallerType: msix
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+PackageFamilyName: SolimarkLLC.ScribeHold_4zdw2r7vy44bp
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-29
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\SolimarkLLC.ScribeHold_2.5.144.29090_x64__4zdw2r7vy44bp'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://updates.scribehold.com/ScribeHold_2.5.144.29090_v2.5.144.29090.261229.0437_x64.msix
+  InstallerSha256: 0B685E7C969BA33E3F428DAA4F5AB9DC5CCFFA3AA17ABC460D42FCAA12EC86B7
+  SignatureSha256: A16DAF2167FC9F1E587AFDAFD690ABA3832093C723E1B7F70AEA7C53693E61E5
+ManifestType: installer
+ManifestVersion: 1.28.0
