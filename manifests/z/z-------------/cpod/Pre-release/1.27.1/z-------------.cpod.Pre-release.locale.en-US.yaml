@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: z-------------.cpod.Pre-release
+PackageVersion: 1.27.1
+PackageLocale: en-US
+Publisher: Zachary James Guard
+PublisherUrl: https://github.com/z-------------
+PublisherSupportUrl: https://github.com/z-------------/CPod/issues
+Author: Zachary James Guard
+PackageName: Cumulonimbus
+PackageUrl: https://github.com/z-------------/CPod
+License: Apache-2.0
+LicenseUrl: https://github.com/z-------------/CPod/blob/HEAD/LICENSE
+Copyright: Copyright © 2017 Zachary James Guard
+CopyrightUrl: https://github.com/z-------------/CPod/blob/master/LICENSE
+ShortDescription: A simple, beautiful podcast app for Windows, macOS, and Linux.
+Moniker: cpod
+Tags:
+- audio
+- electron
+- podcast
+ReleaseNotes: |-
+  This one really should have been 1.28.0. I kind of forgot how much stuff there was.
+  - Feature: Close/minimize to taskbar (#103)
+  - Improvement: Add option to enable smooth scrolling
+  - Improvement: Ability to use Escape key to hide podcast detail pane (#103)
+  - Improvement: More helpful navigation icons (#130)
+  - Improvement: Remove unsubscribed episodes from Home (#126)
+  - Improvement: Support IP addresses (!) in podcast RSS URL input (#136)
+  - Fix: Fix filter options being invisible in dark mode on Windows (#109)
+  - Fix: Fix newly queued episodes not properly reflecting downloaded and completion status (#135)
+  - Fix: Fix a few podcast RSS parsing bugs (#128)
+  - Fix: Fix a few Home pagination bugs
+  - Translation: Add Ukrainian (thanks, @paul-11)
+  - Translation: Update Brazilian Portuguese
+  - Translation: Update German
+  - Translation: Update Portuguese
+ReleaseNotesUrl: https://github.com/z-------------/CPod/releases/tag/v1.27.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
