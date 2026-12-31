@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ChilliCream.BananaCakePop
+PackageVersion: 17.0.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: 3d1c8615-7e15-5aa8-90d4-2508351b521d
+ReleaseDate: 2024-08-11
+AppsAndFeaturesEntries:
+- ProductCode: 3d1c8615-7e15-5aa8-90d4-2508351b521d
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\banana-cake-pop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.chillicream.com/bananacakepop/BananaCakePop-17.0.0-win-x64.exe
+  InstallerSha256: 31D63F492E6BEB767CEF85CAB1B85AA2D6D88C5D72ED99D8472EEAB1149BFB01
+ManifestType: installer
+ManifestVersion: 1.28.0
