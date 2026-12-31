@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sadykhzadeh.ripsem
+PackageVersion: 0.5.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ripsem-v0.5.0-x86_64-pc-windows-msvc\ripsem.exe
+  PortableCommandAlias: ripsem
+Commands:
+- ripsem
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-27
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Sadykhzadeh/ripsem/releases/download/v0.5.0/ripsem-v0.5.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 76EA5BD4F665D795F25ECB9A510EB0F40BA46E737D1BBDAFF729E4438BFA8349
+ManifestType: installer
+ManifestVersion: 1.28.0
