@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: yatli.fvim
+PackageVersion: 0.3.549
+PackageLocale: en-US
+Publisher: yatli
+PublisherUrl: https://github.com/yatli
+PublisherSupportUrl: https://github.com/yatli/fvim/issues
+PackageName: fvim
+PackageUrl: https://github.com/yatli/fvim
+License: MIT
+LicenseUrl: https://github.com/yatli/fvim/blob/HEAD/LICENSE
+ShortDescription: Neovim front-end UI
+Tags:
+- avalonia
+- dotnet
+- editor
+- fsharp
+- gui
+- neovim
+- neovim-guis
+- nvim
+- text-editor
+- ui
+- vim
+- xaml
+ReleaseNotes: |-
+  Changes:
+  - ee4316c Merge pull request #264 from meluskyc/bug/263-nvim092
+  - 70c4c53 parse_grid_line: handle wrap #263
+  This list of changes was auto generated.
+ReleaseNotesUrl: https://github.com/yatli/fvim/releases/tag/v0.3.549+ee4316c
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
