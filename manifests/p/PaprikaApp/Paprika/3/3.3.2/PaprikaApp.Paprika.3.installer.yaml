@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PaprikaApp.Paprika.3
+PackageVersion: 3.3.2
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{16988A8D-E1B4-4D64-9654-AB2A09C3670C}'
+ReleaseDate: 2025-07-29
+AppsAndFeaturesEntries:
+- ProductCode: '{16988A8D-E1B4-4D64-9654-AB2A09C3670C}'
+  UpgradeCode: '{1C23DD80-3412-4801-AB92-82EDEDC831D7}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Paprika Recipe Manager 3'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.paprikaapp.com/downloads/windows/3.3.2/PaprikaSetup.msi
+  InstallerSha256: 61BEF04347BED8889348606B53B67075894D05023CCB04AB65E5887D3A789CBA
+ManifestType: installer
+ManifestVersion: 1.28.0
