@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NCHSoftware.WavePad
+PackageVersion: '24.70'
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -LQUIET
+UpgradeBehavior: install
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.nch.com.au/components/wpsetup.exe
+  InstallerSha256: DF3A3F15D4FF1FAFA615797F370BCC5EBC2853EB89EAF2ABF8FB21B0778F6BDD
+ManifestType: installer
+ManifestVersion: 1.28.0
