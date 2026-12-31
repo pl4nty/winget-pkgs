@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: remoteit.remoteit
+PackageVersion: 4.0.10
+InstallerType: nullsoft
+Scope: machine
+ProductCode: bdfdcbf7-1da1-52db-84e6-157a6dedb945
+ReleaseDate: 2026-12-08
+AppsAndFeaturesEntries:
+- ProductCode: bdfdcbf7-1da1-52db-84e6-157a6dedb945
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Remote.It'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.remote.it/desktop/v4.0.10/Remote.It-Installer-x64.exe
+  InstallerSha256: 3FF0C5932C9B60788850A2CCAE89A3C8B8FF007B6D2EE32CBEF0264EF3ED6AFF
+ManifestType: installer
+ManifestVersion: 1.28.0
