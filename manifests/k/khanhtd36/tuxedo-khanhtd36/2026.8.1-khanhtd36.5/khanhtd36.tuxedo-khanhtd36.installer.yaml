@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: khanhtd36.tuxedo-khanhtd36
+PackageVersion: 2026.8.1-khanhtd36.5
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: tuxedo.exe
+  PortableCommandAlias: tuxedo
+Commands:
+- tuxedo
+ReleaseDate: 2026-10-22
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/khanhtd36/tuxedo/releases/download/fork-v2026.8.1-khanhtd36.5/tuxedo-fork-v2026.8.1-khanhtd36.5-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 97ACBFFFB7FFF155A7D582D78DC78D07B27593BAA06B7D9E61C88B1DB3A6B51F
+ManifestType: installer
+ManifestVersion: 1.28.0
