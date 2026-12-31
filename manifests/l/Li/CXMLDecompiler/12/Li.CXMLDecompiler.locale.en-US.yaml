@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Li.CXMLDecompiler
+PackageVersion: '12'
+PackageLocale: en-US
+Publisher: Li
+PackageName: CXMLDecompiler
+License: MIT License
+ShortDescription: a CXML de/compiler for VITA & PS4 CXML formats
+ReleaseNotesUrl: https://git.silica.codes/Li/cxml-decompiler/releases/tag/v12
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
