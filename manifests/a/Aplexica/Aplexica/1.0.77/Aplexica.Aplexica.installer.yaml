@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Aplexica.Aplexica
+PackageVersion: 1.0.77
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: aplexica-status.exe
+  PortableCommandAlias: aplexica-status
+- RelativeFilePath: aplexica.exe
+  PortableCommandAlias: aplexica
+- RelativeFilePath: aplexicatray.exe
+  PortableCommandAlias: aplexicatray
+InstallModes:
+- interactive
+- silent
+Commands:
+- aplexica
+- aplexica-status
+- aplexicatray
+ReleaseDate: 2026-09-20
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Aplexica/Aplexica/releases/download/v1.0.77/aplexica-1.0.77-windows-amd64.zip
+  InstallerSha256: FD20270E5744F2AFE57ABD74C85BA44E04527A43810F26FD3F3385A4F5C2C961
+- Architecture: arm64
+  InstallerUrl: https://github.com/Aplexica/Aplexica/releases/download/v1.0.77/aplexica-1.0.77-windows-arm64.zip
+  InstallerSha256: 2CEA568B699F13F6A1DC41EF44280FF309FF52C23A5B771A842801CCB7EC83C5
+ManifestType: installer
+ManifestVersion: 1.28.0
