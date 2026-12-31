@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.KDiff3.AppX
+PackageVersion: 1.1470.2299.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: KDEe.V.KDiff3_02277gyd3vs50
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-11-18
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.KDiff3_1.1470.2299.0_x64__02277gyd3vs50'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/sdk/kdiff3/master/windows/kdiff3-master-2299-windows-cl-msvc2022-x86_64-sideload.appx
+  InstallerSha256: 757F955A70E962F8CAC4B77BA6439A5DCBBE32C5454D71FDC9BCFC37E4954B9A
+  SignatureSha256: 651618C5C9B099C610836562B6D24925608C198EAA42144FDEA8FBB49BF55A9B
+ManifestType: installer
+ManifestVersion: 1.28.0
