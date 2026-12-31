@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Effekseer.Effekseer
+PackageVersion: 1.80.8
+PackageLocale: en-US
+Publisher: Effekseer
+PublisherUrl: https://github.com/effekseer
+PublisherSupportUrl: https://github.com/effekseer/Effekseer/issues
+PackageName: Effekseer
+PackageUrl: https://github.com/effekseer/Effekseer
+License: MIT
+LicenseUrl: https://github.com/effekseer/Effekseer/blob/HEAD/LICENSE
+ShortDescription: This software is a particle effect editing tool. By incorporating runtimes and plug-ins, effects created in Effekseer can be played back in your application.
+Tags:
+- directx
+- effekseer
+- game
+- opengl
+- particle-effects
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
