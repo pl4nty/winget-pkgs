@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: IFOKNR.FastbootStudio
+PackageVersion: 3.2.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: FastbootStudio.exe
+  PortableCommandAlias: fastbootstudio
+ReleaseDate: 2026-12-13
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ifoknr/FastbootStudio/releases/download/v3.2.0/FastbootStudio-v3.2.0-win-x64.zip
+  InstallerSha256: AB494BCC02EFD51BEA2157D1AF5C32E43E67FC8484040785F639056A517B3CFF
+ManifestType: installer
+ManifestVersion: 1.28.0
