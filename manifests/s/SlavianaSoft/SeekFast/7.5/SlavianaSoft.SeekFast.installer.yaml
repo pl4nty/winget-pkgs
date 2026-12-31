@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SlavianaSoft.SeekFast
+PackageVersion: '7.5'
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msi
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /quiet /norestart
+  SilentWithProgress: /passive /norestart
+UpgradeBehavior: install
+ProductCode: '{4C935DD6-A622-476C-BF6E-78FE711483A1}'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{4C935DD6-A622-476C-BF6E-78FE711483A1}'
+  UpgradeCode: '{E4AD3C5B-84B0-40C5-9A2D-F5265A9F3583}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://seekfast.org/files_933/SeekFast_Setup_7.5.msi
+  InstallerSha256: 657CCE559314593275966D48C5FCB90265A3DEAE963125E6BCFD6A2035E49612
+ManifestType: installer
+ManifestVersion: 1.28.0
