@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: earubioc.MDK
+PackageVersion: 3.1.1
+PackageLocale: en-US
+Publisher: VDC Process Lab
+PublisherUrl: https://vdcprocesslab.com/
+PublisherSupportUrl: https://github.com/earubioc/mdk/issues
+PackageName: MDK
+PackageUrl: https://github.com/earubioc/mdk
+License: MIT
+LicenseUrl: https://github.com/earubioc/mdk/blob/main/LICENSE
+Copyright: Copyright © 2026 Edgar A. Rubio C. / VDC Process Lab
+ShortDescription: Simple Markdown editor for Windows
+Description: A clean Markdown editor with live preview, PDF export, themes and document comparison. No ads, no account.
+Moniker: mdk
+Tags:
+- markdown, editor, md
+ReleaseNotes: |-
+  See CHANGELOG.md for full details.
+  - MDK-portable.exe: runs directly, nothing to install.
+  - MDK-Setup-X.X.X.exe: installer with a wizard (Desktop/Start Menu shortcuts). Updates itself automatically.
+  - Also available on the Microsoft Store.
+ReleaseNotesUrl: https://github.com/earubioc/mdk/releases/tag/v3.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
