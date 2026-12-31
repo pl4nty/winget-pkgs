@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YagoLagrottiBracco.EnvRune
+PackageVersion: 1.3.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Commands:
+- envrune
+ProductCode: '{8C5E2F4A-3B1D-4E7A-9F2C-6D8B1A0E5C3F}_is1'
+ReleaseDate: 2026-10-05
+AppsAndFeaturesEntries:
+- ProductCode: '{8C5E2F4A-3B1D-4E7A-9F2C-6D8B1A0E5C3F}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\EnvRune'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/YagoLagrottiBracco/envrune/releases/download/v1.3.0/envrune_1.3.0_windows_setup.exe
+  InstallerSha256: D571C429B301E1CDD59D2448D39B37803E32432C937506E5CE474E5462A78C2F
+- Architecture: arm64
+  InstallerUrl: https://github.com/YagoLagrottiBracco/envrune/releases/download/v1.3.0/envrune_1.3.0_windows_setup.exe
+  InstallerSha256: D571C429B301E1CDD59D2448D39B37803E32432C937506E5CE474E5462A78C2F
+ManifestType: installer
+ManifestVersion: 1.28.0

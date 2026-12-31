@@ -1,0 +1,59 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: YagoLagrottiBracco.EnvRune
+PackageVersion: 1.3.0
+PackageLocale: en-US
+Publisher: Yago Lagrotti Bracco
+PublisherUrl: https://github.com/YagoLagrottiBracco
+PublisherSupportUrl: https://github.com/YagoLagrottiBracco/envrune/issues
+PackageName: EnvRune
+PackageUrl: https://github.com/YagoLagrottiBracco/envrune
+License: Apache-2.0
+LicenseUrl: https://github.com/YagoLagrottiBracco/envrune/blob/main/LICENSE
+ShortDescription: A command-line workspace for encrypted environment variables.
+Moniker: envrune
+Tags:
+- cli
+- dotenv
+- encryption
+- environment-variables
+- secrets
+ReleaseNotes: |-
+  EnvRune v1.3.0: encrypted environment variables from the command line.
+  Download
+  ───────────────────────────────┬─────────────────────┬────────────────────────────────────────────
+  Platform                       │Installer            │Portable
+  ───────────────────────────────┼─────────────────────┼────────────────────────────────────────────
+  Windows (x64 and ARM64)        │Setup (.exe)         │zip x64 · zip ARM64
+  ───────────────────────────────┼─────────────────────┼────────────────────────────────────────────
+  macOS (Apple Silicon and Intel)│Installer (.pkg)     │tar.gz Apple Silicon · tar.gz Intel
+  ───────────────────────────────┼─────────────────────┼────────────────────────────────────────────
+  Linux x64                      │deb · rpm            │tar.gz
+  ───────────────────────────────┼─────────────────────┼────────────────────────────────────────────
+  Linux ARM64                    │deb · rpm            │tar.gz
+  ───────────────────────────────┴─────────────────────┴────────────────────────────────────────────
+  One-line install (macOS and Linux):
+  curl -fsSL https://raw.githubusercontent.com/YagoLagrottiBracco/envrune/main/install.sh | sh
+  After installing, open a new terminal and run envrune to create your vault.
+  Installer trust: the installers are not code-signed yet. Windows
+  SmartScreen may show "Windows protected your PC": choose More info →
+  Run anyway. On macOS, if the .pkg is blocked, open System Settings →
+  Privacy & Security and choose Open Anyway. Every file is listed in
+  checksums.txt so you can verify the download.
+
+  Changelog
+  - c2aa0d1 build(release): give GoReleaser the package token in the form it takes
+  - 0f266b8 docs(cloud): replacing an account key
+  - 276875e feat(cli): a recovery key is shown off the scrollback and confirmed
+  - c49c82b feat(cli): version, and a check for a newer release when asked
+  - 47d7c01 feat(cloud): a doctor, and a server that says when its database is behind
+  - 7c7d31c feat(cloud): replace an account key
+  - 04bc230 feat(run): tell a program where a service is, for sensitive secrets without a proxy
+  - 6b6fba3 fix(cloud): after the emailed link, come back to the server's own address
+  - 231a105 fix(run): sensitive secrets on a network that requires a proxy
+  - 15a6698 style: keep onboarding.go's line endings
+  - 6779fd6 test(cloud): envrune login in a real browser
+ReleaseNotesUrl: https://github.com/YagoLagrottiBracco/envrune/releases/tag/v1.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
