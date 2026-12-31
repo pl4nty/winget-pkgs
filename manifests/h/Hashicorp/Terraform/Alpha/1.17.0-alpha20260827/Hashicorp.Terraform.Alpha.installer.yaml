@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hashicorp.Terraform.Alpha
+PackageVersion: 1.17.0-alpha20260827
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: terraform.exe
+FileExtensions:
+- tf
+ReleaseDate: 2026-08-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://releases.hashicorp.com/terraform/1.17.0-alpha20260827/terraform_1.17.0-alpha20260827_windows_386.zip
+  InstallerSha256: 7BB2B391B3D2CDB5002347B8DC50496B46FB1AC8238760EC8B9B2B90D4C397A5
+- Architecture: x64
+  InstallerUrl: https://releases.hashicorp.com/terraform/1.17.0-alpha20260827/terraform_1.17.0-alpha20260827_windows_amd64.zip
+  InstallerSha256: 6C3AC2B499984215BF99239B1B28815A7CFD22BBE8C7BDB032C16CFA8684B674
+ManifestType: installer
+ManifestVersion: 1.28.0
