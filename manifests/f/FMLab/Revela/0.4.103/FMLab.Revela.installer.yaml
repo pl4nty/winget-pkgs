@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FMLab.Revela
+PackageVersion: 0.4.103
+MinimumOSVersion: 10.0.17763.0
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ReleaseDate: 2026-11-06
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: user
+  InstallerUrl: https://github.com/fmesasc/revela/releases/download/v0.4.103/Revela_0.4.103_x64-setup.exe
+  InstallerSha256: F054A15DE2BA5E1BFA19AF7D50860BC7F4DEFA5232CD4318A8D14AA13E5CF9F3
+  ProductCode: Revela
+  AppsAndFeaturesEntries:
+  - Publisher: fmesasc
+    ProductCode: Revela
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Revela'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/fmesasc/revela/releases/download/v0.4.103/Revela_0.4.103_x64_en-US.msi
+  InstallerSha256: 3E5AD1E071D45BDC0BD9A731C5EB9FB6FCBC05EDA56B1A0677ED2E34C9D09955
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{1EB7D7E9-42B8-4B60-A1C5-3FF8EF6A7550}'
+  AppsAndFeaturesEntries:
+  - Publisher: fmesasc
+    ProductCode: '{1EB7D7E9-42B8-4B60-A1C5-3FF8EF6A7550}'
+    UpgradeCode: '{8B6E17FC-5B9B-5D32-9393-49FD37DFD80B}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Revela'
+ManifestType: installer
+ManifestVersion: 1.28.0
