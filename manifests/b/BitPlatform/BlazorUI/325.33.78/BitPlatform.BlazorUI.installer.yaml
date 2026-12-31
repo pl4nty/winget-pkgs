@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BitPlatform.BlazorUI
+PackageVersion: 325.33.78
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: Bit.BlazorUI.Demo.Client.Windows
+ReleaseDate: 2026-12-29
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- DisplayName: Bit Blazor UI
+  Publisher: Bit.BlazorUI.Demo.Client.Windows
+  ProductCode: Bit.BlazorUI.Demo.Client.Windows
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Bit.BlazorUI.Demo.Client.Windows'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://windows-components.bitplatform.dev/Bit.BlazorUI.Demo.Client.Windows-win-Setup.exe
+  InstallerSha256: F5999F0169350FB43CA67EFE620F3DBBD6E9F6CECBF245876755FAB7026E383C
+ManifestType: installer
+ManifestVersion: 1.28.0
