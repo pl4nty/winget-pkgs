@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cross_Cleaner.Cross_Cleaner_GUI
+PackageVersion: 2.0.4.8
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{63C69122-AC80-4866-B328-5C3188A01F76}_is1'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{63C69122-AC80-4866-B328-5C3188A01F76}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/download/v2.0.4.8/Cross_Cleaner_Setup-no-updater.exe
+  InstallerSha256: B36FC99273FFA25E51FB285446C838CB745DE85D22D338FE2F7AFC247F46220B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Cross Cleaner'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/download/v2.0.4.8/Cross_Cleaner_Setup-no-updater.exe
+  InstallerSha256: B36FC99273FFA25E51FB285446C838CB745DE85D22D338FE2F7AFC247F46220B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Cross Cleaner'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/download/v2.0.4.8/Cross_Cleaner_Setup_Arm64-no-updater.exe
+  InstallerSha256: 2B1B23BB16F261918421F61C406A8B2A7532DA5CCD720DFF153B8012BC5AE9B9
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Cross Cleaner'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/download/v2.0.4.8/Cross_Cleaner_Setup_Arm64-no-updater.exe
+  InstallerSha256: 2B1B23BB16F261918421F61C406A8B2A7532DA5CCD720DFF153B8012BC5AE9B9
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Cross Cleaner'
+ManifestType: installer
+ManifestVersion: 1.28.0
