@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2025/Oct/16
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: SoftwareCompanions.GerbView
-PackageVersion: 11.30.0.632
+PackageVersion: 11.40.0.648
 PackageLocale: en-US
 Publisher: Software Companions
 PublisherUrl: https://www.softwarecompanions.com/
@@ -32,7 +32,7 @@ Tags:
 - gerber
 - manufacturing
 - pcb
-ReleaseNotesUrl: https://www.gerbview.com/gbupdate.html#:~:text=11.30
+ReleaseNotesUrl: https://www.gerbview.com/gbupdate.html
 PurchaseUrl: https://www.gerbview.com/buygerbview.html
 Documentations:
 - DocumentLabel: Frequently Asked Questions
@@ -42,4 +42,4 @@ Documentations:
 - DocumentLabel: Support Forum
   DocumentUrl: https://forums.softcomps.com/
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
