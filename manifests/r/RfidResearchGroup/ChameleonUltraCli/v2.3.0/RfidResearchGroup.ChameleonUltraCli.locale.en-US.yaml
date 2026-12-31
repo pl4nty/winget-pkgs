@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RfidResearchGroup.ChameleonUltraCli
+PackageVersion: v2.3.0
+PackageLocale: en-US
+Publisher: RfidResearchGroup
+PublisherUrl: https://github.com/RfidResearchGroup
+PublisherSupportUrl: https://github.com/RfidResearchGroup/ChameleonUltra/issues
+PackageName: ChameleonUltra Cli
+PackageUrl: https://github.com/RfidResearchGroup/ChameleonUltra
+License: GPL-3.0
+LicenseUrl: https://github.com/RfidResearchGroup/ChameleonUltra/blob/HEAD/LICENSE
+ShortDescription: Cli of Chameleon Ultra Device
+Tags:
+- 125khz
+- chameleon
+- chameleonultra
+- detection
+- iso14443a
+- mifare
+- nfc
+- ntag
+- rfid
+- simulate
+- ultralight
+ReleaseNotes: |-
+  Auto-Generated DFU packages for Release v2.3.0
+  Built from commit 4e1a5b2
+  What's Changed
+  - Export low-level ISO14443-4 handling by @aaronjamt in #443
+  - Fix ISO14443-4 block values by @aaronjamt in #446
+  - perf(lf): drop double-precision sqrt from FSK demod hot path by @wereii in #451
+  - Add SEOS emulation support by @aaronjamt in #447
+  - feat: split linter and formatting check by @GameTec-live in #429
+  - fix: load_key_file and load_dic_file for hf mf fchk by @azuwis in #424
+  - hf 14a sniff: add parity checks by @DidierA in #448
+  - fix: fill both key A and key B in sector trailer when dumping by @azuwis in #425
+  - fix: fall back to hardnested in autopwn when nested fails by @azuwis in #426
+  - fix: static and staticnested return well-formatted keys by @triplesprawl in #441
+  - feat: MIFARE Ultralight C authentication and emulation by @Foxushka in #442
+  - nfc_tag_14a_event_callback(): Fixes wrong reported length when sniffing by @DidierA in #449
+  - #435 - Setting sleep timeout was broken by @naaraxi in #458
+  - Add long button press threshold as a user setting by @Msprg in #246
+  - Fix block index of print_mem_dump and add sec column by @azuwis in #423
+  - Fix PR 423, blocks for 4k cards by @LupusE in #508
+  - fix(cli): support non-interactive help and gated hardware test by @melxusgid in #434
+  - Improve battery calibration and health reporting by @alexl83 in #439
+  - feat(lf): DC-block FSK demod for weak-coupling robustness (HID, ioProx) by @wereii in #452
+  - Add Farpointe Pyramid emulation and reading by @wereii in #453
+
+  New Contributors
+  - @aaronjamt made their first contribution in #443
+  - @wereii made their first contribution in #451
+  - @DidierA made their first contribution in #448
+  - @triplesprawl made their first contribution in #441
+  - @Msprg made their first contribution in #246
+  - @melxusgid made their first contribution in #434
+  - @alexl83 made their first contribution in #439
+ReleaseNotesUrl: https://github.com/RfidResearchGroup/ChameleonUltra/releases/tag/v2.3.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/RfidResearchGroup/ChameleonUltra/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

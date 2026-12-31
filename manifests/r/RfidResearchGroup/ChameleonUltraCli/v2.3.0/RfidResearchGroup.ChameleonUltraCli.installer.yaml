@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RfidResearchGroup.ChameleonUltraCli
+PackageVersion: v2.3.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: chameleon_cli_main.exe
+  PortableCommandAlias: chameleoncli
+ReleaseDate: 2026-10-24
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RfidResearchGroup/ChameleonUltra/releases/download/v2.3.0/client-windows.zip
+  InstallerSha256: 51BE75DA7A8A9681C3C67BCB612657C0537A40F5810C8AD0D44FA299EE433F4B
+ManifestType: installer
+ManifestVersion: 1.28.0
