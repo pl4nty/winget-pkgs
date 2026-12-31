@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: IBM.Cloud.CLI
+PackageVersion: 2.49.0
+PackageLocale: en-US
+Publisher: IBM
+PackageName: IBM Cloud CLI
+License: Apache-2.0
+ShortDescription: The command line client for IBM Cloud
+ReleaseNotesUrl: https://github.com/IBM-Cloud/ibm-cloud-cli-release/releases/tag/v2.49.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
