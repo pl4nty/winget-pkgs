@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KameasAI.Kenaz
+PackageVersion: 0.9.6
+MinimumOSVersion: 10.0.17763.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Commands:
+- kenaz
+ReleaseDate: 2026-12-13
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Kameas\Kenaz'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.kameas.ai/kenaz-plugin/v0.9.6/kenaz_0.9.6_windows_amd64.msi
+  InstallerSha256: 69204B8D94F7D223DCD1A1A52E231AA5B1D0CFC01A6C3020B0364EE7C6A76774
+  ProductCode: '{4704C2C4-DE13-4A03-8B3D-8CAA90C7C94E}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 0.9.6.65535
+    ProductCode: '{4704C2C4-DE13-4A03-8B3D-8CAA90C7C94E}'
+    UpgradeCode: '{6C1E8F0B-4E3A-4C59-9B57-3B1A5D0E7A21}'
+- Architecture: arm64
+  InstallerUrl: https://downloads.kameas.ai/kenaz-plugin/v0.9.6/kenaz_0.9.6_windows_arm64.msi
+  InstallerSha256: 6EA5EE464B3D640671BF9466EA5D87EE34290F77B9C410EFAFB9CF11D156FF1A
+  ProductCode: '{E8ACDC61-3B5D-46C1-A41C-9A874AB2513F}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 0.9.6.65535
+    ProductCode: '{E8ACDC61-3B5D-46C1-A41C-9A874AB2513F}'
+    UpgradeCode: '{6C1E8F0B-4E3A-4C59-9B57-3B1A5D0E7A21}'
+ManifestType: installer
+ManifestVersion: 1.28.0
