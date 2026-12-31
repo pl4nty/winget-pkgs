@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: marler8997.anyzig
+PackageVersion: 2026.12.29
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: zig.exe
+  PortableCommandAlias: zig
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/marler8997/anyzig/releases/download/v2026_12_29/anyzig-x86-windows.zip
+  InstallerSha256: CFAD589BE112D16C894EF42FE75119A2112573187B82FC95FC63529C10112486
+- Architecture: x64
+  InstallerUrl: https://github.com/marler8997/anyzig/releases/download/v2026_12_29/anyzig-x86_64-windows.zip
+  InstallerSha256: DA4FCC1ACD02B78B12BA7899BFE806832ADEFB0F5C5910A32EC59AC620ED652B
+- Architecture: arm64
+  InstallerUrl: https://github.com/marler8997/anyzig/releases/download/v2026_12_29/anyzig-aarch64-windows.zip
+  InstallerSha256: 3BCCBFC75BAA40089517508AB451B3F50012BBF676F77292158F6082CF3B3782
+ManifestType: installer
+ManifestVersion: 1.28.0
