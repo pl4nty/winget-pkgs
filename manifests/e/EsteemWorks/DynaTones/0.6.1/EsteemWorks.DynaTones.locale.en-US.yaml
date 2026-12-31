@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EsteemWorks.DynaTones
+PackageVersion: 0.6.1
+PackageLocale: en-US
+Publisher: EsteemWorks
+PublisherUrl: https://esteemworks.github.io/
+PublisherSupportUrl: https://github.com/esteemworks/DynaTones/issues
+PrivacyUrl: https://github.com/esteemworks/DynaTones/blob/main/PRIVACY.md
+Author: EsteemWorks
+PackageName: DynaTones
+PackageUrl: https://esteemworks.github.io/dynatones/
+License: MIT (app); bundled shared library is free to use with the app, not open source
+LicenseUrl: https://github.com/esteemworks/DynaTones/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Leon Tüpker
+ShortDescription: 'Your desktop follows the sun: wallpapers through the day and light and dark mode from one plan.'
+Description: DynaTones changes the wallpaper through the day and blends each picture into the next, and switches the Windows color mode at sunrise and sunset, from one calculation of the sun. Use the packages from the built-in gallery or your own photos, and let the lock screen follow along. Free; the full feature set needs an installation with admin rights.
+Moniker: dynatones
+Tags:
+- dark-mode
+- dynamic-wallpaper
+- light-mode
+- lock-screen
+- sun
+- theme
+- wallpaper
+ReleaseNotes: |-
+  Your desktop follows the sun. The wallpaper changes through the day and flows from one picture into the next, the color mode switches at sunrise and sunset, and the lock screen comes along. Free.
+  Download DynaTones-Setup-0.6.1.exe below and run it. It runs on Windows 11 and 10 and brings its own .NET. Already installed? DynaTones finds this version by itself (Settings > About > Updates), or run the setup: it updates in place, your packages and settings stay.
+  Note
+  The setup is not signed with a public code signing certificate yet. Windows SmartScreen therefore warns about an unknown publisher: choose "More info", then "Run anyway".
+  New in 0.6.1
+  - Typing a city works again. Under Enter a place, in the introduction and in the settings, the City field took the first place that began with the letters typed so far, so "Hamburg" became "Ha Tsuen" or "H Street NE". A place is now taken with Enter, a pick from the list or leaving the field; Esc gives back the place in use
+  - Screen readers: a choice field that took the place of a row of segments, such as the color mode of this window in Settings, General, is read with its row's name and the line below it
+  Everything new in 0.6 is in the 0.6.0 release and the changelog.
+ReleaseNotesUrl: https://github.com/esteemworks/DynaTones/releases/tag/v0.6.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
