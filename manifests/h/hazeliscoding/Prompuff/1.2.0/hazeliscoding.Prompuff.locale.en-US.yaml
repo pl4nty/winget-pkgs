@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: hazeliscoding.Prompuff
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Hazel Granados
+PublisherUrl: https://github.com/hazeliscoding
+PublisherSupportUrl: https://github.com/hazeliscoding/prompuff/issues
+PrivacyUrl: https://hazeliscoding.github.io/prompuff/#privacy
+Author: Hazel Granados
+PackageName: Prompuff
+PackageUrl: https://hazeliscoding.github.io/prompuff/
+License: MIT
+LicenseUrl: https://github.com/hazeliscoding/prompuff/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Hazel Granados
+ShortDescription: A local-first home for prompts worth keeping.
+Description: |-
+  Prompuff is a small desktop app for the prompts that actually worked. Save them, tag them, fill in their {{variables}}, copy the result, and keep a note on why each one worked. Every saved change becomes a version you can read back or restore.
+  It also has a prompuff command and an MCP server, so Claude Code, Codex and Copilot CLI can search and render your prompts.
+  Your prompts stay on your machine. There is no account, no cloud and no telemetry.
+Moniker: prompuff
+Tags:
+- ai
+- llm
+- local-first
+- mcp
+- prompt-library
+- prompt-manager
+- prompts
+- templates
+ReleaseNotes: |-
+  Prompuff 1.2: Paste anywhere. Find a prompt from any app and drop it where you're typing.
+  Try it
+  1. In any app, press Ctrl+Alt+Shift+P (⌃⌥⇧P on macOS).
+  2. Type a few letters of a prompt and press Enter.
+  3. Fill in its {{variables}}, press Enter, and it's pasted where you were.
+
+  What's new
+  - Quick insert: a second hotkey that searches your library from any app.
+  - Variables in place: one box each, filled with what you used last time. Shared with the Render tab.
+  - Pastes for you: goes back to your app and pastes. To only copy, turn off Paste after inserting in Settings › Quick save.
+  - Two hotkeys: change or turn off each one in Settings › Quick save.
+  - Wayland: bind a desktop shortcut to --quick-insert. The result is copied for you to paste.
+  - Fixed on X11: the hotkey brings Prompuff to the front, so your typing no longer lands in the other app.
+
+  Heads-up
+  - macOS: pasting needs Accessibility access. Choose Allow pasting in Settings › Quick save. Until then, Quick insert copies.
+  - Terminals often paste with Ctrl+Shift+V. There, paste it yourself.
+
+  Thanks
+  - @MohammadMovi made their first contribution: tests for how tag names are cleaned up, covering the edge cases (#18).
+  Download and install · Full changelog
+ReleaseNotesUrl: https://github.com/hazeliscoding/prompuff/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

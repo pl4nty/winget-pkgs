@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: hazeliscoding.Prompuff
+PackageVersion: 1.2.0
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: Prompuff.Desktop
+ReleaseDate: 2026-10-22
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- ProductCode: Prompuff.Desktop
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Prompuff.Desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hazeliscoding/prompuff/releases/download/v1.2.0/Prompuff-Setup.exe
+  InstallerSha256: 1ED66FA37B5415DB65B09098FDCBED8813E0396230948516C7F8A573ED7D758C
+ManifestType: installer
+ManifestVersion: 1.28.0
