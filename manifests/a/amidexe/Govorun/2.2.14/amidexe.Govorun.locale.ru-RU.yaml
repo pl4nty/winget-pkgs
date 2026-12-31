@@ -1,0 +1,61 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: amidexe.Govorun
+PackageVersion: 2.2.14
+PackageLocale: ru-RU
+Publisher: amidexe
+PublisherUrl: https://github.com/amidexe
+PublisherSupportUrl: https://github.com/amidexe/govorun-lite/issues
+PrivacyUrl: https://govorun.club/legal
+Author: Dmitrii Kiselev
+PackageName: Говорун
+PackageUrl: https://govorun.club/
+License: MIT
+LicenseUrl: https://github.com/amidexe/govorun-lite/blob/main/LICENSE
+Copyright: Copyright (c) 2025–2026 Dmitrii Kiselev (amidexe)
+ShortDescription: Голосовой ввод на русском. Говорите, и текст появляется там, где вы печатаете. Речь распознаётся прямо на компьютере, без интернета.
+Description: |-
+  Говорун — умный голосовой ввод. Говорите, и текст появляется там, где вы печатаете: в мессенджере, почте, заметках, документах.
+
+  Речь распознаётся прямо на компьютере: бесплатно, без интернета, аккаунта и подписок. Звук никуда не отправляется.
+
+  - Диктовка в любое приложение по сочетанию клавиш. Текст появляется там, где курсор.
+  - Свой словарь: имена, термины и замены.
+  - Статистика: сколько слов и времени вы надиктовали.
+  - Улучшение текста нейросетью (бета) — через свой OpenAI-совместимый сервер или через сервис Говоруна (тарифы: https://govorun.club/plans).
+  - Синхронизация настроек, словаря и стилей с Android — по желанию, после входа.
+Moniker: govorun
+Tags:
+- dictation
+- offline
+- russian
+- speech-to-text
+- voice-typing
+- голосовой-ввод
+- диктовка
+- распознавание-речи
+ReleaseNotes: |-
+  Что нового в Windows и macOS 2.2.14
+  - Обновили локальное распознавание до GigaAM v4. Говорун лучше распознаёт речь на русском и английском.
+  - Ускорили распознавание. На Mac с Apple Silicon используется Core ML. В Windows на совместимых видеокартах используется DirectML.
+  - Доработали обработку коротких фрагментов. Это помогает сократить число ложных вставок — лишних слов и фраз, которые модель GigaAM v4 иногда выдаёт на паузах или при фоновом шуме.
+  - Упростили добавление слов и правил замены в личный словарь. В дополнительных настройках можно включить правила с регулярными выражениями.
+
+  Установка
+  - Windows 10 и 11 (x64). Запустите Govorun-Windows-2.2.14.exe. Установщик без подписи Authenticode, поэтому Windows может показать предупреждение SmartScreen.
+  - macOS 13.4 и новее (Apple Silicon). Откройте Govorun-macOS-2.2.14.dmg и перенесите Говорун в «Программы». Приложение подписано локальным сертификатом Говоруна без нотарификации Apple.
+  Скачайте установщик 2.2.14 для своей системы из вложений. В установленном Говоруне обновления можно проверить через «О программе» → «Обновления».
+
+  Портативная версия для Windows 10 и 11 (x64)
+  Добавили версию без установки. Распакуйте Govorun-Windows-2.2.14-Portable-x64.zip и запустите Govorun.exe. Модель GigaAM v4 уже в архиве. Если в системе нет WebView2, установите Evergreen Runtime.
+  Встроенные обновления недоступны. Чтобы перейти на новую версию, распакуйте новый архив и перенесите в него папку Data из старой.
+
+  Linux (Ubuntu 24.04, x86-64)
+  Тестовая сборка Говоруна 2.2.13 lab16 и модель GigaAM v4 версии 4.1. Скачайте оба файла в одну папку, откройте в ней терминал и выполните команду.
+  sudo apt install ./govorun_2.2.13-0.lab16_amd64.deb ./govorun-model-gigaam-v4_4.1_all.deb
+  После установки откройте «Говорун» в меню приложений. Чтобы обновить сборку для Ubuntu, установите пакеты .deb нужной версии.
+  Контрольные суммы всех файлов для скачивания находятся в SHA256SUMS.
+ReleaseNotesUrl: https://github.com/amidexe/govorun-lite/releases/tag/desktop-v2.2.14
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
