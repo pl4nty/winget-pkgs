@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rexenv.rexenv
+PackageVersion: 0.9.10
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: rexenv
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- ProductCode: rexenv
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\rexenv'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rexenv/rexenv/releases/download/v0.9.10/rexenv_0.9.10_x64-setup.exe
+  InstallerSha256: CECF1CABF05A2CC6A15912A1CF215FDB2CCD81CF8CE32AE62F130B9F621C55A2
+ManifestType: installer
+ManifestVersion: 1.28.0
