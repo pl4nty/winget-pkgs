@@ -1,0 +1,87 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rauell1.DriveSweep
+PackageVersion: 0.10.0
+PackageLocale: en-US
+Publisher: Roy Otieno
+PublisherUrl: https://github.com/rauell1
+PublisherSupportUrl: https://github.com/rauell1/drive-sweep/issues
+PrivacyUrl: https://github.com/rauell1/drive-sweep/blob/main/PRIVACY.md
+Author: Roy Otieno
+PackageName: DriveSweep
+PackageUrl: https://github.com/rauell1/drive-sweep
+License: MIT
+LicenseUrl: https://github.com/rauell1/drive-sweep/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Roy Otieno
+CopyrightUrl: https://github.com/rauell1/drive-sweep/blob/main/LICENSE
+ShortDescription: Windows disk cleaner and storage analyzer with a duplicate finder and Recycle Bin, WinSxS and virtual disk tools.
+Description: |-
+  DriveSweep helps you reclaim disk space on Windows by finding temporary files, Windows Update leftovers, browser caches and app caches, then letting you review everything before it is moved to the Recycle Bin.
+  It includes a fast NTFS drive scanner with an interactive folder breakdown, a duplicate file finder, a large files view, and tools for the Recycle Bin, WinSxS, hibernation and WSL or Docker virtual disks.
+  Personal folders are never selected automatically, Windows system folders and other accounts are blocked, and an Always Keep list protects anything you choose.
+  DriveSweep runs as a standard user and asks for Administrator rights only for system level tasks. All data stays on your PC; update checks are optional and off by default.
+Moniker: drivesweep
+Tags:
+- cache-cleaner
+- cleaner
+- disk-analyzer
+- disk-cleanup
+- disk-space
+- duplicate-finder
+- storage
+- storage-analyzer
+- temp-files
+- windows-utility
+ReleaseNotes: |-
+  Windows disk analyzer and cache cleaner with Recycle Bin and Permanent cleanup modes, Light/Dark themes, optional Administrator mode, and local-only data storage.
+  What's new
+  A line by line review of the whole app: the cleaning engine, the interface, the installer and the build. The look stays the same.
+
+  Safety
+  - Only recognised caches and temporary items are called Safe. Before, any ordinary file, such as a song or a document outside your personal folders, was labelled Safe. Everything DriveSweep does not recognise now says Review, with the reason.
+  - Permanent actions are confirmed twice. Delete Forever, emptying the Recycle Bin, Docker cleanup and the WinSxS cleanup are refused by the cleaning engine itself unless you confirmed them in the window.
+  - A duplicate group always keeps one copy. The last remaining copy cannot be ticked, in any view.
+  - Startup entries can only be changed if they exist, and nothing is ever deleted.
+
+  Privacy
+  - The AI Advisor no longer sends your Windows account name. Your user folder is sent as %USERPROFILE%. The advisor stays off until you turn it on.
+  - The privacy policy and the notes in the app now list exactly what the optional AI Advisor sends, and to whom. The earlier policy did not mention it.
+  - A saved AI key can be removed in Settings.
+
+  Added
+  - Startup Programs now lists everything Task Manager does: 32 bit programs and the Startup folders were missing.
+  - A selection bar stays in view with the number of selected items, their size and the Clean button.
+  - Works in small windows and at high display scaling. The sidebar shrinks to icons, then to a menu, and tables, buttons and dialogs fit down to 480 pixels wide.
+  - Shift+Enter in the Command Palette asks the AI Advisor about the highlighted item.
+  - Loading, empty and error messages on every page, instead of blank panels or errors that went unseen.
+
+  Changed
+  - Smoother with big drives. Pages load when you open them, long lists show more on request, progress checks wait for the previous answer, and searches start when you stop typing.
+  - Finishing a scan no longer pulls you back to Overview if you moved to another page while it ran.
+  - Quick Clean remembers what you ticked after a rescan. Only newly found Safe items are ticked for you.
+  - Dev Projects come only from the scan itself, not from guesses based on folder names.
+  - Trends & Diff no longer calls a folder new or removed when it was only too small to be in the saved list.
+  - Better contrast in the light theme, and full keyboard and screen reader support in every dialog. axe reports no WCAG 2.1 AA issues on the pages and dialogs checked, in either theme.
+  - About 100 more phrases translated into Spanish, French, German and Portuguese.
+
+  Security and build
+  - Every Python, npm and GitHub Actions dependency is on its newest version. pywebview 6.2.1 or later is now required.
+  - CI also checks the interface's npm packages for known vulnerabilities, and a release waits for the interface checks. Dependabot now covers npm.
+  - THIRD_PARTY_NOTICES.txt includes the licenses of the interface components (React, Lucide, Tailwind CSS).
+  - Setup removes the previous version's interface files when it upgrades.
+
+  Verify your download
+  - Compare the file's SHA-256 with SHA256SUMS.txt.
+  - Check the build provenance: gh attestation verify <file> --repo rauell1/drive-sweep.
+  - DriveSweep-sbom.cdx.json lists every bundled Python package (CycloneDX format).
+
+  Code signing
+  These builds are not code signed yet, so Windows SmartScreen may warn on first run. Verify the checksum and provenance above before running.
+  Provided "as is" under the MIT License, without warranty. Back up important files before cleaning.
+ReleaseNotesUrl: https://github.com/rauell1/drive-sweep/releases/tag/v0.10.0
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/rauell1/drive-sweep#readme
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

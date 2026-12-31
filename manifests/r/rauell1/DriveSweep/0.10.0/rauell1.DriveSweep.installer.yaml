@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rauell1.DriveSweep
+PackageVersion: 0.10.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{7E8F3E52-3F2A-4D28-9E93-B9F5C2C4F612}_is1'
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: '{7E8F3E52-3F2A-4D28-9E93-B9F5C2C4F612}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\DriveSweep'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rauell1/drive-sweep/releases/download/v0.10.0/DriveSweep-Setup-0.10.0.exe
+  InstallerSha256: 3C3C8D204DCBC54195E4DA2B66DBE23A1412DB8E57B7153A6F75E47DE00E6CBF
+ManifestType: installer
+ManifestVersion: 1.28.0
