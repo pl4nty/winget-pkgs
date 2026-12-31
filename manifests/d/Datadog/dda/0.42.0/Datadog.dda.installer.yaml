@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Datadog.dda
+PackageVersion: 0.42.0
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x86
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/DataDog/datadog-agent-dev/releases/download/v0.42.0/dda-x86.msi
+  InstallerSha256: A0D5A70F183BF6E72D74E5E7F92E76342988FAB7F47EC1503BBFFC5737DED01E
+  ProductCode: '{C65379AF-EB5D-42B2-A6DE-29A62264A0A6}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{C65379AF-EB5D-42B2-A6DE-29A62264A0A6}'
+    UpgradeCode: '{D4AF50ED-25B5-595D-9F4B-CE0766479150}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\dda'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: dda.exe
+  InstallerUrl: https://github.com/DataDog/datadog-agent-dev/releases/download/v0.42.0/dda-i686-pc-windows-msvc.zip
+  InstallerSha256: 79A39F325E489CBB86624CA3C9741889CF2BB6265B51D32F54C4F68235355E8C
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/DataDog/datadog-agent-dev/releases/download/v0.42.0/dda-x64.msi
+  InstallerSha256: 33AADC5BC863A079E2BE7574C1601F0E4EAB94CED6D8EA38D60A68AEE7EB064C
+  ProductCode: '{F500318B-9363-4E50-9011-BC9126BA208E}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{F500318B-9363-4E50-9011-BC9126BA208E}'
+    UpgradeCode: '{D4AF50ED-25B5-595D-9F4B-CE0766479150}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\dda'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: dda.exe
+  InstallerUrl: https://github.com/DataDog/datadog-agent-dev/releases/download/v0.42.0/dda-x86_64-pc-windows-msvc.zip
+  InstallerSha256: E56C8CEB0DFDBCB7A2F9754E82038878178F60A828E78C844C418B0DEF0DD2F6
+ManifestType: installer
+ManifestVersion: 1.28.0
