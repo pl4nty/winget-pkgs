@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RandomEngy.VidCoder.Beta
+PackageVersion: '13.15'
+PackageLocale: en-US
+Publisher: RandomEngy
+PublisherUrl: https://github.com/RandomEngy/VidCoder
+PublisherSupportUrl: https://github.com/RandomEngy/VidCoder/issues
+Author: RandomEngy
+PackageName: VidCoder Beta
+PackageUrl: https://github.com/RandomEngy/VidCoder
+License: GPL-2.0
+LicenseUrl: https://github.com/RandomEngy/VidCoder/blob/HEAD/License.txt
+CopyrightUrl: https://github.com/RandomEngy/VidCoder/blob/master/License.txt
+ShortDescription: VidCoder is an open-source DVD/Blu-ray ripping and video transcoding application for Windows. It uses HandBrake as its encoding engine.
+Moniker: vidcoder-beta
+ReleaseNotes: |-
+  - Fixed output sizing preview not updating on cropping overrides.
+  - Updated HandBrake core.
+ReleaseNotesUrl: https://github.com/RandomEngy/VidCoder/releases/tag/v13.15-beta
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
