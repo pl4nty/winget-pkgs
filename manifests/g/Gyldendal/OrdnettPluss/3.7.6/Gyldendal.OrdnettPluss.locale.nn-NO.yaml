@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Gyldendal.OrdnettPluss
+PackageVersion: 3.7.6
+PackageLocale: nn-NO
+Publisher: Gyldendal
+PackageName: Ordnett Pluss
+PackageUrl: https://www.ordnett.no/programvare
+License: Proprietær (Krever brukerkonto)
+ShortDescription: Verktyg for å laste ned ordbøkar frå Gyldendal Ordnett for offline-bruk.
+Tags:
+- gyldendal-norsk-forlag
+- gyldendalnorskforlag
+- noreg
+- ordbøkar
+- ordnett+
+- ordnett-pluss
+ManifestType: locale
+ManifestVersion: 1.28.0
