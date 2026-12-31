@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: acrosync.acrosync
+PackageVersion: 1.7.619
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Acrosync
+ReleaseDate: 2022-05-27
+AppsAndFeaturesEntries:
+- DisplayVersion: '1.7'
+  ProductCode: Acrosync
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Acrosync'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://acrosync.com/win32/acrosync_installer_win32_1.7_619.exe
+  InstallerSha256: B61151A3BA55ADCB5E5215F4E15219BD817A7D04779DDB128865AEB7BC980D73
+- Architecture: x64
+  InstallerUrl: https://acrosync.com/win32/acrosync_installer_win64_1.7_619.exe
+  InstallerSha256: 65918DCBE8794F3371AB2165A5A5CB0234E36F8A8AE2AF314CC0EF6D18C4DCD8
+ManifestType: installer
+ManifestVersion: 1.28.0
