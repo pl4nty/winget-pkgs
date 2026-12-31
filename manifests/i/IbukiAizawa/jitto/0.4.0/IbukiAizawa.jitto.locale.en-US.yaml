@@ -1,0 +1,57 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: IbukiAizawa.jitto
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: Ibuki Aizawa
+PublisherUrl: https://github.com/ibuki-aizawa
+PublisherSupportUrl: https://github.com/ibuki-aizawa/jitto/issues
+Author: Ibuki Aizawa
+PackageName: jitto
+PackageUrl: https://github.com/ibuki-aizawa/jitto
+License: MIT
+LicenseUrl: https://github.com/ibuki-aizawa/jitto/blob/v0.1.0/LICENSE
+ShortDescription: Interactive jq for Windows. Type a jq expression and see the result as you type.
+Description: |-
+  jitto is an interactive jq for the Windows console. It reads JSON from a file or standard input, shows the result of a jq expression while you type it, and keeps the last good result on screen when the expression has an error.
+  Press Enter to print the result to stdout and the expression to stderr, so the result can be piped to the next command. jitto is a single binary and does not need jq installed.
+Moniker: jitto
+Tags:
+- cli
+- jq
+- json
+- terminal
+- tui
+ReleaseNotes: |-
+  What's new
+
+  Example filters (Ctrl+T)
+  - Press Ctrl+T to list jq filters that fit the current result, written with the keys and values in your JSON. For an array of orders, for example: map(select(.status == "shipped")), sort_by(.total), group_by(.status) | map({status: .[0].status, count: length}).
+  - Ctrl+N / Ctrl+P write each example into the input and preview its result. Tab keeps it, and Esc goes back to what you typed.
+  - jitto runs each example on your data before listing it, and leaves out the ones that fail, give nothing, or change nothing.
+  - No AI and no network: the examples come from your data, on your machine.
+
+  PowerShell objects get a hint (Windows)
+  - Piping an object, as in Invoke-WebRequest URL | jitto, passes PowerShell's display text, not JSON. jitto now recognizes it and shows how to pass the JSON instead:
+    (Invoke-WebRequest URL).Content | jitto
+
+  Documentation
+  - New guide to passing web responses from PowerShell 7 and 5.1, including -UseBasicParsing, responses without a charset, and curl.exe: docs/encoding.md (日本語)
+  - The README has a new screenshot, and shorter demos for each feature.
+
+  Install
+  Download the file for your PC:
+  - jitto-windows-amd64.exe for most PCs, with an Intel or AMD processor
+  - jitto-windows-arm64.exe for Arm PCs, such as those with a Snapdragon processor
+  To check, open Settings > System > About and look at "System type".
+  Rename the file to jitto.exe if you like, and put it in a folder on your PATH.
+  The binaries are not code-signed, so Windows SmartScreen may warn when you run a downloaded copy.
+
+  SHA-256
+  c57f30f88a3614b6949774899f531e5c9a77bd65298240a5166c3a02dd8e2bcd  jitto-windows-amd64.exe
+  12e8a97e69e878134c00929183b6ffe813bb277cbdfea0a8f0618429c53371ab  jitto-windows-arm64.exe
+  b26f4f1a2704aa9299681c470c72406e6a146b4a2316b455615ea40511573857  THIRD_PARTY_NOTICES.txt
+ReleaseNotesUrl: https://github.com/ibuki-aizawa/jitto/releases/tag/v0.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
