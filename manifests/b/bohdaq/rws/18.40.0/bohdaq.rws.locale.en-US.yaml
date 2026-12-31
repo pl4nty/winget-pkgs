@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: bohdaq.rws
+PackageVersion: 18.40.0
+PackageLocale: en-US
+Publisher: Bohdan Tsap
+PublisherUrl: https://github.com/bohdaq
+PublisherSupportUrl: https://github.com/bohdaq/rust-web-server/issues
+PackageName: rws
+PackageUrl: https://rws8.tech/
+License: MIT
+LicenseUrl: https://github.com/bohdaq/rust-web-server/blob/18.35.1/LICENSE
+ShortDescription: Web server and reverse proxy with automatic HTTPS, HTTP/3, load balancing and auth in one binary.
+Description: |-
+  rws serves static files and proxies to backends over HTTP/1.1, HTTP/2 and HTTP/3,
+  with automatic HTTPS from Let's Encrypt, load balancing, auth and rate limiting,
+  configured in one TOML file. Also runs as a Windows service.
+Moniker: rws
+Tags:
+- http3
+- https
+- reverse-proxy
+- web-server
+ReleaseNotes: |-
+  Install
+  brew install bohdaq/tap/rws                       # macOS / Linux
+  cargo binstall rust-web-server                     # prebuilt binary, no compile
+  docker run -p 7878:7878 bohdaq/rws:18.40.0
+  Or download a binary below (Linux binaries are static musl builds).
+  Crate: https://crates.io/crates/rust-web-server · Docs: https://rws8.tech
+ReleaseNotesUrl: https://github.com/bohdaq/rust-web-server/releases/tag/18.40.0
+Documentations:
+- DocumentLabel: Windows
+  DocumentUrl: https://rws8.tech/deployment/windows/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

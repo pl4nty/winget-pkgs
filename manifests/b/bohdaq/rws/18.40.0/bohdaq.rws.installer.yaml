@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: bohdaq.rws
+PackageVersion: 18.40.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: rws-18.40.0-x86_64-pc-windows-msvc\rws.exe
+  PortableCommandAlias: rws
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/bohdaq/rust-web-server/releases/download/18.40.0/rws-18.40.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 217285D141958B55AF98C3B7319633BD716409828ED5FC5289595EF8E462A67C
+ManifestType: installer
+ManifestVersion: 1.28.0
