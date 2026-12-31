@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: charles-lindecker.bloodborne-legendary-run
+PackageVersion: 3.6.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- com.lindecker.bblr
+ProductCode: Bloodborne Legendary Run
+ReleaseDate: 2026-12-31
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- DisplayVersion: 3.6.0+373
+  ProductCode: Bloodborne Legendary Run
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Bloodborne Legendary Run'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LINDECKER-Charles/Bloodborne-Legendary-Run-public/releases/download/v3.6.0/Bloodborne-Legendary-Run-3.6.0-windows-setup.exe
+  InstallerSha256: 35556EC928402367ADB1B958E56AD4587915112E0AAD3A35A19474886522C8FC
+ManifestType: installer
+ManifestVersion: 1.28.0

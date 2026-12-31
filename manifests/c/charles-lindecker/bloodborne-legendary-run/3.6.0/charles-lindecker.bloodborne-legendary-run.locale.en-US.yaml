@@ -1,0 +1,105 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: charles-lindecker.bloodborne-legendary-run
+PackageVersion: 3.6.0
+PackageLocale: en-US
+Publisher: Charles Lindecker
+PublisherUrl: https://bloodborne-legendary-run.com/en
+PublisherSupportUrl: https://bloodborne-legendary-run.com/en/contact
+PrivacyUrl: https://bloodborne-legendary-run.com/en/privacy
+Author: Charles Lindecker
+PackageName: Bloodborne Legendary Run
+PackageUrl: https://bloodborne-legendary-run.com/en/download
+License: Proprietary
+Copyright: Charles Lindecker
+ShortDescription: 'A Bloodborne companion: game guide and personal hunt tracker across the canvases'
+Description: |-
+  Find your next objective and keep a record of your hunt in Bloodborne.
+
+  Bloodborne Legendary Run brings together a game guide and personal progress tracking. Explore the canvases, browse objectives and light up stars as your adventure unfolds.
+
+  - Browse the guide: bosses, weapons, equipment, locations and characters.
+  - Track your progress across the different canvases.
+  - Keep notes, screenshots and memories of your hunt.
+  - Sign in to recover your saved progress.
+  - Choose a French or English interface.
+
+  An account is required to save progress. Online features require an Internet connection. The guide contains story spoilers.
+
+  An independent companion app created by a fan. This is not the Bloodborne game. This project is neither affiliated with nor endorsed by FromSoftware or Sony Interactive Entertainment. Bloodborne and game assets belong to their respective rights holders.
+Moniker: bblr
+Tags:
+- achievements
+- bloodborne
+- companion
+- gaming
+- guide
+- progress
+- tracker
+ReleaseNotes: |-
+  La 3.6.0 ouvre en entier la toile de vos amis, n’exige plus que l’arme en main droite à l’Épreuve des armes et lit vos parties PC avec plus de régularité.
+  La toile d’un ami, comme la vôtre
+  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  La fiche entière                                                                                                                                                                  │D’une toile à l’autre
+  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Touchez une étoile : critère, précision, récompenses et guides s’ouvrent comme chez vous. Les flèches passent d’un succès au suivant, et chaque fiche dit si votre ami l’a allumé.│Le nom de la toile ouvre le choix des toiles, avec l’avancée de votre ami sur chacune. Vous restez chez lui, sur le même personnage.
+  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Rien ne s’allume sur la toile d’un ami. Voir sur ma toile ramène à la vôtre, sur le même succès.
+
+  L’Épreuve des armes, assouplie
+  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Une seule condition                                                                                                                                                           │Le reste est permis
+  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Les 135 épreuves demandent la même chose : vaincre le boss en portant l’arme en main droite à la fin du combat. Le combat en solo et la source unique de dégâts disparaissent.│Tirs de parade, attaques viscérales, objets, alliés, autres armes : la précision de chaque fiche le dit. Dans les calices, l’épreuve se gagne dans votre propre donjon, jamais dans celui du glyphe d’un autre.
+  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Des parties PC mieux suivies
+  Des chasseurs voyaient des succès leur échapper. Le rythme de lecture revient une fois à 0,25 s, et un volet le dit si votre réglage a changé : un rythme choisi ensuite se garde. Fenêtre rangée, l’application continue de lire au même rythme.
+
+  Aussi dans cette version
+  - Comparaison · Deux cloches croisées, l’une d’os et l’autre d’or, ouvrent la comparaison avec un ami.
+
+  Corrections sur PC
+  - Épreuve des armes · Une seconde arme à droite, une arme changée juste avant le boss ou une sauvegarde restaurée ne font plus perdre l’épreuve.
+  - La bête sous les haillons · Le mendiant vaincu sur le toit du moulin compte, même après lui avoir indiqué un refuge.
+  - Victoire sous malédiction · Seule compte la gemme de l’arme tenue en main droite.
+
+  Installer ou mettre à jour
+  - Windows · Téléchargez l’installeur de la version 3.6.0, ou passez par la page de téléchargement. Déjà installée, l’application propose la mise à jour à l’ouverture.
+  - Scoop · scoop bucket add bblr https://github.com/LINDECKER-Charles/Bloodborne-Legendary-Run-public puis scoop install bblr/bblr.
+  - Android · L’application s’installe et se met à jour par Google Play.
+  - Web · Tout est déjà en ligne sur le site, hors ce que montre la seule application Windows.
+  - Site officiel · Téléchargement · Journal de développement
+  English
+  3.6.0 opens your friends’ canvases in full, asks the Trial of Arms for nothing more than the weapon in your right hand and reads your PC saves more steadily. The screenshots above show the app in French.
+
+  A friend’s canvas, like your own
+  - The full sheet · Touch a star: criterion, details, rewards and guides open as they do on yours. The arrows step from one achievement to the next, and each sheet says whether your friend lit it.
+  - From one canvas to another · The canvas name opens the choice of canvases, with your friend’s progress on each. You stay with them, on the same character.
+  - See on my canvas takes you back to yours, on the same achievement. Nothing can be lit on a friend’s canvas.
+
+  A more flexible Trial of Arms
+  - A single condition · All 135 trials ask for the same thing: defeat the boss with the weapon in your right hand when the fight ends. The solo fight and the single source of damage are gone.
+  - Everything else is allowed · Parry shots, visceral attacks, items, allies, other weapons: the details of each sheet say so. In the chalices, the trial is won in your own dungeon, never in the one of someone else’s glyph.
+
+  PC saves followed more closely
+  - Reading pace · Hunters were missing achievements. The reading pace goes back to 0.25 s once, and a panel says so if your setting changed: a pace chosen afterwards is kept. With its window put away, the app keeps reading at the same pace.
+
+  Also in this version
+  - Comparison · Two crossed bells, one bone and one gold, open the comparison with a friend.
+
+  Fixes on PC
+  - Trial of Arms · A second right-hand weapon, a weapon swapped just before the boss or a restored save no longer lose the trial.
+  - The Beast Beneath the Rags · The beggar defeated on the windmill roof counts, even after telling him of a refuge.
+  - Victory under a curse · Only the gem of the weapon held in the right hand counts.
+
+  Install or update
+  - Windows · Download the 3.6.0 installer, or use the download page. Already installed, the app offers the update when it opens.
+  - Scoop · scoop bucket add bblr https://github.com/LINDECKER-Charles/Bloodborne-Legendary-Run-public then scoop install bblr/bblr.
+  - Android · The app installs and updates through Google Play.
+  - Web · Everything is already live on the website, except what only the Windows app shows.
+  - Official website · Download · Development journal
+ReleaseNotesUrl: https://github.com/LINDECKER-Charles/Bloodborne-Legendary-Run-public/releases/tag/v3.6.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
