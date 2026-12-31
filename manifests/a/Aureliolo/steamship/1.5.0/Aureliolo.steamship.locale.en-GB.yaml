@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Aureliolo.steamship
+PackageVersion: 1.5.0
+PackageLocale: en-GB
+Publisher: Aurelio Amoroso
+PublisherUrl: https://github.com/Aureliolo
+PublisherSupportUrl: https://github.com/Aureliolo/steamship/issues
+PackageName: steamship
+PackageUrl: https://github.com/Aureliolo/steamship
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/Aureliolo/steamship#licence
+ShortDescription: Uploads your game's builds to Steam with Valve's steamcmd, from your terminal, CI or an AI app (MCP). Scripts and files are checked before anything is sent.
+Description: steamship checks your app_build and depot_build scripts and the files they name before anything is sent to Steam. It then runs Valve's own steamcmd, pinned and verified, and reports the BuildID or the reason the upload failed. Run it yourself, from CI, or let an AI app run it through its MCP server, steamship mcp. It never saves your Steam password.
+Moniker: steamship
+Tags:
+- gamedev
+- mcp
+- steam
+- steamcmd
+- steamworks
+- upload
+ReleaseNotes: |-
+  Install
+  Download the archive for your system below, or:
+  brew tap aureliolo/steamship https://github.com/Aureliolo/steamship
+  brew install aureliolo/steamship/steamship
+  scoop install https://github.com/Aureliolo/steamship/releases/download/v1.5.0/steamship.json
+  winget install Aureliolo.steamship
+  curl -fLO https://github.com/Aureliolo/steamship/releases/download/v1.5.0/steamship_1.5.0-1_amd64.deb && sudo apt install ./steamship_1.5.0-1_amd64.deb
+  sudo dnf install https://github.com/Aureliolo/steamship/releases/download/v1.5.0/steamship-1.5.0-1.x86_64.rpm
+  cargo install --locked steamship@1.5.0
+  npm install -g @aureliolo/steamship@1.5.0
+  Check an archive came from this repository's release workflow:
+  gh attestation verify <archive> --repo Aureliolo/steamship --bundle steamship-1.5.0.intoto.jsonl
+
+  Changes
+  - fix(mcp): answer builds with each build and branch once (#731)
+  - fix(mcp): say what a check needs and where to rehearse an upload (#734)
+  - feat(npm): publish steamship to npm as @aureliolo/steamship with a package per system (#735)
+ReleaseNotesUrl: https://github.com/Aureliolo/steamship/releases/tag/v1.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
