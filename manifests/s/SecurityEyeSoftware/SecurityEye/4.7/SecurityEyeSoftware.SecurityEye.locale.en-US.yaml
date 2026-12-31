@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SecurityEyeSoftware.SecurityEye
+PackageVersion: '4.7'
+PackageLocale: en-US
+Publisher: Security Eye Software
+PackageName: Security Eye
+PackageUrl: https://www.security-eye-software.com/
+License: Proprietary (Trialware)
+ShortDescription: Uses IP cameras and webcams to perform unbeatable video monitoring.
+Tags:
+- cctv
+- security-eye
+- surveillancecamera
+- videomonitoring
+ReleaseNotesUrl: https://www.security-eye-software.com/download.php
+PurchaseUrl: https://store.payproglobal.com/checkout?products%5B1%5D%5Bid%5D=53689
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

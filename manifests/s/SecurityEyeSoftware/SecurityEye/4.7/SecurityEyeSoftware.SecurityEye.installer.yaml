@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SecurityEyeSoftware.SecurityEye
+PackageVersion: '4.7'
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: se-setup.exe
+Scope: machine
+ReleaseDate: 2026-12-11
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.security-eye-software.com/download/se-setup.zip
+  InstallerSha256: 716572931F931F0D36FFF2979080AAC20D7AD5215C39A0CC06CE2259A8D9AF09
+ManifestType: installer
+ManifestVersion: 1.28.0
