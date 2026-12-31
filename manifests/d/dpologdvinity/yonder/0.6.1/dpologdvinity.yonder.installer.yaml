@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dpologdvinity.yonder
+PackageVersion: 0.6.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: yonder.exe
+  PortableCommandAlias: yonder
+ReleaseDate: 2026-10-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dpologdvinity/yonder/releases/download/v0.6.1/yonder_0.6.1_windows_amd64.zip
+  InstallerSha256: 5A9562F6ED3714C17E271F4D2E7F27E2EBBCF35E27B2372E975BBAC58F565142
+- Architecture: arm64
+  InstallerUrl: https://github.com/dpologdvinity/yonder/releases/download/v0.6.1/yonder_0.6.1_windows_arm64.zip
+  InstallerSha256: 2FCCF3D94A7484D69DD9EBBE7001D50DDA91B8838325CDAFE849C0DBCD9A2359
+ManifestType: installer
+ManifestVersion: 1.28.0

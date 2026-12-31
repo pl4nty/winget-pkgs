@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dpologdvinity.yonder
+PackageVersion: 0.6.1
+PackageLocale: en-US
+Publisher: dpologdvinity
+PublisherUrl: https://github.com/dpologdvinity
+PublisherSupportUrl: https://github.com/dpologdvinity/yonder/issues
+PackageName: yonder
+PackageUrl: https://github.com/dpologdvinity/yonder
+License: MIT
+LicenseUrl: https://github.com/dpologdvinity/yonder/blob/master/LICENSE
+ShortDescription: Share a localhost site or files with your phone via a QR code.
+Description: yonder makes a site running on localhost, or a file or folder, reachable from other devices on the same network. It prints a URL and a QR code protected by a secret token.
+Tags:
+- developer-tools
+- file-sharing
+- localhost
+- qr-code
+ReleaseNotes: |-
+  Changelog
+  - 9c5e991 fix: prompt expiration race, connection leak, and directory scan bound
+ReleaseNotesUrl: https://github.com/dpologdvinity/yonder/releases/tag/v0.6.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
