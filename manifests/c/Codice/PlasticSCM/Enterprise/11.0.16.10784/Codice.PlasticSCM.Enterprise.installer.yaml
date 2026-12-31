@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Codice.PlasticSCM.Enterprise
+PackageVersion: 11.0.16.10784
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --mode unattended --unattendedmodeui none
+  SilentWithProgress: --mode unattended --unattendedmodeui minimal
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: WinFsp.WinFsp
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d26z97tczqnlef.cloudfront.net/releases/11.0.16.10784/plasticscm/windows/unity-vcs-on-prem-full-11.0.16.10784-win.exe
+  InstallerSha256: 6E926589C20CECB68613BC353E0E73FAD3CF8A47825519D81D680A5BFD87BF86
+ManifestType: installer
+ManifestVersion: 1.28.0
