@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LilyPond.LilyPond.Unstable
+PackageVersion: 2.27.6
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: lilypond-2.27.6\bin\lilypond.exe
+ReleaseDate: 2026-12-10
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gitlab.com/api/v4/projects/lilypond%2Flilypond/packages/generic/lilypond/2.27.6/lilypond-2.27.6-mingw-x86_64.zip
+  InstallerSha256: 659D78FB6B8950B4FBEFC64598B0FC2501ECE933BFBADF6D18FDB79D8FA6A352
+ManifestType: installer
+ManifestVersion: 1.28.0
