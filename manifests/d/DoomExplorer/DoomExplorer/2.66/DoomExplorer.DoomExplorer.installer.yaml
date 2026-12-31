@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DoomExplorer.DoomExplorer
+PackageVersion: '2.66'
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: DoomExplorer266en_Setup.exe
+Scope: machine
+ProductCode: '{6BB454F5-6110-45F0-A388-2B1374958CD3}_is1'
+ReleaseDate: 2026-08-09
+AppsAndFeaturesEntries:
+- Publisher: bond
+  ProductCode: '{6BB454F5-6110-45F0-A388-2B1374958CD3}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Doom Explorer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://doomutils.ucoz.com/_ld/2/233_DoomExplorer266.zip
+  InstallerSha256: 84E234137EAF7E3BEC28A9D22D0AE356B9D71DAFBB135792FE43F257FD3B2728
+ManifestType: installer
+ManifestVersion: 1.28.0
