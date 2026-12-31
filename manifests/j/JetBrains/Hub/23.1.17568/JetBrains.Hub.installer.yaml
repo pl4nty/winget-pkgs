@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JetBrains.Hub
+PackageVersion: 23.1.17568
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: APPLICATIONFOLDER="<INSTALLPATH>"
+UpgradeBehavior: uninstallPrevious
+ProductCode: '{3FD7A75E-568D-4581-B702-A9B52ED2E0C3}'
+ReleaseDate: 2023-08-09
+AppsAndFeaturesEntries:
+- ProductCode: '{3FD7A75E-568D-4581-B702-A9B52ED2E0C3}'
+  UpgradeCode: '{BE1C27E2-72E6-4FA9-A517-81FE58754DD5}'
+InstallationMetadata:
+  DefaultInstallLocation: Hub
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.jetbrains.com/hub/hub-2023.1.17568.msi
+  InstallerSha256: A1DF95EEF4E270A61081B8F3F2EA08FA78E2DFCBF7E20426E27992DFD481AB35
+ManifestType: installer
+ManifestVersion: 1.28.0
