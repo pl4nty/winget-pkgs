@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Ratgirl.Thoughtfall
+PackageVersion: 0.2.1
+PackageLocale: en-US
+Publisher: ratgirl
+PublisherUrl: https://github.com/rattus-ratgirl/Thoughtfall
+PublisherSupportUrl: https://github.com/rattus-ratgirl/Thoughtfall/issues
+PrivacyUrl: https://github.com/rattus-ratgirl/Thoughtfall/blob/master/docs/PRIVACY.md
+PackageName: Thoughtfall
+PackageUrl: https://github.com/rattus-ratgirl/Thoughtfall
+License: MIT
+LicenseUrl: https://github.com/rattus-ratgirl/Thoughtfall/blob/v0.2.0/LICENSE
+Copyright: Copyright (c) 2026 ratgirl
+ShortDescription: A quiet local diary for thoughts as they happen.
+Moniker: thoughtfall
+Tags:
+- diary
+- journal
+ReleaseNotes: |-
+  Unsigned Windows installer: This release is not code-signed. Windows may display an unknown-publisher or SmartScreen warning, and some security policies may block installation.
+  Windows x64: self-contained, per-user installation.
+  Linux x64 and ARM64: self-contained Debian packages for Ubuntu 24.04/26.04 and Debian 12/13. Install the matching package with sudo apt install ./Thoughtfall-0.2.1-linux-x64.deb (use arm64 on ARM devices). Requires a graphical desktop with X11 or XWayland; apt installs system-library dependencies. Other Debian-based distributions are best effort.
+  Quit Thoughtfall before upgrading or uninstalling. Your diary is retained on removal, including Linux purge.
+  0.2.1 - 2026-11-06
+
+  Added
+  - Allow colour themes to define any number of named palettes, with one or two designated for Match System. Colour scheme and palette changes now apply without restarting.
+  - Add Catppuccin's Latte, Frappé, Macchiato, and Mocha palettes with Mauve accents and Latte/Mocha system matching. Forest is now the default theme; saved choices are preserved.
+  - Add a persistent capture text size setting in Appearance, with sizes from 10 to 24 and changes applied when saved.
+  - Add Everforest Soft Light and Soft Dark palettes with system appearance matching.
+  - Scroll upwards in capture to browse a continuous stream of read-only previous entries, with muted text, localised date and time stamps, and faint dividers. Continue scrolling past a brief hint to reveal history without leaving the current draft.
+  CLI archives run independently of the desktop app. Extract the complete folder and add it to PATH. Use thoughtfall capture; configure VISUAL or EDITOR (GUI editors need a wait option). Linux desktop launch: thoughtfall-gui --capture.
+  Download the installer for your platform below. SHA256SUMS.txt contains the SHA-256 checksums of all six downloads.
+  Source commit: dd9c7c0
+ReleaseNotesUrl: https://github.com/rattus-ratgirl/Thoughtfall/releases/tag/v0.2.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
