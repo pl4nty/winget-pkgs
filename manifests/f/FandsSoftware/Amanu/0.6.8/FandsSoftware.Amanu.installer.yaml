@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FandsSoftware.Amanu
+PackageVersion: 0.6.8
+MinimumOSVersion: 10.0.26100.0
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: Amanu
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- Publisher: Amanu
+  ProductCode: Amanu
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Amanu'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/gsamat/amanu/releases/download/windows-v0.6.8/Amanu-0.6.8-Setup.exe
+  InstallerSha256: B491252A611DF1D881B74E1A44B1D8D0151FBDE8DC6AA9124178C60AA0E72767
+ManifestType: installer
+ManifestVersion: 1.28.0
