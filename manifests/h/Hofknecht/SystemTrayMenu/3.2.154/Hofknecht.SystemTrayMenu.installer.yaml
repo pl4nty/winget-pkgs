@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hofknecht.SystemTrayMenu
+PackageVersion: 3.2.154
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: SystemTrayMenu.exe
+  PortableCommandAlias: systemtraymenu
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://hofknecht.eu/systemtraymenu/download/3.2.154/SystemTrayMenu-3.2.154-windows-x64.zip
+  InstallerSha256: F3DDB86BC5EC49DA819560F9E7E5497E6168D3073DDC3087C9A59EC03C6F3171
+ManifestType: installer
+ManifestVersion: 1.28.0
