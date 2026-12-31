@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: iFlytek.Ets100
+PackageVersion: 5.8.0
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: uninstallPrevious
+ReleaseDate: 2026-12-08
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\ETS'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://cdnfei.ets100.com/package/EtsSetup5.8.0.exe
+  InstallerSha256: F957C475516A0FD7A4F3FC020BFB9A32FF5FFD8128AE6975EF9302D659A90F06
+ManifestType: installer
+ManifestVersion: 1.28.0
