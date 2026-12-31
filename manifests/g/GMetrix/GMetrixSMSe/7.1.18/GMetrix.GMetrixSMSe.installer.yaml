@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GMetrix.GMetrixSMSe
+PackageVersion: 7.1.18
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 5622015e-1595-5d1f-8c36-024e0c7ac92d
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: 5622015e-1595-5d1f-8c36-024e0c7ac92d
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\GMetrix\GMetrix SMSe'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://releases.gmetrix.net/smse/latest/win/GMetrixSMSe-v7.1.18.exe
+  InstallerSha256: 50FD2DF9F10130EE74EC4AE14B6EA919A7B6F837192E20959E2FB8FE15F14177
+ManifestType: installer
+ManifestVersion: 1.28.0
