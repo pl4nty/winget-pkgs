@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LuculentSystems.BluetoothBatteryMonitor
+PackageVersion: 2.24.1
+InstallerType: wix
+Scope: machine
+ProductCode: '{F559BB39-3173-415C-9DEB-63594D4DA76F}'
+ReleaseDate: 2026-03-18
+AppsAndFeaturesEntries:
+- DisplayVersion: 2.24.1.1
+  ProductCode: '{F559BB39-3173-415C-9DEB-63594D4DA76F}'
+  UpgradeCode: '{921EB439-7C1B-4C09-B290-C2210B6C2F09}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Luculent Systems\Bluetooth Battery Monitor'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.bluetoothgoodies.com/battery-monitor/files/BattMonSetup-2.24.1.1.msi
+  InstallerSha256: 919044F140BB664F687DEB01F47B064C45591616D77EDC55B689D523A7007F26
+ManifestType: installer
+ManifestVersion: 1.28.0
