@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DeskSoft.TypeButler
+PackageVersion: 1.13.1
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: -SILENT
+  InstallLocation: -INSTALL="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2025-10-25
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.desksoft.com/Download/TBSetup.exe
+  InstallerSha256: DFC0DBC34AA95E8BD2C30CF3A2FB648231B64503EF510996B7387D691DFE88E6
+ManifestType: installer
+ManifestVersion: 1.28.0
