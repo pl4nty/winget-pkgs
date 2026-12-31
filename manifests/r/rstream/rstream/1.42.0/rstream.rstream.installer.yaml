@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rstream.rstream
+PackageVersion: 1.42.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: bin\rstream.exe
+  InstallerUrl: https://rstream.io/api/packages/cmy7rhslf000x08jyo8t3pbyb/download
+  InstallerSha256: 5AD78B6022ADD617A532054A27B97324C3AE6C238081EF899C6002006FB50860
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: bin\rstream.exe
+    PortableCommandAlias: rstream
+  InstallerUrl: https://rstream.io/api/packages/cmy7rh4rq000s08jykl7c0oys/download
+  InstallerSha256: DD97943B877A90CCFD2BF2887744BB7459767D4DC660B6B07331FBB9F49AC62A
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: bin\rstream.exe
+    PortableCommandAlias: rstream
+  InstallerUrl: https://rstream.io/api/packages/cmy7rgzpr000r08jyzrx4mvnu/download
+  InstallerSha256: 0E315100CC863E108CA5C8017774D9CBB8324B552154AB41FC492C81685F6B42
+ManifestType: installer
+ManifestVersion: 1.28.0
