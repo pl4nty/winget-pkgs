@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Keskiyo.KesVio
+PackageVersion: 0.6.3
+InstallerType: nullsoft
+Scope: user
+ProductCode: KesVio
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- ProductCode: KesVio
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\KesVio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/keskiyo/KesVio/releases/download/v0.6.3/KesVio_0.6.3_x64-setup.exe
+  InstallerSha256: 7D90AD054654AB91EC8F80999AB412CC5EF930B9DFDCD1F4BFDEDDC3E7C7464B
+ManifestType: installer
+ManifestVersion: 1.28.0
