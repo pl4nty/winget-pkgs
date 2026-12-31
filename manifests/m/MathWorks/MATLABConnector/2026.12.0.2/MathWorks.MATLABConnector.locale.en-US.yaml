@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MathWorks.MATLABConnector
+PackageVersion: 2026.12.0.2
+PackageLocale: en-US
+Publisher: MathWorks
+Author: MathWorks
+PackageName: MATLAB Connector
+License: Proprietary
+Copyright: Copyright (c) mathworks
+ShortDescription: MATLAB Drive provides a common cloud-based storage location for your MATLAB files. Store up to 5 GB of files when your MATLAB license is current on Software Maintenance Service, or get 250 MB of free storage with just a MathWorks Account.
+Tags:
+- cloud
+- drive
+- matlab
+- storage
+InstallationNotes: MATLAB Connector does not require MATLAB. However, it integrates with MATLAB R2017a and onwards if installed.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
