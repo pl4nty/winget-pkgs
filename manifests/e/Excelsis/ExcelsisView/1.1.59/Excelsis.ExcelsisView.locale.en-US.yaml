@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Excelsis.ExcelsisView
+PackageVersion: 1.1.59
+PackageLocale: en-US
+Publisher: Excelsis
+PublisherUrl: https://github.com/simonsystem609
+PublisherSupportUrl: https://github.com/simonsystem609/ExcelsisViewer/issues
+PackageName: ExcelsisView
+PackageUrl: https://simonsystem609.github.io/ExcelsisViewer/
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/simonsystem609/ExcelsisViewer/blob/excelsis-view-v1.1.48/LICENSE
+ShortDescription: Local-first Windows viewer for DXF, DWG, PDF, and supported 3D PDF documents.
+Description: |-
+  Open-source Windows viewer for DXF, DWG, PDF, and supported 3D PDF documents.
+  Includes local document processing, file navigation, and optional update tools.
+  The installer is unsigned. Review the release notes and source before installing.
+Moniker: excelsisview
+Tags:
+- cad
+- dwg
+- dxf
+- pdf
+ReleaseNotes: |-
+  ExcelsisView 1.1.59 improves word selection in regular PDFs, including pages that draw each letter separately.
+  - Right-drag in Text mode to Recognize together, Move, or Delete a group of words. A short right-click opens the individual word menu.
+  - The update includes better overlapping-item selection, text boxes, shape and clipboard tools, print preview, filename tabs, and local OCR for printed scans.
+  - Optional AI OCR sends images of the selected pages, including current edits, to Codex after setup and an explicit start. See AI-OCR-README.md in the installation folder.
+  The unsigned Windows installer ships with checksums, complete corresponding source, and third-party notices. The release checks used synthetic or redistributable upstream inputs. Live cloud OCR and physical printer behavior were outside the release tests. PDF text editing and visual Whiteout are unsuitable for secure redaction.
+  Licensing and release audit
+ReleaseNotesUrl: https://github.com/simonsystem609/ExcelsisViewer/releases/tag/excelsis-view-v1.1.59
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
