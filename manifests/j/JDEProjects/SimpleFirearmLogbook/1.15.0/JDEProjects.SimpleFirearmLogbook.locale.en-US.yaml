@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JDEProjects.SimpleFirearmLogbook
+PackageVersion: 1.15.0
+PackageLocale: en-US
+Publisher: JDE Projects
+PublisherUrl: https://jde-projects.com/
+PublisherSupportUrl: https://github.com/JDE-Projects/Simple-Firearm-Logbook/issues
+PrivacyUrl: https://jde-projects.com/privacy
+Author: JDE Projects
+PackageName: Simple Firearm Logbook
+PackageUrl: https://github.com/JDE-Projects/Simple-Firearm-Logbook
+License: PolyForm Noncommercial 1.0.0
+LicenseUrl: https://github.com/JDE-Projects/Simple-Firearm-Logbook/blob/main/LICENSE
+Copyright: Copyright (c) JDE Projects
+ShortDescription: 'A private, offline logbook for your personal firearm collection: records, photos, documents, dispositions, imports, and exports.'
+Description: |-
+  Simple Firearm Logbook is a private, offline Windows desktop app for keeping records of a personal firearm collection. It stores firearm records with permanent log numbers, multiple photos and document attachments per firearm, NFA and trust flags, and disposition history (sold, traded, lost, or stolen) that keeps the record instead of deleting it. It can import an existing collection from a CSV with a preview and per-row checks, and export a single firearm or the full collection to HTML and CSV.
+
+  All data stays on the machine. The only network call is an optional version check against GitHub Releases. There are no accounts, no tracking, and no data collection.
+Moniker: simple-firearm-logbook
+Tags:
+- collection
+- firearm
+- inventory
+- logbook
+- nfa
+- offline
+- records
+ReleaseNotes: |-
+  What's Changed
+  - File > Backup & Restore now tells you when the app or its backups are in a OneDrive, Dropbox, or Google Drive folder, since syncing can damage backups.
+  - The Backup and Restore tabs are hidden while you confirm a step, so a stray click can't drop a restore preview.
+  - Backup & Restore scrolls when it is taller than the window, so its buttons stay in view.
+  - Restores, automatic backups, and the startup repair retry for about 2 seconds when Windows briefly blocks a file, instead of stopping.
+  - If a restore fails partway, the app keeps the files it needs to undo it at the next launch.
+  - Saved copies of photos and documents are dated when you save them, so they sort to the top of a folder sorted by newest.
+  - The app won't save a copy over its own stored photos or documents.
+  - Fixes for extensions: Escape and open menus behave correctly when an extension's window is open, and restore messages are accurate when an extension's data is still waiting.
+  - README: portable (zip) update steps now include copying the backups folder. Installer and WinGet updates already keep it.
+ReleaseNotesUrl: https://github.com/JDE-Projects/Simple-Firearm-Logbook/releases/tag/v1.15.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
