@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: yhchat.yhchat
+PackageVersion: 1.6.77
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{42653B40-7B54-4C90-9469-A0055C279A34}_is1'
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- ProductCode: '{42653B40-7B54-4C90-9469-A0055C279A34}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\yunhu'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://app-cdn1.jwznb.com/windows/yunhu-setup-1.6.77.exe
+  InstallerSha256: 1A271F1216E860F37A099AD4AF4EBD04B69B2FA7982316CC000C3B563D1B68F8
+ManifestType: installer
+ManifestVersion: 1.28.0
