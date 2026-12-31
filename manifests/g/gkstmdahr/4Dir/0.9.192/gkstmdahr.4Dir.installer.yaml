@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gkstmdahr.4Dir
+PackageVersion: 0.9.192
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: 4Dir_v0.9.192\4Dir.exe
+  PortableCommandAlias: 4dir
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/gkstmdahr/4Dir/releases/download/v0.9.192/4Dir_v0.9.192.zip
+  InstallerSha256: 7ABA9FEA348B3FE5593A298B043C99CE52FF15A48A6C6BA9723E11CAABF7A35B
+ManifestType: installer
+ManifestVersion: 1.28.0
