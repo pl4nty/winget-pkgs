@@ -1,0 +1,69 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: drakkan.SFTPGo
+PackageVersion: v2.8.0
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x86
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_x86.exe
+  InstallerSha256: 86D054B045758D2CCF31344C3DC1C1F18D12262B9F496F11E668B1CEE51669FB
+  UpgradeBehavior: install
+  ProductCode: '{1FB9D57F-00DD-4B1B-8798-1138E5CE995D}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{1FB9D57F-00DD-4B1B-8798-1138E5CE995D}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\SFTPGo'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: x86\sftpgo.exe
+  InstallerUrl: https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip
+  InstallerSha256: D093D592827998E4A09A5F4040D267839C3D9433E5A2586E485E288862388ADC
+  ArchiveBinariesDependOnPath: true
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_x86_64.exe
+  InstallerSha256: F4341290D8F4336532D97283A61E3828E4FA51DE01F4FDD4C57F18951A86E2C8
+  UpgradeBehavior: install
+  ProductCode: '{1FB9D57F-00DD-4B1B-8798-1138E5CE995D}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{1FB9D57F-00DD-4B1B-8798-1138E5CE995D}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\SFTPGo'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: sftpgo.exe
+  InstallerUrl: https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip
+  InstallerSha256: D093D592827998E4A09A5F4040D267839C3D9433E5A2586E485E288862388ADC
+  ArchiveBinariesDependOnPath: true
+- Architecture: arm64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_arm64.exe
+  InstallerSha256: 1388F4720B1EAC22907EAD5B37DF7BAE2581DB305CA56A81F249B81C1C3CF60E
+  UpgradeBehavior: install
+  ProductCode: '{1FB9D57F-00DD-4B1B-8798-1138E5CE995D}_is1'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{1FB9D57F-00DD-4B1B-8798-1138E5CE995D}_is1'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\SFTPGo'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: arm64\sftpgo.exe
+  InstallerUrl: https://github.com/drakkan/sftpgo/releases/download/v2.8.0/sftpgo_v2.8.0_windows_portable.zip
+  InstallerSha256: D093D592827998E4A09A5F4040D267839C3D9433E5A2586E485E288862388ADC
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0

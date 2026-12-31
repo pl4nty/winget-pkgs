@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: drakkan.SFTPGo
+PackageVersion: v2.8.0
+PackageLocale: en-US
+Publisher: Nicola Murino
+PublisherUrl: https://github.com/drakkan
+PublisherSupportUrl: https://github.com/drakkan/sftpgo/issues
+PackageName: SFTPGo
+PackageUrl: https://github.com/drakkan/sftpgo
+License: AGPL-3.0-only with additional terms
+LicenseUrl: https://github.com/drakkan/sftpgo/blob/main/LICENSE
+Copyright: Copyright © Nicola Murino
+ShortDescription: SFTPGo is a full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server. It can serve local filesystem, S3 (compatible) Object Storage, Google Cloud Storage, Azure Blob Storage and other SFTP servers.
+Moniker: sftpgo
+Tags:
+- azure-blob
+- data-at-rest-encryption
+- ftp-server
+- ftpserver
+- google-cloud-storage
+- http
+- multi-factor-authentication
+- multi-step-authentication
+- s3
+- scp
+- sftp-server
+- sftpserver
+- ssh
+- webdav-server
+- webdavserver
+ReleaseNotes: |-
+  New Features
+  - Virtual folders: sub-path mounts. A folder can be mounted starting from one of its sub-directories, so a single folder can expose a different directory to each user or group.
+  - SFTPD: support for ML-DSA host and user keys.
+  - Cloud storage: conditional writes, copies and removals on S3, Azure Blob and Google Cloud Storage, where supported by the provider. S3 multipart downloads no longer use the S3 Manager.
+  - Local storage: all filesystem access is confined with os.Root, so path resolution is enforced by the operating system.
+  - Atomic uploads: an upload that replaces an existing file is written to a new temporary file, and the existing file stays available, unchanged, until the upload completes.
+  - FTPD: passive port multiplexing and support for a single passive port.
+  - OIDC/OAuth2: PKCE, claims from the UserInfo endpoint, require_verified_email setting, and the login flow state is now kept in encrypted cookies.
+  - WebUI: add Chinese (zh-CN) and Spanish translations.
+  - HTTPD: add base URL configuration, used to generate the share links.
+  - Data provider: the password can be read from a file. SQLite now uses WAL mode.
+  - EventManager: base64 encoded path placeholders. Placeholders in HTTP bodies are escaped according to the Content-Type.
+  - Recursive copies merge into existing directories.
+  - Many security hardening fixes, quota accounting improvements, bug fixes and minor improvements.
+
+  Backward incompatible changes
+  - Upgrading is supported from 2.7.x only. If you are on an older version, upgrade to 2.7.x first. Reverting the data provider to 2.7.x drops the sub-path mounts: review them before downgrading.
+  - Creating symbolic links is no longer supported. Links already on the storage are still followed within each root.
+  - temp_path is removed and ignored if configured.
+  - Removed: journald logging, FTP COMB support (combine_support), WebDAV MIME type cache settings (the MIME type is now detected from the extension only), DSA keys.
+  - Pre-login hook: it must return either a full user object or no modification, and a different username is refused.
+  - Google Cloud Storage: only service account credentials are accepted.
+  - Passwords and encryption secrets are limited to 255 characters, and the fields users can edit themselves have size limits. Only administrators with all permissions can set password hashes.
+  - Names that are not valid UTF-8 are refused, and virtual paths have a maximum length.
+  - Folders, roles and groups that are still referenced cannot be deleted.
+  - SQLite refuses to start if foreign keys are not enforced. The memory provider refuses to start if its dump file cannot be loaded.
+  - idle_timeout must be greater than 0.
+  - FTP and WebDAV: if client certificate authentication is enabled without a configured certificate authority, client certificates are refused instead of being verified against the system roots.
+  - Files downloaded via the WebClient, shares and WebDAV are always served as attachments.
+  - The per-host transfer limit is counted per client IP, not per user. max_per_host_connections also counts SSH channels.
+  - REST API: the multipart upload endpoints for users and shares are deprecated, use the streaming upload endpoints instead.
+ReleaseNotesUrl: https://github.com/drakkan/sftpgo/releases/tag/v2.8.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
