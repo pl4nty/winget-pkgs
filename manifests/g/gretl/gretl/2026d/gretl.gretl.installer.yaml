@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: gretl.gretl
+PackageVersion: 2026d
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-10-29
+Installers:
+- Architecture: x64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://prdownloads.sourceforge.net/gretl/gretl-2026d-64.exe
+  InstallerSha256: E9D70629912BF1470E7E1540F5A2C9418E9AFCBFB1C62B57830C913AC176C716
+  UpgradeBehavior: uninstallPrevious
+  ProductCode: gretl_is1
+  UnsupportedOSArchitectures:
+  - arm64
+  AppsAndFeaturesEntries:
+  - DisplayName: gretl version 2026d (x86_64, MSVCRT, GTK3)
+    ProductCode: gretl_is1
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\gretl'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: gretl\gretl.exe
+    PortableCommandAlias: gretl
+  - RelativeFilePath: gretl\gretl_edit.exe
+  - RelativeFilePath: gretl\gretlcli.exe
+    PortableCommandAlias: gretlcli
+  - RelativeFilePath: gretl\gretlmpi.exe
+  - RelativeFilePath: gretl\wgnuplot.exe
+  InstallerUrl: https://prdownloads.sourceforge.net/gretl/gretl-2026d-win64.zip
+  InstallerSha256: BB4CEE33A5AEA915815D51608C24F94C2C78053373FC9295A16468911F5171FA
+- Architecture: arm64
+  InstallerType: inno
+  Scope: machine
+  InstallerUrl: https://prdownloads.sourceforge.net/gretl/gretl-2026d-arm64.exe
+  InstallerSha256: 017314ACE25358C446E5258BC21C9EC594AC7D741906C121F4506D49EBD6532D
+  UpgradeBehavior: uninstallPrevious
+  ProductCode: gretl_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: gretl version 2026d (Arm64, UCRT, GTK3)
+    ProductCode: gretl_is1
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\gretl'
+ManifestType: installer
+ManifestVersion: 1.28.0
