@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Kasts.AppX
+PackageVersion: 26.1200.5207.0
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+FileExtensions:
+- opml
+- rss
+- xml
+PackageFamilyName: KDEe.V.Kasts_02277gyd3vs50
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-31
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.Kasts_26.1200.5207.0_x64__02277gyd3vs50'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/multimedia/kasts/release-26.12/windows/kasts-release_26.12-5207-windows-cl-msvc2026-x86_64-sideload.appx
+  InstallerSha256: 725D738F5DD935C066290ACC8984B2F59A02F10AB5FA3BDA89ADFADE34B770B3
+  SignatureSha256: A4FADD99E3012A147FD0573C05991F0E65CEF08AC8F7B49ECF04A593AEB9CD30
+ManifestType: installer
+ManifestVersion: 1.28.0

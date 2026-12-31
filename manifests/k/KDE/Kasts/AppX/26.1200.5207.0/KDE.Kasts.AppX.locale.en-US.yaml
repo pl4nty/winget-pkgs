@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KDE.Kasts.AppX
+PackageVersion: 26.1200.5207.0
+PackageLocale: en-US
+Publisher: KDE e.V.
+PackageName: Kasts (AppX)
+PackageUrl: https://apps.kde.org/kasts/
+License: GPLv2-or-later
+ShortDescription: A convergent podcast application that looks good on desktop and mobile.
+Description: |-
+  A convergent podcast application that looks good on desktop and mobile.
+
+  Note that due to complexities with AppX files, the Winget package's listed version numbers do not line up with those of the otherwise near-identical .exe-based "KDE.Kasts" package.
+Tags:
+- kde-kasts
+- kdekasts
+- podcasts
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
