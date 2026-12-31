@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.RemoteDesktopMMRService
+PackageVersion: 1.0.2604.16004
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet /norestart
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{D82D98FC-00FA-46FC-B155-7441CE7FBBF9}'
+ReleaseDate: 2026-04-20
+AppsAndFeaturesEntries:
+- ProductCode: '{D82D98FC-00FA-46FC-B155-7441CE7FBBF9}'
+  UpgradeCode: '{EDFF63E7-9559-4EB3-BFF2-89CFC2F595CD}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MsRDCMMRHost'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://intstreamreleases.z22.web.core.windows.net/MsMMRHostInstaller_1.0.2604.16004_x64.msi
+  InstallerSha256: 86DADE1B6E29D3179AEFC985207C898D0830CC1E9B77A45380E89D58729093C4
+ManifestType: installer
+ManifestVersion: 1.28.0
