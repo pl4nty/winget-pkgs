@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Makoto.WinDV2
+PackageVersion: 2.6.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: '{9D543489-B23F-4B57-ABCD-CA1B11302AF5}_is1'
+ReleaseDate: 2026-10-12
+AppsAndFeaturesEntries:
+- ProductCode: '{9D543489-B23F-4B57-ABCD-CA1B11302AF5}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/mak0t0san/WinDV2/releases/download/v2.6.0/WinDV-2.6.0-x86-Setup.exe
+  InstallerSha256: AC6DA04AE73B2CC399564AF09EF2D196FA1CB9AF32D50AC179EF22B5DB4B0DEC
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\WinDV'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/mak0t0san/WinDV2/releases/download/v2.6.0/WinDV-2.6.0-x86-Setup.exe
+  InstallerSha256: AC6DA04AE73B2CC399564AF09EF2D196FA1CB9AF32D50AC179EF22B5DB4B0DEC
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinDV'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/mak0t0san/WinDV2/releases/download/v2.6.0/WinDV-2.6.0-x64-Setup.exe
+  InstallerSha256: E2A30EC0BA2FBD0D0D1557384DFA665428E091CA50EE6771896416389E00FF62
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\WinDV'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/mak0t0san/WinDV2/releases/download/v2.6.0/WinDV-2.6.0-x64-Setup.exe
+  InstallerSha256: E2A30EC0BA2FBD0D0D1557384DFA665428E091CA50EE6771896416389E00FF62
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinDV'
+ManifestType: installer
+ManifestVersion: 1.28.0
