@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: xiaojunyang0805.Yang-MarkD
+PackageVersion: 1.0.5
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- markdown
+- md
+ProductCode: '{571283F3-BA7B-4181-B164-25D42AE4A6FF}'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- Publisher: yangmarkd
+  ProductCode: '{571283F3-BA7B-4181-B164-25D42AE4A6FF}'
+  UpgradeCode: '{7451EBD2-F2BA-544C-BB35-C718EFCC00C6}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Yang-MarkD'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/xiaojunyang0805/Yang-MarkD/releases/download/v1.0.5/Yang-MarkD_1.0.5_x64_en-US.msi
+  InstallerSha256: AAD9C776067976C1F4A2B30A7E59AD8FE731C0AB9E4F3A7DCFDA9824A51367C4
+ManifestType: installer
+ManifestVersion: 1.28.0
