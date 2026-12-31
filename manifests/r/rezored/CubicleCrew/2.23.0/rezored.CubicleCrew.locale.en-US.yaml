@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rezored.CubicleCrew
+PackageVersion: 2.23.0
+PackageLocale: en-US
+Publisher: Kalin Dimitrov
+PublisherUrl: https://github.com/rezored
+PublisherSupportUrl: https://github.com/rezored/cubicle-crew/issues
+PrivacyUrl: https://github.com/rezored/cubicle-crew/blob/main/docs/security.md
+Author: Kalin Dimitrov
+PackageName: Cubicle Crew
+PackageUrl: https://github.com/rezored/cubicle-crew
+License: MIT
+LicenseUrl: https://github.com/rezored/cubicle-crew/blob/main/LICENSE
+Copyright: Copyright © 2026 Kalin Dimitrov
+ShortDescription: Your Claude Code agents, living in a tiny pixel-art office.
+Description: |-
+  A small desktop widget that shows your Claude Code sessions (and Codex, Gemini CLI and OpenCode) as pixel-art coworkers.
+  You see at a glance who is thinking, typing, reading or running a command, who delegated work to sub-agents, and who is waiting for you.
+  It runs locally by default: it reads the session transcripts on your computer and sends nothing anywhere. Two optional network features are off until you turn them on: local weather (open-meteo.com) and an update check (api.github.com).
+Moniker: cubicle-crew
+Tags:
+- ai
+- ai-agents
+- claude
+- claude-code
+- codex
+- developer-tools
+- monitor
+- pixel-art
+- widget
+ReleaseNotes: |-
+  What's new
+  - Agent on its own window (Windows, Settings → Look) – each Claude Code session's character sits at its desk in a corner of the terminal or IDE window it runs in, in its state colour, with a red "!" when it waits for you. Clicks go through it and it fades under the mouse, so the window works as usual; it hides when that corner is covered. Size slider and corner choice. Off by default.
+  - Island at the top centre (Settings → Look) – instead of a window in the corner, a small pill under the top edge of the screen with a dot per session (red with the name when someone waits). Hover it and it unfolds into the office. Off by default.
+  - Pick the corner (Settings → Window) – which corner of the screen the office sits in; the small morning window and the strip grow from that corner too. Snap to screen edges is a separate switch, off by default.
+  Windows: CubicleCrew-Setup-2.23.0.exe (unsigned – SmartScreen: More info → Run anyway). macOS and Linux builds are added to this release automatically.
+ReleaseNotesUrl: https://github.com/rezored/cubicle-crew/releases/tag/v2.23.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
