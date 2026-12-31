@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: chrisnguyen.EVKey
+PackageVersion: 3.1.1.0
+PackageLocale: en-US
+Publisher: chrisnguyen
+PublisherUrl: https://github.com/ngocnc
+PublisherSupportUrl: https://github.com/ngocnc/EVKey/issues
+Author: ChrisNguyen
+PackageName: EVKey
+PackageUrl: https://github.com/ngocnc/EVKey
+License: GPL-3.0-only
+LicenseUrl: https://github.com/ngocnc/EVKey/blob/main/LICENSE
+Copyright: Copyright (c) 2026 chrisnguyen
+ShortDescription: EVKey Setup
+Description: EVKey is a personal Vietnamese input method for Windows, implemented as a real Text Services Framework (TSF) IME. Telex input, free tone placement, quick consonants, macros, spell check and restore-on-invalid. The engine is ported from OpenKey (GPL-3.0). / EVKey là bộ gõ tiếng Việt cá nhân cho Windows, cài đặt dưới dạng IME TSF thật. Hỗ trợ Telex, đặt dấu tự do, gõ tắt bằng macro, kiểm tra chính tả và khôi phục khi gõ sai.
+Moniker: evkey
+Tags:
+- ime
+- input-method
+- keyboard
+- telex
+- vietnamese
+ReleaseNotes: |-
+  Sửa lỗi & cải thiện
+  - Menu khay: bỏ viền hồng quanh dòng Gõ tiếng Việt khi vừa mở menu (ô chọn nhận focus tự động nên hiện khung focus). Điều hướng bằng phím vẫn có khung focus ở các mục còn lại.
+  SHA256: 4047399d9494919a01563914fd05ead2d9e62c1ecda6099bc6cf31ee30ffeda7
+ReleaseNotesUrl: https://github.com/ngocnc/EVKey/releases/tag/v3.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

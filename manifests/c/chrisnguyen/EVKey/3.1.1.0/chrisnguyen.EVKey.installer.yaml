@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: chrisnguyen.EVKey
+PackageVersion: 3.1.1.0
+InstallerType: inno
+Scope: machine
+ProductCode: '{0FCB8015-6E36-4DEC-B8B6-7BAC1935539B}_is1'
+ReleaseDate: 2026-10-15
+AppsAndFeaturesEntries:
+- ProductCode: '{0FCB8015-6E36-4DEC-B8B6-7BAC1935539B}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EVKey\3.1.1'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ngocnc/EVKey/releases/download/v3.1.1/EVKey-Setup-3.1.1.exe
+  InstallerSha256: 4047399D9494919A01563914FD05EAD2D9E62C1ECDA6099BC6CF31EE30FFEDA7
+ManifestType: installer
+ManifestVersion: 1.28.0
