@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MicroGlow.MicroGlowRelay
+PackageVersion: '2.11'
+PackageLocale: en-US
+Publisher: MicroGlow
+PublisherUrl: https://www.microglow.com.cn/relay
+PublisherSupportUrl: https://github.com/mazda6hk-coder/MicroGlow-Relay/issues
+PrivacyUrl: https://github.com/mazda6hk-coder/MicroGlow-Relay/blob/main/docs/PRIVACY-POLICY.md
+Author: Zhengzhou Weiguang Intelligent Technology Center
+PackageName: MicroGlow Relay
+PackageUrl: https://www.microglow.com.cn/relay
+License: Apache-2.0
+LicenseUrl: https://github.com/mazda6hk-coder/MicroGlow-Relay/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Zhengzhou Weiguang Intelligent Technology Center
+ShortDescription: Local AI model gateway for Codex and Claude Code.
+Moniker: microglowrelay
+Tags:
+- ai
+- claude-code
+- codex
+- llm
+- local-first
+ReleaseNotesUrl: https://github.com/mazda6hk-coder/MicroGlow-Relay/releases/tag/v2.11
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
