@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rapidemo.Rapidemo
+PackageVersion: 1.37.0
+PackageLocale: en-US
+Publisher: Tim Konieczny
+PublisherUrl: https://getrapidemo.com/
+PublisherSupportUrl: https://feedback.getrapidemo.com/
+PrivacyUrl: https://getrapidemo.com/privacy-policy
+PackageName: Rapidemo
+PackageUrl: https://getrapidemo.com/
+License: Proprietary
+LicenseUrl: https://getrapidemo.com/tos
+Copyright: Copyright (c) Tim Konieczny
+ShortDescription: Screen recorder for Windows that adds zooms, cursor smoothing and subtitles automatically.
+Description: 'Rapidemo records your screen, camera and microphone on Windows 10 and 11, then edits the recording for you: it zooms in on your clicks, smooths the cursor path, generates subtitles on your computer and places the video on a gradient background with fullscreen, side-by-side, camera overlay and 3D layouts. Export as MP4 or GIF, in 16:9, 9:16 or 1:1, up to 4K. Recording and editing are free to try; exporting needs a license sold at getrapidemo.com.'
+Moniker: rapidemo
+Tags:
+- demo
+- screen-capture
+- screen-recorder
+- screen-recording
+- screencast
+- tutorial
+- video
+ReleaseNotes: |-
+  💡 Timeline blocks change base values: Set your recording's layout, zoom, volume and cursor in the sidebar. Change them for a stretch of the video with timeline blocks. When a block ends, the base setting returns.
+  🔀 Separate clip and layout blocks: Layouts no longer belong to clips. A clip now only cuts your recording and sets its playback speed. Change and combine layouts with layout blocks that are separate from clips. Audio volume changes and hiding the cursor have their own blocks now too.
+  🧭 Editor sidebar redesign: The sidebar now groups every setting by its subject, such as Layout, Cursor, Audio or Captions. This makes settings easier to find and edits quicker.
+  🗂️ Timeline tabs: Tabs above the timeline show one subject at a time: Video, Cursor, Audio, Captions and Blur.
+  📈 Animations are shown on timeline blocks: Drag a duration slider of a zoom or a layout block, and the block draws how the picture moves in and out. You see how much of the block the transition takes.
+  ⏱️ Timeline quality-of-life improvements: Clicking anywhere on the timeline moves the playhead, so the preview always shows what you are editing. Hovering an empty spot on a row previews a new timeline block. While you scroll or zoom the timeline, a small bar marks which part of the project the timeline shows.
+  👆 Click the preview to edit: Pause the video and click what you want to change. The cursor, a caption, a shortcut, the camera, the screen or the background each open their settings.
+  🖱️ Clicks on recording controls aren't captured: Clicking Stop, Pause or a speaker note while recording no longer adds a click and a zoom to your video
+  🐛 Bug fixes and improvements:
+  - Every recording now captures your computer's sound and the keyboard shortcuts you press. You can adjust system audio volume or enable shortcut overlays in the editor.
+  - Canceling a recording keeps your screen, window or area selected, so you can record again without picking it again.
+  - Speaker notes hide while you pick a screen, window or area.
+  - The hint in a speaker note stays away once you dismiss it.
+  - Presets replace the Set as default buttons. Save a zoom, blur or layout block into a preset from its settings, and new ones start from it.
+  - Some names and places changed. Masks are now Blur, Default zoom is Base zoom, and the Spatial layout is 3D. Loop cursor moved from the playback bar to the Cursor settings in the sidebar.
+  - Clicks are full-size blocks on the timeline.
+  - Snapping is on by default.
+  - Ctrl+Tab and Ctrl+Shift+Tab switch timeline tabs.
+  - Deleting a scene removes all of its zooms, blurs and captions. Some used to stay on the timeline.
+  - The camera's background effect no longer freezes while the camera fades out.
+ReleaseNotesUrl: https://github.com/Rapidemo/releases/releases/tag/v1.37.0
+Documentations:
+- DocumentLabel: Guides
+  DocumentUrl: https://getrapidemo.com/guides
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
