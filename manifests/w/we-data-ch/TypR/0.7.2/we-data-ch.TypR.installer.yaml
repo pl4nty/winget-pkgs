@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: we-data-ch.TypR
+PackageVersion: 0.7.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: typr.exe
+  PortableCommandAlias: typr
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/we-data-ch/typr/releases/download/v0.7.2/typr-v0.7.2-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 5C6DD20B34AB346A6BD8FD399BD7352B09625650E480F28E16EB97E562B05CEB
+- Architecture: arm64
+  InstallerUrl: https://github.com/we-data-ch/typr/releases/download/v0.7.2/typr-v0.7.2-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 0535C13BA2817757AF9D73BBA4053086D2F821BE1BC933A9B1140A473AE12E34
+ManifestType: installer
+ManifestVersion: 1.28.0
