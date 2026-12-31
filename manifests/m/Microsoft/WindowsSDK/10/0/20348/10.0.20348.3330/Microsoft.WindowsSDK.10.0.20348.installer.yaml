@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.WindowsSDK.10.0.20348
+PackageVersion: 10.0.20348.3330
+MinimumOSVersion: 10.0.0.0
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Silent: /q
+  SilentWithProgress: /q
+UpgradeBehavior: uninstallPrevious
+ProductCode: '{63ca8fb0-603f-4442-aa8b-48659a9338f5}'
+ReleaseDate: 2025-08-16
+AppsAndFeaturesEntries:
+- DisplayName: Windows Software Development Kit - Windows 10.0.20348.3330
+  DisplayVersion: 10.1.20348.3330
+  ProductCode: '{21FE1200-3810-4018-BD15-9E876ACC4E9B}'
+  UpgradeCode: '{F93B45F3-A547-5C1B-0A6F-594B21D1B4DC}'
+  InstallerType: burn
+- ProductCode: '{949C0535-171C-480F-9CF4-D25C9E60FE88}'
+  InstallerType: msi
+- ProductCode: '{BAAF5851-0759-422D-A1E9-90061B597188}'
+  InstallerType: msi
+- ProductCode: '{F370A0F7-D616-42A9-97B9-4517B72CF58B}'
+  InstallerType: msi
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.microsoft.com/download/c907f0cb-0e3f-4c91-96a5-1a889a6bb01b/windowssdk/winsdksetup.exe
+  InstallerSha256: 3306BC7FD14308AA77BD1FF6430FCBBA1A958C097BC29B0000952D40D141AB7C
+ManifestType: installer
+ManifestVersion: 1.28.0
