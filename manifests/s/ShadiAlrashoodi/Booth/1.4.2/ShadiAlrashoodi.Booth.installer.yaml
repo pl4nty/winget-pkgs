@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ShadiAlrashoodi.Booth
+PackageVersion: 1.4.2
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{87DFEF29-7B44-4A76-8F33-43BA1EF8F04D}_is1'
+ReleaseDate: 2026-11-10
+AppsAndFeaturesEntries:
+- ProductCode: '{87DFEF29-7B44-4A76-8F33-43BA1EF8F04D}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Booth'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Shadi-Alrashoodi/booth/releases/download/v1.4.2/booth-1.4.2-setup.exe
+  InstallerSha256: 26C0D27327D9E5E2708D5258BBF44D8F1D7DE6BC904E6501458D5AE8FA6403B9
+ManifestType: installer
+ManifestVersion: 1.28.0

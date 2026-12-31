@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ShadiAlrashoodi.Booth
+PackageVersion: 1.4.2
+PackageLocale: en-US
+Publisher: Shadi Alrashoodi
+PublisherUrl: https://github.com/Shadi-Alrashoodi
+PublisherSupportUrl: https://github.com/Shadi-Alrashoodi/booth/issues
+Author: Shadi Alrashoodi
+PackageName: Booth
+PackageUrl: https://github.com/Shadi-Alrashoodi/booth
+License: MIT or Apache-2.0
+LicenseUrl: https://github.com/Shadi-Alrashoodi/booth/blob/v1.0.0/README.md#license
+Copyright: Copyright (c) 2026 Shadi Alrashoodi
+ShortDescription: Voice, text chat and screen sharing for a few friends, hosted on one of their PCs.
+Description: |-
+  Voice, text chat and screen sharing for a few friends on Windows, built for the lowest delay.
+  One friend hosts on their own PC, the others join with an invite code, and packets go straight between each friend's PC and the host's over UDP, encrypted after a Noise handshake. The host decrypts and forwards what the room sends. No accounts and no server in the middle.
+  Voice uses 5 ms Opus frames. Screen sharing captures with Desktop Duplication and encodes on the GPU, up to 1440p at 120 fps, H.264 or HEVC; on Intel graphics it encodes in software for now, H.264 up to 1080p at 60 fps. Ping, jitter and loss stay on screen.
+  It installs for the current user without an administrator prompt. On first start it asks once for administrator rights to add its firewall rule. It is not code signed, so Smart App Control on Windows 11 blocks it.
+Moniker: booth
+Tags:
+- gaming
+- low-latency
+- peer-to-peer
+- screen-sharing
+- self-hosted
+- text-chat
+- voice-chat
+ReleaseNotes: |-
+  New in 1.4.2: Settings opens inside a room, from the gear button at the top of the room. Your microphone, speakers and other voice settings, the hotkeys and the sound cues change as soon as you press Save, and the settings that wait for the next room say so. Sound cues are new too: short sounds when a friend joins or leaves, when you mute or deafen, when your connection or a friend's drops or comes back, and when a friend's share starts or stops. They play only on your PC, also while Booth is minimized. They are on by default. Play sound cues under Sound cues in Settings turns them all off, and there is a cue volume and a switch for each kind. This release also fixes some smaller problems. Watching a share no longer ends when a game on your PC leaves too little video memory for the sharer's pointer or for a copy of the picture. While a share can go out in 4K, a monitor that changes to a 4K mode where HEVC cannot be used now goes on at up to 1440p, as a window share already did. If HEVC fails to start for a moment at a smaller size, for example while another program holds the graphics card's encoder, a share now tries it again when it goes back to a larger size. If your outside address changes while you host and your router then does not answer, Booth no longer says by mistake that there is another router between you and the internet. A room that fails to start now lets go of its network port, so the next room can use it. After you host or join a known host, Ctrl+Z under Join a room can no longer bring back an invite you left there, as it already could not after you joined with it. After you leave a room, Ctrl+Z in the next one can no longer bring back a code a friend sent back. In the stats panel, a long name in a Voice loss line is shortened in the middle, so the numbers after it always show. Lines that send you to Windows' own sound or privacy settings now say Windows Settings, so they are not mixed up with Booth's Settings. 1.4.1 and 1.4.2 work together in one room.
+  Run booth-1.4.2-setup.exe, or unzip booth-1.4.2-windows-x64.zip and run booth.exe. It needs Windows 10 version 2004 or later, or Windows 11, 64-bit, with a DirectX 12 graphics driver. The exe is not code signed yet, so SmartScreen warns once (More info, then Run anyway), and Smart App Control on Windows 11 blocks it.
+  To check a download: latest.txt holds the SHA-256 of both files and is signed with minisign. Put minisign.exe, latest.txt, latest.txt.minisig and your download in one folder and run there in PowerShell:
+  .\minisign -Vm latest.txt -P RWRGAGxPnSU2yismU1Cuan+osuxNCa8kqHZW8JobYrUoz+Y0Zwh7e6Ty
+  (Get-FileHash booth-1.4.2-setup.exe).Hash -eq '26c0d27327d9e5e2708d5258bbf44d8f1d7de6bc904e6501458d5ae8fa6403b9'
+  (Get-FileHash booth-1.4.2-windows-x64.zip).Hash -eq '6996708e5efcddfbc619d5208f7e88b5fe1a0eaf54ce6f35b5d6d919348fcdcf'
+  The first line must say the signature is verified, and the line for your file must print True. The two hashes are the ones in latest.txt.
+ReleaseNotesUrl: https://github.com/Shadi-Alrashoodi/booth/releases/tag/v1.4.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
