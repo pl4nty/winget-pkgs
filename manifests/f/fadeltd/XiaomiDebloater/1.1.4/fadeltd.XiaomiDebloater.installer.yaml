@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: fadeltd.XiaomiDebloater
+PackageVersion: 1.1.4
+InstallerType: portable
+Commands:
+- xiaomi-debloater
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Google.PlatformTools
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/fadeltd/xiaomi-debloater/releases/download/v1.1.4/xiaomi-debloater-v1.1.4-windows-amd64.exe
+  InstallerSha256: 5CF700B7AFACF0437019C21C1BFA1CE0DE5C15A2680324B31776EAD42F7C7AEC
+- Architecture: arm64
+  InstallerUrl: https://github.com/fadeltd/xiaomi-debloater/releases/download/v1.1.4/xiaomi-debloater-v1.1.4-windows-arm64.exe
+  InstallerSha256: 09CD5DC4D9A08DE979307E7B2147FE4B73D05FCA4A56437CA91A45F986A5BC89
+ManifestType: installer
+ManifestVersion: 1.28.0
