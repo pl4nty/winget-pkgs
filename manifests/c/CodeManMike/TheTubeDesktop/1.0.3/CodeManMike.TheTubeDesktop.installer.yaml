@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CodeManMike.TheTubeDesktop
+PackageVersion: 1.0.3
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: 22c2558a-09a2-5681-84b9-a9ecb3812442
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- ProductCode: 22c2558a-09a2-5681-84b9-a9ecb3812442
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/CodeManMike/the-tube-desktop/releases/download/v1.0.3/TheTubeDesktop-Setup-1.0.3.exe
+  InstallerSha256: 4F0392EC129713F9ABE04043F08A30B934DBED522154A2CD19D2EE1E1C89C632
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\The Tube Desktop'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/CodeManMike/the-tube-desktop/releases/download/v1.0.3/TheTubeDesktop-Setup-1.0.3.exe
+  InstallerSha256: 4F0392EC129713F9ABE04043F08A30B934DBED522154A2CD19D2EE1E1C89C632
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
