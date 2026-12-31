@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DonislawDev.NaughtyKeyboard.CLI
+PackageVersion: 0.7.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: nkb.exe
+Commands:
+- nkb
+ReleaseDate: 2026-12-23
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/donislawdev/Naughty-Keyboard/releases/download/v0.7.0/nkb_0.7.0_windows_amd64.zip
+  InstallerSha256: 8DCD0DCA83150F80DD792DCBAE64549EF659EED2DAD4C4BA9405715E1D5B5E89
+ManifestType: installer
+ManifestVersion: 1.28.0
