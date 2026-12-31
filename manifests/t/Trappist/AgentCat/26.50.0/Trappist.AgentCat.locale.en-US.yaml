@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Trappist.AgentCat
+PackageVersion: 26.50.0
+PackageLocale: en-US
+Publisher: trappist
+PublisherUrl: https://agentcat.app/
+PublisherSupportUrl: https://github.com/yong076/agent-cat-releases/issues
+PackageName: Agent Cat
+PackageUrl: https://agentcat.app/
+License: Proprietary
+Copyright: Copyright (c) trappist
+ShortDescription: Tray companion that shows how much Claude Code, Codex, Gemini CLI and other AI coding agent quota you have left, per account.
+Description: |-
+  Agent Cat is a free Windows tray app for developers who run AI coding agents.
+  It shows, per account, how much quota is left and when it resets for Claude Code,
+  Codex, Gemini CLI, Antigravity, GitHub Copilot, Grok, Kimi and more, with a
+  7-day token chart, a dashboard for usage, limits, history and projects, and an
+  optional always-on-top strip with rotating per-account quota.
+  Usage is read locally by a source-available connector; prompts, responses and
+  source code are never collected.
+Moniker: agentcat
+Tags:
+- ai
+- claude-code
+- codex
+- coding-agent
+- developer-tools
+- quota
+- rate-limit
+- token-usage
+- tray
+- usage
+ReleaseNotes: |-
+  Agent Cat 26.50.0.
+  Features
+  - Launches the 2026 Year in Paws album across every menu bar popover theme, featuring an annual token receipt, provider/model/project/weekday breakdowns, award stamps, opt-in cohort percentile comparison, and privacy-safe 4:5 share cards and vertical soundtrack MP4 export across English, Korean, Japanese, and Simplified Chinese (TRA-4843, TRA-4845).
+  SHA256: 5d05a177675988f110f32af68982289a677dd1da80f93a218696d1407eb33285
+  This build is Developer ID signed, notarized, and stapled for Gatekeeper.
+ReleaseNotesUrl: https://github.com/yong076/agent-cat-releases/releases/tag/v26.50.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
