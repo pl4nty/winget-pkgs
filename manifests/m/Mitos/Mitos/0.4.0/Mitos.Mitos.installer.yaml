@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mitos.Mitos
+PackageVersion: 0.4.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-28
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: mitos-v0.4.0-x86_64-windows\ms.exe
+    PortableCommandAlias: ms
+  InstallerUrl: https://github.com/mitos-editor/mitos/releases/download/v0.4.0/mitos-v0.4.0-x86_64-windows.zip
+  InstallerSha256: BAC7AA144D812E4A57394DC674BC6CBE93FA684017ECD3A864AB08BBBF26E980
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: mitos-v0.4.0-aarch64-windows\ms.exe
+    PortableCommandAlias: ms
+  InstallerUrl: https://github.com/mitos-editor/mitos/releases/download/v0.4.0/mitos-v0.4.0-aarch64-windows.zip
+  InstallerSha256: 8BED387C92B10CF93CC94275BA735717DADBE621C70666B85FD42CBB788EAD2C
+ManifestType: installer
+ManifestVersion: 1.28.0
