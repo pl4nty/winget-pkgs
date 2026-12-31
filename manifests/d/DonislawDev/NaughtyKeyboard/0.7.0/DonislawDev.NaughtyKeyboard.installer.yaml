@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DonislawDev.NaughtyKeyboard
+PackageVersion: 0.7.0
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/donislawdev/Naughty-Keyboard/releases/download/v0.7.0/nkb-setup_0.7.0_windows_amd64.msi
+  InstallerSha256: 09D57D2D141062D58951396C605D180BA8241F0E8ED8BD543162A77624A2701D
+  Commands:
+  - nkb
+  - nkb-gui
+  ProductCode: '{4380D4A6-FEE1-4771-998E-45C9CCCC839E}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{4380D4A6-FEE1-4771-998E-45C9CCCC839E}'
+    UpgradeCode: '{C64D1A47-17D7-43FE-BF82-76CC3DBA4981}'
+  ElevationRequirement: elevatesSelf
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Naughty Keyboard'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: nkb-gui.exe
+  InstallerUrl: https://github.com/donislawdev/Naughty-Keyboard/releases/download/v0.7.0/nkb-gui_0.7.0_windows_amd64.zip
+  InstallerSha256: A432FD3A817273839C607F726BE6892D6D77E00A8040F6504DB0CF730EEBF6B7
+  Commands:
+  - nkb-gui
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0
