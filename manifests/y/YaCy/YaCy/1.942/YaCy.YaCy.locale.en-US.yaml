@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: YaCy.YaCy
+PackageVersion: '1.942'
+PackageLocale: en-US
+Publisher: Michael Christen
+PackageName: YaCy
+PackageUrl: https://yacy.net/
+License: GNU GPL v2
+LicenseUrl: https://github.com/yacy/yacy_search_server/blob/master/gpl.txt
+ShortDescription: YaCy is a distributed Web Search Engine, based on a peer-to-peer network.
+Moniker: yacy
+Tags:
+- yacy
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
