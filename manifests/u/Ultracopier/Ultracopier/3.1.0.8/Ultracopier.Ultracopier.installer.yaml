@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ultracopier.Ultracopier
+PackageVersion: 3.1.0.8
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Ultracopier
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- ProductCode: Ultracopier
+ElevationRequirement: elevationRequired
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ultracopier.herman-brule.com/files/3.1.0.8/ultracopier-windows-x86-3.1.0.8-setup.exe
+  InstallerSha256: 3CAD33B756FC134A5B41057E0221FC5C05DFFEF42846E112EC6F60D4C5DEAC0F
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Ultracopier'
+- Architecture: x64
+  InstallerUrl: https://ultracopier.herman-brule.com/files/3.1.0.8/ultracopier-windows-x86_64-3.1.0.8-setup.exe
+  InstallerSha256: B54349CF87506CBA33EFD038A88BC5F947624487090A099AB8CEA8253EFC2E93
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Ultracopier'
+ManifestType: installer
+ManifestVersion: 1.28.0
