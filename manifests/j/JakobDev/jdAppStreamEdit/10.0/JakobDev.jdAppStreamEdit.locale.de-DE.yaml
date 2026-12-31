@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: JakobDev.jdAppStreamEdit
+PackageVersion: '10.0'
+PackageLocale: de-DE
+Publisher: JakobDev
+Author: JakobDev
+PackageUrl: https://jakobdev.codeberg.page/work/app/jdAppStreamEdit
+ShortDescription: jdAppStreamEdit (zuvor bekannt als jdAppdataEdit) bietet eine einfache Möglichkeit zum erstellen und bearbeiten von AppStream (.appdata.xml oder ."metainfo.xml) Dateien
+ManifestType: locale
+ManifestVersion: 1.28.0
