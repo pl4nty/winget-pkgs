@@ -1,0 +1,75 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lollapalooza.usage
+PackageVersion: 0.37.2
+PackageLocale: en-US
+Publisher: lollapalooza
+PublisherUrl: https://github.com/aqua5230
+PublisherSupportUrl: https://github.com/aqua5230/usage/issues
+PackageName: usage
+PackageUrl: https://github.com/aqua5230/usage
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/aqua5230/usage/blob/main/LICENSE
+Copyright: Copyright (c) 2026 lollapalooza (https://github.com/aqua5230)
+ShortDescription: System tray app that pins Claude Code, Codex, and Antigravity quota to the screen
+Moniker: usage
+Tags:
+- antigravity
+- claude
+- claude-code
+- codex
+- quota
+- system-tray
+- usage
+ReleaseNotes: |-
+  Added
+  - The Windows 95 panel hides a game of Minesweeper. Click the folder icon to the left of Project Usage to open it, and ✕ at the top right to close it. Your quota stays in view while you play.
+  - Plush Pals gets two more hidden pals: Nemu and Tang Jiao. They unlock on February 23 and March 2, 2027. You will see what they look like then.
+
+  Changed
+  - The "Share today's usage" picture is now a felt meadow. Today's numbers sit on a signboard with a plush pal below it, and the per-service list is larger.
+  - The Sketchbook share picture in the HTML report looks hand-made. It has handwritten lettering in English, Traditional Chinese and Japanese and a hand-coloured grid, and the streak line stays clear of the taped frame.
+  - The Antigravity CLI status line now uses the CLI's own data to tell which quota the current model draws from. It used to guess from the model name. This needs Antigravity CLI 1.6.5 or later; with older versions usage still guesses.
+
+  Fixed
+  - Fix past Gemini Flash costs going up after the price increase. Google doubles the price on January 1, 2027. Usage before that date is still counted at the old price.
+  - Fix older conversations sometimes disappearing from the HTML report. This could happen if you opened the report while usage was saving in the background.
+  - Fix the red /clear warning appearing too early when two Claude Code windows are open.
+  - Fix usage status still showing the previous account's quota after you switch Claude accounts. This is the terminal command for checking your quota.
+  - Fix the wrong language in the progress loaded into a new Claude Code conversation. It now uses the language you chose in the usage menu.
+  - Fix Beginner Mode's term history sometimes breaking when several Claude Code conversations are open. Your existing terms move over automatically.
+  - Fix a wait of up to 45 seconds for scores after you switch leagues in Basketball Night or Soccer Night. It happened if you closed the panel right away and opened it again.
+  - Fix empty cards appearing on Windows after you hide a card. They were for tools you do not have, such as Grok or Muse.
+  Small fixes:
+  - Fix the HTML report shrinking to one day when you clear the end date.
+  - Fix the red ! on a worried Plush Pal covering the card title.
+  - Fix usage status still showing the old number after a Muse or Antigravity quota resets.
+
+  繁體中文
+
+  新增
+  - 視窗 95 面板藏了踩地雷。 點「專案用量」左邊的資料夾圖示就會打開，按右上角的 ✕ 關掉。玩的時候，額度還是看得到。
+  - 毛氈夥伴多了兩隻隱藏角色：「眠泡」和「糖角」。 分別在 2027 年 2 月 23 日和 3 月 2 日解鎖，樣子到時候才揭曉。
+
+  變更
+  - 「分享今天的用量」的圖換成毛氈草地場景。 今天的數字寫在看板上，毛氈夥伴站在下面，各服務的用量也改用比較大的字。
+  - HTML 報告的「手繪筆記」分享圖更像手寫手畫。 繁中、英文、日文改用手寫字，格子像手塗的。連續天數那行字也往上移，不會再壓到膠帶框。
+  - Antigravity CLI 的狀態列，改用 CLI 提供的資料判斷目前模型用的是哪一份額度。 以前是看模型名字猜的。需要 Antigravity CLI 1.6.5 以上，更舊的版本仍然用猜的。
+
+  修正
+  - 修正 Gemini Flash 漲價後，以前的花費也跟著變多。 Google 從 2027 年 1 月 1 日起把價格調成兩倍。這天以前的用量，仍然照舊價格算。
+  - 修正 HTML 報告裡較舊的對話紀錄可能消失。 打開報告時，如果 usage 剛好在背景存檔，就可能發生。
+  - 修正同時開兩個 Claude Code 視窗時，狀態列太早出現紅色的 /clear 提醒。
+  - 修正換了 Claude 帳號後，usage status 仍顯示前一個帳號的額度。 這是在終端機查額度的指令。
+  - 修正 Claude Code 開新對話時，自動帶入的上次進度用錯語言。 現在會用你在 usage 選單選的語言。
+  - 修正同時開好幾個 Claude Code 對話時，新手模式的名詞紀錄可能壞掉。 原本的紀錄會自動搬到新版。
+  - 修正籃球主場和足球主場換聯盟後，比分可能要等 45 秒才出現。 換完聯盟馬上關掉面板，再打開時就可能遇到。
+  - 修正在 Windows 隱藏一張卡片後，多出幾張空白卡片。 那些是你沒安裝的工具，例如 Grok 或 Muse。
+  小修正：
+  - 修正 HTML 報告清掉結束日期後，只顯示一天的資料。
+  - 修正毛氈夥伴擔心時，頭上的紅色驚嘆號擋住卡片標題。
+  - 修正 Muse 和 Antigravity 的額度重置後，usage status 還顯示重置前的數字。
+ReleaseNotesUrl: https://github.com/aqua5230/usage/releases/tag/v0.37.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
