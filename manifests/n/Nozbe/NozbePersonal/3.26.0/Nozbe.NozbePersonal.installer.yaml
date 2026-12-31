@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nozbe.NozbePersonal
+PackageVersion: 3.26.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 74960ee0-e8d2-5963-b927-5dc66c4cc8e8
+ReleaseDate: 2025-02-19
+AppsAndFeaturesEntries:
+- DisplayName: Nozbe Classic 3.26.0
+  ProductCode: 74960ee0-e8d2-5963-b927-5dc66c4cc8e8
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Nozbe Classic'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://files2.nozbe.com/326/NozbeClassicSetup-3.26.0.exe
+  InstallerSha256: 7C5D56B4BB1F44CD86D61F795C1880AA489DCBC20E18DF08584EA70A215C54D9
+ManifestType: installer
+ManifestVersion: 1.28.0
