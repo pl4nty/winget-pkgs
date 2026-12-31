@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: smolmachines.smolvm
+PackageVersion: 1.47.1
+PackageLocale: en-US
+Publisher: smol machines
+PublisherUrl: https://smolmachines.com/
+PublisherSupportUrl: https://github.com/smol-machines/smolvm/issues
+PackageName: smolvm
+PackageUrl: https://github.com/smol-machines/smolvm
+License: Apache-2.0
+LicenseUrl: https://github.com/smol-machines/smolvm/blob/main/LICENSE
+ShortDescription: Build and run portable, self-contained virtual machines.
+Description: OCI-native microVM runtime. Build and run portable, self-contained virtual machines, for embedding in your software, portable dev environments and local sandboxing. On Windows it needs the Windows Hypervisor Platform feature.
+Tags:
+- microvm
+- oci
+- sandbox
+- virtual-machine
+- virtualization
+ReleaseNotes: |-
+  What's Changed
+  - Record the oldest engine that can continue a saved machine by @BinSquare in #2953
+  - Account for shared objects and pins during checkpoint eviction by @Gavin-Meng in #2923
+  - Pin the current musl for the crun build by @BinSquare in #2955
+  - chore(nix): bump flake to 1.47.0 by @github-actions[bot] in #2956
+  - Save GPU memory for programs linked at a fixed address by @BinSquare in #2959
+  - Build and boot the bundles before a release can be tagged by @BinSquare in #2952
+  - End a machine cleanly while a GPU process is still running by @BinSquare in #2958
+  - Save and restore GPU memory in machine pause and resume by @BinSquare in #2960
+ReleaseNotesUrl: https://github.com/smol-machines/smolvm/releases/tag/v1.47.1
+InstallationNotes: smolvm needs the Windows Hypervisor Platform feature. Enable it from an elevated prompt with dism /online /enable-feature /featurename:HypervisorPlatform /all
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
