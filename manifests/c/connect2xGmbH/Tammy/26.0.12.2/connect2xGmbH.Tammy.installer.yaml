@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: connect2xGmbH.Tammy
+PackageVersion: 26.0.12.2
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: de.connect2x.tammy_7vt843zehg8m0
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-12-16
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\de.connect2x.tammy_26.0.12.2_x64__7vt843zehg8m0'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gitlab.com/api/v4/projects/61851918/packages/generic/Tammy-Windows-x64.msix/26.12.2/Tammy-Windows-x64-26.12.2.msix
+  InstallerSha256: 32F1E267BCBCF2B27B278C604B91F6F2965C55FC4A30DDDA74AFB74D4E17D6FD
+  SignatureSha256: 7270D2A94EA0E9035EDB546CB64699C88BE3FFB0458C92F3F4CFF94105E9FFF3
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: connect2xGmbH.Tammy
+PackageVersion: 26.0.12.2
+PackageLocale: en-US
+Publisher: connect2x GmbH
+PackageName: Tammy
+License: GNU
+ShortDescription: A fast and secure Matrix messenger.
+ReleaseNotesUrl: https://gitlab.com/connect2x/tammy/-/releases/v26.12.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
