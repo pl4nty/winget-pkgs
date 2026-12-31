@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DMXTotalControl.DMXTotalControl
+PackageVersion: 1.2.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- qxw
+ProductCode: '{187E321B-DC21-4607-94ED-DBEF900097DB}_is1'
+ReleaseDate: 2026-12-06
+AppsAndFeaturesEntries:
+- ProductCode: '{187E321B-DC21-4607-94ED-DBEF900097DB}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/joseramos1999/DMXTotalControl/releases/download/v1.2.0/DMXTotalControl-Setup-1.2.0.exe
+  InstallerSha256: CD4C346BD482243F77440B98C0277CAF1EF78D201E8069D1AD64B03202D8D8C1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\DMXTotalControl'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/joseramos1999/DMXTotalControl/releases/download/v1.2.0/DMXTotalControl-Setup-1.2.0.exe
+  InstallerSha256: CD4C346BD482243F77440B98C0277CAF1EF78D201E8069D1AD64B03202D8D8C1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\DMXTotalControl'
+ManifestType: installer
+ManifestVersion: 1.28.0
