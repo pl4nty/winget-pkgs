@@ -1,9 +1,9 @@
-# Created using wingetcreate 1.9.4.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: KurtZimmermann.HDCleaner
-PackageVersion: "2.091"
-PackageLocale: en-us
+PackageVersion: '2.096'
+PackageLocale: en-US
 Publisher: Kurt Zimmermann
 PublisherUrl: https://kurtzimmermann.com/index_e.html
 PublisherSupportUrl: https://kurtzimmermann.com/helphd_en.html
@@ -22,5 +22,6 @@ Tags:
 - hdcleaner
 - registry
 - ssd
+ReleaseNotesUrl: https://kurtzimmermann.com/downhd_en.html
 ManifestType: defaultLocale
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
