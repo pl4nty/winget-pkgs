@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Parpa.Parpa
+PackageVersion: 1.0.9
+PackageLocale: en-US
+Publisher: Parpa
+PublisherUrl: https://github.com/Xzorez/Parpa
+PublisherSupportUrl: https://github.com/Xzorez/Parpa/issues
+PrivacyUrl: https://github.com/Xzorez/Parpa/blob/main/PRIVACY.md
+PackageName: Parpa
+PackageUrl: https://github.com/Xzorez/Parpa
+License: MIT
+LicenseUrl: https://github.com/Xzorez/Parpa/blob/main/LICENSE
+ShortDescription: A notch for Windows that shows music, notifications, files and notes at the top of the screen.
+Description: Parpa adds an island at the top of the screen that opens when you hover it. Music from any app, notifications with quick actions, volume and battery indicators, clipboard history, a file shelf, tasks and notes. Everything stays on your PC.
+Moniker: parpa
+Tags:
+- clipboard
+- dynamic-island
+- music
+- notch
+- notifications
+- productivity
+ReleaseNotes: |-
+  Novedades
+  - Portapapeles más rápido de limpiar. Clic en una entrada para copiarla (la fila se ilumina y pone Copiado) y clic derecho para borrarla: se desliza fuera y la lista se cierra sola.
+  - Ojos de la mascota arreglados. Los ojos contentos ya son dos «^» limpios en vez de puntos sueltos, y la mascota cambia de expresión con suavidad: al parpadear, mirar, alegrarse o dormirse (en gris, poco a poco).
+  - Animaciones más fluidas. El notch se recoge sin rebote al cerrarse, el contenido se funde mejor y, al cambiar de ventana, la nueva entra desde su lado.
+  - Detalles en el temporizador. Las cifras caen como en un marcador y, mientras suena la alarma, el bloque late a su ritmo.
+  Si ya tienes la 1.0.4 o posterior, actualiza desde Ajustes › Sistema › Actualizaciones. Los instaladores aún no están firmados: si Windows avisa de «editor desconocido», pulsa Más información › Ejecutar de todas formas.
+
+  What's new
+  - Faster clipboard cleanup. Click an entry to copy it (the row lights up and says Copied) and right-click to delete it: it slides away and the list closes the gap.
+  - Mascot eyes fixed. Happy eyes are now two clean "^" instead of loose dots, and the mascot changes expression smoothly when it blinks, looks around, cheers up or falls asleep (fading to grey).
+  - Smoother animations. The notch tucks away without a bounce when it closes, content fades more cleanly, and switching windows slides the new one in from its side.
+  - Timer touches. Digits drop in like a scoreboard, and the block pulses in time with the alarm while it rings.
+  If you have 1.0.4 or later, update from Settings › System › Updates. The installers aren't signed yet: if Windows warns about an "unknown publisher", click More info › Run anyway.
+ReleaseNotesUrl: https://github.com/Xzorez/Parpa/releases/tag/v1.0.9
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
