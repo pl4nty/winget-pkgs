@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DiscoverWorthy.Scratchpad
+PackageVersion: 0.2.30
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: DiscoverWorthy Scratchpad
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- ProductCode: DiscoverWorthy Scratchpad
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\DiscoverWorthy Scratchpad'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.discoverworthy.com/scratchpad/DiscoverWorthy-Scratchpad-Setup-0.2.30.exe
+  InstallerSha256: A6E89F391E6BA2A9B3D6EE88A6C59B32591DE4BB327F1A45A114AACEB46EB295
+ManifestType: installer
+ManifestVersion: 1.28.0

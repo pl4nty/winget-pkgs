@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DiscoverWorthy.Scratchpad
+PackageVersion: 0.2.30
+PackageLocale: en-US
+Publisher: Discover Worthy Pty Ltd
+PublisherUrl: https://discoverworthy.com/
+PublisherSupportUrl: https://discoverworthy.com/scratchpad
+PackageName: DiscoverWorthy Scratchpad
+PackageUrl: https://discoverworthy.com/scratchpad
+License: Proprietary
+Copyright: Copyright (c) 2026 Discover Worthy Pty Ltd
+ShortDescription: Quiet meeting capture and a fast daily notebook. Notes are transcribed on your device and flow into your DiscoverWorthy workspace as contacts, tasks, and quotes.
+Moniker: scratchpad
+Tags:
+- meetings
+- notebook
+- notes
+- notetaker
+- productivity
+- transcription
+ReleaseNotes: |-
+  - “Send to DiscoverWorthy” lights up when there’s something to send. It stays grey until
+  the note is filed under an organisation or its contacts and to-dos have been found, so it’s
+  easy to spot when it’s time. You can still click it any time.
+ReleaseNotesUrl: https://discoverworthy.com/scratchpad
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
