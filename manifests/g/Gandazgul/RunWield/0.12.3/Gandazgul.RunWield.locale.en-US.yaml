@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Gandazgul.RunWield
+PackageVersion: 0.12.3
+PackageLocale: en-US
+Publisher: Gandazgul
+PublisherUrl: https://github.com/gandazgul
+PublisherSupportUrl: https://github.com/gandazgul/runwield/issues
+PrivacyUrl: https://runwield.dev/privacy/
+PackageName: RunWield
+PackageUrl: https://github.com/gandazgul/runwield
+License: Free Use License
+LicenseUrl: https://github.com/gandazgul/runwield/blob/v0.11.6/LICENSE
+ShortDescription: Plan-first AI coding harness.
+Description: RunWield is a local, plan-first AI coding harness for software projects.
+Tags:
+- ai
+- cli
+- coding-agent
+- runwield
+ReleaseNotes: |-
+  ⚠️Breaking⚠️
+  Project commands now require confirmation when run from your home folder, a filesystem root, or a recognized system folder. For non-interactive use in one of these folders, put --allow-system-directory before the command: wld --allow-system-directory <command>. Normal project folders do not need this option.
+
+  What's New
+  - Answer Plan Questions directly in browser Plan review, with yes/no, text, and multiple-choice controls.
+  - Get a warning before you start project work in a home or system folder, in both the CLI and Workspace.
+  - The terminal no longer checks your clipboard while idle. Press Ctrl+V to paste an image; if none is available, RunWield shows a clear notice.
+  - Resume child planning after an Epic branch history rewrite while preserving compatible saved planning edits.
+
+  Detailed Changelog
+
+  New Features
+  - Browser Plan review shows questions beside the relevant content and includes your answers in the review decision.
+  - CLI startup and Workspace Project linking or relinking ask for consent before using home or system folders.
+
+  Bug Fixes and Improvements
+  - Plan Review opens in Wide mode unless you saved another width. Front matter is hidden until you show it, and document actions sit above the title on phones.
+  - Workspace Project actions show request failures and restore controls so you can retry.
+  - Windows Project registration and relinking keep directory identity consistent so the Dashboard can load registered Projects.
+  - Code Review file access uses stronger checks to prevent reads outside the selected project.
+  - Child planning recovers from rewritten Epic history and stops with a clear message when saved edits conflict.
+  - Terminal image paste no longer runs background clipboard checks or updates a closed Session after a paste finishes.
+  - Saved work with staged file deletions or renames no longer fails because a removed path cannot be staged again.
+
+  Breaking Changes
+  - Non-interactive project commands in home or system folders now require the leading --allow-system-directory acknowledgement.
+ReleaseNotesUrl: https://github.com/RunWield/runwield/releases/tag/v0.12.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
