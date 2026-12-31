@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: shirowanisan.COEIROINK
+PackageVersion: 2.15.1
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: COEIROINK_WIN_CPU_v.2.15.1\COEIROINK_WIN_CPU_v.2.15.1.exe
+UpgradeBehavior: install
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.dropbox.com/scl/fi/l4raigyjs452vath1kyf4/COEIROINK_WIN_CPU_v.2.15.1.zip?rlkey=zf6hw2g1znlt8ew7ftguk6fyf&st=9rv4pmns&dl=1
+  InstallerSha256: 0FF6C5E1E39357118233B1F9E6E6224D6FCB6A9710408C87D21DF9F3319721DD
+ManifestType: installer
+ManifestVersion: 1.28.0
