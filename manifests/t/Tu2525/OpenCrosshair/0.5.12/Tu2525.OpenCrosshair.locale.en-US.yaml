@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Tu2525.OpenCrosshair
+PackageVersion: 0.5.12
+PackageLocale: en-US
+Publisher: Tu2525
+PublisherUrl: https://github.com/Tu2525/OpenCrosshair
+PublisherSupportUrl: https://github.com/Tu2525/OpenCrosshair/issues
+PackageName: OpenCrosshair
+PackageUrl: https://github.com/Tu2525/OpenCrosshair
+License: MIT
+LicenseUrl: https://github.com/Tu2525/OpenCrosshair/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Tu2525
+ShortDescription: Lightweight crosshair overlay for Windows games.
+Description: A small app that draws a click-through crosshair over games. Each game can have its own preset. Crosshairs can be lines, a pixel canvas up to 64x64, or your own images. It does not inject into games or hook them.
+Tags:
+- crosshair
+- fps
+- gaming
+- overlay
+ReleaseNotes: |-
+  What's Changed
+  - Centre odd-sized crosshairs on the true screen centre by @Tu2525 in #7
+ReleaseNotesUrl: https://github.com/Tu2525/OpenCrosshair/releases/tag/v0.5.12
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
