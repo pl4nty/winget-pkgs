@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: deepvibe-eu.DeepVibe
+PackageVersion: 1.1.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 1889225b-384a-58b4-9972-9286d7f0309b
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- Publisher: DeepVibe (RheaOS)
+  ProductCode: 1889225b-384a-58b4-9972-9286d7f0309b
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\DeepVibe'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/deepvibe-eu/DeepVibe/releases/download/v1.1.0/DeepVibe-1.1.0-win-x64.exe
+  InstallerSha256: EB8E4CDBC8B69B805774A3150A39B16D84E0A59F9C43E8DB513A0042849D158C
+ManifestType: installer
+ManifestVersion: 1.28.0
