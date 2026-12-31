@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DiskMop.DiskMop
+PackageVersion: 1.1.40
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: b5a75c97-fc0b-5986-8d73-93a888a90b91
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: b5a75c97-fc0b-5986-8d73-93a888a90b91
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\diskmop'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/mhrgndz/diskmop-releases/releases/download/v1.1.40/DiskMop-Setup-x86-1.1.40.exe
+  InstallerSha256: B83850740D73CB81BEE4B31F9F1575578654B190D11A333E7F4BBC53E54B9089
+- Architecture: x64
+  InstallerUrl: https://github.com/mhrgndz/diskmop-releases/releases/download/v1.1.40/DiskMop-Setup-1.1.40.exe
+  InstallerSha256: C6ECDA3689A1DB8DDD9F68443868C9C1475E9F1DA29D3EEE9DF6FF1803752DF6
+ManifestType: installer
+ManifestVersion: 1.28.0
