@@ -1,0 +1,64 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rinflow.Rinflow
+PackageVersion: 0.0.2
+PackageLocale: en-US
+Publisher: Rinflow
+PublisherUrl: https://github.com/rinflow-dev
+PublisherSupportUrl: https://github.com/rinflow-dev/rinflow-windows/issues
+PrivacyUrl: https://rinflow.com/privacy/
+PackageName: Rinflow
+PackageUrl: https://github.com/rinflow-dev/rinflow-windows
+License: MPL-2.0
+LicenseUrl: https://github.com/rinflow-dev/rinflow-windows/blob/main/LICENSE
+ShortDescription: One keyboard and mouse for your Windows PCs and Macs.
+Description: |-
+  Move the pointer past a screen edge, and it continues on the next device.
+  Devices on the same local network pair with a six-digit code, and every
+  connection is encrypted with TLS 1.3. Clipboard text, images and files can
+  follow the pointer. Works with Rinflow for macOS.
+Moniker: rinflow
+Tags:
+- clipboard
+- input-sharing
+- keyboard
+- kvm
+- macos
+- mouse
+ReleaseNotes: |-
+  Added
+  - Automatic updates: Rinflow finds a new version, downloads it in the background and checks its signature, and installs it when you choose Install and restart (Windows asks for an administrator once). Check for updates automatically turns the daily check off. Versions before this one have to install it by hand once.
+  - An install script, scripts/install.ps1: it finds out whether Windows runs on x64 or ARM64, downloads the matching setup program from the latest release, checks its SHA-256 and starts it.
+
+  Changed
+  - A steadier pointer while this PC is busy: the threads that capture and play input run ahead of ordinary work, Windows no longer treats Rinflow as a background program to slow down, and motion that piled up is played as one move instead of one by one.
+  - The log records every second in which the link lost packets or delivered input late (link_quality), to tell why a pointer stuttered.
+  - Settings, the arrangement, paired devices and this PC's device ID are kept in one file, config.json, with a backup of the previous version. The files of 0.0.1 are moved into it on the first start.
+  - Only your own devices (connected once, or placed) are remembered across restarts, not every device seen on the network.
+  - Setup lets Rinflow quit by itself before an upgrade, so connected devices see a clean disconnect.
+  - Shorter descriptions in the settings and in the add-device dialog. The encryption row shows only while the core is not running, since connections are always encrypted.
+  - The icon of the program, its shortcuts and the setup program has no plate behind it any more: the mark alone, with a white outline that keeps it visible on a dark taskbar.
+
+  Fixed
+  - The main window could close unexpectedly when a device added by address went offline.
+  - Dragging a screen in the arrangement could move another device instead, when that device has monitors of different sizes and its empty corner lay over the screen.
+  - After a drop, the arrangement no longer jumps: what was dragged stays where it was let go, also when it is this PC.
+  - While this PC drives another device, a change to the arrangement (made on either device) now applies at once: the pointer stays where it is and comes back through the new edge, instead of the old one until the next crossing.
+  - When the background service kept ending right after it started, the app restarted it endlessly. It now waits longer each time, and after the third time says so and offers Retry.
+  - Copying very large text or images could end Rinflow.
+  - Saving the arrangement could briefly stall the pointer while controlling another device.
+  - One invalid value in the settings no longer resets all the others, and a settings file that cannot be read at the moment is no longer overwritten.
+  - While controlling another device, the keyboard and mouse often came back to this PC with the notice that Windows had stopped Rinflow from taking them. Rinflow now takes them again by itself and carries on.
+  - Setup could stop at a page asking to close Connected User Experiences and Telemetry, a part of Windows that happened to be reading Rinflow's files. Setup now closes only Rinflow.
+
+  Removed
+  - The animation at the screen edge (the bump while pushing, and the ring where the pointer comes back). Crossing itself is unchanged.
+  - The Port setting. Devices find each other's port by themselves, and the Mac app never had the setting. A port already set stays in config.json.
+
+  Checksums (SHA-256)
+  ac787dd7decb84ed374582a84b4852ec9348819a5194de9fbb97fdb876ef87a4  Rinflow-Setup-0.0.2-arm64.exe
+  77cc140ea0dcab2570b929cc16f2cb39ac2c123b0d4f6587e852585790574815  Rinflow-Setup-0.0.2-x64.exe
+ReleaseNotesUrl: https://github.com/rinflow-dev/rinflow-windows/releases/tag/v0.0.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rinflow.Rinflow
+PackageVersion: 0.0.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: '{6B0E5C1A-3F4D-4E8B-9A27-5C1D2E8F4A90}_is1'
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: '{6B0E5C1A-3F4D-4E8B-9A27-5C1D2E8F4A90}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Rinflow'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rinflow-dev/rinflow-windows/releases/download/v0.0.2/Rinflow-Setup-0.0.2-x64.exe
+  InstallerSha256: 77CC140EA0DCAB2570B929CC16F2CB39AC2C123B0D4F6587E852585790574815
+- Architecture: arm64
+  InstallerUrl: https://github.com/rinflow-dev/rinflow-windows/releases/download/v0.0.2/Rinflow-Setup-0.0.2-arm64.exe
+  InstallerSha256: AC787DD7DECB84ED374582A84B4852EC9348819A5194DE9FBB97FDB876EF87A4
+ManifestType: installer
+ManifestVersion: 1.28.0
