@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LovelessCodes.StoryForge
+PackageVersion: 2.0.17
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Story Forge
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- Publisher: StoryForge
+  ProductCode: Story Forge
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Story Forge'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LovelessCodes/StoryForge/releases/download/storyforge-v2.0.17/Story.Forge_2.0.17_x64-setup.exe
+  InstallerSha256: 46AE50F9A4CDE559B9F057B45C1D51A1D1F85848BA1E144C639E813940CF5BC5
+ManifestType: installer
+ManifestVersion: 1.28.0
