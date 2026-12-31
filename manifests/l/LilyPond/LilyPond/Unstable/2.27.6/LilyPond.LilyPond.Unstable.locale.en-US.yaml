@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LilyPond.LilyPond.Unstable
+PackageVersion: 2.27.6
+PackageLocale: en-US
+Publisher: LilyPond
+PackageName: LilyPond (Unstable)
+License: GPL3
+ShortDescription: Music notation for everyone
+Moniker: lilypond-unstable
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
