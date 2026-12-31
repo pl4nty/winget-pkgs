@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OmniDICOM.OmniDICOM
+PackageVersion: 1.1.8
+PackageLocale: en-US
+Publisher: OmniDICOM
+PublisherUrl: https://omnidicom.com/
+PublisherSupportUrl: https://omnidicom.com/contact
+PrivacyUrl: https://omnidicom.com/privacy
+PackageName: OmniDICOM
+PackageUrl: https://omnidicom.com/
+License: Proprietary
+LicenseUrl: https://omnidicom.com/terms
+ShortDescription: DICOM viewer and metadata editor for research and education.
+Description: |-
+  OmniDICOM is a desktop DICOM viewer and metadata editor for research and education.
+  Features include study comparison, measurements, cine playback, MPR, MIP, 3D volume rendering, DSA subtraction, DICOM tag editing, de-identified copies (DICOM PS3.15 Basic Profile; burned-in text is not removed), PACS and DICOMweb transfer, and image, video, DICOM, NIfTI and STL export.
+  Professional adds Denoise for CT, MR and X-ray, stacked image filters and analysis tools including histograms, profiles and time-intensity curves.
+  A 14-day Professional trial starts at first launch. Trial exports have limitations; unrestricted use requires a paid licence.
+  OmniDICOM is not a medical device and is not intended for diagnosis or clinical decision-making.
+Moniker: omnidicom
+Tags:
+- dicom
+- dicom-viewer
+- medical-imaging
+- metadata-editor
+- research
+ReleaseNotes: |-
+  OmniDICOM 1.1.8 brings SuperSync: images of the same anatomy are lined up, X-rays with X-rays, CT with CT and MR with MR, so moving, zooming or scrolling one brings the others to the same place.
+  New
+  - SuperSync (F5, the former Sync button) lines up images of the same anatomy: X-rays of the same body part and view, and an earlier and a later scan of one patient, CT with CT or MR with MR.
+  - Moving, zooming or scrolling one brings the others to the same anatomy at the same size.
+  - CT scans (axial series) and MR scans are lined up in 3D. MR is lined up in any plane, between images of the same kind of contrast, and once one pair of a visit is lined up, its other sequences follow.
+  - Zoomed in, SuperSync fits the pair again around what is on screen once the view stands still, so the anatomy in the middle of the view matches more closely.
+  - Images whose files show another patient are not lined up, and the top-right corner of each panel that can be lined up says how it stands.
+  - To have the panels simply move together from where they are, as before, untick Line up the same anatomy in the SuperSync menu.
+
+  Downloads
+  - macOS: Apple silicon, macOS 13 or later (Denoise needs macOS 14 or later); signed and notarized PKG. The ZIP is used by the in-app updater.
+  - Windows: Windows 10/11 64-bit; signed setup EXE. The Microsoft Store update follows after Microsoft's review.
+  For research and education only.
+  SHA-256:
+  - OmniDICOM-1.1.8-macos-arm64.pkg: 1cc0ad3e026426ed59b9134fa1db59f824af9ecec6523d7396835df495c9b8f7
+  - OmniDICOM-1.1.8-macos-arm64.zip: 80d2f3be8d021c8526a37e5ea50c0f4d9ea7627f1b59bed8bcbfece681279aac
+  - OmniDICOM-1.1.8-windows-x64-setup.exe: 4d4688a7332edacc364e90c14ce9558a25d02a238f4de51ed1bd7c6ad72f78a7
+ReleaseNotesUrl: https://github.com/the-youngrak/omnidicom-releases/releases/tag/v1.1.8
+PurchaseUrl: https://omnidicom.com/pricing
+Documentations:
+- DocumentLabel: User manual
+  DocumentUrl: https://omnidicom.com/manual
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
