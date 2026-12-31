@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FastCopy.IPMsg
+PackageVersion: 5.9.4
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: user
+InstallerSwitches:
+  Silent: /SILENT
+  SilentWithProgress: /SILENT
+Installers:
+- Architecture: x86
+  InstallerUrl: https://raw.githubusercontent.com/FastCopyLab/IPMsgDist/ab873264ae2499cda97e2cfd751882e0ddb4e206/ipmsg5.9.4_installer.exe
+  InstallerSha256: DAD15E9E3F86D6120B3AFFC42F716934B40CB2B72400450A114628A4B98D01E8
+ManifestType: installer
+ManifestVersion: 1.28.0
