@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Axialis.IconWorkshop
+PackageVersion: 6.97.0
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /q
+  InstallLocation: /f "<INSTALLPATH>"
+ReleaseDate: 2025-11-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.axialis.com/downloads/IconWorkshop-Pro-32-bit.exe
+  InstallerSha256: DFE2C9C36FC1B8568855A1D1A0398A08B5C2CA1824433ECBB1FAE6BE048FD850
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  ProductCode: IconWorkshop
+- Architecture: x64
+  InstallerUrl: https://www.axialis.com/downloads/IconWorkshop-Pro.exe
+  InstallerSha256: 7EC5F959DD4D3A765ECC850F64CCCF7FA0ED8B7D87485737A7F35FD1DF4D8690
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  ProductCode: IconWorkshop (64-bit)
+ManifestType: installer
+ManifestVersion: 1.28.0
