@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: CEB.CEBEBankAssistant
+PackageVersion: 4.1.0.0
+PackageLocale: zh-CN
+Publisher: China Everbright Bank Co., Ltd
+Author: 中国光大银行股份有限公司
+PackageName: 光大银行网银助手
+License: 免费软件
+Copyright: Copyright (C) 2023 CEB. All rights reserved.
+CopyrightUrl: https://static.cebbank.com/site/wzgl/wzsm/
+ShortDescription: 中国光大银行网银助手
+Tags:
+- 中国光大银行
+- 光大
+- 光大银行
+- 网银
+- 银行
+ManifestType: locale
+ManifestVersion: 1.28.0
