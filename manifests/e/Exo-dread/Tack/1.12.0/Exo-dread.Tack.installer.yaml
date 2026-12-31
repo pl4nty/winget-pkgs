@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Exo-dread.Tack
+PackageVersion: 1.12.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{125AD659-8D26-4921-B390-2D4E48F99750}_is1'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: '{125AD659-8D26-4921-B390-2D4E48F99750}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Exo-dread/tack/releases/download/v1.12.0/Tack-1.12.0-setup.exe
+  InstallerSha256: 14EC036295D45D5B939E67053B9EB3352E31AA2B4EBD431B8FF4E6930962E9A4
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Tack'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Exo-dread/tack/releases/download/v1.12.0/Tack-1.12.0-setup.exe
+  InstallerSha256: 14EC036295D45D5B939E67053B9EB3352E31AA2B4EBD431B8FF4E6930962E9A4
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Tack'
+ManifestType: installer
+ManifestVersion: 1.28.0
