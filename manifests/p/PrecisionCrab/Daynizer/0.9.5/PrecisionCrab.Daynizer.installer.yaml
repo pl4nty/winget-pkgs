@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PrecisionCrab.Daynizer
+PackageVersion: 0.9.5
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: 8c20e4d9-6515-5f16-a716-68b15240566e
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: 8c20e4d9-6515-5f16-a716-68b15240566e
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\tasks-desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/precisioncrab/daynizer-desktop/releases/download/v0.9.5/Daynizer-Setup-0.9.5.exe
+  InstallerSha256: B939EF6D04855299B8587D1B83CC28E78B201ECD4BFB51F11C084D29B79035C1
+ManifestType: installer
+ManifestVersion: 1.28.0
