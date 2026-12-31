@@ -1,0 +1,69 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Builtbybel.FluentCleaner
+PackageVersion: 27.01.02
+PackageLocale: en
+Publisher: Builtbybel
+PublisherUrl: https://github.com/builtbybel
+PublisherSupportUrl: https://github.com/builtbybel/FluentCleaner/issues
+PackageName: FluentCleaner
+PackageUrl: https://github.com/builtbybel/FluentCleaner
+License: MIT
+LicenseUrl: https://github.com/builtbybel/FluentCleaner/blob/HEAD/LICENSE
+ShortDescription: A real WinUI desktop cleaner with terminal control and multi-database support.
+Moniker: fluentcleaner
+Tags:
+- built-with-winui3
+- deaktopcleaner
+- desktop-cleaner
+- fcleaner
+- fluent-cleaner
+ReleaseNotes: |-
+  Modern 27.01.02, Classic 1.27.446. Downloads at the bottom.
+  27.01.01 was supposed to be the last build of 2026. Then there was this thing I'd been quietly poking at for weeks, the community cleaners, and while (year == 2026) ship(); turned out to be a very real loop 😅 So they go out now, one day before the counter rolls over.
+
+  🎆Happy new year! May your caches rebuild themselves, your Temp stay small and your Winapp2 never go orange.
+
+  Rule packs. This one I'm really happy about. Cleaners from the community, in a little store right inside the app: click Database down in the cleaner, then Rule packs. You see the exact lines a pack runs before you install it, it lands in the cleaner unticked, and you decide what goes. Deep Clean and Claude Code are the first two. The rest is up to you: got rules for an app nobody covers yet? Write them as a pack and open a pull request, here's how. I read every single one before it goes in.
+
+  And the app finally wears its own face. The menu is the app icon now, top left, instead of that little arrow. Plus the command palette learned to run the whole cleaner, and Temp gets cleaned all the way again
+  fluentcleaner-rulepacks.mp4
+
+  🛠️ Fixed
+  - [Fixed] [Modern, Classic] Temp gets cleaned all the way again. The link check from 27.01.01 asked Windows about every file a second time, and when a temp file vanished in between it gave up on the rest. Those folders didn't show up in Analyze and stayed behind. Now the answer comes with the listing, nothing to vanish, and a very full Temp is fast again too
+  - [Fixed] [Modern, Classic] A folder that disappears while an entry is being analyzed no longer drops that whole entry from the results
+  - [Fixed] [Modern, Classic] Empty folders in Temp go away again, even when an app is still working in one of them. That one folder used to stop the tidy-up for everything next to it, and hundreds of empty folders stayed. Now it's skipped and the rest goes
+  - [Changed] [Modern] The command bar is now the command palette, same name as in PowerToys, VS Code or Windows Terminal. Still Ctrl+K, in all languages
+  - [New] [Modern] The palette does Analyze and Run Cleaner, type run and Enter. They only show up when the buttons would work too
+  - [New] [Modern] Restart as administrator from the palette, type admin. Only when you're not admin already, and not in the Store version, it can't elevate
+  - [Removed] [Modern] Website in the palette, nobody types that. It's still in the app menu
+  - [New] [Modern] Rule packs. Database down in the cleaner opens one window now: your databases on one side, cleaners from the community on the other. Click a pack to see exactly which lines it runs, Install, and it shows up in the cleaner, unticked. Want to add yours? There's a link right in there, I read every rule before it goes in
+  - [New] [Modern] Rule packs get updates. When a pack changed on GitHub, there's an Update button next to it, and it stays on or off like you had it
+  - [New] [Modern] Installed, Updates, categories and a search, so it stays tidy when more packs come in
+  - [New] [Modern] Claude Code as the second pack: caches, logs, backups and old sessions in .claude. Your memory files stay
+  - [Changed] [Modern] Deep Clean isn't in the download anymore, it's the first rule pack. If you had it, it stays
+  - [Changed] [Modern] The app menu is the app icon now, top left, instead of the little arrow. The Cleaner tab got the broom, so the icon isn't there twice. A dot on it means a search filter is on
+
+  Two editions, one cleaner
+  Same cleaning engine, two independent builds, three ways to get them. All free, no ads.
+  ─────────────────────────┬───────────────────────────────────────────────────────┬──────────────────────────────────────────────┬───────────────────────
+                           │For whom                                               │Needs                                         │Latest
+  ─────────────────────────┼───────────────────────────────────────────────────────┼──────────────────────────────────────────────┼───────────────────────
+  🛍️ Modern · Microsoft    │just want it to work and update itself                 │Windows 10 1809+, nothing else                │27.01.02 ¹ — Get it
+  Store                    │                                                       │                                              │
+  ─────────────────────────┼───────────────────────────────────────────────────────┼──────────────────────────────────────────────┼───────────────────────
+  📦 Modern · ZIP          │portable, full admin features, tabs, tweaker, debloater│Windows 10 1809+ · Windows App Runtime 2.7    │27.01.02 — Download
+  ─────────────────────────┼───────────────────────────────────────────────────────┼──────────────────────────────────────────────┼───────────────────────
+  🧰 Classic · WinForms    │older or slower PCs, USB sticks, locked-down machines  │.NET 4.8, already on your PC · 1 MB           │1.27.446 — Download
+  ─────────────────────────┴───────────────────────────────────────────────────────┴──────────────────────────────────────────────┴───────────────────────
+  ¹ the Store follows when Microsoft's review is done. I don't control that one.
+  winget install --id Builtbybel.FluentCleaner --exact installs the Modern ZIP.
+  What's Winsys2.ini in the assets? Optional extras: Windows' own Disk Cleanup handlers (Recycle Bin, temporary files and more), listed under Storage (by Windows). In Modern, click Database in the cleaner's status bar and download it there. For Classic, drop it next to the exe and it gets picked up, no admin needed. Most of them are under Windows already, so tick one or the other, not both.
+  Not sure which one? Modern vs. Classic
+  Tip
+  Free, no ads, no paid version. If FluentCleaner saved you a few GB, buy me a coffee and it keeps going.
+  💙 Support FluentCleaner: PayPal, card or Ko-fi, any amount
+ReleaseNotesUrl: https://github.com/builtbybel/FluentCleaner/releases/tag/27.01.02
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
