@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kimvais.vjuu
+PackageVersion: 0.7.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: vjuu.exe
+  PortableCommandAlias: vjuu
+InstallModes:
+- silentWithProgress
+Commands:
+- vjuu
+FileExtensions:
+- diff
+- markdown
+- md
+- patch
+ReleaseDate: 2026-11-24
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/kimvais/vjuu/releases/download/v0.7.1/vjuu-v0.7.1-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 13776F02261B5A64070A42685A7542B4634C0C68BF7D11AC1F0B0993B7E4B23D
+- Architecture: arm64
+  InstallerUrl: https://github.com/kimvais/vjuu/releases/download/v0.7.1/vjuu-v0.7.1-aarch64-pc-windows-msvc.zip
+  InstallerSha256: CE956BD427C04284D77817F7098B8567F2E1341899BAB0CB87F22097F877E2F8
+ManifestType: installer
+ManifestVersion: 1.28.0
