@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ArashiVisionInc.Insta360Studio
+PackageVersion: 6.1.2
+InstallerType: inno
+Scope: machine
+ProductCode: '{78E34D33-E6EF-442B-A808-2351211989E2}}_is1'
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- Publisher: Insta360
+  ProductCode: '{78E34D33-E6EF-442B-A808-2351211989E2}}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Insta360\Apps\Insta360 Studio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://wassets.insta360.com/common/76c8d05681544354941b594d34852b54/Insta360_Studio_6.1.2_build101_20261209_214557.exe
+  InstallerSha256: 0C3CD2853A09FF745067C5E80050C2AE0E9DFA9B19C479A41861408460E61300
+ManifestType: installer
+ManifestVersion: 1.28.0
