@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: audiorouter.AudioRouter
+PackageVersion: 0.0.34
+PackageLocale: en-US
+Publisher: MrDesjardins
+PublisherUrl: https://github.com/MrDesjardins
+PublisherSupportUrl: https://github.com/MrDesjardins/audiorouter/issues
+PackageName: AudioRouter
+PackageUrl: https://github.com/MrDesjardins/audiorouter
+License: GPL-3.0 license
+LicenseUrl: https://github.com/MrDesjardins/audiorouter/blob/HEAD/LICENSE
+ShortDescription: Free, open source visual audio router ffor Windows 11.
+Tags:
+- audio
+- audio-processing
+- audio-routing
+- discord
+- dsp
+- obs
+- rust
+- streaming
+- tauri
+- virtual-audio
+- voicemeeter-alternative
+- vst
+- windows
+- windows-11
+ReleaseNotes: |-
+  Which file do I download?
+  Download AudioRouter_0.0.34_x64-setup.exe. It installs AudioRouter, the CLI/MCP server, plugin workers and Stream Deck plugin for your Windows account, without administrator rights. The app and installer are unsigned, so Windows may show a trust warning; choose More info, then Run anyway.
+  For Stream Deck, open AudioRouter's API panel, start the API and choose Install Stream Deck plugin. The separate .streamDeckPlugin asset is for a Stream Deck on another PC that controls AudioRouter over your network. The remaining assets provide checksums, provenance, dependency inventories and licenses.
+
+  Changes since 0.0.33
+  - Three new color themes. Choose Neon Cyber Punk, Hacker, or Golden Olive in Settings → Appearance. AudioRouter remembers your selection when you reopen it.
+  - Lighter canvas in Light mode. The route canvas keeps its pale gradient even when Windows uses a dark color scheme.
+  - New-version checks in the desktop window. Settings → New versions can reach AudioRouter's public GitHub release list again.
+  - Donate button. A Donate button in the top bar opens GitHub Sponsors in your browser.
+  - Recorder ownership, recovery and comparison fixes. Recorder ownership and recovery are scoped to the saved session, recording failures surface clearly, legacy recording IDs migrate safely (database schema v4 → v5), and comparison sessions restore properly after failed saves or retried requests.
+  - Interface and localization polish (Rounds 32 and 33). French status pills in Properties fit without clipping, Properties On/Off state words sit beside their switches like Settings, narrow canvas Delete buttons keep at least a 24 px target, Play errors keep Copy error and navigation buttons separate, notifications stay clear of Properties on smaller windows, Plug-in/hex/shortcut field validation links to each field and keeps typed values, and delayed session, recorder, setup, version-check, MCP and API-token actions block accidental repeats while preserving your previous state.
+  - Website in French and Simplified Chinese. audiorouter.org now includes real app screenshots across themes and languages, a first-questions FAQ, and full French (/fr/) and Simplified Chinese (/zh-hans/) pages and interactive tool guides.
+
+  Status, requirements and rollback
+  Windows 11 x64, unsigned experimental app-only preview. No AudioRouter driver is included or installed; use existing compatible physical or virtual audio endpoints (such as VB-Cable). WebView2 is required; setup may download it if absent. Optional tunnel setup requires its own explicit enrollment.
+  This is a draft/prerelease candidate, not a fully M08-qualified consumer release. Clean Defender/download-trust checks, this exact installer's VM lifecycle, second-PC testing, attended OS scaling/live-audio/sleep checks on these bytes, native-speaker review of the French and Simplified Chinese copy, the five-person first-use study, and code signing remain open. The eight-hour soak remains deferred.
+  The database moves from schema v4 to schema v5. Close AudioRouter before upgrading, back up your configuration and recordings, and retain the 0.0.33 installer for rollback; if rolling back to a build that supports schema v4 only, restore your pre-upgrade configuration backup rather than opening the v5 database. Never bypass a malware detection to install this preview.
+ReleaseNotesUrl: https://github.com/MrDesjardins/audiorouter/releases/tag/v0.0.34
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
