@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JakobDev.jdAppStreamEdit
+PackageVersion: '10.0'
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+ProductCode: jdAppStreamEdit
+ReleaseDate: 2026-09-09
+AppsAndFeaturesEntries:
+- ProductCode: jdAppStreamEdit
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\jdAppStreamEdit'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://sourceforge.net/projects/jdappstreamedit/files/10.0/jdAppStreamEdit-10.0-WindowsInstaller.exe/download
+  InstallerSha256: F8A2B470FE43FE31B84E72C6588910A1F345FCB400B479E6C6631FB3D124EB7C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://sourceforge.net/projects/jdappstreamedit/files/10.0/jdAppStreamEdit-10.0-WindowsInstaller.exe/download
+  InstallerSha256: F8A2B470FE43FE31B84E72C6588910A1F345FCB400B479E6C6631FB3D124EB7C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
