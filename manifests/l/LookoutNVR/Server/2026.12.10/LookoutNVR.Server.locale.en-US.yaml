@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LookoutNVR.Server
+PackageVersion: 2026.12.10
+PackageLocale: en-US
+Publisher: LookoutNVR
+PublisherUrl: https://lookoutnvr.com/
+PublisherSupportUrl: https://lookoutnvr.com/support
+PackageName: LookoutNVR Server
+PackageUrl: https://lookoutnvr.com/
+License: Proprietary
+Copyright: Copyright (c) LookoutNVR
+ShortDescription: AI-powered network video recorder with real-time object detection.
+Description: |-
+  LookoutNVR is a self-hosted network video recorder with built-in AI object
+  detection. It records unlimited IP cameras over RTSP, detects people,
+  vehicles and animals locally on your own hardware, and keeps everything on
+  your own disks. Nothing is uploaded and no account is required.
+
+  This package is the recorder, which runs as a Windows Service. It installs
+  the LookoutNVR Desktop viewer alongside it so the machine can watch its own
+  cameras; to watch from another PC, install LookoutNVR.Desktop there.
+
+  - Unlimited IP cameras (RTSP, ONVIF discovery)
+  - AI object detection running locally, no cloud and no subscription
+  - Continuous recording with configurable retention, plus per-camera
+    "keep everything for N hours, then events only"
+  - Detection zones, per-camera classes and confidence
+  - Push notifications via ntfy, email alerts
+  - WebRTC live streaming, hardware-accelerated decoding where available
+  - Everything needed is bundled, including FFmpeg and the detection model
+Moniker: lookoutnvr
+Tags:
+- ai
+- cctv
+- ip-camera
+- nvr
+- object-detection
+- rtsp
+- security-camera
+- self-hosted
+- video-surveillance
+ReleaseNotes: |-
+  What's new
+  - Setup keeps your answer about Windows Defender. If you choose No when setup asks to add exclusions, the recorder no longer adds them. In earlier versions it added them anyway. To check an older install, look in Windows Security, or at Settings > "Keep antivirus out of the recordings folder" in the viewer.
+  - The recorder's Windows commands are readable. It no longer runs encoded PowerShell commands.
+  - The sign-in screen says which account it wants: the recorder's own, not your lookoutnvr.com login. The desktop viewer has a help link.
+  - Missing footage is listed again. Video recorded while the database was busy at startup now shows on the timeline.
+  Not tested yet: a full setup run with the answer No, and AVG antivirus. winget may offer an older version for a few days.
+
+  LookoutNVR Server 2026.12.10
+
+  Install
+  winget install LookoutNVR.Server     # the recorder, one per site
+  winget install LookoutNVR.Desktop    # the viewer, on any Windows 11 PC
+  Or download the installer below.
+
+  Upgrade
+  winget upgrade LookoutNVR.Server
+  winget upgrade LookoutNVR.Desktop
+
+  Desktop client
+  Install LookoutNVR-Desktop-2026.12.10-x64.exe on any PC that
+  watches the cameras. It installs per-user, so it needs no administrator.
+
+  Requirements
+  - Windows 10/11 (64-bit)
+  - Server: the .NET 10 and ASP.NET Core 10 runtimes. Setup downloads whichever is missing; no SDK needed
+  - Client: Microsoft Edge WebView2 (already present on Windows 11)
+ReleaseNotesUrl: https://github.com/LookoutNVR/downloads/releases/tag/v2026.12.10
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://lookoutnvr.com/docs
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
