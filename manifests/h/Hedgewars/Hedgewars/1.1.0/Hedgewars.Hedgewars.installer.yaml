@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hedgewars.Hedgewars
+PackageVersion: 1.1.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: hedgewars
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: hedgewars
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Hedgewars 1.1.0'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.hedgewars.org/download/releases/Hedgewars-1.1.0.exe
+  InstallerSha256: 384282EBFFD53D3C1C30D603B40D10522B71577152F925A506A862491AC3DD83
+ManifestType: installer
+ManifestVersion: 1.28.0
