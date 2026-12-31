@@ -1,0 +1,149 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JRpersonal.STReborn
+PackageVersion: 1.26.4
+PackageLocale: en-US
+Publisher: JRpersonal
+PublisherUrl: https://github.com/JRpersonal
+PublisherSupportUrl: https://github.com/JRpersonal/streborn/issues
+PrivacyUrl: https://st-reborn.de/privacy/
+Author: Jens Roggenfelder
+PackageName: ST Reborn
+PackageUrl: https://st-reborn.de/
+License: Apache-2.0
+LicenseUrl: https://github.com/JRpersonal/streborn/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 Jens Roggenfelder
+ShortDescription: Cloud-free revival for Bose SoundTouch speakers. Unofficial community project, not affiliated with Bose.
+Description: |-
+  ST Reborn (STR) brings internet radio, Spotify Connect, the hardware preset keys and multiroom back to Bose SoundTouch speakers after the Bose cloud shutdown. The desktop app installs a small agent onto the speaker over your home network and then controls every speaker running STR, with no Bose cloud and no account.
+
+  STR is an independent open source project. It is not affiliated with, endorsed by or sponsored by Bose Corporation. Bose and SoundTouch are registered trademarks of Bose Corporation.
+Moniker: st-reborn
+Tags:
+- bose
+- internet-radio
+- multiroom
+- right-to-repair
+- soundtouch
+- speaker
+- spotify-connect
+ReleaseNotes: |-
+  STR v1.26.4
+  Built from commit: eed49742d3ea4bbe8f5e9cd8527456879c0f90c8
+  Workflow run: https://github.com/JRpersonal/streborn/actions/runs/52873389653
+
+  What's changed in v1.26.4
+
+  New features
+  - The app and the phone page say what helps when a CineMate hangs on DOWNLOAD after joining a group (app)
+  - The iPhone app can come from the App Store while the Android app is still in beta (app)
+  - The command-line tool now also runs on 32-bit Raspberry Pis (strctl)
+
+  Fixes
+  - A speaker that was off goes off again after an announcement, also when it leads a permanent group (announce)
+  - A speaker that is seen on the network but does not answer is no longer offered as ready for STR, and one that hangs after an update gets the advice that helps (app)
+  - A speaker that restarts after a slow update or a name repair no longer shows Offline in between (app)
+  - An unplugged speaker shows Offline after about two minutes instead of six, and one that was unplugged before the app started is listed as Offline instead of missing (app)
+  - The app no longer forgets a known speaker when another program has its speaker list open on Windows (app)
+  - The group slider starts from the level you last gave a speaker, whichever slider you used (app)
+  - The volume sliders of a group no longer stop on a random level or jump while you drag them (app)
+  - A diagnostic file no longer contains the account details of a Deezer login or parts of an e-mail address (diagnostic)
+  - A password made only of digits no longer stays readable in a diagnostic file (diagnostic)
+  - Saving a diagnostic file no longer fails on one very long log line, and a line that cannot be masked is left out (diagnostic)
+  - The profile photo of a music account and short passwords no longer stay in a diagnostic file (diagnostic)
+  - A speaker switched off while joining its group is not silent when it is switched on again later (groups)
+  - A speaker switched off while joining its group no longer changes the volume of a later alarm or TV start (groups)
+  - A speaker that is switched on for its group comes back at its own volume instead of the louder factory level (groups)
+  - A speaker that joins its group is back at its own volume about a second sooner (groups)
+  - A volume set in the very moment a speaker joins its group stays (groups)
+  - A volume set right after a speaker joined its group stays, and switching a speaker off ends its muted wake (groups)
+  - A late volume report of the main speaker no longer turns the other speakers of a group up (multiroom)
+  - A speaker in a group is never turned up by more than the main speaker (multiroom)
+  - After 0 in the Spotify app no speaker of the group comes back louder than it was (multiroom)
+  - Changing the volume of a group in the Spotify app keeps the balance between the speakers (multiroom)
+  - Pulling a speaker's slider down right after pressing its volume key no longer turns the rest of the group up (multiroom)
+  - The group slider on the phone page goes on from the level the Spotify app or a volume key just set (multiroom)
+  - The other speakers of a group follow the volume keys at once instead of 3 seconds later (multiroom)
+  - Turning a group down never makes a speaker louder, and 0 in the Spotify app silences every speaker (multiroom)
+  - A volume slider on the phone page always ends on the level you let go at (phone)
+  - The preset keys no longer show as empty for minutes when you switch the speaker on some time after a power cut (presets)
+  - A speaker is never turned back up by an older slider level that was still on its way (volume)
+
+  Downloads
+  ──────────────────────────────────────────────┬───────────────────────────
+  Platform                                      │File
+  ──────────────────────────────────────────────┼───────────────────────────
+  Windows desktop app                           │STR-Windows.exe
+  ──────────────────────────────────────────────┼───────────────────────────
+  macOS desktop app                             │STR-macOS.dmg
+  ──────────────────────────────────────────────┼───────────────────────────
+  Linux desktop app (x86_64)                    │STR-Linux-x64.tar.gz
+  ──────────────────────────────────────────────┼───────────────────────────
+  Linux desktop app (ARM64)                     │STR-Linux-arm64.tar.gz
+  ──────────────────────────────────────────────┼───────────────────────────
+  Linux .deb (Debian, Ubuntu, x86_64)           │STR-Linux-x64.deb
+  ──────────────────────────────────────────────┼───────────────────────────
+  Linux .deb (Raspberry Pi OS, ARM64)           │STR-Linux-arm64.deb
+  ──────────────────────────────────────────────┼───────────────────────────
+  Linux .rpm (Fedora, openSUSE, x86_64)         │STR-Linux-x64.rpm
+  ──────────────────────────────────────────────┼───────────────────────────
+  Linux .rpm (Fedora, openSUSE, ARM64)          │STR-Linux-arm64.rpm
+  ──────────────────────────────────────────────┼───────────────────────────
+  Speaker software (the app installs it for you)│streborn-armv7l
+  ──────────────────────────────────────────────┼───────────────────────────
+  Speaker software, ARM64 (reserve)             │streborn-arm64
+  ──────────────────────────────────────────────┼───────────────────────────
+  Speaker software, amd64 (test rig)            │streborn-amd64
+  ──────────────────────────────────────────────┼───────────────────────────
+  Pi speaker agent (ARMv7l, 32-bit Pi OS)       │streborn-pi-armv7l
+  ──────────────────────────────────────────────┼───────────────────────────
+  Pi speaker agent (ARM64, 64-bit Pi OS)        │streborn-pi-arm64
+  ──────────────────────────────────────────────┼───────────────────────────
+  Spotify sidecar (go-librespot, ARMv7l)        │go-librespot-armv7l
+  ──────────────────────────────────────────────┼───────────────────────────
+  Checksums                                     │SHA256SUMS
+  ──────────────────────────────────────────────┼───────────────────────────
+  Machine-readable                              │manifest.json
+  ──────────────────────────────────────────────┴───────────────────────────
+  The website at st-reborn.de fetches manifest.json to render the current download links. All file names are stable (no version in the name), so every file, the desktop apps included, has a permanent /releases/latest/download/<file> URL.
+
+  System requirements
+  ───────┬──────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows│Windows 10 or 11, 64-bit. The app uses Microsoft Edge WebView2; Windows 7 and 8 are not supported.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS  │macOS 12 Monterey or newer.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  Linux  │64-bit (x86_64) with WebKitGTK (webkit2gtk 4.x) on a current glibc-based distribution.
+  ───────┼──────────────────────────────────────────────────────────────────────────────────────────────────
+  Speaker│Bose SoundTouch 10, 20, 30 or Portable on the final Bose firmware (27.0.6).
+  ───────┴──────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Verify your download
+  Every binary in this release is attested by GitHub's build provenance system.
+  # SHA256 checksum
+  sha256sum -c SHA256SUMS
+  # Sigstore attestation (requires GitHub CLI)
+  gh attestation verify STR-Windows.exe --owner JRpersonal
+
+  Code signing
+  Windows: signed with a Certum Open Source code signing certificate. SmartScreen may still warn while the signature builds download reputation.
+  macOS: signed with a Developer ID certificate and notarized by Apple. The app and the disk image each carry a stapled ticket, so Gatekeeper opens them without a warning, offline included.
+  Any warning you do see, and the exact click path past it, is documented on the website Verify page.
+
+  VirusTotal scan
+  Each binary in this release is uploaded to VirusTotal on build, so the unsigned apps' heuristic false-positives are checkable. Live reports for this exact build:
+  ───────────┬───────────────
+  Platform   │Report
+  ───────────┼───────────────
+  Windows    │VirusTotal
+  ───────────┼───────────────
+  macOS      │VirusTotal
+  ───────────┼───────────────
+  Linux x64  │VirusTotal
+  ───────────┼───────────────
+  Linux ARM64│VirusTotal
+  ───────────┴───────────────
+ReleaseNotesUrl: https://github.com/JRpersonal/streborn/releases/tag/v1.26.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
