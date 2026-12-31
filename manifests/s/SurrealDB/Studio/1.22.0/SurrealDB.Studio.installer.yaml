@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SurrealDB.Studio
+PackageVersion: 1.22.0
+InstallerType: nullsoft
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+Protocols:
+- surrealdb-studio
+ProductCode: 9937256c-f342-5177-85c6-d4e3afd19078
+ReleaseDate: 2026-12-17
+AppsAndFeaturesEntries:
+- ProductCode: 9937256c-f342-5177-85c6-d4e3afd19078
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://download.surrealdb.com/studio/v1.22.0/surrealdb-studio-1.22.0-x64.exe
+  InstallerSha256: 521A2B6952D77BD6C5FC66BE40A5D20227B93D18B48CD50E5F6826610DFD7EEE
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SurrealDB Studio'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download.surrealdb.com/studio/v1.22.0/surrealdb-studio-1.22.0-x64.exe
+  InstallerSha256: 521A2B6952D77BD6C5FC66BE40A5D20227B93D18B48CD50E5F6826610DFD7EEE
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
