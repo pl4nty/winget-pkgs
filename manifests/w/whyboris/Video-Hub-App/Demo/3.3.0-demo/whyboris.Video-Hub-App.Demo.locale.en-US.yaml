@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: whyboris.Video-Hub-App.Demo
+PackageVersion: 3.3.0-demo
+PackageLocale: en-US
+Publisher: Boris Yakubchik
+PublisherUrl: https://github.com/whyboris
+PublisherSupportUrl: https://github.com/whyboris/Video-Hub-App/issues
+PackageName: Video Hub App 3 demo
+PackageUrl: https://github.com/whyboris/Video-Hub-App
+License: MIT License
+LicenseUrl: https://github.com/whyboris/Video-Hub-App/blob/HEAD/LICENSE
+ShortDescription: Video Hub App 3 - browse, search, preview your videos
+Tags:
+- angular
+- electron
+- electron-app
+- file-browser
+- file-manager
+- filebrowser
+- filemanager
+- javascript
+- linux
+- mac
+- macos
+- open-source
+- opensource
+- typescript
+- video
+- windows
+ReleaseNotes: |-
+  Eight and a half years since the first release 🥳
+  Thank you everyone for your patience; I had many house projects yet I finally found time to create another release. Massive thank you to the contributors on GitHub for adding features and fixing bugs. I hope to resume work on Video Hub App in 2027 🤞 especially the optional facial recognition feature I started working on six years ago now. Incomplete list of improvements below:
+  New Features
+  - build a playlist by clicking on icon in any video #964 / #967 / #968 / @sam9525 #903
+  - choose from 9 colors for manual tags @Akhileshait #911
+  - CTRL + SHIFT + click on thumbnail to set as default #942
+  - SHIFT + click opens folder in explorer @aryanpal26 #876
+  - CTRL + SPACE plays random video (option in settings) #680
+  - favorites-only view button #969
+  - settings to toggle visibility of specific metadata #986
+  - find videos where a word starts with search strig @Herty94 #832
+  - clear all filters button & shortcut @nallapaneni-sreehari #908
+  - click on number of videos found to clear all filters #944
+  - thumbnail of last-clicked video in top bar #963
+  - total selected count in batch tagging mode #965
+  - tag tray improvements: autocomplete based on frequency, ignore case, auto-focus, deselect button #977
+  - monospace font for many displayed numbers: prettier #973
+
+  Bug Fixes
+  - filter sliders fixed, no longer stuck or janky #953
+  - recently played videos remembered; sort by recently-played works #947
+  - scroll to top when switching tab in settings @sam9525 #892
+  - file size matches how your OS computes it #970 / @cmfc31
+  - fix broken color on notification @TudorGR #914
+
+  Maintenance
+  - upgrade to newer versions of FFmpeg, Angular, Electron, and Electron Builder
+  - modernize Angular codebase #949 / #954 / #955 / #956 / #957 / #972
+  - cleaning up the sorting pipe code @NabilBouazzaoui #960 / #824
+  - hide tray buttons from ribbon since the tray tabs are clickable #962
+  - making drag & drop work again after Electron removed previously-working method #984
+
+  Translations
+  - Traditional Chinese @ducdamchi #863 / #987
+  - improve Japanese @tmdsy #934
+  - improvements to Spanish @GeroJun #893 / #894 / #904
+ReleaseNotesUrl: https://github.com/whyboris/Video-Hub-App/releases/tag/v3.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
