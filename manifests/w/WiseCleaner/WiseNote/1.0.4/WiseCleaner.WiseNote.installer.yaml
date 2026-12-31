@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WiseCleaner.WiseNote
+PackageVersion: 1.0.4
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: Wise Note_is1
+ReleaseDate: 2026-07-01
+AppsAndFeaturesEntries:
+- Publisher: WiseCleaner Technology Co., Ltd.
+  ProductCode: Wise Note_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Wise\Wise Note'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.wisecleaner.com/soft/WiseNote_1.0.4.265.exe
+  InstallerSha256: 45C1902F539BDDFC2DEE4285EE406F98B30098CEFEAECC01E6BC0B15C48413FC
+ManifestType: installer
+ManifestVersion: 1.28.0
