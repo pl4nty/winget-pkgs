@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AntSeed.VPR
+PackageVersion: 0.2.122
+InstallerType: nullsoft
+ProductCode: 0cd2d5c7-615b-5ea9-97af-ce430c191b1f
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- DisplayName: Antseed Desktop 0.2.122
+  Publisher: Antseed
+  ProductCode: 0cd2d5c7-615b-5ea9-97af-ce430c191b1f
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/AntSeed/antseed/releases/download/v0.2.122/Antseed-Desktop-Setup-0.2.122.exe
+  InstallerSha256: 3BE6860B42C7D7A7F4AEE9C47DBED910151BD1E833EBC64310A2C921CC3D29AB
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Antseed Desktop'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/AntSeed/antseed/releases/download/v0.2.122/Antseed-Desktop-Setup-0.2.122.exe
+  InstallerSha256: 3BE6860B42C7D7A7F4AEE9C47DBED910151BD1E833EBC64310A2C921CC3D29AB
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
