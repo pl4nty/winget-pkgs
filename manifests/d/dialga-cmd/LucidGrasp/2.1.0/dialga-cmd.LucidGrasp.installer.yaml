@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dialga-cmd.LucidGrasp
+PackageVersion: 2.1.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: LucidGrasp_is1
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: LucidGrasp_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LucidGrasp'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dialga-cmd/LucidGrasp/releases/download/v2.1.0/LucidGrasp_Setup_x64.exe
+  InstallerSha256: BB9F81D7345B841F95B5868C7F989EEE6862704BBD58BF1675A8D3ED90B4C434
+ManifestType: installer
+ManifestVersion: 1.28.0
