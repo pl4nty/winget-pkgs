@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Kosa8Labs.llamay
+PackageVersion: 0.4.21
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Commands:
+- llamay
+ProductCode: '{8F3C21E4-6B7A-4E39-9F0D-2C5A9D1E7B44}_is1'
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- ProductCode: '{8F3C21E4-6B7A-4E39-9F0D-2C5A9D1E7B44}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/AzmxAI/llamay-releases/releases/download/v0.4.21/llamay_0.4.21_windows_amd64_setup.exe
+  InstallerSha256: D5E94B20F77354152997237554782304C708E90DE11CC46CA5BF51A2BF7FB78C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\llamay'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/AzmxAI/llamay-releases/releases/download/v0.4.21/llamay_0.4.21_windows_amd64_setup.exe
+  InstallerSha256: D5E94B20F77354152997237554782304C708E90DE11CC46CA5BF51A2BF7FB78C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\llamay'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/AzmxAI/llamay-releases/releases/download/v0.4.21/llamay_0.4.21_windows_arm64_setup.exe
+  InstallerSha256: 36D9663C471994F3B92FBEEDBA62DEDEFEE33744D9A1E7E9714761F5B44588EF
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\llamay'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/AzmxAI/llamay-releases/releases/download/v0.4.21/llamay_0.4.21_windows_arm64_setup.exe
+  InstallerSha256: 36D9663C471994F3B92FBEEDBA62DEDEFEE33744D9A1E7E9714761F5B44588EF
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\llamay'
+ManifestType: installer
+ManifestVersion: 1.28.0
