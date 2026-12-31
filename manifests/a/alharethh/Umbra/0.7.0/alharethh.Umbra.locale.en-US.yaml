@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: alharethh.Umbra
+PackageVersion: 0.7.0
+PackageLocale: en-US
+Publisher: alharethh
+PublisherUrl: https://github.com/alharethh
+PublisherSupportUrl: https://github.com/alharethh/Umbra/issues
+Author: alharethh
+PackageName: Umbra
+PackageUrl: https://github.com/alharethh/Umbra
+License: MIT
+LicenseUrl: https://github.com/alharethh/Umbra/blob/master/LICENSE
+ShortDescription: A Windows 11 taskbar built to minimise OLED burn-in, on any screen edge.
+Description: |-
+  Umbra replaces the Windows 11 taskbar with one designed from the ground up to minimise OLED
+  differential wear. It puts between 70 and 660 times less light on the taskbar's pixels than
+  Windows' own, depending on how much of the day the pointer spends on the bar, and it can sit on
+  any screen edge. It is otherwise a full replacement: pinned and running
+  applications, window previews, jump lists, a notification area and a clock.
+
+  Umbra hides Windows' taskbar while it runs and gives it back when it exits. To stop using it,
+  right-click the bar and choose Exit Umbra before uninstalling.
+Moniker: umbra
+Tags:
+- burn-in
+- oled
+- shell
+- taskbar
+- windows-11
+ReleaseNotes: |-
+  What's new
+  - If Umbra starts while a fullscreen game or video is in front, for example after it restarts itself, the bar now stays out of the way instead of covering the bottom of the screen.
+  - A redesigned Settings window: settings are grouped into pages (Bar, Wear, Clock, Themes, Hover, Notification area), and the window fits on smaller screens.
+  - Themes: pick one of seven dark colour themes in Settings, or set your own colours. They colour the bar's accent and resting icons and all of Umbra's windows and menus. The bar stays black, and no theme adds wear.
+  - The Windows logo on the bar now lights up in the theme's accent colour on hover and while Start is open, instead of Windows blue.
+  - The clock can show 12-hour or 24-hour time. By default it follows your Windows setting.
+  - Black when away can now kick in after 15 seconds, 30 seconds or 1 minute, as well as after several minutes.
+  - Black when away has a Custom option: type any number of seconds, such as 2.
+  - Starting Umbra again while it is running opens its Settings.
+  - The first time Umbra starts, a short note shows where the settings are: right-click the bar.
+  - Fixed: reopening Settings in the same session could show old values, and the next change could undo earlier ones.
+  - Choose which notification icons sit on the bar: drag them out of the ^ menu (and back), tick them in Settings > Notification area, or right-click the ^ to show them all. They dim with the rest of the bar.
+  - Fixed: Microsoft Store apps such as WhatsApp showed the default application icon. They now show their own logo, also when pinned and closed.
+  - Fixed: a pinned Microsoft Store app that updated while closed showed an empty space and did nothing when clicked. Its pin now follows the update, keeping its logo, its name and its place.
+  - A pinned app you uninstall now leaves the bar by itself, as on Windows' taskbar, about a minute after it is gone. Before, its pin stayed behind as an empty space. Apps that are only updating, or on a drive that is unplugged, keep their pins.
+  - Clicking a colour swatch in Settings opens a colour picker, with presets and a preview of how the bar will really draw the colour.
+  - Dragging tray icons between the bar and the ^ is clearer: icons make room, the ^ stays put while you aim at it, icons glide into place, and holding one over the ^ opens it. With every icon on the bar you can still drag one back into the ^, and Put icons back in the menu now puts every icon back.
+  - Fixed: clicking a fullscreen video player's own controls, such as VLC's play/pause, brought the bar up over them. It now stays out of the way.
+
+  Downloads
+  - Umbra-0.7.0-win-x64.exe (73 MB): one file, nothing to install. Double-click it.
+  - Umbra-0.7.0-win-x64.zip (1.4 MB): unzip and run Umbra.exe. Needs the .NET 10 Desktop Runtime.
+  Windows trusts a new publisher only over time, so it may still show Windows protected your PC on the first launch. Choose More info, then Run anyway.
+ReleaseNotesUrl: https://github.com/alharethh/Umbra/releases/tag/v0.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
