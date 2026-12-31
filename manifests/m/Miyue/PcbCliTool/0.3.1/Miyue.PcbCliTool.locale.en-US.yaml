@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Miyue.PcbCliTool
+PackageVersion: 0.3.1
+PackageLocale: en-US
+Publisher: Miyue
+PublisherUrl: https://github.com/cc38324/PcbCliTool
+PublisherSupportUrl: https://github.com/cc38324/PcbCliTool/issues
+PackageName: PcbCliTool
+PackageUrl: https://github.com/cc38324/PcbCliTool
+License: Proprietary
+ShortDescription: Offline command-line tool for EasyEDA Pro schematic and PCB projects.
+Moniker: easyedatool
+Tags:
+- cli
+- easyeda
+- eda
+- pcb
+ReleaseNotes: |-
+  0.3.1
+  - 完善 3D 预览。
+  - 修复部分已知 bug。
+ReleaseNotesUrl: https://github.com/cc38324/PcbCliTool/releases/tag/v0.3.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

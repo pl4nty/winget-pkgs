@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Miyue.PcbCliTool
+PackageVersion: 0.3.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: easyedatool\bin\easyedatool.exe
+  PortableCommandAlias: easyedatool.exe
+Commands:
+- easyedatool
+ReleaseDate: 2026-11-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/cc38324/PcbCliTool/releases/download/v0.3.1/easyedatool-0.3.1-windows-x64.zip
+  InstallerSha256: CC738EABF84FBC791238814BC35086F21840257943D089EBE636BC4EDD885C10
+ManifestType: installer
+ManifestVersion: 1.28.0
