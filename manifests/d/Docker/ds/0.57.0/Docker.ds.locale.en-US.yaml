@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Docker.ds
+PackageVersion: 0.57.0
+PackageLocale: en-US
+Publisher: Docker Inc
+PublisherUrl: https://www.docker.com/
+PublisherSupportUrl: https://www.docker.com/support/
+PrivacyUrl: https://www.docker.com/legal/privacy/
+Author: Docker Inc.
+PackageName: Dash by Docker
+PackageUrl: https://docs.docker.com/ai/sandboxes/
+License: Proprietary
+LicenseUrl: https://github.com/docker/sbx-releases/blob/HEAD/LICENSE
+Copyright: Copyright (c) Docker Inc.
+CopyrightUrl: https://github.com/docker/dash-releases/blob/HEAD/LICENSE
+ShortDescription: Dash by Docker lets you run AI coding agents in isolated environments on your machine.
+Description: Dash by Docker gives agents safe, isolated environments to work in.
+Moniker: ds
+ReleaseNotes: |-
+  Highlights
+  Docker Sandboxes v0.57.0 adds named compute sizes for cloud sandboxes and improves cloud terminal reconnection. This release also retires the SBX_NO_TELEMETRY environment variable.
+
+  Deprecations
+  Sandbox kit formats v1 and v2 are deprecated. Use v3 for new kits and migrate existing kits to v3. Customize with kits
+
+  Breaking changes and upgrade actions
+
+  Save your telemetry opt-out
+  Version 0.57 retires SBX_NO_TELEMETRY. If you relied on it to disable usage analytics, save the setting and restart the daemon:
+  $ sbx settings set telemetry.disabled true
+  $ sbx daemon restart
+  If you upgrade first, commands can fail until you save the opt-out. The saved setting applies to the next CLI invocation and to the daemon after restart.
+
+  Narrow mounts that overlap the credentials configuration directory
+  Local sandboxes now reject new mounts that overlap the Sandboxes credentials bindings directory, including read-only mounts and mounts of a parent directory. For example, mounting all of ~/.config can overlap ~/.config/sbx. If a mount is refused after upgrading, mount the specific project or configuration directory you need.
+
+  What's new
+
+  Choose a cloud compute size
+  Use --type to choose a named size when creating a cloud sandbox. The paid sizes are micro, small, medium, large, and xl.
+  $ sbx --cloud create --type medium --name cloud-project claude
+  Use either --type or explicit CPU and memory settings. On commands that can reuse a sandbox, the flag applies when creating a new one. Paid presets also work with cloud schedule creation and updates, and with sbx --cloud template load.
+
+  Manage cloud sandbox lifetimes
+  Use --ttl none at creation to run a cloud sandbox without a deadline. Stop or remove it when you're done. You can also set a longer initial lifetime with a duration and --on-timeout stop, within the limits of your account.
+  When you move a sandbox to the cloud, --ttl accepts the range the service allows for the chosen expiration action. The service also sets the renewal limit for existing sandboxes, and sbx --cloud ttl --help now reflects that.
+
+  Bug fixes and improvements
+
+  Sandbox lifecycle and networking
+  - If a local sandbox's network is missing when the daemon starts, the sandbox remains listed as unusable. If its container filesystem is still available, try sbx template save before removing the sandbox with sbx rm. A template captures the container filesystem. Keep a separate copy of data in host mounts and attached volumes.
+  - Repeating sbx port publish for a port that was assigned a host port automatically reuses the existing binding.
+  - Local network rules reject unsupported host wildcards when you save them and preserve port restrictions on IPv6 addresses.
+  - sbx cp exits when you stop a local sandbox during an upload, even if the client has paused sending data.
+
+  Cloud sessions and sign-in
+  - Interactive cloud terminals reconnect after a dropped connection, usually within about 30 seconds.
+  - A temporary token refresh timeout, such as when a Mac wakes from sleep, no longer signs you out. Cloud sandbox credential errors explain when to retry and how to report repeated failures.
+
+  Credentials and MCP
+  - The local credential proxy keeps long-lived registry refresh tokens out of sandboxes when authenticating with host credentials.
+  - The MCP gateway supports MCP protocol version 2026-07-28 alongside earlier versions.
+  - After a temporary OAuth refresh outage, sbx mcp auth can restore access to the MCP server without restarting the sandbox. Adding a Docker MCP Gateway URL now lists its tools, and sign-in to Entra-backed shared gateways requests the required scope automatically.
+
+  Kits and CLI
+  - The kit builder uses the frontend named in the kit's # syntax= line and can build source kits when Docker is installed but its daemon is stopped. Concurrent creates using the same source kit wait for the shared build and show progress while they wait.
+  - Local sbx ls --json includes effective_working_dir when available. It gives the path where new processes start.
+  - sbx run keeps terminal-title, screen-clear, and terminal-reset sequences out of redirected output. CLI hints also paste correctly in more PowerShell and fish cases.
+ReleaseNotesUrl: https://github.com/docker/sbx-releases/releases/tag/v0.57.0
+Documentations:
+- DocumentLabel: Docs
+  DocumentUrl: https://docs.docker.com/ai/sandboxes/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
