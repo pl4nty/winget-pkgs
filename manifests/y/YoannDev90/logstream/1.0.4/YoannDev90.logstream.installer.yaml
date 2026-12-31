@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: YoannDev90.logstream
+PackageVersion: 1.0.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: logstream.exe
+  PortableCommandAlias: logstream
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-12-10
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/logstream-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 6F78AB3CC3CFCB1370C7F77C90C9445EC9E0423117969C40F0811AA6A3017A9E
+ManifestType: installer
+ManifestVersion: 1.28.0
