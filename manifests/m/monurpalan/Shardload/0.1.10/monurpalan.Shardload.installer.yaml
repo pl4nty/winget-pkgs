@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: monurpalan.Shardload
+PackageVersion: 0.1.10
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Shardload
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: Shardload
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Shardload'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/monurpalan/Shardload-idm-alternative/releases/download/v0.1.10/Shardload_0.1.10_x64-setup.exe
+  InstallerSha256: 529E88045876BAE919C03242A6EDD685C632252D44A63760555056DB2EF54B50
+ManifestType: installer
+ManifestVersion: 1.28.0

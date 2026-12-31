@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: monurpalan.Shardload
+PackageVersion: 0.1.10
+PackageLocale: en-US
+Publisher: Mahsum Onur Palan
+PublisherUrl: https://github.com/monurpalan
+PublisherSupportUrl: https://github.com/monurpalan/Shardload-idm-alternative/issues
+PrivacyUrl: https://github.com/monurpalan/Shardload-idm-alternative/blob/main/docs/PRIVACY.md
+PackageName: Shardload
+PackageUrl: https://github.com/monurpalan/Shardload-idm-alternative
+License: MIT
+LicenseUrl: https://github.com/monurpalan/Shardload-idm-alternative/blob/main/LICENSE
+ShortDescription: A free, open-source IDM alternative that splits files into parts to download faster.
+Description: |-
+  Shardload is a download manager for Windows and Linux in the spirit of Internet Download Manager.
+  It downloads each file over several connections at once and resumes after a crash, takes over the
+  browser's downloads (Chrome, Edge, Firefox and others, through its extension), saves videos from
+  YouTube and many other sites, HLS/DASH streams, torrents, magnet links, FTP and SFTP. Categories, a queue, a
+  scheduler, speed limits and an MCP server for AI assistants. No ads, no trial, no account.
+Moniker: shardload
+Tags:
+- download-manager
+- downloader
+- idm
+- segmented-download
+- torrent
+- video-downloader
+- youtube-downloader
+ReleaseNotes: |-
+  Shardload 0.1.10
+
+  Improved
+  - Grab files from a site finds many files it used to miss:
+    - files named in the data that modern pages keep in their scripts, including .m3u8 and .mpd streams;
+    - files named in buttons, in players' data and in link previews;
+    - audio and video whose address has no file extension, and links the page marks as downloads.
+
+  Fixed
+  - A download never deletes or replaces files that are not its own.
+    - Removing a download with its files deletes only that download's files, not others named like it.
+    - If another file takes the name while a download runs, that file is kept and the download gets a numbered name, unless you chose to replace it. A download that fails its checksum never replaces another file.
+    - When a download taken over from the browser is answered with a sign-in page, or by a server that cannot resume, the browser's partial file is kept.
+  - A sign-in page received when resuming no longer throws away what was downloaded. It counts as an expired link, so you are asked for a fresh one.
+  - A checksum you give is now checked on zsync downloads too.
+  - Instagram (browser extension). A post opened over a profile is downloaded as itself, instead of being taken for the link of its sound.
+
+  Files
+  - shardload-setup.exe: the Windows installer (always the newest version). Shardload_0.1.10_x64-setup.exe is the same installer with the version in its name. An installed earlier version updates itself.
+  - .deb, .rpm, .AppImage and .flatpak: Linux. Install the Flatpak with flatpak install --user Shardload_0.1.10_x86_64.flatpak (it brings the GNOME runtime from Flathub).
+  - shardload-extension-chromium.zip (Chrome, Edge, Brave, Vivaldi, Opera) and shardload-extension-firefox.zip. Firefox users get it from Firefox Add-ons.
+  - SHA256SUMS: checksums of all of the above.
+ReleaseNotesUrl: https://github.com/monurpalan/Shardload-idm-alternative/releases/tag/v0.1.10
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
