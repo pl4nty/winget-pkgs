@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SimonG4ELI.SDR-Television
+PackageVersion: 1.1.7
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: uninstallPrevious
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  - PackageIdentifier: SimonG4ELI.SDR-Radio.Beta
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\SDR-Radio.com (V3)'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.dropbox.com/scl/fi/mvymrp834g6p2mafhq8jl/SDR-Television-v1.1.7-64-bit-2026-10-24_0530.exe?rlkey=qe3fdbvrykwf4yioea9i2oszq&dl=1
+  InstallerSha256: 9A7F9AD3F7A40FCB959D790D7BC1313E4700F8C0E83433C774D97B62A0EAB97C
+ManifestType: installer
+ManifestVersion: 1.28.0
