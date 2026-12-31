@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GlacierLens.Kattalog
+PackageVersion: 1.6.0
+PackageLocale: en-US
+Publisher: GlacierLens LLC
+PublisherUrl: https://kattalog.dev/
+PublisherSupportUrl: https://kattalog.dev/
+PrivacyUrl: https://kattalog.dev/privacy.html
+PackageName: Kattalog
+PackageUrl: https://kattalog.dev/
+License: Proprietary
+ShortDescription: Modern SQL Server database tool for developers.
+Description: |-
+  Kattalog helps developers connect to SQL Server databases, write queries, and explore their data.
+  It includes a SQL editor, database dashboards, schema comparison, and tools for copying and exporting data.
+Moniker: kattalog
+Tags:
+- database
+- developer-tools
+- mssql
+- sql
+- sql-server
+ReleaseNotes: |-
+  What's New in Kattalog 1.6.0
+
+  Meet the Kattalog Agent CLI
+  Coding agents like Claude Code and Codex can now work with your databases through Kattalog. The new kattalog command lets an agent look at your schema and run queries using the connections you've already saved. The agent never sees your passwords, and you decide what it's allowed to do on each connection.
+  - Uses your saved connections. The agent picks a connection by its ID. Kattalog handles sign-in for SQL Server, Windows and Entra (Entra only when it can sign in without a prompt). Credentials stay out of the agent's view.
+  - Works with the app closed. The command runs on its own and doesn't open a Kattalog window or interrupt one that's already open.
+  - Explore the schema. connections, tables, describe, server-info and database-info give an agent what it needs to write correct SQL on the first try.
+  - Safe queries by default. query is read-only unless you allow more. Anything that might change data is refused, and every query runs inside a transaction that is always rolled back.
+  - Clear errors. When a query fails, the agent gets SQL Server's actual message, such as Invalid object name 'dbo.NoSuchTable', so it can fix its own SQL. Sign-in problems get a generic message that reveals no connection details.
+  - kattalog agent-help prints a built-in guide that tells an agent how to use the command.
+
+  You decide what agents can do
+  - Access per connection: Read-only, Full or Blocked. You set it in the connection editor or in one place in Settings. Changes take effect right away, with no reconnect.
+    - Read-only (the default) allows SELECT queries only.
+    - Full runs queries as written, changes included. Full is a Kattalog Professional feature. Without Pro, a connection set to Full behaves as Read-only.
+    - Blocked refuses every agent request on that connection.
+  - Access levels stay on this computer. They're stored separately from your connection details.
+  - Query limits. Agent queries stop at 1,000 rows and 30 seconds by default. You can change both in Settings.
+
+  New: Settings → Agent CLI
+  - Everything in one place: installation, query limits, a list of every connection with its access level, and the agent-help guide.
+  - A compact list that works with many connections. Each connection is one row with its name, server and database, and an access dropdown. Rows are sorted by name. With more than 8 connections, a filter box appears so you can find one quickly.
+
+  Installing the command
+  - Windows: the installer adds kattalog to your PATH, and uninstalling removes it. Open a new Terminal after installing and it's ready.
+  - macOS and Linux: use Install in Settings → Agent CLI to add the command, and Uninstall to remove it.
+
+  Behind the scenes
+  - More reliable Windows builds. The packaging checks are stricter, and the build fails early with a clear message when something unexpected would end up in the installer. This helps keep installers small and intact.
+  - Getting ready for Winget. Kattalog now has Winget package files and a generator for future releases, in preparation for winget install GlacierLens.Kattalog.
+ReleaseNotesUrl: https://github.com/GlacierLens/Kattalog-releases/releases/tag/v1.6.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
