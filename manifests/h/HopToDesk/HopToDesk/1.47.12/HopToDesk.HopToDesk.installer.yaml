@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HopToDesk.HopToDesk
+PackageVersion: 1.47.12
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: machine
+InstallerSwitches:
+  Silent: --silent-install
+  SilentWithProgress: --silent-install
+UpgradeBehavior: install
+AppsAndFeaturesEntries:
+- InstallerType: exe
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.47.12/HopToDesk.exe
+  InstallerSha256: C437D78C79C15D315EEAC490C9B5BFB914CF4F7A51F716FFE055F5DE89AB43FB
+- Architecture: x64
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.47.12/HopToDesk64.exe
+  InstallerSha256: B9AB497DBDF5821A59C281BC6E84FA7CABEC7792DE6E8B4AFAD89CB709F9F273
+- Architecture: arm64
+  InstallerUrl: https://dl.hoptodesk.com/releases/1.47.12/hoptodesk-arm64.exe
+  InstallerSha256: F882C2204EA1D0B24853F0EF5D63842BCFDC15071D9A4D77A4842B131C44AB5F
+ManifestType: installer
+ManifestVersion: 1.28.0
