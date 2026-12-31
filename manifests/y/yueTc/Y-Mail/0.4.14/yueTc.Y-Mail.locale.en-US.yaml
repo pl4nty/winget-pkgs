@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: yueTc.Y-Mail
+PackageVersion: 0.4.14
+PackageLocale: en-US
+Publisher: yueTc
+PublisherUrl: https://github.com/yueTc
+PublisherSupportUrl: https://github.com/yueTc/Y-Mail/issues
+PrivacyUrl: https://github.com/yueTc/Y-Mail#privacy
+PackageName: Y-Mail
+PackageUrl: https://github.com/yueTc/Y-Mail
+License: MIT
+LicenseUrl: https://github.com/yueTc/Y-Mail/blob/main/LICENSE
+ShortDescription: A modern unified email manager.
+Description: A modern unified email manager built with Tauri.
+Moniker: y-mail
+Tags:
+- email
+- email-client
+- mail
+ReleaseNotes: |-
+  Y-Mail 0.4.14 更新内容
+  以下为相对上一公开版 0.4.13 的变化。
+
+  新增
+  - 支持在 Linux 上从源码构建和运行 Y-Mail。提供 mise 配置、依赖安装说明和构建命令。账号凭据存入系统保险箱，程序与保险箱之间的传输经过加密。
+  - 本次发布补充 Linux 64 位安装包，提供 .deb 和 .AppImage 两种格式，并附带校验文件 SHA256SUMS-linux.txt。
+
+  改进
+  - 拖动窗口或点击界面控件时，减少误选文字的情况。邮件主题、发件人信息、摘要、附件名称和配置内容仍可选中复制，输入框和正文编辑区也保留选字功能。
+
+  修复
+  - 修复双击标题栏时窗口刚最大化就还原，或双击被当成拖动的问题。双击应用图标、名称或标题栏空白处都能在最大化和还原之间切换。
+
+  致谢
+  - 感谢 @ZeroHzzzz 带来 Linux 构建支持、系统保险箱接入和标题栏双击修复。
+  - 感谢 @1208nn 带来界面文字误选修复。
+
+  安装与升级
+  - Windows 10 / 11 提供 64 位安装包，.msi 和 .exe 任选其一。
+  - Linux 提供 64 位 .deb 和 .AppImage 安装包，均可在发布页下载。.deb 适用于 Debian、Ubuntu 等系统，.AppImage 可直接运行。安装包在 Ubuntu 24.04 环境构建，并在无头图形环境中做过安装和启动检查，尚未逐项验证各发行版的真实桌面体验。
+  - 从 0.4.13 升级无需转换数据库。若从 0.4.10 或更早的公开版直接升级，请先从托盘退出并备份整个邮件数据目录。首次启动会将数据库升级至第 20 版，回退旧版时需要恢复备份。
+ReleaseNotesUrl: https://github.com/yueTc/Y-Mail/releases/tag/v0.4.14
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
