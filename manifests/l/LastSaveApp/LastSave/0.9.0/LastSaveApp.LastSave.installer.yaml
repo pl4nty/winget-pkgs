@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LastSaveApp.LastSave
+PackageVersion: 0.9.0
+InstallerType: exe # Squirrel
+Scope: user
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+UpgradeBehavior: deny
+ProductCode: lastsave
+ReleaseDate: 2026-12-23
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- ProductCode: lastsave
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\lastsave'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LastSaveApp/lastsave/releases/download/v0.9.0/LastSave-Setup.exe
+  InstallerSha256: 6B98EC7972B0804C8C92F0D55615A19F001E7637B7CE873BC67D0D2F7985329E
+ManifestType: installer
+ManifestVersion: 1.28.0
