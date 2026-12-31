@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: poooi.poi
+PackageVersion: 12.0.1
+InstallerType: nullsoft
+ProductCode: 59c14106-14ee-5317-a09c-7fd93fdf3e24
+ReleaseDate: 2026-08-29
+AppsAndFeaturesEntries:
+- ProductCode: 59c14106-14ee-5317-a09c-7fd93fdf3e24
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/poooi/poi/releases/download/v12.0.1/poi-setup-12.0.1.exe
+  InstallerSha256: FC06EBA62FB2F81DB6F7D034CA7BA1DD23CA20904863D9AD5202CA15F179DD8C
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\poi'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/poooi/poi/releases/download/v12.0.1/poi-setup-12.0.1.exe
+  InstallerSha256: FC06EBA62FB2F81DB6F7D034CA7BA1DD23CA20904863D9AD5202CA15F179DD8C
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
