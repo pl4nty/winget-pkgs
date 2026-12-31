@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActivePartitionRecovery
+PackageVersion: 26.0.2
+InstallerType: inno
+Scope: machine
+ProductCode: '{9D7E3F86-DAA8-4894-96D6-A0AB26291A16}_is1'
+ReleaseDate: 2026-07-09
+AppsAndFeaturesEntries:
+- DisplayName: Active@ Partition Recovery 26
+  DisplayVersion: '26'
+  ProductCode: '{9D7E3F86-DAA8-4894-96D6-A0AB26291A16}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LSoft Technologies\Active@ Partition Recovery'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.lsoft.net/PartRecoveryToolkit-Setup.exe
+  InstallerSha256: 7E63163F5C88AF517BF64A4482C862BC62802EED43D8CEC0EE2E493C9098212F
+ManifestType: installer
+ManifestVersion: 1.28.0
