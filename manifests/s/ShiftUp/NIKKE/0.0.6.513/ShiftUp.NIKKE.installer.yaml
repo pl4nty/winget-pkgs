@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ShiftUp.NIKKE
+PackageVersion: 0.0.6.513
+InstallerType: nullsoft
+Scope: user
+ReleaseDate: 2026-11-26
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\nikke_Miniloader'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://nikke-en.com/nikkeminiloader.exe
+  InstallerSha256: E0DC93179DAD30F670CA8CCAD6DE01C90A1A58F6D3B7B888FE0B2906775F3F2D
+ManifestType: installer
+ManifestVersion: 1.28.0
