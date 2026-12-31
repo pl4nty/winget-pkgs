@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GimHome.KanbanViz
+PackageVersion: 0.2.11
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Custom: /FORCECLOSEAPPLICATIONS
+UpgradeBehavior: install
+ProductCode: '{E07BD9DD-4F07-4CB4-AF4A-1F1848DCBC0F}_is1'
+ReleaseDate: 2026-10-14
+AppsAndFeaturesEntries:
+- ProductCode: '{E07BD9DD-4F07-4CB4-AF4A-1F1848DCBC0F}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\KanbanViz'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hngye02/KanbanViz-Releases/releases/download/v0.2.11/KanbanViz-0.2.11-win-x64-setup.exe
+  InstallerSha256: 8A10AF793504BA3B665985B6DFD8602E621F4770BDDA4289FC84C0B718EACEBD
+ManifestType: installer
+ManifestVersion: 1.28.0
