@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: haZii.VoZii
+PackageVersion: 1.15.0
+InstallerType: portable
+Commands:
+- vozii
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/haZiinstinct/VoZii/releases/download/v1.15.0/VoZii.exe
+  InstallerSha256: 2774CE19F5A700071297345732AF216B62385DE0609AAD8C5E20DB9D7B250DFA
+ManifestType: installer
+ManifestVersion: 1.28.0
