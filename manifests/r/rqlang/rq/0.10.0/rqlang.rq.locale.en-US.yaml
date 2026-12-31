@@ -1,0 +1,81 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rqlang.rq
+PackageVersion: 0.10.0
+PackageLocale: en-US
+Publisher: rqlang
+PublisherUrl: https://github.com/rqlang
+PublisherSupportUrl: https://github.com/rqlang/rq/issues
+PrivacyUrl: https://www.rqlang.com/privacy
+PackageName: rq
+PackageUrl: https://github.com/rqlang/rq
+License: Apache-2.0
+LicenseUrl: https://github.com/rqlang/rq/blob/main/LICENSE
+ShortDescription: Manage and execute HTTP requests defined in .rq files
+Moniker: rqlang
+Tags:
+- api
+- cli
+- http
+- http-client
+- rest
+ReleaseNotes: |-
+  This release handles every kind of response body: binary bodies are saved to a file, the output attribute and -o choose where a body goes, and the VS Code extension renders HTML previews and custom ui.view templates. It also adds protected variables, which cannot be overridden from outside the .rq files.
+  Breaking Changes
+  - -o/--output now writes the response body to a file, as curl -o does. The legacy -o/--output alias of -f/--format, removed in 0.8.0 with an error message, is gone: use -f/--format.
+  - rq request run prints the body as the server sent it. JSON is no longer reindented; pipe it through jq to format it (rq request run -n <name> -p b | jq).
+  - protected is a reserved word and can no longer be used as a name.
+
+  Language
+  - Protected variables (protected let) protect a variable from being overridden. Only its declaration and the env blocks give it a value.
+    - Each environment can give it its own value. Declared without a value (protected let name;), every environment must set it.
+    - Defining it again, in the same file, an import or an ep, is an error, and so is [required(...)] on it.
+    - A secret (.env, RQ__) or a runtime value (-v, the extension prompt, MCP variables) with that name stops the request before it is sent.
+  - [output("…")] on rq or ep chooses where the response body is written. A value ending in / (or \, or a last segment . or ..) is a folder, anything else a file name, and values compose endpoint → template → request like URLs.
+    - On an rq, every 2xx body is written, text or binary. On an ep the value must be a folder and applies only to binary bodies.
+    - Non-2xx responses and empty bodies are never written. The path must stay inside the source folder, also through symbolic links; missing folders are created and an existing file is overwritten.
+  - [ui.view("view.html")] on rq names a Liquid template that the VS Code extension uses to present a JSON response. The path is relative to the request file and must stay inside the source folder; rq check reports a view that does not resolve.
+  - Unresolved variables in request attributes are reported at the attribute instead of at the request name.
+
+  Response Bodies
+  - Binary bodies arrive intact. They were decoded as UTF-8 and arrived corrupted; they are now read as bytes end to end, and the CLI, the extension and the MCP server share one rule to tell text from binary and to name the file (details).
+    - Text media types (text/*, JSON, XML, YAML, form data, JavaScript, +json/+xml/+yaml) are text; images, audio, video, fonts, application/octet-stream and known file formats (PDF, zip…) are binary. Anything else is binary when it is not valid UTF-8 or contains a NUL byte.
+    - The file name comes from Content-Disposition (only its last path segment, so a server cannot write outside the download folder), or else <request name>.<extension for the media type>. Reserved characters and Windows reserved names are made safe, and each download goes to a folder of its own.
+
+  CLI
+  - rq request run -o <PATH> writes the response body to a path of your choice. It replaces any output attribute, is relative to the current directory and is not limited to the source folder. A non-2xx or empty response is not written and prints a warning; when the file cannot be written, the rest of the response is still printed and rq exits with code 4.
+  - Binary bodies are saved under rq in the system temp directory when -p includes b: text prints binary body (image/png, 5 bytes) saved to <path> and json replaces body with body_file {path, media_type, size}.
+  - rq request show prints the request's output target, its view, and the file that declares the request when it is imported.
+
+  MCP Server
+  - Binary bodies are never saved or returned: run_request returns body: null and binary_body {media_type, size}. The 50,000 limit now counts bytes.
+  - list_requests returns each request's line and character, and request_file, the file that declares an imported request.
+  - run_request refuses to override protected variables, and its description says so. output is ignored.
+  - validate_rq checks drafts against the rest of the workspace, so imports, ui.view and output paths resolve.
+  - The docs explain the install scope, versions and updates of the plugin and of claude mcp add.
+
+  VS Code Extension
+  - Response views: a ui.view template renders a 2xx JSON response with LiquidJS, styled with Pico CSS in the light or dark theme. The results panel gets View and Body tabs, template errors show the line with an Open view button, and the view is rendered again when the template is saved or the color theme changes; a template open in the editor is rendered as it is there, even unsaved. Views render only in trusted workspaces, and templates are sandboxed: output is escaped, the raw filter and includes are removed, and no script runs.
+  - HTML preview: text/html and application/xhtml+xml bodies render as a page in a sandboxed, offline frame, with a toggle to see the source.
+  - Binary bodies are saved in the extension storage. The panel shows media type, size and path, with Open and Reveal in file explorer, and Copy copies the path.
+  - output: Run Request writes the body where the attribute says.
+  - The JSON tree shows the response as the server sent it: large numbers keep every digit, object keys keep their order and duplicate keys all appear. Deeply nested bodies and huge strings still render as a tree.
+  - Only JSON content types render as a tree: a text/plain body such as 42 is shown as text.
+  - Completion, hover and syntax highlighting for protected, output and ui.view; formatting and Rename Symbol for protected declarations.
+  - The Request Explorer opens a request at its declaring file and position, and the tooltip names that file when the request is imported.
+  - The request trace in the debug log is now written by rq-lib, so it masks the same values as the CLI: headers whose name contains authorization, cookie, token, secret, key or password, bearer tokens, and JSON fields named like a password, token, secret or API key. Other values are logged as sent.
+
+  Bug Fixes
+  - Fixed the Request Explorer opening the wrong file when the same request name is declared in several files, and Request not found after renaming a request without saving.
+  - Fixed imported requests being reported with the importing file and the imported file's line.
+  - Fixed a broken or duplicated request dropping its sibling requests or the rest of the file from the explorer, hover and navigation.
+  - Fixed Go to Definition and hover on [required(...)] variables disagreeing with Find All References and Rename Symbol; two requests can now declare the same required variable independently.
+  - Fixed columns being off after multi-byte characters in the extension and the MCP server, which now count UTF-16 code units as VS Code does.
+  - Fixed a </script> or a $& pattern in a response, URL or header breaking or altering the results panel, and object keys in the JSON tree not being escaped.
+  - Fixed the formatter collapsing spaces after a keyword inside a string literal.
+  - Fixed Open Request File failing from the Request Explorer context menu and appearing in the command palette, where it did nothing.
+  - Fixed the Homebrew publish failing to audit the formula since Homebrew 6.0.
+ReleaseNotesUrl: https://github.com/rqlang/rq/releases/tag/0.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

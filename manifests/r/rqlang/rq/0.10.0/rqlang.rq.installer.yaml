@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: rqlang.rq
+PackageVersion: 0.10.0
+InstallerType: portable
+Commands:
+- rq
+ReleaseDate: 2026-12-11
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rqlang/rq/releases/download/0.10.0/rq-windows-x86_64.exe
+  InstallerSha256: 8BAEC9124C57FF30287F73F3B2D180B9EA80F1A2E1CD749055C25AE33EBC986D
+ManifestType: installer
+ManifestVersion: 1.28.0
