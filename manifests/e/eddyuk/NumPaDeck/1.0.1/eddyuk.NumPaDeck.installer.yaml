@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: eddyuk.NumPaDeck
+PackageVersion: 1.0.1
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+UpgradeBehavior: install
+ProductCode: 7125D052-D3AE-481E-BA64-728DEF9C5984_is1
+ReleaseDate: 2026-10-11
+AppsAndFeaturesEntries:
+- ProductCode: 7125D052-D3AE-481E-BA64-728DEF9C5984_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\NumPaDeck'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/eddyuk/NumPaDeck/releases/download/v1.0.1/NumPaDeck-Setup-1.0.1.exe
+  InstallerSha256: 7486000A83DAE5EC89FBCC26F4DF616FCEAB7ADC95CDCF83AED3AB3CDD49DE3A
+ManifestType: installer
+ManifestVersion: 1.28.0
