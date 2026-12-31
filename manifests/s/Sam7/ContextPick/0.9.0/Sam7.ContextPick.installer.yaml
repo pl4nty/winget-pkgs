@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sam7.ContextPick
+PackageVersion: 0.9.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: ContextPick
+ReleaseDate: 2026-10-10
+AppsAndFeaturesEntries:
+- ProductCode: ContextPick
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\ContextPick'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Sam7/ContentPick/releases/download/v0.9.0/ContextPick_0.9.0_x64-setup.exe
+  InstallerSha256: 5CDBDA6F8E10DE4D848B0CF2BDBE567E4C01A03B3A00C4B991A63E54A0CC03A6
+ManifestType: installer
+ManifestVersion: 1.28.0
