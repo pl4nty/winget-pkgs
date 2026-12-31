@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ProductOS.Agent
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: ProductOS
+PublisherUrl: https://productos.technology/
+PublisherSupportUrl: https://productos.technology/docs/agent
+PrivacyUrl: https://productos.technology/privacy
+PackageName: productos-agent
+PackageUrl: https://productos.technology/
+License: MIT
+LicenseUrl: https://github.com/productos-technology/productos-agent/blob/HEAD/LICENSE
+ShortDescription: Runs ProductOS change definitions in your own checkouts with Claude Code or Codex
+Moniker: productos-agent
+ReleaseNotes: |-
+  Changelog
+  - 4303a6c: Files attached to a change: downloaded, verified, listed in the prompt, never committed (@Hamdan85)
+  - 24a356f: Protocol attachments and a streaming download with the device token (@Hamdan85)
+  - fb5a7a3: README: attached files in a run, and the 0.4.0 release notes (@Hamdan85)
+
+  Install
+  - macOS: brew install productos-technology/tap/productos-agent
+  - Linux: curl -fsSL https://productos.technology/install.sh | sh
+  - Windows: winget install ProductOS.Agent
+  Then productos-agent login and, inside a checkout, productos-agent link.
+ReleaseNotesUrl: https://github.com/productos-technology/productos-agent/releases/tag/v0.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
