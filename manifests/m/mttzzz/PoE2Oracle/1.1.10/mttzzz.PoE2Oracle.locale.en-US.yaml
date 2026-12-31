@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: mttzzz.PoE2Oracle
+PackageVersion: 1.1.10
+PackageLocale: en-US
+Publisher: PoE2 Oracle
+PublisherUrl: https://oracle.pushka.biz/
+PublisherSupportUrl: https://oracle.pushka.biz/report.html
+PrivacyUrl: https://oracle.pushka.biz/guide/en/privacy.html
+Author: mttzzz
+PackageName: PoE2 Oracle
+PackageUrl: https://github.com/mttzzz/poe2-oracle
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/mttzzz/poe2-oracle#license
+Copyright: Copyright (c) 2026 mttzzz
+ShortDescription: A free price checker and XP tracker for Path of Exile 2.
+Description: |-
+  Point at an item in Path of Exile 2 and press Ctrl+E: a panel next to your inventory shows what similar items sell for on the official trade site, with filters you can adjust. Currency Exchange items are priced from the trades GGG publishes every hour, and unique items also show poe2scout's price. An XP overlay right on the game's HUD shows how fast you level, how long until the next level and how long the current map has run. Works with the English and Russian game clients.
+  PoE2 Oracle is a fan-made tool: it isn't affiliated with or endorsed by Grinding Gear Games.
+Moniker: poe2-oracle
+Tags:
+- overlay
+- path-of-exile
+- path-of-exile-2
+- poe
+- poe2
+- price-check
+- trade
+- xp
+ReleaseNotes: |-
+  Fixed
+  - No more pauses after every other check. PoE2 Oracle stopped one search short of each of the
+    trade site's limits, so checking items in quick succession paused for a second or two almost every
+    time. It now uses each limit in full. It keeps one search in reserve only while your browser or
+    another trade tool is searching from the same connection.
+  - A shorter wait once a limit is reached. The site forgets past searches in steps, a quarter of a
+    minute's worth at a time. The app now knows those steps and searches again up to 15 seconds sooner,
+    or up to a minute sooner at the five-minute limit.
+  Code signing policy
+ReleaseNotesUrl: https://github.com/mttzzz/poe2-oracle/releases/tag/v1.1.10
+Documentations:
+- DocumentLabel: Guide
+  DocumentUrl: https://oracle.pushka.biz/guide/en/introduction.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
