@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Codice.PlasticSCM.CloudEdition
+PackageVersion: 11.0.16.10784
+InstallerType: exe
+InstallerSwitches:
+  Silent: --mode unattended --unattendedmodeui none
+  SilentWithProgress: --mode unattended --unattendedmodeui minimal
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x64
+  InstallerUrl: https://d26z97tczqnlef.cloudfront.net/releases/11.0.16.10784/plasticscm/windows/unity-vcs-11.0.16.10784-win.exe
+  InstallerSha256: B63AA559E84C03D8AC8E7CCA161922CB02EEFE5B9D3A6C5E2A2DE4211F6DC46A
+ManifestType: installer
+ManifestVersion: 1.28.0
