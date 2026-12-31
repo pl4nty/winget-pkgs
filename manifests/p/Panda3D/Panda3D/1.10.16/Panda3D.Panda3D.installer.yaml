@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Panda3D.Panda3D
+PackageVersion: 1.10.16
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Panda3D SDK 1.10.16
+ReleaseDate: 2025-12-25
+AppsAndFeaturesEntries:
+- ProductCode: Panda3D SDK 1.10.16
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.panda3d.org/download/panda3d-1.10.16/Panda3D-SDK-1.10.16.exe
+  InstallerSha256: DB0AF28F285DE8981937FC7035D3018FDE6D125F7A9EACBC440E171B933C4D1D
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Panda3D-1.10.16
+- Architecture: x64
+  InstallerUrl: https://www.panda3d.org/download/panda3d-1.10.16/Panda3D-SDK-1.10.16-x64.exe
+  InstallerSha256: FCBC3CA963F551F7247120A556F6FAC28A68C05C3E3393757A93F90B63B5C520
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Panda3D-1.10.16-x64
+ManifestType: installer
+ManifestVersion: 1.28.0
