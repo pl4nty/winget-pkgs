@@ -1,0 +1,82 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Prusa3D.PrusaSlicer.Alpha
+PackageVersion: 3.0.0-beta1
+PackageLocale: en-US
+Publisher: Prusa Research
+PublisherUrl: https://www.prusa3d.com/
+PublisherSupportUrl: https://help.prusa3d.com/category/prusaslicer_204
+PackageName: PrusaSlicer Alpha
+PackageUrl: https://github.com/prusa3d/PrusaSlicer
+License: AGPL-3.0
+LicenseUrl: https://github.com/prusa3d/PrusaSlicer/blob/master/LICENSE
+ShortDescription: An Open Source 3D model slicer
+Description: PrusaSlicer (formerly known as Slic3r Prusa Edition or Slic3r PE) is our own in-house developed slicer software based on the open-source project Slic3r. PrusaSlicer is an open-source, feature-rich, frequently updated tool that contains everything you need to export the perfect print files for your Original Prusa 3D printer.
+Moniker: prusasliceralpha
+Tags:
+- 3d
+- gcode
+- prusa-slicer
+ReleaseNotes: |-
+  This is the first beta release of PrusaSlicer 3.0.0. It adds an MCP server for AI agents, extruder improvements, improved preset management (removal of user presets, projects with unknown printers) and indication of mesh errors, and it also contains other improvements and bugfixes. Please read change logs of 3.0.0-alpha11, 3.0.0-alpha12, 3.0.0-alpha13, 3.0.0-alpha14 and 3.0.0-alpha15 for more detailed description of the new features with respect to 2.9.8.
+  To let you enjoy the beta without worries, the beta builds save their profiles into the PrusaSlicer3-dev directory, so you may use the beta side by side with the current release without ruining your production configuration. The configuration folder is different from what PrusaSlicer 2.x is using, meaning that PrusaSlicer 2.x and 3.x can run alongside each other without any conflicts.
+  MCP server for AI agents
+  PrusaSlicer now contains a Model Context Protocol (MCP) server, which lets AI agents running on your computer control the application. The agent can read the state of the application, load and save projects, work with the scene, change presets and settings, paint on models, set height ranges, slice, export and inspect the result including the G-code Preview (it can also get images of the views).
+  The server is off by default and can be enabled in Preferences. It accepts connections from the same computer only (http://127.0.0.1:16193/mcp, the port is configurable) and by default it requires an API key. The API key is generated when the server first starts and is kept in the system password store (Windows Credential Manager, macOS Keychain, on Linux a file readable only by the user). Preferences show a ready-made configuration to paste into the AI agent, and a new key can be generated at any time.
+
+  Printer synchronization
+  The state of your physical printer is now synchronized to PrusaSlicer. There is an indication what material is loaded on your printer. A green or yellow mark on the material and the nozzle shows whether the selection matches what the printer reports.
+
+  Extruder improvements
+  Extruders (material slots) of a multi-tool or MMU printer can now be switched on and off for each printer in the project. The bed sidebar has a new "Edit extruders" mode for this. Only enabled extruders are shown in the print sidebar, in Print Settings, in the Extruder Assignment dialog, in the painting palette and in the Color mix dialog. The disabled extruders are greyed out in the extruder dropdowns.
+  It is now also possible to have a printer whose nozzles share no print preset (for example 0.25 mm and 0.8 mm). Saving such a printer only shows a warning now.
+  Nozzles of a Prusa Connect printer can now be changed as well: the printer has a settings page (opened by its cog icon or by the nozzle button in the sidebar) where the sheet and the nozzles are selected, so it is possible to slice for a nozzle which is not currently installed.
+
+  Indication of mesh errors
+  Objects and parts with mesh errors (open edges) are now indicated, as they were in PrusaSlicer 2.x. Their icon and name are shown in red in the Object List, and the open edges are drawn on the model in the scene. A "Mesh errors" warning lists the auto-repaired and remaining errors of the selected objects or parts; on Windows it offers the "Repair" button. When all errors of the imported files were repaired during loading, a short "Auto-repaired meshes" notification is shown instead.
+
+  Preset management
+  Several loosely connected improvements were done to the preset management.
+  User presets can now be removed (#16390). The printer, print and material settings dialogs have a "Remove preset" button next to "Save preset" when a user preset is selected.
+  The last selected printer configuration and presets are now remembered, and they are used for new projects and after the application is restarted (#15628, #16377). Previously, PrusaSlicer always started with the default printer.
+  Also, projects using a printer that is not among the installed printers (for example a custom printer from PrusaSlicer 2.x, or a printer of a vendor that is not installed) are now correctly loaded.
+
+  Other improvements with respect to 3.0.0-alpha15
+  - After a preset is saved, unsaved changes of the related presets (for example materials after saving a print preset) are no longer silently reverted - a dialog lets you keep or discard them.
+  - New: internal_bridge_flow_ratio and "Thick internal bridges" (thick_internal_bridges) control how the first solid layers over sparse infill are printed. "Thick bridges" was renamed to "Thick external bridges". Both bridge flow ratios can now be overridden in Filament Settings.
+  - You can now reset preferences to the default settings.
+  - Custom G-code: added the color_change_color placeholder and the color_to_int() function, so the color of the new filament can be passed to M600 in the color change G-code.
+  - wipe_into_infill and wipe_into_objects are now Print Settings options (Multi-material -> Wipe options), so they can be saved in a print profile. They can still be overridden per object (wipe_into_infill also per part).
+  - max_print_speed was removed (together with the remains of autospeed). The print-level max_volumetric_speed was removed in favor of the filament one; when a configuration from PrusaSlicer 2.x is loaded, the limit is merged into filament_max_volumetric_speed.
+  - Profiles: added any_tool(...) to preset conditions. It replaces the implicit "any tool fulfilling the condition" behaviour and fixes user print presets saved on a multi-tool printer with different nozzles.
+  - Object List: selected instances can be extracted into a separate object by drag and drop.
+  - "Mirror" submenu was added to the context menus of objects, parts and multiple selection.
+  - Preferences: items that differ from their default value have a revert button, the "Revert" button reverts all shown items, and pages with changed items are highlighted. Online services, language, hyperlink policy and crash reporting are never reverted.
+  - Preferences are now saved right after a change (and safely, so a crash cannot truncate the file), not only when the application is closed.
+  - The About dialog is back (Help menu). It shows the version, build and system information, the authors and the list of third-party libraries.
+  - Notification about a newly released version of PrusaSlicer was reworked for 3.x. The check is enabled by default and can be turned off in Preferences.
+  - Prusa Connect: the download button in the Connect tab now works. The file is downloaded with the access token of your account (never sent to another server), and the Connect tab shows when the download starts, finishes or fails.
+  - Self-hosted Prusa Connect: signing in now detects when the server does not have the PrusaSlicer 3 Connector extension turned on, and the failure texts are clearer.
+  - Settings: vector options have column headers, for example Normal / Stealth in Machine limits and Below / Above in SLA material profiles. Material parameters were reordered.
+  - Tab key now navigates between the controls of the settings rows.
+  - Combo boxes were reimplemented: the list opens upwards when there is no room below, long labels end with an ellipsis, and Enter and Space activate the focused button.
+  - G-code Preview: actual speed and flow rate views are now interpolated smoothly through the color palette.
+  - "Add printer" dialog shows the name of the selected printer configuration.
+  - Project notifications are now shown for the selected project only.
+  - Extruder icon in the Object List scales with the font size.
+  - Saving a project no longer crashes when the file cannot be written (e.g. the disk is full). The error is reported with its reason, and closing the app is aborted when saving of unsaved projects fails.
+  - Auto-restore: failed backups are reported by a notification and retried, leftovers of crashed instances are cleaned up, restored projects are marked as unsaved, and "(restored)" is no longer appended repeatedly to the project name.
+  - 3MF files that are not PrusaSlicer projects are now kept as the source of their volumes, so "Reload from disk" works for them.
+  - Legacy configs: per-extruder values from PrusaSlicer 2.x are now mapped to print settings for all printers, not only for MMU ones.
+  - CLI: config values are validated against their limits and enum values, the extension of the exported G-code matches its content (.gcode / .bgcode), and a failed model info, model export or slicing ends with a failure exit code.
+  - Improved security of loading 3MF projects (ported from 2.9.8). A local SVG file is no longer read from a path stored in a project, and an object name can no longer choose the export directory. Windows specific: network paths stored in a project (SVG, font, source file of a volume, bed texture and model) are no longer accessed without a user action. For example, Reload from disk asks to locate such a file. Thanks to @Alejandr0ar for participating in our responsible disclosure program.
+  - Improved security of adding preset sources. Names and paths coming from a preset source (e.g. a local ZIP file) are validated before they are used, and sources, vendors or versions with an unsafe name are skipped. Thanks to @Alejandr0ar for participating in our responsible disclosure program.
+  - Localization: many phrases were fixed (punctuation, sentence case, unified terminology), and the POT file and dictionaries were updated.
+  - Linux specific: PrusaSlicer now runs natively under Wayland instead of through XWayland (#8284). GLX is still used on X11. This is based on PR #15826, thanks to @xarbit.
+
+  Bugfixes
+  - Fixed rendering issues with NVIDIA R620 drivers on workstation GPUs, for example missing toolpaths in the G-code Preview (#16271, #16286). Several other rendering issues were fixed along the way: broken toolpath shadows on beds with an offset, toolpaths disappearing when viewed exactly in their plane, and ImGui draw lists with more than 65535 vertices.
+ReleaseNotesUrl: https://github.com/prusa3d/PrusaSlicer/releases/tag/version_3.0.0-beta1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

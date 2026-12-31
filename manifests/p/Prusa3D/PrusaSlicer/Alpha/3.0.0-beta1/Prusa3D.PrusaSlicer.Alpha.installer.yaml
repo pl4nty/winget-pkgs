@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Prusa3D.PrusaSlicer.Alpha
+PackageVersion: 3.0.0-beta1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: PrusaSlicer-3.0.0-beta1\PrusaSlicer.exe
+ReleaseDate: 2026-12-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/prusa3d/PrusaSlicer/releases/download/version_3.0.0-beta1/PrusaSlicer-3.0.0-beta1.zip
+  InstallerSha256: BB47BDE9D0FAA53D1257D31032BEA436358B912AA3813F2BFF033EFF44887C69
+ManifestType: installer
+ManifestVersion: 1.28.0
