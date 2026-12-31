@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: chad3814.Zenvik
+PackageVersion: 1.4.0
+PackageLocale: en-US
+Publisher: Chad Walker
+PublisherUrl: https://github.com/chad3814
+PublisherSupportUrl: https://github.com/chad3814/zenvik/issues
+Author: Chad Walker
+PackageName: zenvik
+PackageUrl: https://github.com/chad3814/zenvik
+License: MIT
+LicenseUrl: https://github.com/chad3814/zenvik/blob/main/LICENSE
+ShortDescription: Remux Blu-ray and DVD disc images to MKV
+Description: zenvik remuxes unencrypted Blu-ray and DVD disc images and folders to MKV with mkvmerge, which it includes (MKVToolNix, GPLv2).
+Moniker: zenvik
+Tags:
+- bluray
+- dvd
+- mkv
+- mkvmerge
+- remux
+ReleaseNotes: |-
+  What's Changed
+  - winget-check: authenticate the winget update and fall back if it fails by @chad3814 in #4
+  - Read DVD images written with ISO 9660 alone (no UDF bridge) by @chad3814 in #5
+ReleaseNotesUrl: https://github.com/chad3814/zenvik/releases/tag/v1.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
