@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DockHub.DockHub
+PackageVersion: 1.7.1
+PackageLocale: en-US
+Publisher: DockHub
+PublisherUrl: https://github.com/sametgurtuna
+PublisherSupportUrl: https://github.com/sametgurtuna/DockHub/issues
+PackageName: DockHub
+PackageUrl: https://github.com/sametgurtuna/DockHub
+License: MIT License
+LicenseUrl: https://github.com/sametgurtuna/DockHub/blob/HEAD/LICENSE
+ShortDescription: A modern, glassmorphic dynamic dock and live widgets for Windows
+Description: A lightweight and customizable dock application for Windows with dynamic widgets, glassmorphic design, and real-time system monitoring.
+ReleaseNotes: |-
+  What's New in v1.7.1
+  A small update that prepares 1.x for DockHub 2.0, which is for Windows 11 only.
+  - Updates that fit your computer: on Windows 10 and the Mac, DockHub now looks for the newest version that runs there, so it won't offer you 2.0. You stay on 1.7.x and still get its fixes.
+  - On Windows 11 2.0 is offered like any other update, and nothing is installed until you click it.
+  Nothing else changed since 1.7.0.
+ReleaseNotesUrl: https://github.com/sametgurtuna/DockHub/releases/tag/v1.7.1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/sametgurtuna/DockHub/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
