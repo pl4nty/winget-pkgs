@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AxialSolutions.KyriosForge.Companion
+PackageVersion: 0.1.67
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{B3F4C9A0-6E9F-4E1D-9D5E-1E8C6D6A1F0A}_is1'
+ReleaseDate: 2026-10-31
+AppsAndFeaturesEntries:
+- ProductCode: '{B3F4C9A0-6E9F-4E1D-9D5E-1E8C6D6A1F0A}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\KyriosForge'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.kyriosforge.io/releases/kyriosforge-forge-app/0.1.67/kyrios-forge-app-windows-x86_64.exe
+  InstallerSha256: 664354CECC8C6A2CF6EDA0936F8A347AD057DA220711FA68AA928FAC7853594F
+ManifestType: installer
+ManifestVersion: 1.28.0
