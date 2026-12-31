@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Niimbot.NIIMBOT
+PackageVersion: 4.0.15
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: NIIMBOT_PRINT
+ReleaseDate: 2025-06-03
+AppsAndFeaturesEntries:
+- DisplayName: NIIMBOT
+  Publisher: WUHAN JINGCHEN INTELLIGENT IDENTIFICATION TECHNOLOGY CO., LTD
+  ProductCode: NIIMBOT_PRINT
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\niimbot-print'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://oss.niimbot.com/print/pc/package/4.0.15/niimbot-print_win_4.0.15_x64_202506031018_signed.exe
+  InstallerSha256: 2F22FA1EF6CC547CEFC92EF433C64CDA6D1B25D30B63B342A947CB7DAF361B08
+ManifestType: installer
+ManifestVersion: 1.28.0
