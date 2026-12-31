@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KeepSolid.VPNUnlimited
+PackageVersion: 9.7.4
+PackageLocale: en-US
+Publisher: KeepSolid Inc.
+PublisherUrl: https://www.keepsolid.com/
+PublisherSupportUrl: https://www.keepsolid.com/contacts
+PrivacyUrl: https://www.keepsolid.com/privacy-policy
+PackageName: VPN Unlimited
+PackageUrl: https://www.vpnunlimited.com/downloads/windows
+License: Proprietary
+LicenseUrl: https://www.keepsolid.com/eua
+ShortDescription: VPN Unlimited is a solution that encrypts and reroutes all your internet traffic through VPN servers.
+Description: VPN Unlimited is a solution that encrypts and reroutes all your internet traffic through VPN servers. This allows you to protect your online activity from tracking by third parties and helps to bypass geographic restrictions on the web. VPN Unlimited offers 3000+ super-fast VPN servers in 80+ locations worldwide.
+Tags:
+- subscription
+- vpn
+PurchaseUrl: https://www.vpnunlimited.com/order/pickup
+Documentations:
+- DocumentLabel: FAQ
+  DocumentUrl: https://www.vpnunlimited.com/help/faq
+- DocumentLabel: Manuals
+  DocumentUrl: https://www.vpnunlimited.com/help/manuals#to_windows
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
