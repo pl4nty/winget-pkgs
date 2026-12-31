@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: M-FilesCorporation.M-FilesOnline
+PackageVersion: 26.12.18044.10
+InstallerType: wix
+Scope: machine
+ProductCode: '{F9EFE163-7A82-46DB-99CA-5273DE183D6A}'
+ReleaseDate: 2026-12-19
+AppsAndFeaturesEntries:
+- ProductCode: '{F9EFE163-7A82-46DB-99CA-5273DE183D6A}'
+  UpgradeCode: '{FA858A04-E61B-57FB-9B33-092DF42FA8E2}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\M-Files'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn3.m-files.com/public/M-Files_26.12/M-Files_Online_x64_eng_26_12_18044_10_EV.msi
+  InstallerSha256: 3D9FF8CA1CDA086B85A503610D85F308C2E25FD3BFF337A539088DE4E352B78A
+ManifestType: installer
+ManifestVersion: 1.28.0
