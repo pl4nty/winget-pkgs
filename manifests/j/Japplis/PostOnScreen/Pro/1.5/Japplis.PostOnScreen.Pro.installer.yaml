@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Japplis.PostOnScreen.Pro
+PackageVersion: '1.5'
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: Post On Screen Pro_is1
+ReleaseDate: 2026-01-25
+AppsAndFeaturesEntries:
+- ProductCode: Post On Screen Pro_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://www.japplis.com/post-on-screen/pro/versions/PostOnScreenPro-1.5.exe
+  InstallerSha256: 9C333641CEA6879EDE6D11B37361F758394BB47222297AD27E02C1C3F6C14E5E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Post On Screen Pro'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://www.japplis.com/post-on-screen/pro/versions/PostOnScreenPro-1.5.exe
+  InstallerSha256: 9C333641CEA6879EDE6D11B37361F758394BB47222297AD27E02C1C3F6C14E5E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Post On Screen Pro'
+ManifestType: installer
+ManifestVersion: 1.28.0
