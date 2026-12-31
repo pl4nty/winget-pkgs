@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kimmansur.Gaugely
+PackageVersion: 0.9.9
+InstallerType: portable
+Commands:
+- gaugely
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.9
+ReleaseDate: 2026-12-04
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/kimmansur/gaugely/releases/download/v0.9.9/Gaugely.exe
+  InstallerSha256: D840A89E1C40657EE8C82AD3BF82D9502D6951A543211384C0D91F0196964B6B
+ManifestType: installer
+ManifestVersion: 1.28.0
