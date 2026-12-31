@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Perforce.P4Merge
+PackageVersion: 242.64.1
+PackageLocale: en-US
+Publisher: Perforce Software, Inc.
+PackageName: Helix Visual Merge Tool (P4Merge)
+PackageUrl: https://www.perforce.com/products/helix-core-apps/merge-diff-tool-p4merge
+License: Copyright (c) Perforce Software, Inc.
+ShortDescription: Helix Visual Merge Tool (P4Merge) is a three-way merging and side-by-side file comparison tool. Use it to visualize your merges, obtain comprehensive file history, and compare a broad range of image files.
+Moniker: p4merge
+Tags:
+- compare
+- diff
+- merge
+ReleaseNotesUrl: https://cdist2.perforce.com/perforce/r26.4/doc/user/p4vnotes.txt
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
