@@ -1,0 +1,65 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Recly.Recly
+PackageVersion: 0.3.12
+PackageLocale: en-US
+Publisher: Recly
+PublisherUrl: https://recly.dev/
+PublisherSupportUrl: https://github.com/rokrokss/recly/issues
+PrivacyUrl: https://recly.dev/policy/privacy-policy
+Author: Hyungrok Kim
+PackageName: Recly
+PackageUrl: https://github.com/rokrokss/recly
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/rokrokss/recly/blob/main/LICENSE
+ShortDescription: A tray recorder that uploads to your own Google Drive and transcribes on the device or with your own API key.
+Description: |-
+  Recly is a system tray recorder. It records the microphone and system audio as separate tracks, and when a meeting app starts using the microphone it asks whether to record.
+  Recordings are uploaded to your own Google Drive. There is no Recly server and no Recly account.
+  Transcription runs on the device with the open-source Qwen3-ASR 0.6B model through sherpa-onnx (64-bit Windows with at least 6 GiB of memory; a one-time model download of about 1 GB), or through a transcription service with your own API key.
+Moniker: recly
+Tags:
+- audio-recorder
+- google-drive
+- meeting-recorder
+- recorder
+- speech-to-text
+- transcription
+- voice-recorder
+ReleaseNotes: |-
+  What's new
+  - Long stretches of speech are split into paragraphs. When one person talked without a pause, ElevenLabs, Speechmatics or Rev AI could return minutes of speech as a single block, and the transcript showed as one wall of text with one time. Recly now splits any stretch longer than 30 seconds, at the end of a sentence where there is one, so the transcript has paragraphs and more times to jump to. Transcripts you already have stay as they are; use Transcribe again on a recording to get the new layout. Issue #33
+  - Galaxy Watch: stop a recording without touching the screen. If the home key's double press opens Recly Quick Rec, a double press while it is recording now stops the recording, saves it and hands it to the phone. It used to only open the app. The tile still leaves a running recording alone. Issue #32
+  The first change applies to transcripts made on the Mac, Windows, the Android phone and the iPhone. Apple Watch has no behavior change.
+  The Windows app displays 0.3.7. Its MSI version is 0.3.12 so it upgrades the previous 0.3.11 installer.
+
+  Which file do I need
+  ──────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────
+  Platform                                                      │File
+  ──────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────
+  Mac (Apple silicon, macOS 14.4 or later)                      │Recly-macOS-0.3.7-53.dmg
+  ──────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────
+  Windows 11 (x64)                                              │Recly-0.3.12.msi (beta, unsigned: see the install guide)
+  ──────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────
+  Android phone (Android 14 or later)                           │Google Play, or Recly-Android-0.3.7-59.apk
+  ──────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────
+  Galaxy Watch (Wear OS 5 or later)                             │Google Play, or Recly-WearOS-0.3.7-1000059.apk
+  ──────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────
+  iPhone (iOS 17 or later) and Apple Watch (watchOS 10 or later)│App Store
+  ──────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────
+  Example skills for the Claude or ChatGPT app                  │recly-notes.zip and recly-notion.zip
+  ──────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────
+  The AABs and the IPA are store submission packages. For direct Android installation, use the APK for your device.
+  Install guide · Set-up guide ·
+  ChatGPT agent guide
+
+  Check a download
+  On macOS or Linux, in the folder with your downloads and SHA256SUMS (it checks only the files
+  you downloaded):
+  shasum -a 256 --ignore-missing -c SHA256SUMS
+  On Windows, run this in PowerShell and compare the hash with that file's line in SHA256SUMS:
+  Get-FileHash .\Recly-0.3.12.msi -Algorithm SHA256
+ReleaseNotesUrl: https://github.com/rokrokss/recly/releases/tag/v0.3.7-build.53
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

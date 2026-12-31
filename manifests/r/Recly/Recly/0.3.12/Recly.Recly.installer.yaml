@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Recly.Recly
+PackageVersion: 0.3.12
+MinimumOSVersion: 10.0.22000.0
+InstallerType: wix
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{29CD4886-C15E-33AE-821C-8A3DC437E1EF}'
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: '{29CD4886-C15E-33AE-821C-8A3DC437E1EF}'
+  UpgradeCode: '{6F3A1F2E-9B64-4A4E-9F0D-2A0C9A1D5B71}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Recly'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rokrokss/recly/releases/download/v0.3.7-build.53/Recly-0.3.12.msi
+  InstallerSha256: 6BA6E60C055F08528785201852BA280C69C67E784697F02A5C5C55AFEF60F4FA
+ManifestType: installer
+ManifestVersion: 1.28.0
