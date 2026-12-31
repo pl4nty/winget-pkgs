@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Everfixed.Tasks
+PackageVersion: 0.2.19
+InstallerType: exe # Velopack
+Scope: user
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+ProductCode: Everfixed.Tasks
+ReleaseDate: 2026-11-15
+AppsAndFeaturesEntries:
+- ProductCode: Everfixed.Tasks
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Everfixed.Tasks'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.everfixed.app/windows/latest/Everfixed.Tasks-win-Setup.exe
+  InstallerSha256: 369E083B507C07BCC93FE666D7D8BD267D56D40372719FCE6DA7ED482350D7B9
+ManifestType: installer
+ManifestVersion: 1.28.0
