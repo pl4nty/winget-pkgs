@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CoreFTP.CoreFTPServer
+PackageVersion: 2.0.781
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- FTP
+- SFTP
+ReleaseDate: 2026-07-06
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.coreftp.com/server/download/CoreFTPServer.exe
+  InstallerSha256: 5EA0499003C9324C6A404D37930E101E255A4592989BA9877F842E55B90BABC8
+  ProductCode: CoreFTPServer
+  AppsAndFeaturesEntries:
+  - ProductCode: CoreFTPServer
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\CoreFTPServer'
+- Architecture: x64
+  InstallerUrl: https://www.coreftp.com/server/download/CoreFTPServer64.exe
+  InstallerSha256: 70633262E89FCEF8C1168DC0FE3411BE32EAAD879F86C2D4209C29F608FA585A
+  ProductCode: CoreFTPServer(x64)
+  AppsAndFeaturesEntries:
+  - ProductCode: CoreFTPServer(x64)
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\CoreFTPServer'
+ManifestType: installer
+ManifestVersion: 1.28.0
