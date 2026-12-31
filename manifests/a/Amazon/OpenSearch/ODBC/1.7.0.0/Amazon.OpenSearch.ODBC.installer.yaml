@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Amazon.OpenSearch.ODBC
+PackageVersion: 1.7.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+ReleaseDate: 2026-11-12
+Installers:
+- Architecture: x86
+  InstallerUrl: https://artifacts.opensearch.org/opensearch-clients/odbc/opensearch-sql-odbc-driver-32-bit-1.7.0.0-Windows.msi
+  InstallerSha256: ECA0ACF9B23A31F1AC373BA58E7884C56DEFD51945CAA7669365CD40B4D68227
+  ProductCode: '{46D90BB1-B14E-473B-96E7-328E63C70EFC}'
+  AppsAndFeaturesEntries:
+  - Publisher: OpenSearch Project
+    ProductCode: '{46D90BB1-B14E-473B-96E7-328E63C70EFC}'
+    UpgradeCode: '{2D325BD7-1176-40E8-8AB8-C52DD2F7B792}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\OpenSearch SQL ODBC Driver 32-bit'
+- Architecture: x64
+  InstallerUrl: https://artifacts.opensearch.org/opensearch-clients/odbc/opensearch-sql-odbc-driver-64-bit-1.7.0.0-Windows.msi
+  InstallerSha256: 1DD65B0E63FF930C0A00513EF9945AAB0BB1BB22906BD67DA1E54FECCC3B864B
+  ProductCode: '{BF003B3E-0454-4DAA-BC0D-D3043456D7D4}'
+  AppsAndFeaturesEntries:
+  - Publisher: OpenSearch Project
+    ProductCode: '{BF003B3E-0454-4DAA-BC0D-D3043456D7D4}'
+    UpgradeCode: '{2D325BD7-1176-40E8-8AB8-C52DD2F7B792}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\OpenSearch SQL ODBC Driver 64-bit'
+ManifestType: installer
+ManifestVersion: 1.28.0
