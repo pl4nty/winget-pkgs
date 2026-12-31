@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Aignesberger.WebSiteWatcher
+PackageVersion: '26.6'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: aigneswebsitewatcher_is1
+ReleaseDate: 2026-11-30
+AppsAndFeaturesEntries:
+- DisplayName: WebSite-Watcher 2026 (26.6)
+  DisplayVersion: 2026 (26.6)
+  ProductCode: aigneswebsitewatcher_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.aignes.com/download/wswsetup.exe
+  InstallerSha256: A7ED94229CFD289B16B08F42BA039A8E0D4624329D041C30E87F6824DA483D62
+ManifestType: installer
+ManifestVersion: 1.28.0
