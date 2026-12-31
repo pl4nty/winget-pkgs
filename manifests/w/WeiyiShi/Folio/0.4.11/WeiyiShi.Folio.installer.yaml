@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WeiyiShi.Folio
+PackageVersion: 0.4.11
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: folio-0.4.11\folio.exe
+  PortableCommandAlias: folio
+ReleaseDate: 2026-12-03
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/lulu-loopp/folio-terminal/releases/download/v0.4.11-preview/folio-windows-x64.zip
+  InstallerSha256: A025E0533154EABC21F495B60443A0A425F2BE2A0E3B53E2392CBB46BE031C34
+ManifestType: installer
+ManifestVersion: 1.28.0
