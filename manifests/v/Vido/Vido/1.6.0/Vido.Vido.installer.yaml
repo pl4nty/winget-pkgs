@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Vido.Vido
+PackageVersion: 1.6.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: Vido
+ReleaseDate: 2026-11-07
+AppsAndFeaturesEntries:
+- ProductCode: Vido
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Vido'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LegendNed/Vido/releases/download/1.6.0/Vido-setup.exe
+  InstallerSha256: A00C163CD1838347A5A14E340CFACAEBAF3F9A86E2B1EC07B7F717C7E21891FD
+ManifestType: installer
+ManifestVersion: 1.28.0

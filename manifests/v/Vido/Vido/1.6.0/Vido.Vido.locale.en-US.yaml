@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Vido.Vido
+PackageVersion: 1.6.0
+PackageLocale: en-US
+Publisher: Vido Contributors
+PublisherUrl: https://vido.rip/
+PublisherSupportUrl: https://github.com/LegendNed/Vido/issues
+PrivacyUrl: https://vido.rip/privacy
+PackageName: Vido
+PackageUrl: https://vido.rip/
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/LegendNed/Vido/blob/HEAD/LICENSE
+Copyright: Copyright (C) 2026 Vido contributors. Licensed under GPL-3.0-or-later.
+ShortDescription: Free, open-source game clipper for Windows. One hotkey saves your last moments instantly, sorted by game and ready to paste into Discord. Built-in editor, GPU encoding, ~30 MB idle RAM. No account, no cloud, no ads, no telemetry.
+Tags:
+- clipper
+- clipping
+- medaltv
+- shadowplay
+- steelseries-gg
+- video
+- windows
+ReleaseNotes: |-
+  Vido 1.6.0
+
+  Improved
+  - Clearer dropped-frames warning. The sidebar only shows it when more than 100 frames were dropped within your buffer length, so a few early hiccups no longer flag it. It's now an outline info icon at the right end of the status line, and its tooltip suggests lowering quality or frame rate. With the sidebar collapsed, the buffer dot is centred.
+  - Settings tell you when they don't work. If Windows blocks "Start with Windows", or your clips folder can't be created or opened, Vido now shows a notice with a hint. Before, the toggle just showed "on" or players and thumbnails quietly broke.
+  - Every recording is saved properly. A recording that Vido stops on its own (low disk space, a settings change, a lost capture source) now becomes your latest clip with a notification, just like one you stop with the hotkey. Errors are shown instead of only logged.
+  - Over-size saves say so. When a clip saved with a target size comes out bigger than the target, Vido tells you.
+  - Instant update check. Turning on update checks now checks right away instead of within the next 6 hours.
+  - Clearer error notifications. Overlay notifications have a headline for each kind of failure, such as "Clip not saved".
+
+  Fixed
+  - A settings change made while another one was still saving could be undone.
+  - A settings change made just before closing Vido to the tray could be lost.
+  - Some new capture settings didn't take effect until the next restart. Changing any capture, audio or advanced setting now restarts the buffer, unless it's known to apply live.
+  - A stopped recording could cut off the last moment of audio. It now waits for audio to catch up, the same way a saved clip does.
+  - Exporting as GIF with a custom "Save as" path could fail with a mismatched file type.
+  - The editor's export allowed out-of-range peak bitrates, and the quality slider now uses the encoders' real 0–51 range.
+  - Clicking through to a clip could reopen the wrong one.
+  - Deleting from the Storage page said the clip goes to the Recycle Bin. It's deleted from disk, and the prompt now says so.
+  - If Windows failed to create an internal signal, audio capture and the clips-folder watcher no longer hang or spin the CPU. The audio source reports itself as lost instead.
+  - The FFmpeg log level now follows the setting without a restart.
+ReleaseNotesUrl: https://github.com/LegendNed/Vido/releases/tag/1.6.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
