@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OvermindLabs.PraxisChat
+PackageVersion: 0.4.5
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: 87147926-587c-55c5-8841-34c92cab92cb
+ReleaseDate: 2026-11-25
+AppsAndFeaturesEntries:
+- ProductCode: 87147926-587c-55c5-8841-34c92cab92cb
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\praxis-desktop'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/shanmukhram/praxis-chat-releases/releases/download/v0.4.5/Praxis-Chat-Setup-0.4.5.exe
+  InstallerSha256: 09835087E75368EBA04E3F68898E84E1231445093070FDCFB0FA429F532C299B
+ManifestType: installer
+ManifestVersion: 1.28.0
