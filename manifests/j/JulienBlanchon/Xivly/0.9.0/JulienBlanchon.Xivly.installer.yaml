@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JulienBlanchon.Xivly
+PackageVersion: 0.9.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: Xivly
+ReleaseDate: 2026-10-15
+AppsAndFeaturesEntries:
+- Publisher: blanchon
+  ProductCode: Xivly
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Xivly'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/julien-blanchon/xivly/releases/download/v0.9.0/Xivly_0.9.0_x64-setup.exe
+  InstallerSha256: F39DC233C774A81324631608DDC16EBA5DC26941339682422B014F66FABB1CE7
+ManifestType: installer
+ManifestVersion: 1.28.0
