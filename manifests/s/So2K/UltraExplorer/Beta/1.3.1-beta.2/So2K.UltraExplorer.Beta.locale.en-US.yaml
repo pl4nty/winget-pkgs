@@ -1,0 +1,79 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: So2K.UltraExplorer.Beta
+PackageVersion: 1.3.1-beta.2
+PackageLocale: en-US
+Publisher: UltraExplorer
+PublisherUrl: https://github.com/So2K/UltraExplorer
+PublisherSupportUrl: https://github.com/So2K/UltraExplorer/issues
+PackageName: UltraExplorer (Beta)
+PackageUrl: https://github.com/So2K/UltraExplorer
+License: MIT
+LicenseUrl: https://github.com/So2K/UltraExplorer/blob/v1.3.0-beta.3/LICENSE
+ShortDescription: A native Windows file manager with a zoomable canvas and Quick Look previews.
+Description: |-
+  UltraExplorer displays your folder hierarchy on a zoomable canvas. It includes
+  Quick Look previews for images, documents, 3D models and media, quick text notes,
+  color tags and optional Windows file-dialog integration.
+  This package installs the beta release. It uses the same application folder
+  and profile as the stable release; the two cannot be installed side by side.
+Moniker: ultraexplorer-beta
+Tags:
+- beta
+- file-explorer
+- file-manager
+- quick-look
+- windows
+ReleaseNotes: |-
+  UltraExplorer v1.3.1-beta.2
+  Show in folder should show the file.
+  When a browser or another Windows application asks to reveal a file, UltraExplorer
+  now selects that exact file and centres a readable card with its neighbours still
+  visible. Previously the camera fitted the entire containing folder, making the
+  target almost impossible to find in a large Downloads folder. The fix covers
+  fresh windows, existing windows and retained tabs. Archive browsing uses the
+  archive's existing visual without adding a duplicate file tile.
+  This beta also publishes the folder-tab and search features already tested in
+  local builds:
+  - Optional incoming-folder tabs with independent cameras, selections, navigation
+    history and split panes. Separate windows remain the default.
+  - Tab keyboard shortcuts, drag reordering and file transfers between tabs or
+    their file lists. See folder windows and tabs.
+  - A search-query builder and Filter map mode. The map keeps its spatial
+    layout while hiding nonmatching items; clearing the filter restores the view.
+  The optional Windows integration and quiet update preferences remain under user
+  control. Nothing installs an update automatically. This prerelease keeps
+  v1.3.0 as the stable latest release. Its version is higher than v1.3.0 so the
+  older stable build is not offered as a newer update to this beta.
+
+  Download
+  - Installer — UltraExplorer-Setup-x64.exe
+  - Portable ZIP: extract the whole folder before running UltraExplorer.exe.
+  - SHA-256 checksums
+  Windows 11 x64 is the tested release target. Both packages include the .NET/WPF
+  runtime and preview engines. The installer and portable build share the existing
+  local profile; they are not isolated side-by-side installations.
+
+  Verification and limits
+  The reveal checks use generated folders containing 1,500 files, actual selected
+  card geometry and rendered selection outlines, real Windows
+  SHOpenFolderAndSelectItems calls, current-window and tab contexts, multiple
+  selection, narrow windows, stale requests and valid ZIP archives. Existing focus,
+  routing and tab checks also run. The CI workflow includes dedicated gates for
+  these features and the search builder/map filter. Native 3D capture checks wait for a complete decoded screenshot before accepting the rendered frame.
+  Development qualification checked persistent preferences, marks and global
+  cameras after installation. Transient folder-window contexts follow their
+  existing close lifetime; this is not a promise to restore every open window after
+  updating. The automated shell checks invoke the real Windows reveal API; they
+  do not exercise every browser's physical mouse gesture.
+  Existing format, GPU, archive and native-parser limits remain documented in the
+  repository. This is a beta; use the stable release if you do not want to test
+  these changes.
+
+  What's Changed
+  - Show the exact revealed file; add optional folder tabs and map search by @So2K in #12
+  - Wait for complete native screenshot pixels; prepare v1.3.1-beta.2 by @So2K in #13
+ReleaseNotesUrl: https://github.com/So2K/UltraExplorer/releases/tag/v1.3.1-beta.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
