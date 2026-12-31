@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Creallo.Atlas
+PackageVersion: 1.13.32
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{33EEFC85-5D76-43B8-ACB3-00698B59A662}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: '{33EEFC85-5D76-43B8-ACB3-00698B59A662}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Creallo Atlas'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://download.creallo.com/CrealloAtlas-Setup-latest.exe
+  InstallerSha256: A7EFDC71CBF4DB759A3CB62E2BF313AA8DAFFAC3704237834A5CE0F51AD8E3B8
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download.creallo.com/CrealloAtlas-Setup-latest.exe
+  InstallerSha256: A7EFDC71CBF4DB759A3CB62E2BF313AA8DAFFAC3704237834A5CE0F51AD8E3B8
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
