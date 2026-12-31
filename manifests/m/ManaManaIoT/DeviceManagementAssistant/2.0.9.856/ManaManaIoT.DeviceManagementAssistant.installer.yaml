@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ManaManaIoT.DeviceManagementAssistant
+PackageVersion: 2.0.9.856
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+ReleaseDate: 2024-09-29
+Installers:
+- Architecture: x86
+  InstallerUrl: https://static.cvte.com/file/myou/uploads/windows_app/4f1937aedc7c43bb34692a7556fd2eb505a73b74/2.0.9.856-3141f92af7.exe
+  InstallerSha256: 810DBDC2F161674DE89761FBF4387FF76A871E1243AD703071B8FAE469BED3C4
+ManifestType: installer
+ManifestVersion: 1.28.0
