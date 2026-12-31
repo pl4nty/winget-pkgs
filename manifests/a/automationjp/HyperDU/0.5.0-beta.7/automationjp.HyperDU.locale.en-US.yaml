@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: automationjp.HyperDU
+PackageVersion: 0.5.0-beta.7
+PackageLocale: en-US
+Publisher: automationjp
+PublisherUrl: https://github.com/automationjp
+PublisherSupportUrl: https://github.com/automationjp/HyperDiskUsage/issues
+PackageName: HyperDU
+PackageUrl: https://github.com/automationjp/HyperDiskUsage
+License: MIT
+LicenseUrl: https://github.com/automationjp/HyperDiskUsage/blob/main/LICENSE
+ShortDescription: Fast cross-platform disk usage analyzer.
+Description: HyperDU reports where disk space went. It uses each platform's bulk enumeration API and a work-stealing scanner, and can read the NTFS MFT directly when run elevated against a volume root.
+Moniker: hyperdu
+Tags:
+- cli
+- disk
+- disk-usage
+- du
+- filesystem
+- storage
+ReleaseNotes: |-
+  What's Changed
+  - docs: v0.5.0-beta.6 の公開に案内を合わせ、crate README を同梱版に連動させる by @Yuutakasan in #89
+  - feat: GUI を日本語・英語・簡体字中国語の 3 言語に対応させる by @Yuutakasan in #90
+  - chore: v0.5.0-beta.7 へバージョンを上げる by @Yuutakasan in #91
+ReleaseNotesUrl: https://github.com/automationjp/HyperDiskUsage/releases/tag/v0.5.0-beta.7
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
