@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActiveFileRecovery
+PackageVersion: 27.0.0
+PackageLocale: en-US
+Publisher: LSoft Technologies Inc
+PublisherUrl: https://www.lsoft.net/about/
+PublisherSupportUrl: https://www.lsoft.net/support/
+PrivacyUrl: https://www.lsoft.net/terms/
+PackageName: Active@ File Recovery
+PackageUrl: https://www.lsoft.net/file-recovery/
+License: Proprietary
+Copyright: 1999-2022 © LSoft Technologies Inc. All rights reserved.
+CopyrightUrl: https://www.lsoft.net/about/
+ShortDescription: |
+  Recover files and disks lost due to accidental deletion, disk formatting or virus attack
+Description: |-
+  Efficient and easy to use tool for restoring deleted or lost files, damaged or
+  re-formatted volumes, even if your PC doesn't boot.
+
+  Recovers data from NTFS, ReFS, FAT, exFAT, HFS+, ApFS, XFS, JFS, UFS, Ext2/3/4,
+  BtrFS.
+
+  Includes advanced disk editor, Virtual RAID re-constructor (recover damaged RAID
+  disk arrays) and File Organizer to re-organize and rename files detected by
+  their signatures.
+ReleaseNotesUrl: https://www.file-recovery.com/versions.htm
+PurchaseUrl: https://www.lsoft.net/file-recovery/#pricing-table
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
