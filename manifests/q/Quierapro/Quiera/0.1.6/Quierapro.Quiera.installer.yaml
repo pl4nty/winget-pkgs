@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Quierapro.Quiera
+PackageVersion: 0.1.6
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Quiera
+ReleaseDate: 2026-11-08
+AppsAndFeaturesEntries:
+- ProductCode: Quiera
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Quiera'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/quierapro/quiera-island/releases/download/v0.1.6/Quiera-Setup-x64.exe
+  InstallerSha256: BF49EDF095E492BF16B520A8BA0E1EB9EFFA0DA47655DD34CB2784C7D80CD031
+ManifestType: installer
+ManifestVersion: 1.28.0
