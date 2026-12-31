@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Artsoft.RocksNDiamonds
+PackageVersion: 4.4.3.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Rocks'n'Diamonds_is1
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: Rocks'n'Diamonds_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.artsoft.org/RELEASES/windows/rocksndiamonds/rocksndiamonds-4.4.3.0-win32-setup.exe
+  InstallerSha256: 1E21B70CBAA62C605EA551CC6B20461D24FDAF8D1F281263A24DE54B7375F7A8
+- Architecture: x64
+  InstallerUrl: https://www.artsoft.org/RELEASES/windows/rocksndiamonds/rocksndiamonds-4.4.3.0-win64-setup.exe
+  InstallerSha256: D8CEF791C86116F4E5DDF651A85C5E8E80D353BC5BCEC8185FFFB38D3ED75068
+ManifestType: installer
+ManifestVersion: 1.28.0
