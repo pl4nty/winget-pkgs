@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: eldriic.WisperKit
+PackageVersion: 0.4.0
+PackageLocale: en-US
+Publisher: eldriic
+PublisherUrl: https://github.com/eldriic
+PublisherSupportUrl: https://github.com/eldriic/WisperKit/issues
+PackageName: WisperKit
+PackageUrl: https://github.com/eldriic/WisperKit
+License: MIT
+LicenseUrl: https://github.com/eldriic/WisperKit/blob/main/LICENSE
+Copyright: Copyright (c) 2026 eldriic
+ShortDescription: Private, on-device Whisper dictation — press a shortcut, speak, and the text appears at your cursor.
+Description: |-
+  WisperKit lives in the notification area. Press Ctrl+Alt+D, speak, press it again: OpenAI Whisper
+  transcribes your voice locally (CPU or GPU via Vulkan) and the text is typed into the app you were
+  using. Optional translation to English, clipboard-free typing, English and French interface.
+  No account, no subscription, no audio leaves your PC.
+Moniker: wisperkit
+Tags:
+- dictation
+- offline
+- speech-to-text
+- voice
+- whisper
+ReleaseNotes: |-
+  Added
+  - Parakeet model (macOS and Windows): NVIDIA's Parakeet TDT 0.6B, an alternative to Whisper that is faster and often more accurate, in 25 European languages including English and French. It is now the default model for new installs; if you already downloaded large-v3-turbo, it stays your model. macOS runs Parakeet Ultra (a post-trained v3, about 630 MB) on the Neural Engine through FluidAudio; Windows runs Parakeet v3 (int8, about 670 MB) on the CPU through sherpa-onnx. Parakeet can't translate: Translate to English is greyed out while it is the active model.
+  - Vocabulary (macOS and Windows): a new Vocabulary page in the settings for the names, acronyms and jargon WisperKit should get right, one per line. A word (KQL) is always written with your spelling and capitalization, and Whisper models also listen for it; a replacement (edr -> EDR) fixes what the model keeps mishearing, and an empty right side deletes a word.
+  - Voice commands (macOS and Windows): say “new line”, “new paragraph”, “comma”, “question mark”, “exclamation mark”, or “period” and “colon” at the end of a sentence (in French: « nouvelle ligne », « virgule », « point d'interrogation », « point »…). “Delete that” (« supprime ça ») discards what you said before it, or, said on its own, erases the dictation you just inserted (within two minutes). Can be turned off in Settings → General.
+  - Recent dictations (macOS and Windows): the menu lists your last five dictations; click one to insert it again at the cursor. They are kept in memory only and forgotten when WisperKit quits.
+  - Per-app settings (macOS and Windows): a new Apps page sets the language, the insert method (paste or type) and translation for specific apps, applied when a dictation starts in them — for example French in Slack, English and typing in a terminal.
+  - Live preview (macOS and Windows): the text appears under the indicator while you speak, refreshed about every second. Turn it off in Settings → General to save processor time.
+  - Microphone choice (macOS and Windows): pick the microphone in Settings → General, for example the built-in one so Bluetooth headphones stay in high quality. If it is unplugged, WisperKit falls back to the system default.
+
+  Changed
+  - Silence trimming (macOS and Windows): the silence before and after your speech is cut before transcription, which makes it faster and avoids made-up sentences; a recording with no voice at all is dropped without transcribing.
+ReleaseNotesUrl: https://github.com/eldriic/WisperKit/releases/tag/v0.4.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
