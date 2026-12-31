@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MarcScheffer.HelmBoySynthesizer
+PackageVersion: 1.1.2
+InstallerType: inno
+Scope: user
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: HelmBoy Synthesizer_is1
+ReleaseDate: 2026-11-07
+AppsAndFeaturesEntries:
+- ProductCode: HelmBoy Synthesizer_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\HelmBoy'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Hans45/HelmBoy_Public/releases/download/v1.1.2/helmBoy-setup-1.1.2.exe
+  InstallerSha256: 0FC53716786736BBAC46C8CE90D7A2F5A3D7F2D9CE29A462FE6D633DB52FCC26
+ManifestType: installer
+ManifestVersion: 1.28.0
