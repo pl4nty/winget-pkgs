@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CyberPowerSystems.PowerPanel.Business.Management
+PackageVersion: 4.13.0
+PackageLocale: en-US
+Publisher: CyberPower Systems, Inc.
+PublisherUrl: https://www.cyberpowersystems.com/products/software/power-panel-business
+PublisherSupportUrl: https://www.cyberpowersystems.com/support/
+PrivacyUrl: https://www.cyberpowersystems.com/company/privacy-policy/
+Author: CyberPower Systems, Inc.
+PackageName: CyberPower PowerPanel Personal
+PackageUrl: https://www.cyberpowersystems.com/products/software/power-panel-business
+License: Proprietary
+LicenseUrl: https://www.cyberpower.com/content/software/eula/
+Copyright: Copyright CyberPower Systems, Inc.
+ShortDescription: Monitor and manage computer running CyberPower Systems Local/Remote and networked devices
+Tags:
+- cyberpower
+- cyberpowerpanel
+- powerpanel
+- ups
+ReleaseNotesUrl: https://www.cyberpower.com/global/en/File/GetFileSampleByType?fileId=SU-20040001-02&fileSubType=FileReleaseNote
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
