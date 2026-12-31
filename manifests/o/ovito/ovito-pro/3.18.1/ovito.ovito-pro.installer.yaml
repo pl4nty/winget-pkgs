@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ovito.ovito-pro
+PackageVersion: 3.18.1
+InstallerType: nullsoft
+Scope: machine
+ProductCode: OVITO Pro
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: OVITO Pro
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OVITO Pro'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.ovito.org/download/master/ovito-pro-3.18.1-win64.exe
+  InstallerSha256: 27FE26BF17387437BC727160066B42318FD528289F4B773721182501BC529102
+ManifestType: installer
+ManifestVersion: 1.28.0
