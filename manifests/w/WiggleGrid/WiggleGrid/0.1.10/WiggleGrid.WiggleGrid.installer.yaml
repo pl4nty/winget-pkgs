@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WiggleGrid.WiggleGrid
+PackageVersion: 0.1.10
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: WiggleGrid
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: WiggleGrid
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\WiggleGrid'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://wigglegrid.com/updates/WiggleGrid_0.1.10_x64-setup.exe
+  InstallerSha256: 135566984ADF08DAB0C2B0F9F2A045C3A8CE6922B650E116DC599FE9CA32BF90
+ManifestType: installer
+ManifestVersion: 1.28.0
