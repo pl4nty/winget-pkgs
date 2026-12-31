@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KerioTechnologiesInc.KerioOutlookConnector.OfflineEdition
+PackageVersion: 10.1.11267
+InstallerType: msi
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.Office
+ReleaseDate: 2026-12-09
+ElevationRequirement: elevationRequired
+Installers:
+- Architecture: x86
+  InstallerUrl: https://cdn.kerio.com/dwn/connect/connect-10.1.0-11267/kerio-connect-koff-10.1.0-11267-win32.msi
+  InstallerSha256: BBFF56780F0423B498A776AC7B44276917550F19A43F909924D870897FE95B2B
+  ProductCode: '{2b3509e2-a99a-44b0-b7ce-a41d800c8909}'
+  AppsAndFeaturesEntries:
+  - Publisher: GFI USA, LLC
+    ProductCode: '{2b3509e2-a99a-44b0-b7ce-a41d800c8909}'
+    UpgradeCode: '{49075E40-1756-4E55-AEE7-50582D65CCF9}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Kerio'
+- Architecture: x64
+  InstallerUrl: https://cdn.kerio.com/dwn/connect/connect-10.1.0-11267/kerio-connect-koff-10.1.0-11267-win64.msi
+  InstallerSha256: F75DE920AB65736DA2E45C258CB2BC8A26671A7B99FBF19EF13177A9AC98042A
+  ProductCode: '{771b1ad7-6377-4a6c-ae79-73002731f131}'
+  AppsAndFeaturesEntries:
+  - Publisher: GFI USA, LLC
+    ProductCode: '{771b1ad7-6377-4a6c-ae79-73002731f131}'
+    UpgradeCode: '{B8E196E4-5AD5-4D87-AB82-0B21B4342B01}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Kerio'
+ManifestType: installer
+ManifestVersion: 1.28.0

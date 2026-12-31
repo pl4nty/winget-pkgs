@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KerioTechnologiesInc.KerioOutlookConnector.OfflineEdition
+PackageVersion: 10.1.11267
+PackageLocale: en-US
+Publisher: Kerio Technologies Inc.
+PackageName: Kerio Outlook Connector (Offline Edition)
+License: Proprietary
+ShortDescription: Outlook (classic) connector for Kerio Connect email and collaboration server.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
