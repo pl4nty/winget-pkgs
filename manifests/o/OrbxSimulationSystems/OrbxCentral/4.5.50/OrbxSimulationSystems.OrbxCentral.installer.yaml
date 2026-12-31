@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OrbxSimulationSystems.OrbxCentral
+PackageVersion: 4.5.50
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: 7cf15176-b7c3-5704-8319-ddca84b92c9a
+ReleaseDate: 2026-10-13
+AppsAndFeaturesEntries:
+- ProductCode: 7cf15176-b7c3-5704-8319-ddca84b92c9a
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\orbx-central'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.orbxdirect.com/software/central/4.5.50-f8715ca6/orbx-central-4.5.50.exe
+  InstallerSha256: 1D885008CBDEF99B835E0D22DD4C0C79ACFA42B774665B0798AAC66BB1FE9B04
+ManifestType: installer
+ManifestVersion: 1.28.0
