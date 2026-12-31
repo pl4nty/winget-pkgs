@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DavePeace.PLAINGuide
+PackageVersion: 0.1.10
+MinimumOSVersion: 10.0.19041.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: PLAINGuide.Desktop_is1
+AppsAndFeaturesEntries:
+- DisplayName: PLAINGuide Open-Alpha 0.1.10
+  ProductCode: PLAINGuide.Desktop_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\PLAINGuide'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://plainguide.online/downloads/desktop/PLAINGuide-Setup-0.1.10-x64.exe
+  InstallerSha256: E435DE966AE334DC76C80F2F05FB429F9E6D9F01366C86BBD27F08B1AFCB455C
+ManifestType: installer
+ManifestVersion: 1.28.0
