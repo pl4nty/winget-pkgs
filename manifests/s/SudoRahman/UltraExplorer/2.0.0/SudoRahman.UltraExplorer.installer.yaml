@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SudoRahman.UltraExplorer
+PackageVersion: 2.0.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: Ultra Explorer
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- Publisher: ultraexplorer
+  ProductCode: Ultra Explorer
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Ultra Explorer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Sudo-Rahman/UltraExplorer-Releases/releases/download/v2.0.0/UltraExplorer_2.0.0_Windows_x64.exe
+  InstallerSha256: 3F0D963CBCB6F1F346680199139DE5F06C4AE20C2E7FFD76533BEF64A4ACFCA0
+ManifestType: installer
+ManifestVersion: 1.28.0

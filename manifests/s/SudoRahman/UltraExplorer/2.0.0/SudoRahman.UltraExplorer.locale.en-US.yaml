@@ -1,0 +1,138 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SudoRahman.UltraExplorer
+PackageVersion: 2.0.0
+PackageLocale: en-US
+Publisher: Sudo-Rahman
+PublisherUrl: https://ultra-explorer.app/
+PublisherSupportUrl: https://ultra-explorer.app/
+PrivacyUrl: https://ultra-explorer.app/privacy
+Author: Sudo-Rahman
+PackageName: Ultra Explorer
+PackageUrl: https://ultra-explorer.app/
+License: PolyForm-Noncommercial-1.0.0
+LicenseUrl: https://polyformproject.org/licenses/noncommercial/1.0.0
+Copyright: Copyright (c) Sudo-Rahman
+ShortDescription: Dual-pane file manager for all your clouds, a desktop GUI for rclone.
+Description: Ultra Explorer is a desktop file manager and graphical client for rclone. It lets you browse, copy, move and synchronize files between cloud storage services and network drives.
+Moniker: ultra-explorer
+Tags:
+- cloud
+- file-manager
+- google-drive
+- onedrive
+- rclone
+- s3
+- storage
+- sync
+ReleaseNotes: |-
+  Added
+  - Search (Pro): the page is new. All your files stand there as a wall of squares, a week to a
+    column, in the colours of their types. Type what you remember, such as
+    photos last month over 10 MB: the matching squares light up, the first files show with their
+    pictures, and Enter runs the search. A click in the bar lists every choice it understands, with
+    how many files each would keep. Words can come in any order, with or without accents, and -draft
+    leaves one out. You choose the storages and folders to search.
+  - Search: look at the results as a List, Copies (a column for each storage, to see which
+    files exist in one place only), Versions (Quote v2 and Quote final under one line),
+    Gallery or Map. Narrow them at once by type, size, date, storage, favourites and colours,
+    or drag across the wall to keep a period. A result opens beside the list with its picture, every
+    place it is in and its history, and several results, even from different storages, can be copied,
+    moved, downloaded, archived, shared, renamed or deleted together.
+  - Search: save a search under a name to see what came since you last ran it, or follow its
+    changes: Added and Gone show day by day what came, went or moved. The desktop app can tell
+    you after the daily reading that files arrived or went missing.
+  - Search and Space Analysis share one list of files: a storage read by one is known to the other, so
+    after a search, Space Analysis opens its map at once.
+  - Drives (Pro, desktop app): switch on Drive beside a storage and it opens like a disk in the
+    Finder, the File Explorer or your Linux file manager. What you save there is sent a few seconds
+    later, and a file never sent leaves at the next mount, even after a crash or without a connection.
+    Each drive has its name, folder, read-only mode and space kept on this computer, or
+    one drive for all storages shows those you choose, a folder each. Mount this folder makes
+    a drive of a single folder. macOS needs nothing installed, Linux uses FUSE, and on Windows the app
+    offers to install WinFsp the first time. The Snap package cannot mount drives.
+  - Explorer (Pro, desktop app): Open with opens a file of any storage in the application you
+    choose. What you save there is sent to the storage, and a mark after the file's name shows how far
+    it is.
+  - Archives (Pro): open a ZIP, 7z, RAR or TAR, compressed or not, on any storage without downloading
+    it. Preview the pictures, videos, PDF and documents inside, search every name, then Extract
+    what you select, or everything, to the other pane or a folder you choose, without going through
+    this device's disk. A protected archive asks for its password.
+  - Archives: a RAR in several parts opens from its first one, a ZIP whose upload was cut short can
+    have its whole files recovered, and a compressed TAR over 32 MB, which has to be read whole, asks
+    first. Symbolic links are never extracted and every file stays in the folder you choose. ZIP files
+    made on Windows in Japanese, Chinese, Korean, Russian or European languages, or made on a Mac,
+    open with their real names.
+  - Archives (Pro): More tools › Archive… puts the files and folders you select in a ZIP, on the
+    same storage or on another, without going through this device's disk. You can protect it with a
+    password or divide it into several archives that each open on their own.
+  - Web server (Docker): Settings › Users (Pro) lets up to 25 other people sign in with their own
+    username and password. You choose the folders each one opens, to read only or to change too; they
+    never see the rest of your storages. Inside them they have the whole application, with public
+    links if you allow it. You can preview what somebody will see, and you see who opens which
+    storage, never what they do there.
+  - Web server (Docker): manage your users with an invitation link that lets them choose their
+    password, a last day of access, and an Access journal of the sign-ins and account changes
+    of the last 90 days. Each active user adds one to the simultaneous operations, up to 8. If Pro
+    ends, your users wait: their folders, settings and links stay, and everything is back when Pro is.
+  - Web server (Docker): free two-factor authentication in Settings › Account, for you and each
+    user, with any authenticator application and ten recovery codes. It protects signing in to the
+    application; the network drive, public links and linked devices keep their own access.
+  - Web server (Docker): sign in without a password with passkeys (fingerprint, face or device
+    PIN, on an HTTPS address with a domain name), or with Authentik, Authelia, Google or any
+    OpenID Connect service set up by the administrator.
+  - Web server (Docker): Network drive (Pro) shares the storages you choose with the TVs, phones
+    and computers of your network through WebDAV, at the address of the web interface followed by
+    /dav. It is off until you share a storage and read only until you say otherwise, and
+    Connect a device gives the steps for each device. Windows only connects to an HTTPS address.
+    Importing a configuration stops sharing them all.
+  - The application opens on an introduction the first time you use this version: a few animated
+    pages to try it on example files, without touching yours. Skip leaves it at any time, and
+    Settings › Discover shows it again, with a page for each feature.
+  - Space Analysis: without Pro, Try the demo opens it on a fictional disk, to browse the map,
+    delete files and see the changes of six weeks. None of your files are read or changed.
+
+  Changed
+  - Explorer: on a phone or in a narrow pane, the bar above the files no longer scrolls sideways. The
+    commands that do not fit move into a … menu, and the path has more room.
+  - Linked devices now share storages whose address starts with http://, such as a WebDAV or MinIO
+    server on your home network, after each device has asked you. Update your linked devices, then
+    share the storages you already have with their Share button in Settings › Linked devices.
+
+  Fixed
+  - Encrypted storages (Crypt): several files or folders can be copied, moved, uploaded or deleted at
+    once, and the storage stays usable meanwhile. Only the first one worked, the others being said to
+    already exist. With readable file names, report and report.bin are no longer taken for the
+    same file.
+  - Names that differ only by capitals: an item can be renamed from photo.jpg to Photo.jpg on
+    storages such as WebDAV and SFTP, and on a Mac, folders such as Docs and docs copied together
+    to the computer no longer replace each other's files.
+  - When names are already taken, the conflict window says why for each item, and only offers
+    Replace or Keep both when they are possible.
+  - Space Analysis: on a Mac or Linux computer, files that announce a size but hold no data, such as
+    empty disk images, no longer count for it. They could show terabytes the disk does not have.
+  - A storage that no longer answers can be edited or renamed at once, instead of being refused while
+    it was tested. A folder typed for an encrypted or similar storage is no longer lost, and closing
+    the sign-in question after an edit keeps your changes.
+  - Cancelling an upload to a WebDAV storage no longer leaves the start of the file there.
+  - Web interface: downloading more than ten files at once gives you all of them, instead of ten in
+    Chrome.
+  - Importing a configuration no longer fails because a preview was left open, and no longer breaks
+    the page when a browser extension fills in the file.
+  - Linux, Snap included: opening Ultra Explorer while it already runs, or while it starts hidden,
+    shows its window.
+  - Web server (Docker): signing in opens the application smoothly, without flashing an empty page.
+  - The green of texts and icons is easy to read in the light theme.
+
+  Security
+  - Web server (Docker): importing a configuration revokes every share link even if the server stops
+    during the import, and links wait while it runs. A link could lead to a new storage of the same
+    name.
+  - Importing a configuration always empties the thumbnails and previewed files kept on the disk, so a
+    picture of the previous configuration can no longer be shown for a storage with the same name.
+  Container: ghcr.io/sudo-rahman/ultra-explorer:2.0.0
+  Built and tested from private source revision 34100f813fdd0d5cd3a2520d3d165686fd6adf59.
+ReleaseNotesUrl: https://github.com/Sudo-Rahman/UltraExplorer-Releases/releases/tag/v2.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
