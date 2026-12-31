@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NUnit.NUnit
+PackageVersion: 5.1.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-30
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: bin\net462\nunitlite-runner.exe
+    PortableCommandAlias: nunitlite-runner
+  InstallerUrl: https://github.com/nunit/nunit/releases/download/v5.1.0/NUnit.Framework-5.1.0.zip
+  InstallerSha256: 82506D0C618EF7494368C4D0BD8A7BF42D9032C657AA927967F699F0097CB605
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: bin\net8.0\nunitlite-runner.exe
+    PortableCommandAlias: nunitlite-runner
+  InstallerUrl: https://github.com/nunit/nunit/releases/download/v5.1.0/NUnit.Framework-5.1.0.zip
+  InstallerSha256: 82506D0C618EF7494368C4D0BD8A7BF42D9032C657AA927967F699F0097CB605
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.DotNet.Runtime.8
+ManifestType: installer
+ManifestVersion: 1.28.0
