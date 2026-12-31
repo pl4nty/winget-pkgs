@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Builtbybel.FluentCleaner
+PackageVersion: 27.01.01
+PackageLocale: en
+Publisher: Builtbybel
+PublisherUrl: https://github.com/builtbybel
+PublisherSupportUrl: https://github.com/builtbybel/FluentCleaner/issues
+PackageName: FluentCleaner
+PackageUrl: https://github.com/builtbybel/FluentCleaner
+License: MIT
+LicenseUrl: https://github.com/builtbybel/FluentCleaner/blob/HEAD/LICENSE
+ShortDescription: A real WinUI desktop cleaner with terminal control and multi-database support.
+Moniker: fluentcleaner
+Tags:
+- built-with-winui3
+- deaktopcleaner
+- desktop-cleaner
+- fcleaner
+- fluent-cleaner
+ReleaseNotes: |-
+  Modern 27.01.01, Classic 1.26.430. Downloads at the bottom.
+  An early happy new year! Last release of 2026, but it already wears 2027's number, and it's an important one.
+  Important
+  This release fixes a security issue, please update. A link folder inside Temp (it looks like a normal folder but points somewhere else) could make the default clean delete files outside Temp, wherever the link pointed. Earlier versions are affected. Found by @4ugusta, thanks!
+
+  Also fixed: in 26.12.27 the databases moved into the cleaner, and you can switch them on, off or update them without a restart. That made one old gap a lot easier to hit: an Analyze from before the switch still counted
+
+  The Terminal tab is gone. I liked it, but it was a whole second cleaner hiding in a tab, and every safety fix had to be made twice. Now there's a command bar. Hit Ctrl+K, type firefox, Enter, and it's analyzed. Or cleaned. Whole categories too, or jump to a tab, the databases, straight into a settings page like exclusions. Type dark and it's night. Same checks as a right-click, a lot less code behind it. If you used the Terminal, give it a try, I think you won't miss it
+  FluentCleaner_Commandbar.mp4
+
+  🛠️ Fixed
+  - [Security] [Modern, Classic] Links (junctions, symlinks) in Temp and other cleaned folders aren't followed anymore. One in %Temp% pointing to D:\Photos made Windows Temporary Files delete your photos, with the default selection. Now the link and everything behind it stays, empty folders too. Thanks @4ugusta (#355)
+  - [Security] [Modern] Run Cleaner and Delete in the details only clean what the rules loaded right now found. Switch a database, update one or press F5, and the results from the old rules are gone, you analyze again. Before, they could still clean by rules that had changed or were switched off. Thanks @ArkLOL1 (#350)
+  - [Fixed] [Modern, Classic] Excluded folders stay, even when they're empty. Rules that clean a folder away (REMOVESELF) tidied up empty folders afterwards and skipped your exclusions there. Files were always safe. Thanks @ArkLOL1 (#353)
+  - [Fixed] [Modern, Classic] Cancel stops right away during cleaning, registry included. It used to finish the registry part of the entry it was on first. Thanks @ArkLOL1 (#352)
+  - [Changed] [Modern] The orange dot next to Database shows up after 14 days instead of 30. New rules come out every few days, a month was way too late
+  - [Changed] [Modern] Database got a database icon, the broom looked more like cleaning
+  - [Changed] [Modern] Tweaks and Apps say it once. The "94 settings checked" next to the selection count is gone, the count already tells you
+  - [New] [Modern] Command bar. Ctrl+K, type, Enter: open a tab, refresh, switch light/dark, jump to any settings page or the databases, or analyze and clean an entry or a whole category right away. Same checks as the right-click menu
+  - [Removed] [Modern] The Terminal tab. The command bar does its job, quicker and with the cleaner's safety checks
+
+  🧹 Under the hood
+  For once the cleaner cleaned itself. Dead code out, smaller app, same features
+
+  🌍 Translations
+  - [Changed] [Modern] Spanish: the support message is worded neutrally now, like the rest of the translation. Thanks @dracp (#349)
+
+  Two editions, one cleaner
+  Same cleaning engine, two independent builds, three ways to get them. All free, no ads.
+  ─────────────────────────┬───────────────────────────────────────────────────────┬──────────────────────────────────────────────┬───────────────────────
+                           │For whom                                               │Needs                                         │Latest
+  ─────────────────────────┼───────────────────────────────────────────────────────┼──────────────────────────────────────────────┼───────────────────────
+  🛍️ Modern · Microsoft    │just want it to work and update itself                 │Windows 10 1809+, nothing else                │27.01.01 ¹ — Get it
+  Store                    │                                                       │                                              │
+  ─────────────────────────┼───────────────────────────────────────────────────────┼──────────────────────────────────────────────┼───────────────────────
+  📦 Modern · ZIP          │portable, full admin features, tabs, tweaker, debloater│Windows 10 1809+ · Windows App Runtime 2.7    │27.01.01 — Download
+  ─────────────────────────┼───────────────────────────────────────────────────────┼──────────────────────────────────────────────┼───────────────────────
+  🧰 Classic · WinForms    │older or slower PCs, USB sticks, locked-down machines  │.NET 4.8, already on your PC · 1 MB           │1.26.430 — Download
+  ─────────────────────────┴───────────────────────────────────────────────────────┴──────────────────────────────────────────────┴───────────────────────
+  ¹ the Store follows when Microsoft's review is done. I don't control that one.
+  winget install --id Builtbybel.FluentCleaner --exact installs the Modern ZIP.
+  What's Winsys2.ini in the assets? Optional extras: Windows' own Disk Cleanup handlers (Recycle Bin, temporary files and more), listed under Storage (by Windows). In Modern, click Database in the cleaner's status bar and download it there. For Classic, drop it next to the exe and it gets picked up, no admin needed. Most of them are under Windows already, so tick one or the other, not both.
+  Not sure which one? Modern vs. Classic
+  Tip
+  Free, no ads, no paid version. If FluentCleaner saved you a few GB, buy me a coffee and it keeps going.
+  💙 Support FluentCleaner: PayPal, card or Ko-fi, any amount
+ReleaseNotesUrl: https://github.com/builtbybel/FluentCleaner/releases/tag/27.01.01
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
