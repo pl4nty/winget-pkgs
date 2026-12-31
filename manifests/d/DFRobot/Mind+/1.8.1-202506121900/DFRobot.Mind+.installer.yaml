@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DFRobot.Mind+
+PackageVersion: 1.8.1-202506121900
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 20bd28fd-deac-5462-8003-f1ae6feb6f42
+ReleaseDate: 2025-06-16
+AppsAndFeaturesEntries:
+- ProductCode: 20bd28fd-deac-5462-8003-f1ae6feb6f42
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Mind+'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download3.dfrobot.com.cn/MindPlus_Win_V1.8.1_RC3.0.exe
+  InstallerSha256: D2C74B4C42840A8C5065A06212703E44ACB94844DBAA98C15FE7E4E60BE28340
+ManifestType: installer
+ManifestVersion: 1.28.0
