@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Bullzip.BullzipPDFStudio
+PackageVersion: 2027.0.0.242
+InstallerType: inno
+Scope: machine
+ProductCode: '{7D980979-91E5-4A52-9D4D-0C6B9B3B5A51}_is1'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: '{7D980979-91E5-4A52-9D4D-0C6B9B3B5A51}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Bullzip\PDF Studio'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www2cdn.bullzip.com/download/stu/Setup_BullzipPdfStudio_2027_0_0_242.exe
+  InstallerSha256: 6954A15EC811AEB422998D92FB61024E389F0F9537DCF98E8DA1116F6F4A0FD2
+ManifestType: installer
+ManifestVersion: 1.28.0
