@@ -1,0 +1,66 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jurplel.qView.Nightly
+PackageVersion: 2026.11.04.1
+InstallerType: zip
+NestedInstallerType: portable
+FileExtensions:
+- apng
+- avif
+- avifs
+- bmp
+- cur
+- gif
+- heic
+- heics
+- heif
+- heifs
+- icns
+- ico
+- jp2
+- jpeg
+- jpg
+- mpg
+- pbm
+- pgm
+- png
+- ppm
+- svg
+- svgz
+- tga
+- tif
+- tiff
+- wbmp
+- webp
+- xbm
+- xpm
+ReleaseDate: 2026-11-04
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: qView-nightly-Windows_32-2026-11-04.1\qView-nightly-2026-11-04.1.exe
+  InstallerUrl: https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_32-2026-11-04.1.zip
+  InstallerSha256: C6851CA93B7800A8245661C4A1E1BEB1B23B6E849D8AFCA59EFA808C0EBD2EBF
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: qView-nightly-Windows_64-2026-11-04.1\qView-nightly-2026-11-04.1.exe
+  InstallerUrl: https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_64-2026-11-04.1.zip
+  InstallerSha256: 63F44686E67FF3E4F17B6EC715258357DA7FEFB5863C301B9518A53D7508A9C6
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: qView-nightly-Windows_arm64-2026-11-04.1\qView-nightly-2026-11-04.1.exe
+  InstallerUrl: https://github.com/jurplel/qView/releases/download/nightly/qView-nightly-Windows_arm64-2026-11-04.1.zip
+  InstallerSha256: D299578540117960690978B9E461C8A4FC09E6CCCE9BC83E8CD097ECB4F4472F
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
