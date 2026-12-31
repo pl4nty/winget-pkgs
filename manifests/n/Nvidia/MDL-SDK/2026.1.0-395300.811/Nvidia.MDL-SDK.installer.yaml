@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nvidia.MDL-SDK
+PackageVersion: 2026.1.0-395300.811
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: MDL-SDK-2026.1.0-395300.811-nt-x86-64\bin\mdlc.exe
+- RelativeFilePath: MDL-SDK-2026.1.0-395300.811-nt-x86-64\bin\mdlm.exe
+- RelativeFilePath: MDL-SDK-2026.1.0-395300.811-nt-x86-64\bin\mdltlc.exe
+ReleaseDate: 2026-12-14
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/NVIDIA/MDL-SDK/releases/download/2026.1.0/MDL-SDK-2026.1.0-395300.811-nt-x86-64.zip
+  InstallerSha256: EA4C076E50055E7522DCFBE6F0FE58FFC9BA3017D9AEDD78604C97C866A50A37
+ManifestType: installer
+ManifestVersion: 1.28.0
