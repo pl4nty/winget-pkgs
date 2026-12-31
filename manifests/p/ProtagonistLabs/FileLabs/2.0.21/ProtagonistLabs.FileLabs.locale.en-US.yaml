@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 2.0.21
+PackageLocale: en-US
+Publisher: Protagonist Labs
+PublisherUrl: https://protagonistlabs.app/
+PublisherSupportUrl: https://github.com/limburatorul/file-labs/issues
+PackageName: File Labs
+PackageUrl: https://protagonistlabs.app/filelabs/
+License: MIT
+LicenseUrl: https://github.com/limburatorul/file-labs/blob/main/LICENSE
+ShortDescription: A dual-pane file manager for Windows 11 with tabs, Quick View, and copies that list every conflict up front and show their speed.
+Tags:
+- explorer
+- file-manager
+- productivity
+ReleaseNotes: |-
+  File Labs starts on servers and PCs without a graphics card.
+  Fixed
+  - On a Windows without a graphics driver, such as a server or a virtual machine, File Labs closed right after starting and said nothing. It now switches to DirectX there by itself. The window is solid in that case, not see-through.
+  - File Labs also starts on a Windows without Media Foundation, which is optional on Windows Server. Only the video and sound preview needs it.
+  - If File Labs can't open its window, it now tells you why.
+ReleaseNotesUrl: https://github.com/limburatorul/file-labs/releases/tag/v2.0.21
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
