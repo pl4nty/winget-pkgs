@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KerrAndCompany.Crisp
+PackageVersion: 1.0.2695
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ProductCode: Crisp
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- DisplayName: Crisp
+  Publisher: crisp
+  ProductCode: Crisp
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Crisp'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://kerr-affiliate-hub.kerrco.workers.dev/pkg/crisp/Crisp-1.0.2695-x64-setup.exe
+  InstallerSha256: A7F8835D24EB9C539257BD261F8FEE284826F87CFFA0379CAFB0B8A5831706A2
+ManifestType: installer
+ManifestVersion: 1.28.0
