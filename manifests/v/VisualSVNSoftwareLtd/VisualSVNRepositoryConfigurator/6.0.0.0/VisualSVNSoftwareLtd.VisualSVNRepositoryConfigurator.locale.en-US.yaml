@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: VisualSVNSoftwareLtd.VisualSVNRepositoryConfigurator
+PackageVersion: 6.0.0.0
+PackageLocale: en-US
+Publisher: VisualSVN Software Ltd.
+PackageName: VisualSVN Repository Configurator
+License: Proprietary
+ShortDescription: Standalone application which allows non-administrative users to manage VisualSVN Server repositories remotely.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
