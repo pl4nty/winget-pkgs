@@ -1,0 +1,45 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JamesCupps.UnifiStockWatcher
+PackageVersion: 3.2.7
+PackageLocale: en-US
+Publisher: James Cupps
+PublisherUrl: https://github.com/jamesccupps
+PublisherSupportUrl: https://github.com/jamesccupps/UnifiStockWatcher/issues
+PrivacyUrl: https://jamesccupps.github.io/UnifiStockWatcher/privacy/
+Author: James Cupps
+PackageName: UniFi Stock Watcher
+PackageUrl: https://jamesccupps.github.io/UnifiStockWatcher/
+License: MIT
+LicenseUrl: https://github.com/jamesccupps/UnifiStockWatcher/blob/main/LICENSE
+ShortDescription: Alerts you the moment a product is back in stock on the Ubiquiti Store.
+Description: |-
+  Watches the Ubiquiti Store (store.ui.com) for the products you pick and alerts you when one comes back in
+  stock, with a notification, a sound and the product's page, and on your phone through ntfy, Pushover,
+  Discord or Slack. Checks the whole catalog on a timer, shows restock estimates and a history of stock and
+  price changes, runs in the notification area and can start with Windows. Updates itself.
+  An independent project, not made or endorsed by Ubiquiti.
+Moniker: unifi-stock-watcher
+Tags:
+- notifications
+- restock
+- stock
+- ubiquiti
+- unifi
+ReleaseNotes: |-
+  Much less data per check, and a command-line watcher that's gentler on a busy store.
+  Already on 3.0 or later? The app offers this update by itself within a day, or now from Settings → Updates → Check for updates. Installed with Scoop: scoop update unifistockwatcher.
+  New here? Download UnifiStockWatcher-Setup.exe (installs for your Windows user, no admin prompt) or the portable UnifiStockWatcher-win64.zip, or install it with Scoop:
+  scoop bucket add jamesccupps https://github.com/jamesccupps/scoop-bucket
+  scoop install jamesccupps/unifistockwatcher
+  If Windows shows Windows protected your PC, More info names the publisher, James Cupps; SHA256SUMS.txt lists every file's hash.
+  Changed
+  - A check now downloads only what changed. Every check used to download the whole catalog, about 430 KB: some 600 MB a day at the default interval of a minute. The app now tells the store which copy of each page it already has, and the store sends only the pages that changed, so a check with no changes is a few kilobytes and takes about half as long. Each page is still downloaded in full at least every 10 minutes.
+
+  Fixed
+  - The command-line watcher kept asking a store that was refusing requests. When the store turned away some of its pages (it was busy or rate limiting), the app waited longer before the next check, but the command-line watcher asked for each watched product's own page, every check. It now waits too, as the app does.
+  Running from source now needs Python 3.11 or newer (3.10 reached its end of life in October 2026). The Windows downloads include their own Python, so nothing changes for them.
+ReleaseNotesUrl: https://github.com/jamesccupps/UnifiStockWatcher/releases/tag/v3.2.7
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

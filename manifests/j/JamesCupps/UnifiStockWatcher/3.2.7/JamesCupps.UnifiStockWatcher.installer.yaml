@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JamesCupps.UnifiStockWatcher
+PackageVersion: 3.2.7
+InstallerType: inno
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{5B1E0F7A-3C2D-4E8B-9A61-7D2C4F0B8E35}_is1'
+ReleaseDate: 2026-11-20
+AppsAndFeaturesEntries:
+- ProductCode: '{5B1E0F7A-3C2D-4E8B-9A61-7D2C4F0B8E35}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\UniFi Stock Watcher'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jamesccupps/UnifiStockWatcher/releases/download/v3.2.7/UnifiStockWatcher-Setup.exe
+  InstallerSha256: E88F39E96B354D5EFE44858E7AFD9902C22423BD2F52F6F48E3C1B03FD43629B
+ManifestType: installer
+ManifestVersion: 1.28.0
