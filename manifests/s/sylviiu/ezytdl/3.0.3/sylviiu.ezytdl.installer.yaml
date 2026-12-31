@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sylviiu.ezytdl
+PackageVersion: 3.0.3
+InstallerType: nullsoft
+Scope: user
+ProductCode: 874bb50b-1a6a-5da5-95df-d72560e79a2b
+ReleaseDate: 2026-04-09
+AppsAndFeaturesEntries:
+- ProductCode: 874bb50b-1a6a-5da5-95df-d72560e79a2b
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\ezytdl'
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/sylviiu/ezytdl/releases/download/3.0.3/ezytdl-win32.exe
+  InstallerSha256: 887C4F34223EE27A4FA294DEEA4807E3DB8CE21611235C924D3DA933A073C92A
+ManifestType: installer
+ManifestVersion: 1.28.0
