@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Lokalize.AppX
+PackageVersion: 26.1200.3315
+FileExtensions:
+- lokalize
+- odt
+- po
+- pot
+- ts
+- xlf
+- xliff
+ReleaseDate: 2026-12-30
+Installers:
+- Platform:
+  - Windows.Desktop
+  MinimumOSVersion: 10.0.17763.0
+  Architecture: x64
+  InstallerType: msix
+  InstallerUrl: https://origin.cdn.kde.org/ci-builds/sdk/lokalize/release-26.12/windows/lokalize-release_26.12-3315-windows-cl-msvc2026-x86_64-sideload.appx
+  InstallerSha256: ABCD0ED2DBDCCDF6A512E125675EE626D99E623D36D937B9908B7FDEF95078B4
+  SignatureSha256: 2F683E7FCD03E473F76B493C532C5EA329CADA052F3280040068655313B5910F
+  UpgradeBehavior: install
+  PackageFamilyName: KDEe.V.Lokalize_02277gyd3vs50
+  RestrictedCapabilities:
+  - runFullTrust
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\KDEe.V.Lokalize_26.1200.3315.0_x64__02277gyd3vs50'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: bin\lokalize.exe
+  InstallerUrl: https://origin.cdn.kde.org/ci-builds/sdk/lokalize/release-26.12/windows/lokalize-release_26.12-3315-windows-cl-msvc2026-x86_64-sideload.appx?p
+  InstallerSha256: ABCD0ED2DBDCCDF6A512E125675EE626D99E623D36D937B9908B7FDEF95078B4
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0
