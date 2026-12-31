@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RusFere.rus-pdf
+PackageVersion: 0.9.125
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- p12
+- ruspdf
+FileExtensions:
+- pdf
+ProductCode: 68ba7966-e18b-5130-9f39-38586cfb7da8
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- Publisher: Utharn Buranasaksee
+  ProductCode: 68ba7966-e18b-5130-9f39-38586cfb7da8
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\rus-pdf'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/utarn/rus-pdf/releases/download/v0.9.125/rus-pdf-editor-win-x64-setup.exe
+  InstallerSha256: 255D7B5EAE6450E26CF5B62DC3587B59344D1293EE21FEFD6CDD668305242A3E
+ManifestType: installer
+ManifestVersion: 1.28.0
