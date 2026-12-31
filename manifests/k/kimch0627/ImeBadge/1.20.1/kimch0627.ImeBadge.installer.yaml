@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kimch0627.ImeBadge
+PackageVersion: 1.20.1
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{7E2C1D7A-9B1E-4E63-9A2B-5F1C0B7D3A21}_is1'
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- ProductCode: '{7E2C1D7A-9B1E-4E63-9A2B-5F1C0B7D3A21}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/kimch0627/windows-ime-badge/releases/download/v1.20.1/ImeBadge-Setup-1.20.1-x64.exe
+  InstallerSha256: DCEF0F473EEF32D29993AC2F9A738D05A6CCE2CC1463C432CF8824D66D772CFC
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\ImeBadge'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/kimch0627/windows-ime-badge/releases/download/v1.20.1/ImeBadge-Setup-1.20.1-x64.exe
+  InstallerSha256: DCEF0F473EEF32D29993AC2F9A738D05A6CCE2CC1463C432CF8824D66D772CFC
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ImeBadge'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/kimch0627/windows-ime-badge/releases/download/v1.20.1/ImeBadge-Setup-1.20.1-arm64.exe
+  InstallerSha256: 9992B135B92E08BC9758B7B1CB6B687BEB64D16256055833BE0614C94908F076
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\ImeBadge'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/kimch0627/windows-ime-badge/releases/download/v1.20.1/ImeBadge-Setup-1.20.1-arm64.exe
+  InstallerSha256: 9992B135B92E08BC9758B7B1CB6B687BEB64D16256055833BE0614C94908F076
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ImeBadge'
+ManifestType: installer
+ManifestVersion: 1.28.0
