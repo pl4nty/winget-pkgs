@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: fupdec.mediaChips
+PackageVersion: 4.0.1
+InstallerType: nullsoft
+ProductCode: 4984c920-bd30-5b68-aeb7-db65c8cf01f3
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- Publisher: MediaChips contributors
+  ProductCode: 4984c920-bd30-5b68-aeb7-db65c8cf01f3
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/fupdec/MediaChips/releases/download/v4.0.1/MediaChips.v4.0.1.Windows.Installer.exe
+  InstallerSha256: BDAAFA3E95A562CA59B52D0DB941160E58A9505B293EA2620710A3C353C48B11
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\MediaChips'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/fupdec/MediaChips/releases/download/v4.0.1/MediaChips.v4.0.1.Windows.Installer.exe
+  InstallerSha256: BDAAFA3E95A562CA59B52D0DB941160E58A9505B293EA2620710A3C353C48B11
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
