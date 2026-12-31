@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Project64.Project64.Dev
+PackageVersion: 4.0.0.6988
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: '{BEB5FB69-4080-466F-96C4-F15DF271718B}_is1'
+AppsAndFeaturesEntries:
+- ProductCode: '{BEB5FB69-4080-466F-96C4-F15DF271718B}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Project64 Dev 4.0'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.pj64-emu.com/file/setup-project64-dev-4-0-0-6988-f695f2a73/
+  InstallerSha256: 4A7C1EEB25BDA83804D8689288A621F034E18DBEF89BFCD0512C62542930E88C
+ManifestType: installer
+ManifestVersion: 1.28.0
