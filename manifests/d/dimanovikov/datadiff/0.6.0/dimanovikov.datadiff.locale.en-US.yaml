@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dimanovikov.datadiff
+PackageVersion: 0.6.0
+PackageLocale: en-US
+Publisher: Dima Novikov
+PublisherUrl: https://github.com/dimanovikov
+PublisherSupportUrl: https://github.com/dimanovikov/datadiff/issues
+Author: Dima Novikov
+PackageName: datadiff
+PackageUrl: https://github.com/dimanovikov/datadiff
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/dimanovikov/datadiff#license
+ShortDescription: Semantic diff for JSON, YAML, CSV, TOML and XML that plugs into git diff and kubectl diff.
+Description: 'datadiff compares structured files by their parsed data instead of their lines. Reordered keys and reformatting produce no noise, list items can be matched by a key field, and every change is reported as a data path such as spec.replicas: 3 -> 5.'
+Moniker: datadiff
+Tags:
+- cli
+- csv
+- diff
+- git
+- json
+- kubernetes
+- toml
+- xml
+- yaml
+ReleaseNotes: |-
+  kubectl datadiff. datadiff now runs as a kubectl plugin: kubectl datadiff -f k8s/ --key name is kubectl diff with datadiff as the diff program. datadiff's own options are plain flags, path options included, so --ignore metadata.generation and --fail-on spec.replicas work there. Written into KUBECTL_EXTERNAL_DIFF they don't, because kubectl drops every argument in that variable that contains a dot. Every other argument goes to kubectl diff unchanged, and so does its exit code.
+  The plugin is the same binary under the name kubectl-datadiff. Homebrew and the Nix flake install that name; with other installs, link it yourself, see As a kubectl plugin. It is submitted to the krew index as well.
+  Intel Macs get a prebuilt binary again, and Homebrew no longer builds from source there. Every archive now carries the license files.
+ReleaseNotesUrl: https://github.com/dimanovikov/datadiff/releases/tag/v0.6.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

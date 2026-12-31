@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dimanovikov.datadiff
+PackageVersion: 0.6.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: datadiff.exe
+  PortableCommandAlias: datadiff
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-10-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dimanovikov/datadiff/releases/download/v0.6.0/datadiff-v0.6.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 16143D8C6B663D970AA2AFFEBD3581653BC45FDA17F0BF89D4ACE660521DA286
+ManifestType: installer
+ManifestVersion: 1.28.0
