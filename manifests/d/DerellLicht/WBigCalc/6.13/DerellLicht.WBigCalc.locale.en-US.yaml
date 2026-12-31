@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DerellLicht.WBigCalc
+PackageVersion: '6.13'
+PackageLocale: en-US
+Publisher: Derell Licht
+PublisherUrl: https://github.com/DerellLicht
+PublisherSupportUrl: https://github.com/DerellLicht/wbigcalc/issues
+PackageName: WBigCalc
+PackageUrl: https://github.com/DerellLicht/wbigcalc
+License: CC0-1.0
+LicenseUrl: https://github.com/DerellLicht/wbigcalc/blob/main/LICENSE.txt
+ShortDescription: WBigCalc is an extended-precision RPN (Reverse Polish Notation) scientific calculator.
+Description: |-
+  WBigCalc is an extended-precision scientific calculator, supporting numbers up to 1075 digits.
+  WBigCalc uses Reverse Polish Notation (RPN), as originally used in HP calculators;
+  RPN is an efficient method for handling complex computations, but is rarely seen in pocket calculators any more.
+Moniker: wbigcalc
+Tags:
+- calculator
+- extended-precision
+- rpn
+- scientific-calculator
+ReleaseNotes: |-
+  [6.13] - 2026-10-08
+  - Inno Setup - Start Menu - avoid linking to .md files, no standard viewer
+  - Makefile - convert to toolchain htmlhelp library
+ReleaseNotesUrl: https://github.com/DerellLicht/wbigcalc/releases/tag/v6.13
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

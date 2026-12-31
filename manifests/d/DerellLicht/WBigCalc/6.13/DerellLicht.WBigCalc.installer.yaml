@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DerellLicht.WBigCalc
+PackageVersion: '6.13'
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: WBigCalcV6.13.setup.exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{9D5652ED-924D-4908-A10D-0D29CDABB246}_is1'
+ReleaseDate: 2026-10-10
+AppsAndFeaturesEntries:
+- ProductCode: '{9D5652ED-924D-4908-A10D-0D29CDABB246}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\WBigCalc'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/DerellLicht/wbigcalc/releases/download/v6.13/WBigCalcV6.13.setup.zip
+  InstallerSha256: AFDB5B143D2A78D24684FD65FF135E7CCB502E62BC7019C393ECA61AA0E6045A
+ManifestType: installer
+ManifestVersion: 1.28.0
