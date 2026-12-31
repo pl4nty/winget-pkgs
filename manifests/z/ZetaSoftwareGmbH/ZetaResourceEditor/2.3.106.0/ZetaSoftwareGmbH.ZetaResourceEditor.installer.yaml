@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ZetaSoftwareGmbH.ZetaResourceEditor
+PackageVersion: 2.3.106.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: ZetaResourceEditor
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: ZetaResourceEditor
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Zeta Resource Editor'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.zeta-resource-editor.com/zetaresourceeditor-setup.exe
+  InstallerSha256: 34CCE039E30791D7DB10480DB0DF3BB40F69950BA74CD2310D7A1843FE8EB09C
+ManifestType: installer
+ManifestVersion: 1.28.0
