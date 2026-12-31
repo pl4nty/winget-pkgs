@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: agalwood.Motrix
+PackageVersion: 2.7.3
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Protocols:
+- magnet
+- motrix
+FileExtensions:
+- torrent
+ProductCode: 1c69d6f0-819e-59ee-95e7-e2b930a46bea
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- Publisher: Dr_rOot
+  ProductCode: 1c69d6f0-819e-59ee-95e7-e2b930a46bea
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix-Setup-2.7.3.exe
+  InstallerSha256: 79C4DD31F637FFC2C94AB6B7E5F4E1B4A5FC714E4952CA44819E531EEB2D4890
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Motrix'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix-Setup-2.7.3.exe
+  InstallerSha256: 79C4DD31F637FFC2C94AB6B7E5F4E1B4A5FC714E4952CA44819E531EEB2D4890
+  InstallerSwitches:
+    Custom: /allusers
+  ElevationRequirement: elevationRequired
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix-Setup-2.7.3-arm64.exe
+  InstallerSha256: 6E56B04957555C07B4ECA8B88A1ED74FDD7D23F8F15F0C0F4F85A6477C771570
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Motrix'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix-Setup-2.7.3-arm64.exe
+  InstallerSha256: 6E56B04957555C07B4ECA8B88A1ED74FDD7D23F8F15F0C0F4F85A6477C771570
+  InstallerSwitches:
+    Custom: /allusers
+  ElevationRequirement: elevationRequired
+ManifestType: installer
+ManifestVersion: 1.28.0

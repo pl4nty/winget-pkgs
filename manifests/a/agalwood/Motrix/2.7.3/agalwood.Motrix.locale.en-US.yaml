@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: agalwood.Motrix
+PackageVersion: 2.7.3
+PackageLocale: en-US
+Publisher: AGALWOOD
+PublisherUrl: https://motrix.app/
+PublisherSupportUrl: https://github.com/agalwood/Motrix/issues
+Author: AGALWOOD
+PackageName: Motrix
+PackageUrl: https://motrix.app/
+License: MIT
+LicenseUrl: https://github.com/agalwood/Motrix/blob/main/LICENSE
+Copyright: Copyright 2018-present Dr_rOot
+CopyrightUrl: https://github.com/agalwood/Motrix/blob/main/LICENSE
+ShortDescription: A full-featured download manager that supports downloading HTTP, FTP, BitTorrent, Magnet, and more.
+Description: Motrix is a full-featured download manager that supports downloading HTTP, FTP, BitTorrent, Magnet, etc.
+Moniker: motrix
+Tags:
+- bittorrent
+- cross-platform
+- download-manager
+- foss
+ReleaseNotes: |-
+  Motrix 2.7.3
+  English | 简体中文
+
+  Changes since 2.7.2
+  - Tracker filtering now excludes track3r.site from health checks and the trackers Motrix adds to new public BitTorrent tasks. The built-in rule matches that exact hostname across ports and protocols, even when a remote blacklist fails to sync. Blacklist filtering is on by default. Existing tasks and trackers embedded in torrents stay unchanged.
+  - Download progress is saved every 10 seconds, including when SQLite is enabled. On Windows, Motrix also asks the engine to save the session before quitting.
+  - HTTP retries pick up changes to the global proxy, including a switch to a direct connection, for tasks that inherit it. Task-specific settings stay intact. The bundled aria2 1.37.0-motrix.30 also fixes error 8 when restarting some interrupted transfers of unknown length.
+  - Media downloads show the measured connection count across active audio and video segments when available. Motrix limits parallel requests for small streams and uses the processing color while assembling and merging media.
+  - Desktop keeps the resized New Task window within the current display’s work area. Sidebar links no longer start a drag operation. Relative times round consistently when switching between minutes, hours and days.
+
+  Upgrade and installation
+  Back up your profile and downloads before upgrading. The engine continues to use SQLite schema 6. Keep your pre-upgrade database backup if you may need to return to an older engine. For Motrix v1, follow the migration guide.
+  Desktop builds support macOS 13 or later, Windows 10 or later and Linux on x64 and ARM64. Official macOS packages require signing and notarization. Windows NSIS installers and ZIP archives are unsigned and may trigger SmartScreen. Download them from the official release.
+  Both the stable (latest*.yml) and beta (beta*.yml) update feeds receive 2.7.3. Snap rolls out through edge, candidate and stable. Flatpak bundles and Native Host companions are separate downloads.
+  Server images are docker.io/motrixapp/motrix-server:2.7.3 and ghcr.io/agalwood/motrix-server:2.7.3. After runtime verification on both architectures, the 2.7, 2, stable and latest aliases advance to the verified digest. See the Docker Server guide.
+  Full changelog
+
+  What's Changed
+  - fix(engine): save progress every 10 seconds, also with SQLite on by @MuhammedNihaalP in #2669
+  - fix(engine): let aria2 save its progress when Motrix quits on Windows by @MuhammedNihaalP in #2667
+  - fix(downloads): show purple progress bar during media processing by @MuhammedNihaalP in #2674
+  - fix(add-task): keep New Task window on screen when it grows by @MuhammedNihaalP in #2672
+  - feat(downloads): show the real number of connections for Yt-dlp downloads by @MuhammedNihaalP in #2670
+  - perf(downloads): speed up small video downloads on the Auto profile by @MuhammedNihaalP in #2671
+  - fix(renderer): move relative times to the next unit after rounding by @farisbasha in #2682
+  - fix(sidebar): prevent native dragging of navigation links by @lancy69 in #2660
+  - chore(engine): bundle aria2 motrix.30 by @agalwood in #2690
+  - fix(downloads): use the current proxy for inherited http retries by @agalwood in #2665
+  - fix(trackers): blacklist track3r.site before health probes by @agalwood in #2691
+  - chore(release): prepare 2.7.3 by @agalwood in #2693
+
+  New Contributors
+  - @MuhammedNihaalP made their first contribution in #2669
+  - @farisbasha made their first contribution in #2682
+  - @lancy69 made their first contribution in #2660
+ReleaseNotesUrl: https://github.com/agalwood/Motrix/releases/tag/v2.7.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
