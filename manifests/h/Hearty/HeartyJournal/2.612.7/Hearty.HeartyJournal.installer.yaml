@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hearty.HeartyJournal
+PackageVersion: 2.612.7
+InstallerType: portable
+Installers:
+- Architecture: x64
+  InstallerUrl: https://d.hearty.app/win/Hearty%20Journal.exe
+  InstallerSha256: 0242B14FD7162E62898D2251001CAC0C42D950D2F29F17AB06EB1B9DDEF7E9FC
+- Architecture: arm64
+  InstallerUrl: https://d.hearty.app/win/Hearty%20Journal.exe
+  InstallerSha256: 0242B14FD7162E62898D2251001CAC0C42D950D2F29F17AB06EB1B9DDEF7E9FC
+ManifestType: installer
+ManifestVersion: 1.28.0
