@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MAMP.MAMP
+PackageVersion: 7.0.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Custom: /VERYSILENT
+UpgradeBehavior: install
+ProductCode: '{A62E77D4-9B74-4CA0-A254-EFE711F7A298}_is1'
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- DisplayVersion: 7.0.0.1109
+  ProductCode: '{A62E77D4-9B74-4CA0-A254-EFE711F7A298}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: C:\MAMP
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.mamp.info/MAMP-PRO/Windows/MAMP-PRO/MAMP-MAMP-PRO-7.0.0.exe
+  InstallerSha256: AD0A985E00C31CF99D52B4D2426F3379A5C92113AC2C3EBDC7FACEF4E41A1A09
+ManifestType: installer
+ManifestVersion: 1.28.0
