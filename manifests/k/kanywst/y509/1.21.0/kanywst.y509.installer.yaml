@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kanywst.y509
+PackageVersion: 1.21.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: y509.exe
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dyokto/y509/releases/download/v1.21.0/y509-1.21.0-windows-amd64.zip
+  InstallerSha256: 8FE1455561080280312A70A1AE82827A989C7DDFEC4331BF5AB6BEB2408CDC3B
+- Architecture: arm64
+  InstallerUrl: https://github.com/dyokto/y509/releases/download/v1.21.0/y509-1.21.0-windows-arm64.zip
+  InstallerSha256: 68F7BB245CE2548FCE14D2693D1FEB7FEB420FED70F2322569D2D4312C37324E
+ManifestType: installer
+ManifestVersion: 1.28.0

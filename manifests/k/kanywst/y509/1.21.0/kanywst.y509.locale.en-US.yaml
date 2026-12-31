@@ -1,0 +1,84 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: kanywst.y509
+PackageVersion: 1.21.0
+PackageLocale: en-US
+Publisher: kanywst
+PublisherUrl: https://github.com/kanywst
+PublisherSupportUrl: https://github.com/dyokto/y509/issues
+Author: kanywst
+PackageName: y509
+PackageUrl: https://github.com/dyokto/y509
+License: Apache-2.0
+LicenseUrl: https://github.com/dyokto/y509/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2025 y509
+CopyrightUrl: https://github.com/dyokto/y509/blob/HEAD/LICENSE
+ShortDescription: A TUI for X.509 certificate chains
+Description: |-
+  y509 opens an X.509 certificate chain in a terminal UI. The chain can come from a PEM or DER file, from standard input, or from a live server, including one behind STARTTLS.
+  It answers two questions separately: whether the chain verifies against the system trust store, and whether the server actually served it correctly. The second one catches a missing intermediate, a redundant root, certificates sent out of order, and duplicates. That is the chain which passes in a browser and fails in curl, Go and Java, because only browsers chase the AIA URL to fetch a certificate the server never sent.
+  y509 validate exits non-zero on anything a TLS client would reject, and --json reports trust and presentation as separate fields so a script can gate on either.
+Tags:
+- certificate
+- cli
+- go
+- pki
+- ssl
+- terminal
+- tls
+- tui
+- x509
+ReleaseNotes: |-
+  y509 paths now reports a P-256 CA in a chain to a Chrome root, which Chrome distrusts from 2027-03-15. This release also fixes chains where a missing issuer went unreported and good OCSP staples that were called badly signed.
+  Behaviour changes
+  - weak key covers P-224 and DSA keys, so fail-on: conformance in the Action fails on them.
+  - chain[].selfSigned in the JSON goes by the signature, not only by matching names.
+  - For Go importers, SortChain follows the first matching cross-sign in the input, not the last.
+  Changelog
+  - af0d11c docs(roadmap): v1.21.0
+  - f7cefd8 chore(ct): refresh the bundled CT log list
+  - bfda288 fix(chain): report a small-key parent that may not sign as invalid
+  - 97733ca fix(staple): do not check a staple against a CA that only shares the issuer's name
+  - 17d82a9 docs(chain): say that IsSelfSigned is not proof
+  - 6e53ba1 docs(json): describe chain[].selfSigned
+  - 73b1867 fix: do not call a signature Go cannot check invalid
+  - 41b5a85 fix(staple): find the issuer instead of taking the next certificate
+  - 2ecf5c3 fix: decide self-signed by signature in the TUI and JSON
+  - db43b1d fix(chain): close the gaps review found
+  - 24806e4 fix(chain): keep SortChain off the clock and read key identifiers
+  - bdc6daf test(chain): cover a CA key rollover, and list the new weak keys in the Action guide
+  - f2e96f5 docs(validate): say that only TLS server chains are verified
+  - cb25352 fix(chain): prefer a valid cross-sign when sorting
+  - 0b514ce fix(chain): check the signature before calling a certificate self-signed
+  - f2f3380 docs(conformance): rewrap the weak key comment
+  - 27eeb06 fix(conformance): report P-224 and DSA keys as weak
+  - 8a3f695 fix(conformance): do not ask for a SAN on a certificate with only an unknown EKU
+  - 016ddba feat(paths): report a P-256 CA in a chain to a Chrome root (#236)
+  - f910041 ci: let the auto-merge take updates of indirect dependencies
+  - ee82bee feat(website): use the new mark as the favicon (#234)
+  - 93367a8 docs(readme): put the mark on the right (#233)
+  - 1392e1d docs: plain wording in the roadmap, install guide and security policy (#232)
+  - d2da250 feat(website): new mark (#231)
+  - 5b03d55 docs(readme): simplify (#230)
+  - 4af0e18 ci: deploy after a Dependabot auto-merge (#229)
+  - e98debf chore(deps): bump the npm group across 1 directory with 2 updates (#228)
+  - d306b35 ci: merge Dependabot patch and minor updates once CI passes (#227)
+  - a9a1185 ci: let Dependabot update the website's npm packages
+  - 44bbbcd docs: look up a TLS certificate error by its message (#225)
+  - 021d2c5 fix(website): pin the GoatCounter script with SRI (#224)
+  - 5d4125e feat(website): count page views with GoatCounter (#223)
+  - ba61813 docs(site): give the docs the landing page's look (#222)
+  - 5cbdc67 docs(site): let the dyokto officer judge the chain on the landing page (#221)
+  - e61f724 docs(site): lead the landing page with real chains (#220)
+  - 8fdc906 docs: drop the maintenance note from the README (#219)
+  - e1bc9fc fix(website): override css-select to 7.0.0 for the domutils advisories (#218)
+  - b0e6822 docs(readme): add non-goals, Security and a usage table for y509 (#206)
+  - 3769baf docs: show how chain order differs from trust validation (#216)
+  - ac6cee9 chore(deps): bump the actions-minor-patch group with 2 updates
+  - f5c9908 chore(deps): bump the go-minor-patch group across 1 directory with 3 updates
+  - 9e2bca1 chore(deps): bump github.com/golangci/golangci-lint/v2
+  - 378b62f docs: list the winget, nixpkgs and AUR installs (#212)
+ReleaseNotesUrl: https://github.com/dyokto/y509/releases/tag/v1.21.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
