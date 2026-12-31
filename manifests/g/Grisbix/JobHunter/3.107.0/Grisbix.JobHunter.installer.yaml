@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Grisbix.JobHunter
+PackageVersion: 3.107.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6E3F2A41-7C1B-4F0E-9A3D-4B8C5D2E1F70}_is1'
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: '{6E3F2A41-7C1B-4F0E-9A3D-4B8C5D2E1F70}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\JobHunter'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Grisbix/JobHunter/releases/download/v3.107.0/JobHunterSetup.exe
+  InstallerSha256: ADB5AAFF18FB387D82CE7718A32699DA4B26EBA59659D4294DB30FAC08655042
+ManifestType: installer
+ManifestVersion: 1.28.0
