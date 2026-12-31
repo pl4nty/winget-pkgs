@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: mfl28.BoundingBoxEditor
+PackageVersion: 3.2.0
+InstallerType: burn
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{8291CD9D-6690-3665-8C97-0303359B3F20}'
+ReleaseDate: 2026-10-11
+AppsAndFeaturesEntries:
+- ProductCode: '{8291CD9D-6690-3665-8C97-0303359B3F20}'
+  UpgradeCode: '{F4D761E0-F2A0-3B3B-975E-A091558D7A97}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\BoundingBoxEditor'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mfl28/BoundingBoxEditor/releases/download/v3.2.0/boundingboxeditor-3.2.0.exe
+  InstallerSha256: 4DAC23FEE8CC799268BFC2B776EFF3E7F60F4C8969248F0369E29EF7609671FD
+ManifestType: installer
+ManifestVersion: 1.28.0
