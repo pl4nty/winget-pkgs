@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CatfinityStudios.Grimoire
+PackageVersion: 0.10.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: grimoire.exe
+  PortableCommandAlias: grimoire
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.10.1/grimoire-tui-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 4930D8FDA3B06F65AC77836478655D3B1BFC2255B2897A833CB233A0B3D5E884
+ManifestType: installer
+ManifestVersion: 1.28.0
