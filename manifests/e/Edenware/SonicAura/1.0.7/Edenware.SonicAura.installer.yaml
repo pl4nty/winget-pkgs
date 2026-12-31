@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Edenware.SonicAura
+PackageVersion: 1.0.7
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 8fab8970-16ef-5deb-b053-0ad06547b1de
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: 8fab8970-16ef-5deb-b053-0ad06547b1de
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://sonicaura.app/bin/SonicAura-Setup-1.0.7.exe
+  InstallerSha256: 8CA4E8F5C2555249E9EE36B2CD98FC406814C8694CFCD15E6791B3CEC9E6DE87
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SonicAura'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://sonicaura.app/bin/SonicAura-Setup-1.0.7.exe
+  InstallerSha256: 8CA4E8F5C2555249E9EE36B2CD98FC406814C8694CFCD15E6791B3CEC9E6DE87
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
