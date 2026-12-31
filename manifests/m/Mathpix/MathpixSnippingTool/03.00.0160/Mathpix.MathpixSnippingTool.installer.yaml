@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mathpix.MathpixSnippingTool
+PackageVersion: 03.00.0160
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+ProductCode: '{9B0574FA-22E5-4E96-8504-D135BB7F07FB}_is1'
+ReleaseDate: 2026-09-14
+AppsAndFeaturesEntries:
+- ProductCode: '{9B0574FA-22E5-4E96-8504-D135BB7F07FB}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Mathpix\Mathpix Snipping Tool'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.mathpix.com/windows/mathpix_snipping_tool_setup.v03.00.0160.exe
+  InstallerSha256: DEBFA192247540B9953223F426DBB814B209F7B3D223AD8770078AEC612A2764
+ManifestType: installer
+ManifestVersion: 1.28.0
