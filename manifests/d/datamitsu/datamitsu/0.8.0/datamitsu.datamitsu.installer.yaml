@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: datamitsu.datamitsu
+PackageVersion: 0.8.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: datamitsu.exe
+  PortableCommandAlias: datamitsu
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/datamitsu/datamitsu/releases/download/v0.8.0/datamitsu_0.8.0_windows_amd64.zip
+  InstallerSha256: 8FB41A4B65056F8804071B7E374F99EB42D687012A8E42BBF59F414BBBC5CCCD
+- Architecture: arm64
+  InstallerUrl: https://github.com/datamitsu/datamitsu/releases/download/v0.8.0/datamitsu_0.8.0_windows_arm64.zip
+  InstallerSha256: ED9E7DF1316F05335362D1A27D2DD71A116349936CE06CB4B7ABF3524DBA7C8E
+ManifestType: installer
+ManifestVersion: 1.28.0

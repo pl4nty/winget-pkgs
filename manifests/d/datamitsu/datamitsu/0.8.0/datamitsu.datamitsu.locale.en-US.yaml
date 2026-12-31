@@ -1,0 +1,180 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: datamitsu.datamitsu
+PackageVersion: 0.8.0
+PackageLocale: en-US
+Publisher: datamitsu
+PublisherUrl: https://datamitsu.com/
+PublisherSupportUrl: https://github.com/datamitsu/datamitsu/issues/new
+PackageName: datamitsu
+PackageUrl: https://datamitsu.com/
+License: mit
+LicenseUrl: https://github.com/datamitsu/datamitsu/blob/main/LICENSE
+Copyright: datamitsu contributors
+CopyrightUrl: https://github.com/datamitsu/datamitsu/blob/main/LICENSE
+ShortDescription: Configuration management and binary distribution tool.
+Description: |-
+  Configuration management and binary distribution tool.
+  JavaScript-configurable tool orchestration for linting and development workflows.
+Moniker: datamitsu
+Tags:
+- cli
+- devtools
+- golang
+ReleaseNotes: |-
+  Changes through v0.8.0 (first release in this major/minor line)
+  - Initial commit
+  - feat: init
+  - ci: migrate website build from turbo to direct pnpm filter command
+  - chore: add CODEOWNERS file to track repository maintainership
+  - ci: add unstable release workflow for manual dispatch builds
+  - ci: consolidate stable and unstable release workflows into single release.yml
+  - fix(packaging): use PACKAGE_README.md for all distribution wrappers
+  - build: introduce goreleaser for reproducible cross-platform release packaging
+  - feat(docs): add Algolia search configuration to Docusaurus
+  - Feat/setup ci release (#1)
+  - fix(ci): correct version handling for GoReleaser and package managers
+  - fix(ci): grant contents:write permission to build job for GoReleaser
+  - Fix/detector non executable filtering (#26)
+  - ci(deps): bump actions/upload-pages-artifact from 3 to 5 (#4)
+  - ci(deps): bump actions/download-artifact from 7 to 8 (#3)
+  - ci(deps): bump actions/deploy-pages from 4 to 5 (#2)
+  - Fix/fnm logging and pnpm isolation docs (#27)
+  - feat: add @ovineko/docusaurus-config package and integrate withOvinekoDocs wrapper
+  - chore: bump @shibanet0/datamitsu-config to unstable build 20260511
+  - docs: update AGENTS.md to reference agents-docs-website.md instead of agents-base.md
+  - chore: bump @shibanet0/datamitsu-config to unstable build 20260511.8d164a2
+  - docs: extract architecture documentation to dedicated docs/architecture.md
+  - feat: add Homebrew cask distribution and release docs
+  - feat: add shell completions to Homebrew cask
+  - fix: add macOS quarantine removal to Homebrew cask post-install
+  - feat(ci): add GitHub Attestations for build artifacts
+  - fix(homebrew): fix shell completion generation in cask
+  - chore(deps): update tsdown, tinyexec, and tsx
+  - fix(homebrew): move quarantine removal to preflight so completions generate
+  - fix(ci): replace go mod tidy hook with download + CI tidy check
+  - fix(homebrew): pre-generate shell completions to avoid running unsigned binary
+  - fix(homebrew): whitelist completion files in .gitignore for GoReleaser
+  - fix(npm): replace spawn with spawnSync for proper exit code propagation
+  - Feat/add exclude globs (#39)
+  - Fix runtime detection (#40)
+  - build(deps): bump @shibanet0/datamitsu-config from 0.0.4 to 0.0.6
+  - chore(workspace): exclude datamitsu scopes from minimum release age
+  - Supply chain security (#46)
+  - Unstable version bypass (#47)
+  - Feat/setup pypi wrapper (#32)
+  - ci: enforce conventional commits on PR titles
+  - ci: add OpenSSF Scorecard security analysis (#50)
+  - ci: add coverage reporting and expand README badges (#51)
+  - feat(rubygems): add RubyGems wrapper with OIDC trusted publishing (#49)
+  - ci: improve OpenSSF Scorecard (security policy, permissions, SAST, pinned deps) (#53)
+  - chore(packaging): per-registry READMEs, gemspec fixes, Docker Hub sync (#54)
+  - chore(deps): update Go and JS dependencies (#55)
+  - feat(winget): add winget publishing via GoReleaser (#56)
+  - feat(scoop): add Scoop bucket publishing via GoReleaser (#57)
+  - fix(binmanager): suppress fallback resolution log during normal execution (#58)
+  - fix(release): migrate cosign signing to bundle format (#59)
+  - docs(npm): use scoped package name in README heading (#60)
+  - fix(homebrew): wrap completion hooks in sh -c for shell redirection (#61)
+  - fix(ci): remove sync-dockerhub-readme job (#62)
+  - fix(winget): use per-release branch to prevent stale manifest accumulation (#63)
+  - feat: fnm musl support (#66)
+  - feat: setup opt in tools (#67)
+  - feat: add Go runtime kind for building tools from source (#52)
+  - feat: migrate node fnm to archive (#68)
+  - build(deps): bump tsdown from 0.22.0 to 0.22.1 (#73)
+  - build(deps): bump tsx from 4.22.3 to 4.22.4 (#72)
+  - build(deps): bump tsdown from 0.22.0 to 0.22.1 in /programmable-api/js (#71)
+  - fix: store cache and install race conditions (#74)
+  - ci(deps): bump docker/setup-qemu-action from 4.0.0 to 4.1.0 (#69)
+  - ci(deps): bump astral-sh/setup-uv from 5.4.2 to 8.1.0 (#65)
+  - build(deps): bump @shibanet0/datamitsu-config from 0.0.6 to 0.0.7 (#75)
+  - ci(deps): bump github/codeql-action from 3.36.0 to 4.36.0 (#64)
+  - feat: custom env support for all app types (App.Env) (#76)
+  - feat(config): add global defaults and release age (#48)
+  - fix(tooling): respect catch-all .datamitsuignore in per-project fallback (#77)
+  - chore(golangci-lint): adopt golangci-lint v2 with a staged linter rollout (#78)
+  - feat: config declared before configs (#79)
+  - feat(setup): scope config generation to selected tools via --tools (#80)
+  - chore(deps): bump datamitsu-config to 0.0.10 and adopt defineConfig API (#82)
+  - feat(ui): unify terminal output across all commands (#83)
+  - ci: harden token permissions and pin pnpm for OpenSSF Scorecard (#84)
+  - feat(devtools): generate optimized multi-stage Dockerfile from config (#85)
+  - refactor(config)!: rename config key init to setup (#98)
+  - ci(deps): bump actions/checkout from 6.0.2 to 6.0.3 (#92)
+  - ci(deps): bump astral-sh/setup-uv from 8.1.0 to 8.2.0 (#93)
+  - ci(deps): bump codecov/codecov-action from 6.0.1 to 7.0.0 (#86)
+  - chore(deps): bump deps (#99)
+  - ci(deps): bump github/codeql-action from 4.36.0 to 4.36.2 (#89)
+  - feat(binmanager): add exponential backoff retry for transient download failures (#100)
+  - fix(binmanager): support GNU sparse tar entries during extraction (#101)
+  - feat(tooling): add tool skip field, report skips with reasons, and --fail-on-skip (#102)
+  - chore(deps): bump @shibanet0/datamitsu-config from 0.0.10 to 0.1.0 (#103)
+  - fix(datamitsuignore): file-granular rules, fail-loud parsing, unified discovery (#105)
+  - fix(runner): report per-tool time as wall-clock, not summed serial time (#106)
+  - feat(ocibundle): seed the tool store from OCI bundles without docker (#104)
+  - fix(init): defer Lazy-flagged link-apps, keep hook/tool apps eager (#107)
+  - fix(ocidigest): stop killing blob streams with the manifest deadline; fix frozen seed UX (#108)
+  - fix(ocidigest): send GITHUB_TOKEN only to the GHCR token realm (#109)
+  - feat(dockerfile): make generated images writable for arbitrary-uid runtimes (#110)
+  - feat(setup): gate config writes on expectChainHash drift (#111)
+  - chore(deps): bump go 1.26.4, @types/node 25.9.3, alpine 3.24.0, ruby/setup-ruby v1.313.0; prune go.mod (#123)
+  - ci(deps): bump rubygems/configure-rubygems-credentials (#116)
+  - fix(dockerfile): restore dir ownership in final-stage perms normalization (#137)
+  - ci(deps): bump softprops/action-gh-release from 3.0.0 to 3.0.1 (#127)
+  - ci(deps): bump actions/checkout from 6.0.3 to 7.0.0 (#125)
+  - ci(deps): bump ruby/setup-ruby from 1.313.0 to 1.314.0 (#131)
+  - chore: bump deps (#138)
+  - ci: deploy website on release tags and manual dispatch only (#139)
+  - build(deps): bump alpine from 3.24.0 to 3.24.1 in /docker (#126)
+  - feat: add setup-datamitsu GitHub Action (#140)
+  - chore: brand the setup-datamitsu action and drop redundant hashes file (#141)
+  - test: add blackbox CLI test suite with golden contract harness (#142)
+  - test: raise combined coverage toward 80% (CI merge + targeted unit tests) (#143)
+  - test: add datamitsu overhead benchmark harness (#144)
+  - feat: wasm parser infra and formatting (#145)
+  - refactor: ship WASM parser module only as a signed release asset (#146)
+  - feat(oci): bundle WASM parser modules as their own store layers (#147)
+  - build(deps): bump @shibanet0/datamitsu-config from 0.1.0 to 0.1.7 (#148)
+  - fix(parsers): read stdout for actionlint, editorconfig-checker, gitleaks (#149)
+  - feat(logging): add JSON-L structured output mode (#150)
+  - feat(lsp): add formatting-only LSP server (datamitsu lsp) (#151)
+  - feat(editors): VS Code extension + format the real file via datamitsu lsp (#152)
+  - feat(setup): expose detected project locations to config content() (#153)
+  - fix(release): skip vsce built-in secret scan to unblock VS Code publish (#154)
+  - fix(release): build VS Code .vsix in build job, attach via draft release (#155)
+  - build(deps): bump debian in /docker (#156)
+  - ci(deps): bump actions/attest from 4.1.0 to 4.1.1 (#157)
+  - ci(deps): bump actions/cache from 5.0.5 to 6.1.0 (#160)
+  - feat(vscode): rename extension to Datamitsu Toolkit + manifest hardening (#167)
+  - docs(website): add VS Code extension installation page (#168)
+  - feat(action): bake the released version into the dist-repo README (#170)
+  - docs(website): cover all publish channels in installation docs (#171)
+  - ci(release): build the .vsix inside GoReleaser so releases publish atomically (#169)
+  - ci(deps): bump docker/setup-buildx-action from 4.1.0 to 4.2.0 (#178)
+  - ci(deps): bump docker/metadata-action from 6.1.0 to 6.2.0 (#174)
+  - ci(deps): bump docker/build-push-action from 7.2.0 to 7.3.0 (#175)
+  - fix(pull-github): semver release selection + raw-binary fallback (#182)
+  - fix(verify): normalize expected version and match any output token (#183)
+  - chore(deps): update Go and JS dependencies (#184)
+  - ci(deps): bump azure/login from 2.3.0 to 3.0.0 (#161)
+  - ci(deps): bump github/codeql-action/analyze from 4.36.2 to 4.36.3 (#172)
+  - ci(deps): bump ruby/setup-ruby from 1.314.0 to 1.316.0 (#186)
+  - ci(deps): bump docker/login-action from 4.2.0 to 4.4.0 (#196)
+  - ci(deps): bump goreleaser/goreleaser-action from 7.2.2 to 7.2.3 (#185)
+  - ci(deps): bump astral-sh/setup-uv from 8.2.0 to 8.3.2 (#202)
+  - build(deps): consolidate dependabot updates + vscode languageclient 10 (#208)
+  - feat(llms): serve version-matched docs from the binary (#229)
+  - chore(deps): update go modules, npm deps, actions, and docker base (#230)
+  - ci(deps): bump docker/login-action from 4.5.1 to 4.6.0 (#211)
+  - ci(deps): bump github/codeql-action/upload-sarif from 4.37.3 to 4.37.6 (#213)
+  - chore(deps): bump managed runtimes, npm deps, and pnpm/node versions (#231)
+  - docs(plans): archive the completed llms command plan (#232)
+  - chore(deps): bump @shibanet0/datamitsu-config to unstable.20260811 (#233)
+  - fix(facts): resolve symlinks before comparing cwd to the git root (#234)
+  - fix(tooling): parse batch tool output into diagnostics (#235)
+  - feat(parsers): report the file a diagnostic belongs to (#236)
+ReleaseNotesUrl: https://github.com/datamitsu/datamitsu/releases/tag/v0.8.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
