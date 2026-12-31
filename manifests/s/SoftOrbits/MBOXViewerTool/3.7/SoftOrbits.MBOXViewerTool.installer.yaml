@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftOrbits.MBOXViewerTool
+PackageVersion: '3.7'
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: MBOX Viewer Tool_is1
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: MBOX Viewer Tool_is1
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.softorbits.com/filesNew/v/3.7/MboxViewer.exe
+  InstallerSha256: 15BBF4E7B7621D14A7DA260FA987FB179E0B5513972E2D34F2207C20562D0D4E
+ManifestType: installer
+ManifestVersion: 1.28.0
