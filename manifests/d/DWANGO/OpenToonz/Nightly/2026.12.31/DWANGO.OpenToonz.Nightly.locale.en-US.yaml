@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DWANGO.OpenToonz.Nightly
+PackageVersion: 2026.12.31
+PackageLocale: en-US
+Publisher: DWANGO Co., Ltd.
+PublisherUrl: https://en.dwango.co.jp/
+PublisherSupportUrl: https://github.com/opentoonz/opentoonz_nightlies/issues
+PrivacyUrl: https://en.dwango.co.jp/terms/privacy/
+Author: opentoonz
+PackageName: OpenToonz
+PackageUrl: https://github.com/opentoonz/opentoonz_nightlies
+License: BSD 3-Clause "New" or "Revised" License
+LicenseUrl: https://github.com/opentoonz/opentoonz/blob/master/LICENSE.txt
+Copyright: Copyright (c) 2016 - 2023, DWANGO Co., Ltd.
+CopyrightUrl: https://github.com/opentoonz/opentoonz/blob/master/LICENSE.txt
+ShortDescription: An open-source full-featured 2D animation creation software.
+Moniker: opentoonz
+ReleaseNotesUrl: https://github.com/opentoonz/opentoonz_nightlies/releases/tag/nightly_ad7873a2c67626604ee4cb83b83e4837f67a6090
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
