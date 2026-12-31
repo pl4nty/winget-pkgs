@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: XINGInc.KinzakiKoharu
+PackageVersion: 1.1.3
+InstallerType: msi
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: CeVIO.CeVIOCS7
+ProductCode: '{3BC00024-8E00-4484-91D0-B93693D7EFAA}'
+ReleaseDate: 2019-11-27
+AppsAndFeaturesEntries:
+- ProductCode: '{3BC00024-8E00-4484-91D0-B93693D7EFAA}'
+  UpgradeCode: '{B38CDB30-F605-4045-9324-C201F0DA4E35}'
+InstallationMetadata:
+  DefaultInstallLocation: モジュールの再ターゲット可能フォルダー\Configuration
+Installers:
+- Architecture: x86
+  InstallerUrl: http://storage.cevio.jp/product/CeVIO_Voice_Kinzaki_Koharu_Setup_(1.1.3).msi
+  InstallerSha256: 95BBD402B48F08D7F3E873528936D3752590D9DC684F92B3AB81E2EC46F5E92E
+ManifestType: installer
+ManifestVersion: 1.28.0
