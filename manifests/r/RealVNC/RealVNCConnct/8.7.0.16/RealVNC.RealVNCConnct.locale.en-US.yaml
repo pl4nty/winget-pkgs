@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RealVNC.RealVNCConnct
+PackageVersion: 8.7.0.16
+PackageLocale: en-US
+Publisher: RealVNC
+Author: RealVNC Limited
+PackageName: RealVNC Connect
+License: Proprietary
+Copyright: Copyright © RealVNC Ltd.
+ShortDescription: |
+  A single remote access application for connecting to and from devices, all in one easy-to-use interface.
+Moniker: vncconnect
+Tags:
+- home-office
+- remote
+- remote-access
+- remote-control
+- remote-desktop
+- vnc
+PurchaseUrl: https://www.realvnc.com/en/connect/pricing/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
