@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wargaming.WorldOfWarshipsModStation
+PackageVersion: 3.1.0.0
+PackageLocale: en-US
+Publisher: Wargaming.net
+PublisherUrl: https://wargaming.net/
+PublisherSupportUrl: https://wargaming.net/support/
+PrivacyUrl: https://legal.eu.wargaming.net/privacy-policy/
+Author: Wargaming Group Limited
+PackageName: World of Warships ModStation
+PackageUrl: https://worldofwarships.com/content/modstation/
+License: Proprietary
+LicenseUrl: https://legal.eu.wargaming.net/eula/
+Copyright: Copyright © 2009-2026 Wargaming.net
+CopyrightUrl: https://legal.eu.wargaming.net/
+ShortDescription: World of Warships ModStation is designed specifically for the purpose of selecting and installing any and all desired modifications with ease.
+Description: |-
+  Game modifications (mods) are special additional components to a game client, changing game settings, the appearance of interface elements, sounds, or adding new features into a game.
+  There are many useful modifications, and it's no easy task to select and install each of them individually.
+  This is why we've created some special software, World of Warships ModStation, designed specifically for the purpose of selecting and installing any and all desired modifications with ease.
+Moniker: wowmodstation
+Tags:
+- modstation
+- worldofwarships
+- wow
+Documentations:
+- DocumentLabel: Forum
+  DocumentUrl: https://forum.worldofwarships.com/forum/247-player-modifications/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
