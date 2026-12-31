@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LengxiQwQ.PlaylistOut
+PackageVersion: 3.2.0
+InstallerType: portable
+Commands:
+- playlistout
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LengxiQwQ/playlistout/releases/download/v3.2.0/PlaylistOut-CLI-v3.2.0-windows-x64.exe
+  InstallerSha256: 9F6CF09060F0B0349D38D28AC460C5881E20F513EC5365FD87984CB70872139E
+ManifestType: installer
+ManifestVersion: 1.28.0
