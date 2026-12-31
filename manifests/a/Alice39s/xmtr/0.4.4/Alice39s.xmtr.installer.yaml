@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Alice39s.xmtr
+PackageVersion: 0.4.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: xmtr.exe
+  PortableCommandAlias: xmtr
+ReleaseDate: 2026-11-18
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-i686-pc-windows-gnu.zip
+  InstallerSha256: A184A5E0E604E6D3ECDCE30693AC27402DC9C33FDEB976EE9B17EA4A32B14E64
+- Architecture: x64
+  InstallerUrl: https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-x86_64-pc-windows-gnu.zip
+  InstallerSha256: 8BC0E6C51FA4C26EDE6B269EA6599AEB0E58722BA4D369637A589A6C7E5D821D
+- Architecture: arm64
+  InstallerUrl: https://github.com/Alice39s/xmtr/releases/download/v0.4.4/xmtr-aarch64-pc-windows-gnullvm.zip
+  InstallerSha256: EBB3FE5DE9B426DA256C5B0F1CD8F7DFB851D7564FDF77CA35B37827C737E071
+ManifestType: installer
+ManifestVersion: 1.28.0
