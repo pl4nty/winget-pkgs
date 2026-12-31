@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DonislawDev.NaughtyKeyboard
+PackageVersion: 0.7.0
+PackageLocale: en-US
+Publisher: DonislawDev
+PublisherUrl: https://github.com/donislawdev/Naughty-Keyboard
+PublisherSupportUrl: https://github.com/donislawdev/Naughty-Keyboard/issues
+Author: DonislawDev
+PackageName: Naughty Keyboard
+PackageUrl: https://naughtykeyboard.donislawdev.com/
+License: GPL-3.0-only
+LicenseUrl: https://github.com/donislawdev/Naughty-Keyboard/blob/v0.3.0/LICENSE
+Copyright: Copyright (C) 2026 DonislawDev
+ShortDescription: Types the values that break your forms into the field you are in, with one shortcut. The palette window.
+Description: |-
+  Naughty Keyboard is a tool for testers and developers. One shortcut types the next awkward value into the field in front of you - null, a trailing space, a zero-width space, 30.02.2026, =1+1, a name of 65 535 characters. They are the values real users and real data produce. Every value comes with what it usually breaks and what a correct application does instead, and one more shortcut copies a report block to paste into a ticket. It runs entirely on your machine and sends nothing over the network.
+
+  This package is the palette window. WinGet installs it with the Windows installer, for every account on the machine, and asks for administrator rights. That puts the palette in the Start menu and puts both nkb-gui and the command line nkb on PATH, so the package DonislawDev.NaughtyKeyboard.CLI is not needed beside it. With --scope user it needs no administrator rights, but WinGet installs the archive instead, which has no Start menu entry - open a new terminal and type nkb-gui. An install of the archive stays the archive when it is upgraded. Close the palette before you upgrade, because a program that is running cannot be replaced.
+Moniker: naughty-keyboard
+Tags:
+- edge-cases
+- forms
+- gui
+- keyboard
+- naughty-strings
+- qa
+- test-data
+- testing
+- unicode
+ReleaseNotes: |-
+  ⭐ If it saved you time, leave a star. That is how the next tester who needs it finds out it exists.
+  What to download (Match the file to your system and architecture):
+  - nkb-gui_* is the desktop window (GUI). Same engine, same features.
+  - nkb* is the command line. It carries no graphics toolkit, CLI only.
+  Testing in a browser? Naughty Keyboard is a browser extension too:
+  Everything that changed
+  See CHANGELOG.md.
+  Check my other projects:
+  Bean Network Tester <- Bad Network Conditions simulator for Windows/Linux + network tools
+  Testing Files Generator <- 31+ real formats, presets, recipe, manifest systems
+  Chrono Mock <- Time/Date manipulation in Windows Apps for testing + date calculator
+  Follow me:
+  Did this tool save you some time today?
+  I'm one developer, and I keep it free and open source.
+  Donations pay for my time on fixes and new features, plus code signing, AI subscriptions, and the domain, hardware used for testing. Even $1 helps.
+ReleaseNotesUrl: https://github.com/donislawdev/Naughty-Keyboard/releases/tag/v0.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
