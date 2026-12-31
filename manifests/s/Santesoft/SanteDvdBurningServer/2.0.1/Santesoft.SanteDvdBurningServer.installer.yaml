@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Santesoft.SanteDvdBurningServer
+PackageVersion: 2.0.1
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: sante_dvd_burning_server.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: '{F8020A61-6209-40FF-8617-F55618A94951}_is1'
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: '{F8020A61-6209-40FF-8617-F55618A94951}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Santesoft\Sante DVD Burning Server'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.santesoft.com/files/win/sante_dvd_burning_server.zip
+  InstallerSha256: 68321678C67B75D6B11A6776041387C85C3540AD699732150C89B2CD8224B825
+ManifestType: installer
+ManifestVersion: 1.28.0
