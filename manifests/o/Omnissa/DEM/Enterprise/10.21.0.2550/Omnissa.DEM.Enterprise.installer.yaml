@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Omnissa.DEM.Enterprise
+PackageVersion: 10.21.0.2550
+InstallerType: wix
+Scope: machine
+ProductCode: '{C5DEB21D-E472-4674-B45C-8CBE8F835523}'
+ReleaseDate: 2026-10-22
+AppsAndFeaturesEntries:
+- ProductCode: '{C5DEB21D-E472-4674-B45C-8CBE8F835523}'
+  UpgradeCode: '{205A19F0-B194-43A2-A3DE-B635379738EB}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Omnissa\DEM'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://softwareupdate.omnissa.com/horizoncloud-v2-agents/packages/DEM-Agent/10.21.0/2550/Omnissa-Dynamic-Environment-Manager-Enterprise-10.21.0.2550-x64.msi
+  InstallerSha256: C4259DB43B577617D3AA4A765370716D4D2D9993B865A13E597B333F44BB7945
+ManifestType: installer
+ManifestVersion: 1.28.0
