@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kewldan.Tether
+PackageVersion: 0.1.2
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Tether
+ReleaseDate: 2026-12-13
+AppsAndFeaturesEntries:
+- ProductCode: Tether
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Tether'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/kewldan/tether/releases/download/v0.1.2/Tether_0.1.2_x64-setup.exe
+  InstallerSha256: 0702B0A61EAD1545E95344EF79F99A47749E18339FC311D36717A599E28353D6
+ManifestType: installer
+ManifestVersion: 1.28.0
