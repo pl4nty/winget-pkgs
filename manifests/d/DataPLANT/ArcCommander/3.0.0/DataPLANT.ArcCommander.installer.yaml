@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DataPLANT.ArcCommander
+PackageVersion: 3.0.0
+InstallerType: portable
+ReleaseDate: 2026-12-02
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nfdi4plants/ARCCommander/releases/download/v3.0.0/arc.exe
+  InstallerSha256: DDF91220B82B43F497FB9BDFC108193CC75A37F96557FD5117297D68AF67459C
+ManifestType: installer
+ManifestVersion: 1.28.0
