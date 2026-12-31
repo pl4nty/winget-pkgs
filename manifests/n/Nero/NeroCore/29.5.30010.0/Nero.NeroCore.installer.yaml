@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nero.NeroCore
+PackageVersion: 29.5.30010.0
+InstallerType: exe
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /silent
+  SilentWithProgress: /silent
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+ReleaseDate: 2026-11-25
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl9.nero.com/software/Nero2022App/NeroCore-29.5.30010-Setup.exe
+  InstallerSha256: 4482229CE1A4A46CC6118150843CFF4493CB5BE6E07B3277C5E421D47C248BD6
+ManifestType: installer
+ManifestVersion: 1.28.0
