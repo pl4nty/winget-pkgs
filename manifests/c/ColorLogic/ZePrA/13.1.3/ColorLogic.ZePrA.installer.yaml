@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ColorLogic.ZePrA
+PackageVersion: 13.1.3
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: ZePrASetup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{CC218F95-57FC-4D29-ADE9-84C2E0D79BC5}_is1'
+ReleaseDate: 2026-03-11
+AppsAndFeaturesEntries:
+- Publisher: ColorLogic - part of HYBRID Software GmbH
+  ProductCode: '{CC218F95-57FC-4D29-ADE9-84C2E0D79BC5}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ZePrA 13'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.colorlogic.de/Seiten/Download/ZePrA-13.1.3-win-x64.zip
+  InstallerSha256: 23F332C7A1818A5C2C197DB189FC3579FEE1E1C53D1DC9E59036000D8E5E11AD
+ManifestType: installer
+ManifestVersion: 1.28.0
