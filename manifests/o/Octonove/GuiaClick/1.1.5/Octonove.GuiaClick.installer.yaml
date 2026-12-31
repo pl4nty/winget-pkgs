@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Octonove.GuiaClick
+PackageVersion: 1.1.5
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+UpgradeBehavior: install
+ProductCode: '{4F8A2C61-9D3E-4B72-AE15-6C2D9F0B3A78}_is1'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{4F8A2C61-9D3E-4B72-AE15-6C2D9F0B3A78}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/Octonove/guiaclick/releases/download/v1.1.5/GuiaClick-Setup.exe
+  InstallerSha256: 6B0BC442F8F419F08F2B839EF73E84DC8E6A04E734D7FAEF00859052A7DEE936
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\GuiaClick'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/Octonove/guiaclick/releases/download/v1.1.5/GuiaClick-Setup.exe
+  InstallerSha256: 6B0BC442F8F419F08F2B839EF73E84DC8E6A04E734D7FAEF00859052A7DEE936
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\GuiaClick'
+ManifestType: installer
+ManifestVersion: 1.28.0
