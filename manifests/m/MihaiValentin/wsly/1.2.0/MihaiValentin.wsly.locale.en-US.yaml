@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MihaiValentin.wsly
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Mihai Valentin
+PublisherUrl: https://github.com/mihai-valentin
+PublisherSupportUrl: https://github.com/mihai-valentin/wsly/issues
+PackageName: wsly
+PackageUrl: https://github.com/mihai-valentin/wsly
+License: MIT
+LicenseUrl: https://github.com/mihai-valentin/wsly/blob/main/LICENSE
+ShortDescription: Run commands in an interactive WSL Bash session from PowerShell.
+Description: Runs a command in an interactive WSL Bash session so Bash startup configuration and shell functions are available, optionally keeping the shell open on success.
+Tags:
+- bash
+- powershell
+- shell
+- wsl
+ReleaseNotes: |-
+  - Reduce startup latency by loading interactive Bash configuration only once
+    per wsly Bash process and caching the helper path for each PowerShell session
+    and WSL distro.
+  - Cache identical Bash completion requests for 10 seconds.
+  - Add -Timing / -t timing diagnostics and -Quiet / -q to suppress
+    interactive startup status messages.
+  - Make local release packaging work when Windows PowerShell is launched from a
+    WSL checkout.
+ReleaseNotesUrl: https://github.com/mihai-valentin/wsly/releases/tag/1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
