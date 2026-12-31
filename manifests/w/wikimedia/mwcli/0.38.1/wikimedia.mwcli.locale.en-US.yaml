@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: wikimedia.mwcli
+PackageVersion: 0.38.1
+PackageLocale: en-US
+Publisher: MediaWiki
+PackageName: mwcli
+License: GPL
+ShortDescription: mw is a MediaWiki focused command line tool targeting developers.
+ReleaseNotesUrl: https://gitlab.wikimedia.org/repos/releng/cli/-/releases/v0.38.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
