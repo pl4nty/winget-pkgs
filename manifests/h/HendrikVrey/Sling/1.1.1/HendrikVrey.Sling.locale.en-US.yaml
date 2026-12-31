@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HendrikVrey.Sling
+PackageVersion: 1.1.1
+PackageLocale: en-US
+Publisher: Hendrik Vrey
+PublisherUrl: https://github.com/HendrikVrey
+PublisherSupportUrl: https://github.com/HendrikVrey/Sling/issues
+Author: Hendrik Vrey
+PackageName: Sling
+PackageUrl: https://github.com/HendrikVrey/Sling
+License: Source-available (proprietary)
+LicenseUrl: https://github.com/HendrikVrey/Sling/blob/master/LICENSE
+Copyright: Copyright (c) 2026 Hendrik Vrey. All rights reserved.
+CopyrightUrl: https://github.com/HendrikVrey/Sling/blob/master/LICENSE
+ShortDescription: An HTTP client for Windows where the request is a text file, not a form.
+Description: |-
+  Sling is an API client that stores requests as standard .http files, the format Visual Studio, JetBrains Rider and the VS Code REST Client already read.
+  A collection is a folder, sharing is git push, and a change to a request is a normal diff.
+  It adds request chaining, environments with a separate gitignored secrets file, OAuth 2.0 (client credentials and authorization code with PKCE), Postman collection import, curl paste, and a response pane that is a real editor buffer.
+  No account, no cloud sync and no telemetry.
+Moniker: sling
+Tags:
+- api
+- api-client
+- curl
+- developer-tools
+- dotnet
+- http
+- http-client
+- oauth2
+- postman-alternative
+- rest
+- rest-client
+ReleaseNotes: |-
+  Sling 1.1.1 can tell you when a new version is out, and install it when you say so. It is off until you say yes.
+  New
+  - Update check, opt-in. The first time you run 1.1.1, a strip at the top of the window asks whether Sling may check GitHub for a new version. Say no and nothing is ever sent. Say yes and Sling asks api.github.com once a day for the newest release, sending only its version number: nothing about your requests, files or environments. Change your answer, or check by hand, in Settings.
+  - Installing an update. When a newer version exists, the strip offers Update, Later and Skip this version. Update downloads the installer and checks it against the SHA-256 checksum GitHub publishes (a download that does not match is deleted and never run). If you have unsaved changes, Sling asks about them first, and Cancel leaves everything as it was. Then the installer opens as usual and Sling closes. If another Sling window is open, Sling asks you to close it first, so nothing unsaved in it is lost.
+  - The installer offers to start Sling on its last page.
+
+  Note
+  Sling 1.1.1 is the first version with the update check, so it has to be installed by hand once. From here on, Sling tells you about new versions itself.
+ReleaseNotesUrl: https://github.com/HendrikVrey/Sling/releases/tag/v1.1.1
+Documentations:
+- DocumentLabel: The .http dialect
+  DocumentUrl: https://github.com/HendrikVrey/Sling/blob/master/docs/http-dialect.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
