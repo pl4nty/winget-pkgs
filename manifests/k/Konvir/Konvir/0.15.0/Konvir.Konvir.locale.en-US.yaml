@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Konvir.Konvir
+PackageVersion: 0.15.0
+PackageLocale: en-US
+Publisher: Konvir
+PublisherUrl: https://github.com/KROWIEL
+PublisherSupportUrl: https://github.com/KROWIEL/konvir/issues
+Author: Andrei Sadykau
+PackageName: Konvir
+PackageUrl: https://github.com/KROWIEL/konvir
+License: Freeware
+LicenseUrl: https://github.com/KROWIEL/konvir/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Andrei Sadykau
+ShortDescription: A free file converter that lives on a radial menu.
+Description: |-
+  Select files in Explorer, press a shortcut, and a wheel opens under the cursor showing only
+  the conversions that fit what you picked. Images, audio, video, PDF, documents, spreadsheets,
+  slides, subtitles and archives. Everything runs on your machine; no file is uploaded anywhere.
+
+  Konvir is completely free: no trial, no key, no ads and nothing to sign up for.
+Moniker: konvir
+Tags:
+- converter
+- ffmpeg
+- file-converter
+- freeware
+- heic
+- image
+- pdf
+- radial-menu
+- video
+ReleaseNotes: |-
+  Linux version (AppImage), second launch no longer leaves a crash log
+  Windows 10 and 11. SmartScreen will warn on first run: choose More info, then Run anyway.
+  No install on Windows: unzip Konvir-win-Portable.zip into any folder, even a USB stick, and run Konvir.exe.
+  macOS 13 or later on Apple Silicon. Not notarised yet: when macOS refuses to open it, go to System Settings, Privacy & Security, and choose Open Anyway.
+  Linux x64: make Konvir.AppImage executable and run it (needs libfuse2). It adds itself to the right-click menu of Files, Dolphin, Nemo and Caja; Linux has no global shortcut.
+  SHA-256
+  ───────────────────────┬────────────────────────────────────────────────────────────────
+  File                   │Checksum
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  Konvir.AppImage        │f5150a936197d1146a82327006aa7d21b76ddb599572f1e6aea13d76d6a4753d
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  Konvir-osx-Portable.zip│0b5d8e24af32a6c0342566f8dbe299fb45bedc6a00d56c35b0b6823c5bb1544d
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  Konvir-osx-Setup.pkg   │7ded7563e0430d984a504c802c93da6491048b12178cca4690d534ba8917e230
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  Konvir-win-Portable.zip│147d9284a35ad70f58deb9a5cf6d95c7a35d5275b86fd7aa718de890b019cd16
+  ───────────────────────┼────────────────────────────────────────────────────────────────
+  Konvir-win-Setup.exe   │6ccc33af9354df433bfe829d126ff1a649fa695e8791bbe4eac13b47319b30f9
+  ───────────────────────┴────────────────────────────────────────────────────────────────
+ReleaseNotesUrl: https://github.com/KROWIEL/konvir/releases/tag/v0.15.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
