@@ -1,28 +1,27 @@
-# Created with komac v2.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: CharruaSoft.CharruaPACS.Advanced
-PackageVersion: '6.34'
-InstallerLocale: en-US
+PackageVersion: '6.35'
 InstallerType: zip
 NestedInstallerType: nullsoft
 NestedInstallerFiles:
-- RelativeFilePath: charruapacs_adv_install64_6.34.exe
+- RelativeFilePath: charruapacs_adv_install64_6.35.exe
+Scope: machine
 InstallModes:
 - interactive
 - silent
 - silentWithProgress
 UpgradeBehavior: install
 ProductCode: CharruaPACS Advanced Edition
-ReleaseDate: 2025-09-04
+ReleaseDate: 2026-12-21
 AppsAndFeaturesEntries:
-- DisplayName: CharruaPACS Advanced Edition 6.34
-  ProductCode: CharruaPACS Advanced Edition
+- ProductCode: CharruaPACS Advanced Edition
 InstallationMetadata:
   DefaultInstallLocation: C:\CharruaSoft\CP_Advanced
 Installers:
 - Architecture: x64
   InstallerUrl: https://charruasoft.com/products/downloads/charruapacs_adv.zip
-  InstallerSha256: E107AAD8D47A25C20C0504068A70EDCCF376B0E9A39461E785713A7AE293D06E
+  InstallerSha256: 9E349144733C14E5DCB0DEF0A39A5190ED54620C4FDF4530202A24D82D801258
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
