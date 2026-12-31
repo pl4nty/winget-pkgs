@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Greatis.RegRun.Reanimator
+PackageVersion: 19.10.2026.1229
+InstallerType: zip
+NestedInstallerType: inno
+NestedInstallerFiles:
+- RelativeFilePath: ReanimatorStart.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: UnHackMe Reanimator_is1
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- DisplayName: UnHackMe Reanimator 19.10.2026.1229
+  ProductCode: UnHackMe Reanimator_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.greatissoftware.com/reanimator.zip
+  InstallerSha256: A48DE14A8D90897CD8E06AD824B21F08343B39E05986C0EB8F42A5A1A905C725
+ManifestType: installer
+ManifestVersion: 1.28.0
