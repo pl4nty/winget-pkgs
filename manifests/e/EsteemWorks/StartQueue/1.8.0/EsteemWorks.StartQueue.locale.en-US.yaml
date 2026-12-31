@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EsteemWorks.StartQueue
+PackageVersion: 1.8.0
+PackageLocale: en-US
+Publisher: EsteemWorks
+PublisherUrl: https://esteemworks.github.io/
+PublisherSupportUrl: https://github.com/esteemworks/StartQueue/issues
+PrivacyUrl: https://github.com/esteemworks/StartQueue/blob/main/PRIVACY.md
+Author: EsteemWorks
+PackageName: StartQueue
+PackageUrl: https://esteemworks.github.io/startqueue/
+License: MIT (app); bundled shared library is free to use with the app, not open source
+LicenseUrl: https://github.com/esteemworks/StartQueue/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Leon Tüpker
+ShortDescription: One startup order for every app that starts with Windows, with profiles and quiet starts.
+Description: StartQueue takes every app that starts with Windows into one list and starts them in your order after sign-in. Profiles by weekday and hours decide which apps start when, apps can start normally, minimized or in the background, and new autostart entries are noticed and taken over. It also shows what happened at the last sign-in and manages services. Free; the full feature set needs an installation with admin rights.
+Moniker: startqueue
+Tags:
+- autostart
+- boot
+- profiles
+- services
+- startup
+- startup-manager
+- tray
+ReleaseNotes: |-
+  Install: download StartQueue-Setup-1.8.0.exe and run it. It brings its own .NET. Without admin rights StartQueue manages your own autostart entries; the full feature set needs an installation with admin rights, which the setup offers to administrators. An existing installation is updated, your list and settings stay. The setup is not signed with a public certificate yet, so Windows SmartScreen warns about an unknown publisher: choose "More info", then "Run anyway".
+  - Three or more choices are a drop-down list, as in every EsteemWorks app; segments stay only for exactly two: Extra full check (5, 10, 30, 60 minutes, never), the window at the start (normal, minimized, in the background), the start parameters (as before, added, in their place), the color mode under General and the kind of a profile's pause. What each choice means stays in its tooltip and under the row
+  - Accessibility: switching on High contrast or another help no longer sends you back from the page to the settings; the page, its scrolling and the focus on the switch stay, so you can switch on several in a row. The same holds for a change of the color mode or the accent color while a page is open
+ReleaseNotesUrl: https://github.com/esteemworks/StartQueue/releases/tag/v1.8.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
