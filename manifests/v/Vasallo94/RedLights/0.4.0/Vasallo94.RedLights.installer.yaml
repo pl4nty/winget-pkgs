@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Vasallo94.RedLights
+PackageVersion: 0.4.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: redlights.exe
+  PortableCommandAlias: redlights
+ReleaseDate: 2026-10-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Vasallo94/redlights/releases/download/v0.4.0/redlights-windows-x64.zip
+  InstallerSha256: 26876C39E0DC805A95D171E742113B1E36788920214A32F5711FF8C16E5720F9
+ManifestType: installer
+ManifestVersion: 1.28.0
