@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GovernmentOfThePRC.GuangdongProvince.YueZhengYi
+PackageVersion: 3.4.0.4057
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: install
+ReleaseDate: 2026-07-24
+AppsAndFeaturesEntries:
+- Publisher: 腾讯科技(深圳)有限公司
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\WXWorkLocal'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dldir1.qq.com/wework/weworklocalapp/o0CkEv4IalOvf9I2JK-zLHU4kyPVIAWiR1Koscv2has/WXWorkLocal_3.4.0.4057_x86.exe
+  InstallerSha256: 90E75B6F46D9DF90045412E9F1D4C9DB69A75A877A572318CE139A7ED031422E
+ManifestType: installer
+ManifestVersion: 1.28.0
