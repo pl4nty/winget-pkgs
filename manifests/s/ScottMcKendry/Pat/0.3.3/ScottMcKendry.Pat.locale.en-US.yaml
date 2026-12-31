@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ScottMcKendry.Pat
+PackageVersion: 0.3.3
+PackageLocale: en-US
+Publisher: ScottMcKendry
+PublisherUrl: https://github.com/scottmckendry
+PublisherSupportUrl: https://github.com/scottmckendry/pat/issues
+PackageName: Pat
+PackageUrl: https://github.com/scottmckendry/pat
+License: MIT License
+LicenseUrl: https://github.com/scottmckendry/pat/blob/HEAD/LICENSE
+ShortDescription: like cat, but for pictures
+ReleaseNotes: |-
+  0.3.3 (2025-06-19)
+
+  Bug Fixes
+  - ci: bump goreleaser to v2 (3f54e36)
+ReleaseNotesUrl: https://github.com/scottmckendry/pat/releases/tag/v0.3.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

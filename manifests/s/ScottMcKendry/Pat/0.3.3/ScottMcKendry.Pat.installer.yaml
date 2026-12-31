@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ScottMcKendry.Pat
+PackageVersion: 0.3.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pat.exe
+  PortableCommandAlias: pat
+ReleaseDate: 2025-06-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/scottmckendry/pat/releases/download/v0.3.3/pat_0.3.3_windows_amd64.zip
+  InstallerSha256: 361245C0183E748B6594A2111DF900238415854B95D8C025A52A366AE639E852
+ManifestType: installer
+ManifestVersion: 1.28.0
