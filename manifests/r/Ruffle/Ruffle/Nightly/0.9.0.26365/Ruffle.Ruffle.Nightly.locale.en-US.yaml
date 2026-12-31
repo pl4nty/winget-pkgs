@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Ruffle.Ruffle.Nightly
+PackageVersion: 0.9.0.26365
+PackageLocale: en-US
+Publisher: Ruffle
+PublisherUrl: https://github.com/ruffle-rs
+PublisherSupportUrl: https://github.com/ruffle-rs/ruffle/issues
+PackageName: Ruffle (Nightly)
+PackageUrl: https://github.com/ruffle-rs/ruffle
+License: Apache-2.0 + MIT
+LicenseUrl: https://github.com/ruffle-rs/ruffle/blob/HEAD/LICENSE.md
+ShortDescription: A Flash Player emulator written in Rust.
+Tags:
+- emulator
+- flash
+- hacktoberfest
+- reimplementation
+- rust
+- swf
+ReleaseNotes: |-
+  What's Changed
+  - chore: Bump zbus to 6.11.0 by @SuchAFuriousDeath in #25883
+  - build(deps-dev): bump tar from 8.1.10 to 8.2.3 in /web by @dependabot[bot] in #25885
+  - build(deps-dev): bump @grpc/grpc-js from 1.13.6 to 1.13.7 in /web by @dependabot[bot] in #25886
+  - avm2: Implement DisplayObject.scale9Grid getter and setter by @1bugproof in #25654
+ReleaseNotesUrl: https://github.com/ruffle-rs/ruffle/releases/tag/nightly-2026-12-31
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/ruffle-rs/ruffle/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
