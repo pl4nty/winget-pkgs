@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OpenZFS.OpenZFS
+PackageVersion: 2.4.4p1
+PackageLocale: en-US
+Publisher: OpenZFS
+PublisherUrl: https://github.com/openzfsonwindows
+PublisherSupportUrl: https://github.com/openzfsonwindows/openzfs/issues
+PackageName: OpenZFS On Windows
+PackageUrl: https://github.com/openzfsonwindows/openzfs
+License: CDDL
+LicenseUrl: https://github.com/openzfsonwindows/openzfs/blob/HEAD/LICENSE
+ShortDescription: OpenZFS is an advanced file system and volume manager which was originally developed for Solaris and is now maintained by the OpenZFS community.
+ReleaseNotes: |-
+  ● OpenZFS on Windows 2.4.4p1
+  A patch release on top of 2.4.4. It contains one fix and no other changes.
+  Fixed
+  - zpool events and zed could crash the system (#679).
+  - Symptom: a BSOD, or an EINVAL failure of ZFS_IOC_EVENTS_NEXT. It showed up when importing a pool with a missing
+    vdev while zed was running.
+  - Cause: each open /dev/zfs handle's state was looked up using only the low 20 bits of the FILE_OBJECT pointer.
+    These pointers cluster, so a new handle often matched one that was still open. When that handle closed, it freed
+    state still in use by its alias.
+  - Hit most often by: zed, which holds one handle open for its whole life and waits for events. Any zpool, zfs or
+    tray command that opened a handle matching zed's could free zed's event state. zed's next ZFS_IOC_EVENTS_NEXT then
+    read freed memory.
+  - Fix: the whole FILE_OBJECT pointer is stored and matched exactly. Minor numbers are now always handed out by
+    zfsdev_minor_alloc(), as on other platforms, so handles can no longer collide.
+ReleaseNotesUrl: https://github.com/openzfsonwindows/openzfs/releases/tag/zfswin-2.4.4p1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/openzfsonwindows/openzfs/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
