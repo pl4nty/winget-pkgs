@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: iOSGods.Sideloadly
+PackageVersion: 0.80.0
+PackageLocale: en-US
+Publisher: iOSGods
+PublisherUrl: https://sideloadly.io/
+PublisherSupportUrl: https://sideloadly.io/#faq
+PrivacyUrl: https://sideloadly.io/privacy.html
+PackageName: Sideloadly
+PackageUrl: https://sideloadly.io/#download
+License: Proprietary
+ShortDescription: |
+  The new & best way to sideload your favorite games and apps to your Non-Jailbroken iOS device, or Apple Silicon Mac!
+ReleaseNotesUrl: https://sideloadly.io/#changelog
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
