@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JordanSoft.Pellucid
+PackageVersion: 1.0.6
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Silent: /VERYSILENT /NORESTART
+  SilentWithProgress: /SILENT /NORESTART
+UpgradeBehavior: install
+ProductCode: JordanSoft.Pellucid_is1
+ReleaseDate: 2026-11-18
+AppsAndFeaturesEntries:
+- ProductCode: JordanSoft.Pellucid_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Pellucid'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.pellucid-pdf.com/releases/1.0.6/Pellucid-1.0.6-win-x64-Setup.exe
+  InstallerSha256: E7FE2DD0DE0D5B0D9DD05A3E97B2270C350B4233AE079768253C5FE4E2B60BAC
+ManifestType: installer
+ManifestVersion: 1.28.0
