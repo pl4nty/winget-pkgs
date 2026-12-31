@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: imabd645.EZ
+PackageVersion: 5.6.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: EZLanguage
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- DisplayName: EZ Language
+  ProductCode: EZLanguage
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EZ'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/imabd645/EZ-language/releases/download/v5.6.0/ez-v5.6.0-windows-x64-setup.exe
+  InstallerSha256: 35E25D3C81579938F632721171661F32DA6DB4430843E4B4499B053B994D4AD3
+ManifestType: installer
+ManifestVersion: 1.28.0
