@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ComicTagger.ComicTagger
+PackageVersion: 1.6.0-beta.10
+PackageLocale: en-US
+Publisher: ComicTagger
+PublisherUrl: https://github.com/comictagger
+PublisherSupportUrl: https://github.com/comictagger/comictagger/issues
+PackageName: ComicTagger
+PackageUrl: https://github.com/comictagger/comictagger
+License: Apache License 2.0
+LicenseUrl: https://raw.githubusercontent.com/comictagger/comictagger/refs/heads/develop/LICENSE
+ShortDescription: ComicTagger is a multi-platform app for writing metadata to digital comics, written in Python and PyQt.
+Moniker: comictagger
+Tags:
+- comics
+ReleaseNotes: |-
+  What's Changed
+  - Fix low confidence matches saving with the wrong tags fixes #812
+  - Allow setting darkmode via a cli flag fixes #814
+  - Fix low confidence matches crashing the cli #811
+ReleaseNotesUrl: https://github.com/comictagger/comictagger/releases/tag/1.6.0-beta.10
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/comictagger/comictagger/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
