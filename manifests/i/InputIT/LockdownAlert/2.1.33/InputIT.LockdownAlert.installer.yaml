@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: InputIT.LockdownAlert
+PackageVersion: 2.1.33
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{A0E770CA-DAFF-42ED-B80D-32EFF9B646A9}'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: '{A0E770CA-DAFF-42ED-B80D-32EFF9B646A9}'
+  UpgradeCode: '{39BA14E0-C9A3-4E7A-BE50-69345A0EBB68}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\InputIT\LockdownAlert'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://app.lockdownalert.co.uk/msi/LockdownAlert-2.1.33.msi
+  InstallerSha256: 84761AB703933A24F68000A2EC702006176110076DBA5DB03301F03E19533750
+ManifestType: installer
+ManifestVersion: 1.28.0
