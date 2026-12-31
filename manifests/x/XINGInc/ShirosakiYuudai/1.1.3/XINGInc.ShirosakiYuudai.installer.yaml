@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: XINGInc.ShirosakiYuudai
+PackageVersion: 1.1.3
+InstallerType: msi
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: CeVIO.CeVIOCS7
+ProductCode: '{6C25833A-B8C9-4C86-AAB3-BEECC077BABB}'
+ReleaseDate: 2019-11-27
+AppsAndFeaturesEntries:
+- ProductCode: '{6C25833A-B8C9-4C86-AAB3-BEECC077BABB}'
+  UpgradeCode: '{AF5188E8-898C-4B61-9290-566C8BF6617D}'
+InstallationMetadata:
+  DefaultInstallLocation: モジュールの再ターゲット可能フォルダー\Configuration
+Installers:
+- Architecture: x86
+  InstallerUrl: http://storage.cevio.jp/product/CeVIO_Voice_Shirosaki_Yudai_Setup_(1.1.3).msi
+  InstallerSha256: 9E2DBCB789A0A50E9D7647BD08A71DF958DD354138BBCCC122006DA9A8B290DE
+ManifestType: installer
+ManifestVersion: 1.28.0
