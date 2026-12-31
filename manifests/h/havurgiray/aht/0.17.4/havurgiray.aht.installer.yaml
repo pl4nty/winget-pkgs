@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: havurgiray.aht
+PackageVersion: 0.17.4
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerType: inno
+  Scope: user
+  InstallerUrl: https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.4/aht-setup-0.17.4-windows-x64.exe
+  InstallerSha256: 27D4C2DE027446CC30529D447FBF3D42682B22D2B95FE8501340FA34C2A07B0C
+  ProductCode: '{B3D9504B-56FA-4E4C-B91B-2DBA1B6A3542}_is1'
+  AppsAndFeaturesEntries:
+  - DisplayName: aht
+    Publisher: aht (agent-history-tether)
+    ProductCode: '{B3D9504B-56FA-4E4C-B91B-2DBA1B6A3542}_is1'
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\aht'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: aht-tray.exe
+    PortableCommandAlias: aht-tray
+  - RelativeFilePath: aht.exe
+    PortableCommandAlias: aht
+  InstallerUrl: https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.4/aht-0.17.4-windows-x64.zip
+  InstallerSha256: FA681E6B953717BF2A02AF05C9022A83F8FBEC5FFCE4FD9858E1055145889F73
+- Architecture: arm64
+  InstallerType: inno
+  Scope: user
+  InstallerUrl: https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.4/aht-setup-0.17.4-windows-arm64.exe
+  InstallerSha256: 7D0980330500CA03BBC79EC0771DF39268A0FB047C04C9576884FB0523562ADF
+  ProductCode: '{B3D9504B-56FA-4E4C-B91B-2DBA1B6A3542}_is1'
+  AppsAndFeaturesEntries:
+  - DisplayName: aht
+    Publisher: aht (agent-history-tether)
+    ProductCode: '{B3D9504B-56FA-4E4C-B91B-2DBA1B6A3542}_is1'
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\aht'
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: aht-tray.exe
+    PortableCommandAlias: aht-tray
+  - RelativeFilePath: aht.exe
+    PortableCommandAlias: aht
+  InstallerUrl: https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.4/aht-0.17.4-windows-arm64.zip
+  InstallerSha256: 2D73DE92DE8EF335BAA1F24C80DF297220EB6A198096517847F4705DDAAC9A41
+ManifestType: installer
+ManifestVersion: 1.28.0
