@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WindSolutions.CopyTransControlCenter
+PackageVersion: '5.004'
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /silent
+  SilentWithProgress: /silent
+UpgradeBehavior: install
+AppsAndFeaturesEntries:
+- DisplayName: CopyTrans Control Center Uninstall Only
+  ProductCode: CopyTrans Suite
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.copytrans.net/bin/Install_CopyTransControlCenter.exe
+  InstallerSha256: DB7A199140158F5BE6CC0CB4F5E92D2A6BEF09872C4CC1CD120186EE0844759B
+ManifestType: installer
+ManifestVersion: 1.28.0
