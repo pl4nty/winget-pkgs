@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Sbarah.Kawaro
+PackageVersion: 0.5.2
+PackageLocale: ar-SA
+ShortDescription: محول ملفات مجاني ومفتوح المصدر يحوّل الملفات على جهازك وحده، دون إرسال أي ملف إلى الإنترنت.
+Description: 'كوارو محول ملفات مجاني ومفتوح المصدر يعمل على جهازك بالكامل. حدّد ملفًا أو أكثر في مدير الملفات، ثم اختر من الخلية ما تريد تحويله إليه: الصور، والفيديو والصوت، والمستندات وملفات PDF. تُحفظ النتيجة ملفًا جديدًا بجانب الملف الأصلي، ولا يُعدَّل الأصل ولا يغادر حاسوبك.'
+Tags:
+- audio
+- converter
+- file-converter
+- image
+- pdf
+- video
+- تحويل
+- محول-ملفات
+ManifestType: locale
+ManifestVersion: 1.28.0
