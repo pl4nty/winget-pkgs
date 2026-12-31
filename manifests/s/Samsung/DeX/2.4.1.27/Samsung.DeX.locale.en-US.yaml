@@ -1,10 +1,11 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Samsung.DeX
-PackageVersion: 2.4.1.22
+PackageVersion: 2.4.1.27
 PackageLocale: en-US
 Publisher: Samsung Electronics Co., Ltd.
-PublisherUrl: https://www.samsung.com
+PublisherUrl: https://www.samsung.com/
 Author: Samsung Electronics Co., Ltd.
 PackageName: Samsung DeX
 PackageUrl: https://www.samsung.com/uk/apps/samsung-dex/
@@ -20,4 +21,4 @@ Tags:
 - galaxy
 - samsung
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
