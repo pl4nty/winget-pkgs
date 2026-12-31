@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LAME.LAME
+PackageVersion: '4.1'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: lame.exe
+  PortableCommandAlias: lame
+ReleaseDate: 2026-12-21
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.rarewares.org/files/mp3/lame-4.1-static-win32.zip
+  InstallerSha256: B685E6B9A577069DC788BD4EF9C7C80F9CB92055921CFFC1F019AE1CBE94F503
+- Architecture: x64
+  InstallerUrl: https://www.rarewares.org/files/mp3/lame-4.1-static-x64.zip
+  InstallerSha256: 05D38FFD2C618D398B7055C485C6F6F7C7D94342E42137B83CD439AF51C750A8
+ManifestType: installer
+ManifestVersion: 1.28.0
