@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JaroslavSafar.BrowserGammaFix
+PackageVersion: 0.9.2
+MinimumOSVersion: 10.0.22000.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Gamma22Tray\Gamma22Tray.exe
+  PortableCommandAlias: BrowserGammaFix.exe
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mrsaliericz/browser-gamma-fix/releases/download/v0.9.2/BrowserGammaFix-win64.zip
+  InstallerSha256: 5D48B5C6FE0C953CFF685972D287DA1E38B16368EF3C629E7114CB56ABCA5080
+ManifestType: installer
+ManifestVersion: 1.28.0
