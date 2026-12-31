@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: GrumpyCoders.PCSX-Redux
+PackageVersion: 36473.20261231.48
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: pcsx-redux.exe
+  PortableCommandAlias: pcsx-redux.exe
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-12-31
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://distrib.app/storage/assets/42e/04b/943/607a61d766f6a089c64bbbfd6eb5d925070696343352190bd63583b/pcsx-redux-nightly-36473.20261231.48-x64.zip
+  InstallerSha256: 1F2E2FEEC6A92933ECA6FE69EB3C9042AED52165ED6730C5227949027B1ED704
+ManifestType: installer
+ManifestVersion: 1.28.0
