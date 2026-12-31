@@ -1,0 +1,137 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: QuangquyNguyenvo.SamekoDevCpp
+PackageVersion: 1.6.3
+PackageLocale: en-US
+Publisher: QuangquyNguyenvo
+PublisherUrl: https://github.com/QuangquyNguyenvo
+PublisherSupportUrl: https://github.com/QuangquyNguyenvo/Sameko-Dev-CPP/issues
+Author: QuangquyNguyenvo
+PackageName: Sameko Dev C++
+PackageUrl: https://sameko.dev/
+License: MIT
+LicenseUrl: https://github.com/QuangquyNguyenvo/Sameko-Dev-CPP/blob/HEAD/LICENSE
+Copyright: Copyright (c) QuangquyNguyenvo
+ShortDescription: Free C++ IDE for beginners and competitive programming, with GCC 16, clangd and GDB bundled.
+Description: |-
+  Sameko Dev C++ is a free, open-source C++ IDE built on the Monaco editor, made as a modern alternative to Dev-C++.
+  The Windows build bundles MinGW-w64 GCC 16, clangd and GDB, so you can write, compile, run and debug C++ right after installing, without setting up a compiler.
+  It supports C++98 through C++26, live error checking, test cases with expected output, Competitive Companion, snippets, local history and a Theme Customizer.
+  The interface is available in English, Vietnamese and Simplified Chinese.
+Moniker: sameko
+Tags:
+- c
+- c++
+- clangd
+- code-editor
+- competitive-programming
+- cpp
+- dev-cpp
+- gcc
+- gdb
+- ide
+- mingw
+ReleaseNotes: |-
+  🐟 Sameko Dev C++ v1.6.3 ⚓
+  Themes made by everyone, a stopwatch and timer beside Run, your hours in the IDE, and a faster start.
+
+  Downloads
+  ──────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────────
+  File                                      │For
+  ──────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────
+  sameko-dev-cpp-setup-1.6.3.exe            │Windows, recommended. Installer with GCC 16, clangd and GDB built in.
+  ──────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────
+  sameko-dev-cpp-1.6.3-portable.zip         │Windows portable: extract anywhere and run. Your data stays in data\ next to the exe.
+  ──────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────
+  sameko-dev-cpp-1.6.3-mac-arm64.dmg        │macOS beta, Apple Silicon (M1 and later). Needs brew install gcc.
+  ──────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────
+  sameko-dev-cpp-1.6.3-linux-x86_64.AppImage│Linux: needs g++ and gdb from your distribution (clangd and astyle for IntelliSense and
+                                            │Format).
+  ──────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────────
+  Tip
+  Already on 1.6.2? On an installed Windows build, check for updates in the IDE. On macOS and Windows portable, download the new DMG or ZIP to update manually.
+  > The Windows installer is unsigned. Installer SHA-256: 5545f9a7ad3563b866aa323473cbacabd0d63b81d6c3eea8ffdd92f2ad896994
+
+  What's New & Fixed
+
+  🎨 1. Community themes
+  - Put on a theme somebody else made with one press, and undo it with another. Search by name, dark or light, and tags.
+  - Share your own straight from the app, without an account. The background can be a picture, a GIF or a short video.
+  - Edit on your own card changes it later, its name too, and whoever has it is offered the update. You can remove it at any time.
+  - Save as a file packs a theme with its background, to open on another computer.
+  - The code area can be see-through: Theme Customizer → Backgrounds → Editor opacity (#111).
+
+  ⏱️ 2. Your time
+  - Stopwatch and Timer beside Run (#118, #120): the stopwatch keeps its own time for each problem, and the timer starts a countdown of 15 minutes up to any length you like.
+  - HOURS, a new tab in the bottom panel (#112): today's time against your usual day, a chart of today's 24 hours, and a map of the days with your streak.
+
+  ⚡ 3. Faster and lighter
+  - The window appears about 20% sooner (1.05 → 0.84 s the first time on our Windows test PC).
+  - With a video background the app takes about 20% less memory (431 → 345 MB). How much depends on your graphics card.
+
+  🛠️ 4. Fixes
+  - Zooming with a touchpad is smooth (#119), and Settings → Editor → Line Height sets the space between lines (#117).
+  - Verdicts stay with the test that was run, also when you pick, edit or delete tests meanwhile, and only the lines that are really wrong are red.
+  - Interactive problems: a slow interactor no longer counts as your solution's time, and a crash is a runtime error instead of a wrong answer.
+  - Nothing keeps running after you stop a program or close the app.
+  - New contest problems start from your own template (#115).
+  - Sameko Companion 0.2.2 reads Codeforces in Russian (#113).
+  - Format Code only moves white space, Rename Symbol takes Enter again, and Quick Fix always opens.
+
+  Issues & Commits
+  ────────────────────────────────┬───────────────────────────────────────────────────────┬────────────────────────────────────────
+  Issue or area                   │Commit                                                 │What changed
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  Community themes                │46956f4e, 296bf46d, 3534fa15, b44242ea                 │Share, install, edit, restore
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  Marketplace and Theme Customizer│9b23adeb                                               │Tidier pages, colors that stay as picked
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #111                            │b7b3a1f9                                               │Editor opacity
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #112                            │e654e811, 492845e4                                     │The HOURS tab
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #118, #120                      │b3f0ad3b, 96414c80, e54f584b                           │Stopwatch and Timer beside Run
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #117                            │0432d876                                               │Line height
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #119                            │db40d8ba                                               │Touchpad zoom
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #115                            │63df7649                                               │Contest template
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  #113                            │ff99d389, dc90df50                                     │Codeforces in Russian
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  Speed and memory                │e8df005f                                               │Faster start, less memory
+  ────────────────────────────────┼───────────────────────────────────────────────────────┼────────────────────────────────────────
+  Tests, contests, editor         │220d583d, 422c712d, 72bb2909                           │Verdicts, formatting, rename, Quick Fix
+  ────────────────────────────────┴───────────────────────────────────────────────────────┴────────────────────────────────────────
+
+  Thank You
+  ───────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Who                │What they did
+  ───────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  @hareeshmacha      │Built the Stopwatch and Timer (#120)
+  ───────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  @Pelmeni6          │Built the HOURS tab (#112)
+  ───────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  @NaavyaV           │Codeforces limits in Russian (#116)
+  ───────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  @Peter007s         │Reported the touchpad zoom (#119), the contest template (#115) and the Russian limits (#113)
+  ───────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  @Onlyanadvisor     │Asked for the line height (#117)
+  ───────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  @yxm114514         │Asked for a see-through editor (#111)
+  ───────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  VirusTotal
+  - sameko-dev-cpp-1.6.3-linux-x86_64.AppImage
+  - sameko-dev-cpp-1.6.3-mac-arm64.dmg
+  - sameko-dev-cpp-1.6.3-portable.zip
+  - sameko-dev-cpp-setup-1.6.3.exe
+  Full list of changes in CHANGELOG.md · Website: sameko.dev
+ReleaseNotesUrl: https://github.com/QuangquyNguyenvo/Sameko-Dev-CPP/releases/tag/v1.6.3
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://sameko.dev/wiki.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

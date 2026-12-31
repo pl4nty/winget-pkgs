@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: QuangquyNguyenvo.SamekoDevCpp
+PackageVersion: 1.6.3
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: 956c28e9-30cd-5229-b82c-f695a361945b
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: 956c28e9-30cd-5229-b82c-f695a361945b
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/QuangquyNguyenvo/Sameko-Dev-CPP/releases/download/v1.6.3/sameko-dev-cpp-setup-1.6.3.exe
+  InstallerSha256: 5545F9A7AD3563B866AA323473CBACABD0D63B81D6C3EEA8FFDD92F2AD896994
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Sameko Dev C++'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/QuangquyNguyenvo/Sameko-Dev-CPP/releases/download/v1.6.3/sameko-dev-cpp-setup-1.6.3.exe
+  InstallerSha256: 5545F9A7AD3563B866AA323473CBACABD0D63B81D6C3EEA8FFDD92F2AD896994
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
