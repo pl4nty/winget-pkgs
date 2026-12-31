@@ -1,8 +1,8 @@
-# Created by Anthelion using komac v2.17.1
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: LSoftTechnologies.ActivePartitionManager
-PackageVersion: '26'
+PackageVersion: '27'
 PackageLocale: en-US
 Publisher: LSoft Technologies Inc
 PublisherUrl: https://www.lsoft.net/about/
@@ -23,5 +23,6 @@ Description: |-
 
   Supports the most popular file systems such as FAT, NTFS, exFAT, ReFS, HFS+,
   Ext2/Ext3/ Ext4, BtrFS, UFS, XFS, JFS.
+ReleaseNotesUrl: https://www.lsoft.net/partition-manager/whats-new
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
