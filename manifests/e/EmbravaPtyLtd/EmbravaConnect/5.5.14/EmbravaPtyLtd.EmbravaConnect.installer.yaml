@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EmbravaPtyLtd.EmbravaConnect
+PackageVersion: 5.5.14
+InstallerType: zip
+NestedInstallerType: wix
+NestedInstallerFiles:
+- RelativeFilePath: EmbravaConnect.msi
+Scope: machine
+InstallerSwitches:
+  InstallLocation: EMBRAVA_CONNECT="<INSTALLPATH>"
+ProductCode: '{308859B2-1C8D-45C6-80AE-3A06813FBD2D}'
+ReleaseDate: 2026-10-01
+AppsAndFeaturesEntries:
+- ProductCode: '{308859B2-1C8D-45C6-80AE-3A06813FBD2D}'
+  UpgradeCode: '{C73BBC12-2AF0-4F07-8780-CB638A7493E8}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Embrava\Embrava Connect'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://embrava.github.io/embrava/EmbravaConnectForWindows/EmbravaConnect_v5.5.14.zip
+  InstallerSha256: 964481EECBBAA12620D8A19C61B04C7DE1FDA87962AFFCF362E4C08DF015877A
+ManifestType: installer
+ManifestVersion: 1.28.0
