@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: coldhighsun.PayBeat
+PackageVersion: 2.0.0
+InstallerType: inno
+Scope: user
+ProductCode: '{305F5C59-E76E-43F4-BB60-9C97994A151C}_is1'
+ReleaseDate: 2026-11-17
+AppsAndFeaturesEntries:
+- ProductCode: '{305F5C59-E76E-43F4-BB60-9C97994A151C}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\PayBeat'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/coldhighsun/PayBeat/releases/download/v2.0.0/PayBeat-v2.0.0-setup-win-x64.exe
+  InstallerSha256: 009151B3AF76F4FE97ACE7875C1C55961A23FEFCBC5BD66FA451D3B0F859654C
+ManifestType: installer
+ManifestVersion: 1.28.0

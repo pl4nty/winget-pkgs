@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: coldhighsun.PayBeat
+PackageVersion: 2.0.0
+PackageLocale: en-US
+Publisher: coldhighsun
+PublisherUrl: https://github.com/coldhighsun
+PublisherSupportUrl: https://github.com/coldhighsun/PayBeat/issues
+PrivacyUrl: https://github.com/coldhighsun/PayBeat/blob/main/PRIVACY.md
+PackageName: PayBeat
+PackageUrl: https://github.com/coldhighsun/PayBeat
+License: MIT
+LicenseUrl: https://github.com/coldhighsun/PayBeat/blob/HEAD/LICENSE
+ShortDescription: A lightweight floating widget that shows your real-time earnings as the workday ticks by.
+Tags:
+- csharp
+- desktop-app
+- dotnet
+- dotnet10
+- floating-widget
+- mvvm
+- productivity
+- salary-tracker
+- windows
+- wpf
+ReleaseNotes: |-
+  What's Changed
+  - Use GitHubReleaseUpdater package for update checks by @coldhighsun in #29
+  - Bump the nuget-minor-patch group with 1 update by @dependabot[bot] in #30
+  - Bump the nuget-minor-patch group with 1 update by @dependabot[bot] in #31
+  - Bump the nuget-minor-patch group with 1 update by @dependabot[bot] in #32
+  - fix: keep mini mode width constant and right-align amount by @coldhighsun in #33
+  - feat: migrate the app from WPF to Avalonia by @coldhighsun in #34
+  - feat: rearrange the About window header by @coldhighsun in #35
+  - fix: theme context menus and use .ico for the tray icon by @coldhighsun in #36
+  - Bump the nuget-minor-patch group with 3 updates by @dependabot[bot] in #38
+  - chore(deps): bump the github-actions-major group with 2 updates by @dependabot[bot] in #37
+  - feat: size toast notification width to its content by @coldhighsun in #39
+  - Bump the nuget-minor-patch group with 3 updates by @dependabot[bot] in #40
+ReleaseNotesUrl: https://github.com/coldhighsun/PayBeat/releases/tag/v2.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
