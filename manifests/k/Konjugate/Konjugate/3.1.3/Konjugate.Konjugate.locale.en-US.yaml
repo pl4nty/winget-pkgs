@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Konjugate.Konjugate
+PackageVersion: 3.1.3
+PackageLocale: en-US
+Publisher: Zenin Easa Panthakkalakath
+PublisherUrl: https://github.com/zenineasa
+PublisherSupportUrl: https://github.com/zenineasa/Konjugate/issues
+Author: Zenin Easa Panthakkalakath
+PackageName: Konjugate
+PackageUrl: https://github.com/zenineasa/Konjugate
+License: MPL-2.0
+LicenseUrl: https://github.com/zenineasa/Konjugate/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 Zenin Easa Panthakkalakath
+ShortDescription: A graph-native simulation engine for building composable engineering simulations and digital twins.
+Description: |
+  An open-source graph-native simulation engine for building composable engineering simulations and digital twins. The objective is to simplify the process of modelling complex physical systems by representing them as networks of interconnected components, where components define states and interactions define the transport of quantities.
+
+  Rather than requiring users to manually assemble large system-level formulations, this project explores an approach where systems are represented as graphs of interconnected components. Components define their states and properties, while relationships define the equations governing how quantities are transported and transformed.
+Moniker: konjugate
+Tags:
+- ai-assisted-modeling
+- ai-simulation
+- cpp
+- digital-twin
+- dynamical-system
+- electron
+- engineering
+- graph
+- graph-native
+- llm
+- llm-tools
+- modeling
+- multiphysics
+- physics-simulation
+- simulation-engine
+- simulation-framework
+ReleaseNotes: |-
+  > Installation notes: The macOS app is signed and notarized by Apple, so it opens without a warning. The Windows installer isn't code-signed yet, so Windows may show a security warning on first launch; this doesn't mean the download is corrupted.
+  > - macOS: install with Homebrew, the recommended way: brew install --cask zenineasa/konjugate/konjugate (update with brew upgrade --cask konjugate), or download the DMG below.
+  > - Windows: if you see a blue "Windows protected your PC" warning from SmartScreen, click More info, then click the Run anyway button that appears.
+  Downloads
+  - Linux (x86_64): Konjugate-3.1.3-x86_64.AppImage
+  - Linux (arm64): Konjugate-3.1.3-aarch64.AppImage
+  - Debian and Ubuntu (x86_64): konjugate_3.1.3-1_amd64.deb
+  - Debian and Ubuntu (arm64): konjugate_3.1.3-1_arm64.deb
+  - Windows: Konjugate-3.1.3-x64-setup.exe
+  - macOS (Apple silicon): Konjugate-3.1.3-arm64.dmg
+  - macOS (Intel): Konjugate-3.1.3-x64.dmg
+ReleaseNotesUrl: https://github.com/zenineasa/Konjugate/releases/tag/v3.1.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
