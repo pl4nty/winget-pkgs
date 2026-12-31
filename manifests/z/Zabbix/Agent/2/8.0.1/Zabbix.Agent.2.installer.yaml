@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Zabbix.Agent.2
+PackageVersion: 8.0.1
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  Silent: /qn /norestart SERVER="127.0.0.1"
+  SilentWithProgress: /qb /norestart SERVER="127.0.0.1"
+  Upgrade: /qb /norestart
+InstallerSuccessCodes:
+- 1641
+- 3010
+UpgradeBehavior: install
+ReleaseDate: 2026-12-22
+Installers:
+- Architecture: x86
+  InstallerUrl: https://cdn.zabbix.com/zabbix/binaries/stable/8.0/8.0.1/zabbix_agent2-8.0.1-windows-i386-openssl.msi
+  InstallerSha256: 0D365A0A52272DE002894075DC2E213192C66768872BF95CECBA1D8D664C095B
+  ProductCode: '{28D3061C-D55D-4849-86FF-EB9ACA59559A}'
+  AppsAndFeaturesEntries:
+  - Publisher: Zabbix SIA
+    DisplayVersion: 8.0.1.2400
+    ProductCode: '{28D3061C-D55D-4849-86FF-EB9ACA59559A}'
+    UpgradeCode: '{3B47322E-1899-47A6-BD5D-D06FA0AC0EDD}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Zabbix Agent 2'
+- Architecture: x64
+  InstallerUrl: https://cdn.zabbix.com/zabbix/binaries/stable/8.0/8.0.1/zabbix_agent2-8.0.1-windows-amd64-openssl.msi
+  InstallerSha256: 81C500C007B673AEC57DCD335C558A1E890C18FDA14E991597E52ECC430E00FE
+  ProductCode: '{E683C54A-9D05-4FB5-B7AE-BCB38FD0D338}'
+  AppsAndFeaturesEntries:
+  - Publisher: Zabbix SIA
+    DisplayVersion: 8.0.1.2400
+    ProductCode: '{E683C54A-9D05-4FB5-B7AE-BCB38FD0D338}'
+    UpgradeCode: '{3B47322E-1899-47A6-BD5D-D06FA0AC0EDD}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Zabbix Agent 2'
+ManifestType: installer
+ManifestVersion: 1.28.0
