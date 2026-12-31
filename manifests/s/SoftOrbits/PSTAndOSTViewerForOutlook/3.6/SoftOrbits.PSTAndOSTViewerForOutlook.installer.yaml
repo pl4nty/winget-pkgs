@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftOrbits.PSTAndOSTViewerForOutlook
+PackageVersion: '3.6'
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: SoftOrbits_is1
+ReleaseDate: 2026-09-11
+AppsAndFeaturesEntries:
+- DisplayName: SoftOrbits version 1.2
+  DisplayVersion: '1.2'
+  ProductCode: SoftOrbits_is1
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.softorbits.com/files/PstViewer.exe
+  InstallerSha256: 0FFCFF72C585DA6B6043DED6C40DA6D8D555C147B9895568A3E56C8F8CE570FB
+ManifestType: installer
+ManifestVersion: 1.28.0
