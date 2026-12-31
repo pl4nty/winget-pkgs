@@ -1,8 +1,8 @@
-# Created with komac v2.12.1
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: LSoftTechnologies.ActiveUNERASER
-PackageVersion: 25.1.4
+PackageVersion: 26.0.6
 PackageLocale: en-US
 Publisher: LSoft Technologies Inc
 PublisherUrl: https://www.lsoft.net/
@@ -42,10 +42,6 @@ Tags:
 - recover-file
 - restore-file
 - uneraser
-ReleaseNotes: |-
-  - The latest improved LiveCD & Boot Disk
-  - Improved Boot Disk Creator and InitFlash utility
-  - Minor bug fixes and improvements
 ReleaseNotesUrl: https://www.uneraser.com/history.htm
 PurchaseUrl: https://www.uneraser.com/order.htm
 Documentations:
@@ -54,4 +50,4 @@ Documentations:
 - DocumentLabel: Videos
   DocumentUrl: https://www.uneraser.com/uneraser-video.htm
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
