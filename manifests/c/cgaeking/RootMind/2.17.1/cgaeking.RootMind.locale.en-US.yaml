@@ -1,0 +1,67 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: cgaeking.RootMind
+PackageVersion: 2.17.1
+PackageLocale: en-US
+Publisher: Christian Gäking
+PublisherUrl: https://github.com/cgaeking
+PublisherSupportUrl: https://github.com/cgaeking/rootmind/issues
+Author: Christian Gäking
+PackageName: RootMind
+PackageUrl: https://github.com/cgaeking/rootmind
+License: MIT
+LicenseUrl: https://github.com/cgaeking/rootmind/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Christian Gäking
+ShortDescription: Search your local documents and ask questions about them, with sources.
+Description: |-
+  RootMind indexes the folders you choose into a local SQLite full-text index. When you ask a
+  question, a language model of your choice (Anthropic, OpenAI or xAI) decides what to search for
+  and which documents to read, and answers with sources down to the page, slide or sheet. Search
+  and indexing work offline without an API key. The same read-only tools are available to other
+  agents over MCP.
+Moniker: rootmind
+Tags:
+- document-search
+- full-text-search
+- llm
+- mcp
+- sqlite
+ReleaseNotes: |-
+  Fixed
+  - Status: the numbers appear at once, however many documents are indexed. Until now, every visit read the text of all documents again. After the update, the first indexing run prepares this once (#210).
+
+  Downloads
+  ─────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  File                             │What it is
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  RootMind-Setup-x64.exe           │The Windows app with its background service (80.5 MB). Installs for all users of the computer and sets up the service for your account; needs one administrator approval, no Python.
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  RootMind-amd64.deb               │The Linux app for Ubuntu and Debian: sudo apt install ./RootMind-amd64.deb. On its first start it sets up its background service as systemd user services of your account; no root needed for
+                                   │that.
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  RootMind-x86_64.rpm              │The same for Fedora and openSUSE Tumbleweed: sudo dnf install ./RootMind-x86_64.rpm (openSUSE: sudo zypper install ./RootMind-x86_64.rpm).
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  RootMind-x86_64.AppImage         │The same as an AppImage for other distributions, without installation: chmod +x RootMind-x86_64.AppImage, then run it (needs FUSE 2, libfuse2).
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  rootmind.mcpb                    │RootMind for Claude Desktop: double-click it and Claude Desktop installs it. Needs RootMind installed with Serve MCP over HTTP on (the default).
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  rootmind-backend-windows-x64.zip │The backend on its own for Windows, for the command line and servers. Not needed for the app.
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  rootmind-backend-linux-x64.tar.gz│The backend on its own for Linux (x86-64, glibc 2.35 or later), for the command line and servers. Not needed for the app.
+  ─────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  SHA256SUMS.txt                   │SHA-256 checksums of these files.
+  ─────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Verify the download
+  The binaries are not code-signed yet. On the first start, Windows SmartScreen may show "Windows protected your PC" (choose More info, then Run anyway), and Smart App Control, when it is on, may block them; it has no exception for a single app. Check the files before you run them. The hash must match the line for the file in SHA256SUMS.txt:
+  (Get-FileHash .\RootMind-Setup-x64.exe -Algorithm SHA256).Hash.ToLower()
+  sha256sum --check --ignore-missing SHA256SUMS.txt
+  gh attestation verify RootMind-Setup-x64.exe --repo cgaeking/rootmind
+  Every file has a build provenance attestation that ties it to this repository and to the workflow run that built it.
+
+  Code signing policy
+  See CODE_SIGNING.md: the binaries are not code-signed yet; what will be signed, team roles and the privacy policy.
+ReleaseNotesUrl: https://github.com/cgaeking/rootmind/releases/tag/v2.17.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

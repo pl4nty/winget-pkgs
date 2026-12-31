@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: cgaeking.RootMind
+PackageVersion: 2.17.1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: RootMind
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: RootMind
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\RootMind'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/cgaeking/rootmind/releases/download/v2.17.1/RootMind-Setup-x64.exe
+  InstallerSha256: 51437010AD5C3C5EACDCE0AFF7A3C29DAEDDD088C37CD672B167F4DF831C3B8D
+ManifestType: installer
+ManifestVersion: 1.28.0
