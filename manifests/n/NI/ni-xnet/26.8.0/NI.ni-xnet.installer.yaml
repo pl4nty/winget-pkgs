@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NI.ni-xnet
+PackageVersion: 26.8.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: --quiet --accept-eulas --prevent-reboot
+  SilentWithProgress: --language=en --passive --accept-eulas --prevent-reboot
+InstallerSuccessCodes:
+- 4294842225
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+  - PackageIdentifier: NI.ni-packagemanager
+    MinimumVersion: 26.5.0
+ReleaseDate: 2026-10-14
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.ni.com/support/nipkg/products/ni-x/ni-xnet/26.8/online/ni-xnet_26.8_online.exe
+  InstallerSha256: 15C8428EA23A06872A9369CA13F6F2F62B8D2F0350F556DCCE3B7C484283E4E6
+ManifestType: installer
+ManifestVersion: 1.28.0
