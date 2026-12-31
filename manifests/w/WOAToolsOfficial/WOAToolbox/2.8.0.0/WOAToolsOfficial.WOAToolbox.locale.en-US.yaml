@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WOAToolsOfficial.WOAToolbox
+PackageVersion: 2.8.0.0
+PackageLocale: en-US
+Publisher: WOA Tools Official
+PublisherUrl: https://github.com/Misha803
+PublisherSupportUrl: https://github.com/Misha803/WOA-Tools/issues
+PackageName: WOA Toolbox
+PackageUrl: https://github.com/Misha803/WOA-Tools
+License: https://github.com/Misha803/WOA-Tools/blob/main/LICENSE
+LicenseUrl: https://github.com/Misha803/WOA-Tools/blob/HEAD/LICENSE
+Copyright: © 2024–2026, WOA Tools Official. All rights reserved.
+ShortDescription: A utility to easily run, manage, and automatically update WOA tools with both online and offline support.
+Tags:
+- arm64
+- nabu
+- tools
+- windows-11-arm
+- woa
+- woa-tools
+ReleaseNotes: |-
+  WOA Toolbox V2.8 Available Now! 💎
+  Release Date: December 28, 2026 🎄
+  Notes:
+  • WOA Toolbox serves as an all-in-one hub that allows you to easily access, run, and update all the other tools seamlessly from your WOA device.
+  • Requires internet connection to download/update tools etc. (Has Offline Mode).
+  • Includes an auto-update feature that keeps itself and all tools up to date automatically.
+  Changes:
+  • Tool Added: Added Drive Letter Assigner as it now supports WOA devices.
+  • Settings Overhaul: Replaced checkboxes with animated Windows style toggles, added an option to create a Start Menu shortcut, and updated the folder box to display the actual default path while validating permissions before saving.
+  • Autostart Fixes: Autostart state is now read directly from the Windows Registry, so the toggle stays properly synced after self-updates and supports paths with spaces.
+  • Download & Updater Improvements: Added a progress bar when updating StA.exe and sdd.exe, plus file size/integrity verification using temporary files so a single locked or running tool no longer aborts the rest of the download batch.
+  • Self-Update Fix: Replaced the temporary batch updater script with direct Unicode command execution, fixing app self-updates from folders containing non-ASCII/Cyrillic characters.
+  • UI & "About" Polish: Added rounded cards, proper scrollbar alignment, and clickable Telegram links to the "About" window. Made dialogs more compact without a startup position flash, added a Settings tooltip (fixing stuck tooltips).
+  • Reconnect & Logging: Reconnecting from Offline Mode now properly resets the 7-day offline timer, removed duplicate error popups on failed version checks, and added local error logging (%LocalAppData%\WOA_Toolbox\error.log) for easier troubleshooting.
+  • Other: Updated tool descriptions, added dynamic menu height scaling, and other internal improvements.
+  ————————————————
+  > Device: ANY WOA DEVICE
+  > OS: Windows
+  ————————————————
+  Credits:
+  • Creators: @misha_803 & @ArKT_7
+  ❄️Discussion - https://t.me/woatools_chat
+  ❄️Channel - https://t.me/woatools
+  > 💻 How to use:
+  > 1: Download the WOA-Toolbox-NEW.exe to your WOA device.
+  > 2: Open it, then choose the tool you'd like to use🙂.
+  > ⚠️Trouble launching? (Blocked by Defender?)
+  > Click here for the fix!
+ReleaseNotesUrl: https://github.com/Misha803/WOA-Tools/releases/tag/WOA-ToolBox
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
