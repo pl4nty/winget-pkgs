@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Faithlife.Logos
+PackageVersion: 9.17.20
+InstallerType: wix
+Scope: user
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ProductCode: '{04995D9E-B4E1-4464-A2D6-04C7AFA862B7}'
+ReleaseDate: 2022-12-07
+AppsAndFeaturesEntries:
+- ProductCode: '{04995D9E-B4E1-4464-A2D6-04C7AFA862B7}'
+  UpgradeCode: '{2013914C-1AD0-43A3-877D-C717FA6B6865}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Logos'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.logoscdn.com/LBS9/Installer/9.17.0.0020/Logos-x64.msi
+  InstallerSha256: D821F25F5140BA53A74073FE62632E4FD96741212136FFA46A21EC4BDC0F1098
+ManifestType: installer
+ManifestVersion: 1.28.0
