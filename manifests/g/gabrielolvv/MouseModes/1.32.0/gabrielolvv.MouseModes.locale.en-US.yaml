@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: gabrielolvv.MouseModes
+PackageVersion: 1.32.0
+PackageLocale: en-US
+Publisher: gabrielolvv
+PublisherUrl: https://github.com/gabrielolvv
+PublisherSupportUrl: https://github.com/gabrielolvv/mousemodes/issues
+PrivacyUrl: https://github.com/gabrielolvv/mousemodes/blob/v1.25.0/README.en.md#privacy
+PackageName: MouseModes
+PackageUrl: https://gabrielolvv.github.io/mousemodes/
+License: MIT
+LicenseUrl: https://github.com/gabrielolvv/mousemodes/blob/main/LICENSE
+ShortDescription: One click switches your mouse, power and Windows between game mode and daily use.
+Description: |-
+  MouseModes is a free, open source tray app for Windows 10 and 11 that switches the mouse and the PC between two modes:
+  Performance (games) and Daily. Performance sets a 1:1 pointer with acceleration off, a high performance power plan and
+  USB without suspend, and can raise the game's priority, block the Windows key, silence notifications, calm background
+  programs and set a per-game resolution. Daily brings everything back. It switches automatically when a game from the
+  list opens, by hotkey or by command, and undoes it all when the game closes. It also includes a match X-ray (what
+  weighed in the background, how the network was, a chart of the match and a comparison with the previous one), a
+  polling rate meter, a click test, an aim and DPI test, a real DPI measurement and a sensitivity converter. No admin rights and no telemetry; it updates itself from GitHub releases.
+Moniker: mousemodes
+Tags:
+- fps
+- game-mode
+- gaming
+- input-lag
+- mouse
+- mouse-acceleration
+- performance
+- polling-rate
+- sensitivity
+- tray
+ReleaseNotes: |-
+  Novidades
+  - Checagem antes de jogar: a linha do monitor na tela inicial agora resume o que pode atrapalhar o jogo: monitor
+    abaixo da taxa máxima, notebook na bateria ou programa pesando no processador. Com tudo em ordem, diz "Pronto para
+    jogar"; Wi-Fi e driver de vídeo com mais de 12 meses aparecem só como dica. Ver abre os detalhes, com o que fazer
+    em cada um, e Verificar de novo lê tudo outra vez. Se o único problema for o monitor, o botão que ajusta a taxa
+    com um clique continua ali. O app só lê o Windows, não envia nada, e não mede os programas com um jogo aberto.
+
+  Correções
+  - Diagnóstico: em "Windows para jogos", um conselho comprido não passa mais por baixo da etiqueta de estado.
+  English
+
+  New
+  - Check before you play: the monitor row on the main screen now sums up what can get in the way: a monitor below its
+    max refresh rate, a laptop on battery or a program weighing on the CPU. With everything fine it says "Ready to play";
+    Wi-Fi and a graphics driver older than 12 months show only as tips. View opens the details, with what to do for
+    each, and Check again reads everything once more. If the monitor is the only problem, the button that fixes its
+    rate with one click is still there. The app only reads Windows, sends nothing, and does not measure programs while a
+    game is open.
+
+  Fixes
+  - Diagnostics: in "Windows for games", a long piece of advice no longer runs under the state label.
+  SHA-256 do instalador / installer SHA-256: cea2c3b6485957b4e61f30ec7789203a56c6f413c535913fa972f2b49e7f1a71
+  Para conferir no PowerShell / To check it in PowerShell: (Get-FileHash .\MouseModes-Setup.exe -Algorithm SHA256).Hash
+  Política de assinatura de código · Code signing policy
+ReleaseNotesUrl: https://github.com/gabrielolvv/mousemodes/releases/tag/v1.32.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
