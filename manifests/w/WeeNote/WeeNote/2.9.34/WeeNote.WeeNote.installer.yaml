@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WeeNote.WeeNote
+PackageVersion: 2.9.34
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 70a012e0-f63d-5a5f-95e0-eaad79cddd70
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- Publisher: weenote
+  ProductCode: 70a012e0-f63d-5a5f-95e0-eaad79cddd70
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\weenote'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/classbinu/weenote-releases/releases/download/v2.9.34/weenote-2.9.34-setup.exe
+  InstallerSha256: 7D4851DA9E72FF7C8155811C07F60EBA2389C20D54845B329EF85C2BFE284098
+ManifestType: installer
+ManifestVersion: 1.28.0
