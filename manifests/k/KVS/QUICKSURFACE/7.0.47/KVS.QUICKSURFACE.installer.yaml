@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KVS.QUICKSURFACE
+PackageVersion: 7.0.47
+InstallerType: msi
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{9EF05749-6D7D-484A-90AB-A9468D238F46}'
+ReleaseDate: 2025-10-31
+AppsAndFeaturesEntries:
+- ProductCode: '{9EF05749-6D7D-484A-90AB-A9468D238F46}'
+  UpgradeCode: '{BDE010C9-A65F-451C-9029-30F1B4FA8F2E}'
+InstallationMetadata:
+  DefaultInstallLocation: System64
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.quicksurface.com/download/qs/QSSetup_x64_7047.msi
+  InstallerSha256: 94FEAA8C2A7894554F34D4E4B3E8EDA6AD18055B0B119437E021F86D32B2413C
+ManifestType: installer
+ManifestVersion: 1.28.0
