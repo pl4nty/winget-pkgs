@@ -1,0 +1,126 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dagsommer.boks
+PackageVersion: 0.2.3
+PackageLocale: en-US
+Publisher: Dag Sommer
+PublisherUrl: https://github.com/dagsommer
+PublisherSupportUrl: https://github.com/dagsommer/boks/issues
+Author: Dag Sommer
+PackageName: Boks
+PackageUrl: https://github.com/dagsommer/boks
+License: Apache-2.0
+LicenseUrl: https://raw.githubusercontent.com/dagsommer/boks/v0.1.23/LICENSE
+ShortDescription: Run coding agents and other untrusted developer tooling in local microVMs
+Description: |-
+  Boks runs coding agents and other untrusted developer tooling inside isolated microVMs on your own machine. It is a local-first, open-source alternative to Docker Sandboxes — no account, no cloud service, no telemetry.
+  Each sandbox is a real virtual machine with its own kernel, not a container sharing yours, and every network flow out of it is judged against a policy you set before it is dialled. Your workspace is shared into the guest at its exact host path; nothing else is.
+  On Windows the microVM runs on the Windows Hypervisor Platform. This is not WSL2 and needs no elevated terminal. Boks is experimental: read the project's verification record for what has been measured rather than what the feature list implies.
+Moniker: boks
+Tags:
+- agent
+- cli
+- containerd
+- developer-tools
+- hypervisor
+- isolation
+- microvm
+- sandbox
+- security
+- virtualization
+ReleaseNotes: |-
+  Install
+  See docs/install.md.
+  Read it before downloading: a boks binary on its own cannot start a sandbox. This
+  release carries the rest — the shim, libkrun, the guest kernel and rootfs, and on
+  Windows a containerd. On Windows all of it is in one archive; elsewhere the pieces
+  are listed separately below.
+  Run boks doctor first. It checks every prerequisite and prints what to do about
+  each gap. boks daemon start writes containerd's configuration and supervises it.
+
+  What is in this release
+  ────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Asset                                                   │What it is
+  ────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  boks_*_windows_amd64.zip                                │the whole Windows install in one file: the CLI, the runtime, and the guest kernel and rootfs. Unzip it anywhere. This is what winget install boks fetches.
+  ────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  boks_*.tar.gz for linux_amd64, linux_arm64 and          │the CLI
+  darwin_arm64                                            │
+  ────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  boks_*.deb, boks_*.rpm                                  │the CLI and the Linux runtime, packaged. docs/install.md says what a package puts on the machine.
+  ────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  boks-runtime_*_linux_amd64.tar.gz, _linux_arm64.tar.gz  │containerd-shim-nerdbox-v1 and libkrun.so
+  ────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  boks-runtime_*_windows_amd64.zip                        │the Windows runtime without the CLI: krun.dll, containerd-shim-nerdbox-v1.exe, a patched containerd.exe and ctr.exe, mkfs.erofs.exe, mkfs.ext4.exe, a config.toml, new-containerd-root.ps1 and a pre-formatted writable layer for the by-hand procedure in docs/windows-e2e.md. For a boks.exe you built yourself, or for driving
+                                                          │containerd by hand.
+  ────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  boks-guest_*_x86_64.tar.gz, _arm64.tar.gz               │the guest kernel and EROFS rootfs a sandbox boots
+  ────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  There is no Windows CLI-only archive, deliberately. It would be a strict subset
+  of boks_*_windows_amd64.zip — a smaller download whose only distinguishing
+  property is that it cannot start a sandbox. Everything in the Windows zip sits in
+  one flat directory beside boks.exe, which is where boks daemon start looks: it
+  prepends that directory to the PATH it starts containerd with, and the shim finds
+  krun.dll, the kernel and the rootfs by scanning that same PATH. So there is
+  nothing to put on PATH and nothing to configure — as long as containerd is the one
+  boks daemon start runs. Start the bundled containerd.exe yourself and you are
+  back to setting PATH by hand.
+  macOS has no runtime archive, on purpose. libkrun needs the
+  com.apple.security.hypervisor entitlement, and Homebrew's source build is what
+  re-signs the shim after relocating it — a pre-built binary would arrive without the
+  entitlement and die inside libkrun with krun_start_enter failed: -22, an error
+  naming neither code signing nor the entitlement. Use brew install boks. The
+  arm64 guest archive above is the same file a Mac needs.
+
+  Platforms — what has actually been run
+  The table is the point of this project's docs/verification.md, and it distinguishes
+  what was measured from what was assumed. It is reproduced honestly here.
+  ─────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Platform     │State
+  ─────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  darwin_arm64 │Verified. The VM boundary and the network policy were both measured here: a Linux guest on a Darwin host, its own boot_id, uptime and vCPU count, and a policy that refuses a raw TLS handshake to a denied address while an allowed one completes with the origin's own
+               │certificate.
+  ─────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  linux_amd64  │Verified end to end on 2026-08-15, in WSL2 on Ubuntu 26.04 — 25 of 26 checks passed, including the network boundary with its positive control. The single failure was the tester's own file ownership and was proved so. No bare-metal Linux run is recorded.
+  ─────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  linux_arm64  │Builds and passes its tests. Nothing has ever been run on it.
+  ─────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  windows_amd64│Verified end to end on 2026-08-15, unelevated. boks run boots a Linux guest through the Windows Hypervisor Platform, the policy engine allows github.com and refuses example.com on real traffic, TLS completes, and boks stop / boks rm leave nothing behind. One machine, --net
+               │nat.
+  ─────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  What is not proven
+  - No bare-metal Linux run. The Linux verification was inside WSL2. Nothing says a
+    distribution kernel with /dev/kvm behaves the same.
+  - linux_arm64 has never been run — neither the CLI nor the runtime archive.
+  - On Linux, sandbox creation still needed more privilege than an ordinary user
+    had: Boks host-mounts an overlay to read the image config, which failed with
+    operation not permitted. Expect to hit that.
+  - The shim needs containerd 2.3 or newer, and no distribution ships one. It emits
+    version-3 bootstrap parameters; a 2.2 daemon cannot decode them and fails with
+    unsupported protocol: Yunix, which names no version, no shim and no protocol.
+    This was measured against Ubuntu's 2.2.2. boks doctor now warns about the skew.
+  - windows_arm64 and Intel macOS are not shipped at all, and cannot be: there is
+    no krun.dll or mkfs.erofs.exe for arm64 Windows, and libkrun on macOS needs
+    Apple silicon.
+  - Nothing in the runtime archives was executed by CI. The workflows compile,
+    link, and read the built binaries back — architectures, exported symbols, linked
+ReleaseNotesUrl: https://github.com/dagsommer/boks/releases/tag/v0.2.3
+InstallationNotes: |-
+  Open a new terminal so that boks is on PATH, then:
+
+    boks doctor          check every prerequisite and print a remedy for each gap
+    boks daemon start    start the containerd this package ships, configured for Boks
+    boks run shell .     run a sandbox over the current directory
+
+  Boks needs the Windows Hypervisor Platform. It is not code-signed; see docs/install.md.
+Documentations:
+- DocumentLabel: Installing Boks
+  DocumentUrl: https://dagsommer.github.io/boks/install/
+- DocumentLabel: Security model
+  DocumentUrl: https://dagsommer.github.io/boks/security-model/
+- DocumentLabel: Troubleshooting
+  DocumentUrl: https://dagsommer.github.io/boks/troubleshooting/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

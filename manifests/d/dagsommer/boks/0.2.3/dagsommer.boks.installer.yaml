@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dagsommer.boks
+PackageVersion: 0.2.3
+MinimumOSVersion: 10.0.22000.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: boks_0.2.3_windows_amd64\boks.exe
+  PortableCommandAlias: boks
+Commands:
+- boks
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dagsommer/boks/releases/download/v0.2.3/boks_0.2.3_windows_amd64.zip
+  InstallerSha256: CA18EBB8A3B6BFB12D0FFE7BCC332A05D8752586097E3C99838C9AE9A49497C3
+ManifestType: installer
+ManifestVersion: 1.28.0
