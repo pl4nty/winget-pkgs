@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActiveDataBurner
+PackageVersion: 26.0.1
+InstallerType: inno
+Scope: machine
+ProductCode: '{7BF31BAC-64D0-47FF-8E46-F666907652B5}_is1'
+ReleaseDate: 2026-07-09
+AppsAndFeaturesEntries:
+- DisplayName: Active@ Data Burner 26
+  DisplayVersion: '26'
+  ProductCode: '{7BF31BAC-64D0-47FF-8E46-F666907652B5}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\LSoft Technologies\Active@ Data Burner'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.lsoft.net/BurnDataCD-Setup.exe
+  InstallerSha256: BE7DF9442465C2222BA7AB6B33A5B89721AE8E0AB0C291192E62D1DA6C4B9565
+ManifestType: installer
+ManifestVersion: 1.28.0
