@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CenSoft.TinyTERM
+PackageVersion: 4.12.5
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: TINYTERM="<INSTALLPATH>"
+ProductCode: '{6259FBF8-8D3F-4E57-B4FF-5ECF98AD02FC}'
+ReleaseDate: 2026-11-19
+AppsAndFeaturesEntries:
+- ProductCode: '{6259FBF8-8D3F-4E57-B4FF-5ECF98AD02FC}'
+  UpgradeCode: '{7A20C187-EBC9-4C60-87BE-097367E96122}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Century\TinyTERM'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.censoft.com/download/windows/TinyTERM/TinyTERM-4.12.5.msi
+  InstallerSha256: 56A69DF83DB61223D678BEBB5F647F76E1B475ED821433E1777BEDB002430A2A
+ManifestType: installer
+ManifestVersion: 1.28.0
