@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: hex2f.gash
+PackageVersion: 0.2.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: gash.exe
+  PortableCommandAlias: gash
+Commands:
+- gash
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Git.Git
+ReleaseDate: 2026-11-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hex2f/gash/releases/download/v0.2.1/gash-0.2.1-x64.zip
+  InstallerSha256: DBEF3F3EBA0FC60A96457EE8A808AFCA71900DF03F770EC1838956DC766F61A4
+- Architecture: arm64
+  InstallerUrl: https://github.com/hex2f/gash/releases/download/v0.2.1/gash-0.2.1-arm64.zip
+  InstallerSha256: FB7C11BC934484C9FA66905B7C07B3015C0C83E19CF024B74C55129075B3ED5F
+ManifestType: installer
+ManifestVersion: 1.28.0
