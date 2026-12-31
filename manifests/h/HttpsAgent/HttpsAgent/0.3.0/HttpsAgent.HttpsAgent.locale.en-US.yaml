@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HttpsAgent.HttpsAgent
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: HttpsAgent
+PublisherUrl: https://httpsagent.com/
+PackageName: HttpsAgent
+PackageUrl: https://github.com/httpsagent/httpsagent
+License: Proprietary
+LicenseUrl: https://github.com/httpsagent/httpsagent/blob/main/LICENSE
+ShortDescription: Automatic HTTPS certificates for Windows, macOS and Linux.
+Description: |-
+  HttpsAgent is a command-line tool for the HTTPS certificates of a machine.
+  Preview release: httpsagent list shows the certificates installed on this machine and when they expire.
+  Certificate renewal is not available yet.
+Moniker: httpsagent
+Tags:
+- certificate
+- cli
+- https
+- ssl
+- tls
+- x509
+ReleaseNotes: |-
+  0.3.0 rebuilds httpsagent list around web servers.
+  - httpsagent list now shows TLS server certificates only — the kind a web server uses, public and localhost
+    development certificates — grouped under the web server that uses them: IIS, IIS Express and other http.sys services
+    on Windows; nginx, Apache (cPanel included), LiteSpeed and Caddy on Linux; Apache, Homebrew nginx, httpd and Caddy on
+    macOS. Certificates no server uses come first; rows are ordered by expiry, expired ones in red.
+  - A new column says which program obtained each certificate when the machine shows it: certbot, acme.sh, win-acme,
+    Certify The Web, Posh-ACME, Caddy, cPanel, Plesk, DirectAdmin or HestiaCP.
+  - Every web server or hosting software it finds is listed, also the ones whose certificates it cannot read yet
+    (HAProxy, OpenLiteSpeed, Traefik, Lighttpd, Tomcat, ASP.NET Core, XAMPP and other Windows bundles, hosting panels,
+    Docker): "certificate support in development".
+  - httpsagent list --all adds every other certificate (CAs, client, code signing, email) in a section of its own.
+  - JSON: certificates gain category, inScope, ipAddresses, extendedKeyUsages, isCa, selfSigned, obtainedBy
+    and servers; the document gains servers (with support, evidence and bindings) and hidden. Without --all
+    the certificates array holds TLS server certificates and what servers use; hiddenSystem is kept.
+  - On Windows, http.sys bindings are read through the HTTP Server API, so the output does not depend on the display
+    language.
+  Preview: automatic renewal is not available yet.
+  Linux and macOS (one line)
+  curl -fsSL https://pkg.httpsagent.com/install.sh | sh
+  macOS and Linux (Homebrew)
+  brew install httpsagent/tap/httpsagent
+  Ubuntu and Debian (apt): Ubuntu 22.04, Debian 12 and later
+  sudo curl -fsSLo /etc/apt/sources.list.d/httpsagent.sources https://pkg.httpsagent.com/apt/httpsagent.sources
+  sudo apt update && sudo apt install httpsagent
+  RHEL, Rocky, Alma, Fedora and Amazon Linux (dnf): RHEL 9, Amazon Linux 2023, Fedora and later
+  sudo curl -fsSLo /etc/yum.repos.d/httpsagent.repo https://pkg.httpsagent.com/rpm/httpsagent.repo
+  sudo dnf install httpsagent
+  Windows (Scoop)
+  scoop bucket add httpsagent https://github.com/httpsagent/scoop-bucket
+  scoop install httpsagent
+  Manual download: pick the archive for your platform below and run httpsagent. Verify downloads with SHA256SUMS.
+ReleaseNotesUrl: https://github.com/httpsagent/httpsagent/releases/tag/v0.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
