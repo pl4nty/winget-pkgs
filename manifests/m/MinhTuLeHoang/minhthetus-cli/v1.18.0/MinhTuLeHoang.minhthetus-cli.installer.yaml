@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MinhTuLeHoang.minhthetus-cli
+PackageVersion: v1.18.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: minhthetus-cli.exe
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v1.18.0/minhthetus-cli-windows-amd64.zip
+  InstallerSha256: 1E0E5F8C49D8659DF9B0AC488A45FC3B1A5C5C3FCB864EA968F44B377602508E
+- Architecture: arm64
+  InstallerUrl: https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v1.18.0/minhthetus-cli-windows-arm64.zip
+  InstallerSha256: E2B3B043A61B98B62A7F5726052FCD908F913405203859A317DD794152267E2C
+ManifestType: installer
+ManifestVersion: 1.28.0
