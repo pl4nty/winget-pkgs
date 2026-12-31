@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ExtendOffice.OfficeTab
+PackageVersion: '21.00'
+PackageLocale: en-US
+Publisher: ExtendOffice.com
+Author: ExtendOffice.com
+PackageName: Office Tab
+License: Proprietary
+Copyright: Copyright (c) 2009-2021 ExtendOffice.com. All Rights Reserved.
+ShortDescription: With OfficeTab you can open multiple documents in the programs of the Microsoft Office suite in a single window.
+Moniker: officetab
+Tags:
+- multiple-documents
+- office
+- single-window
+- tab
+- tabbed-interface
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
