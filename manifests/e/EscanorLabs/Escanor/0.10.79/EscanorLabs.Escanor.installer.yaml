@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EscanorLabs.Escanor
+PackageVersion: 0.10.79
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: c65312d3-70d2-5377-8b58-c34dacbc3530
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- Publisher: Escanor
+  ProductCode: c65312d3-70d2-5377-8b58-c34dacbc3530
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/escanorlabs-source/escanor-releases/releases/download/desktop-v0.10.79/Escanor-0.10.79-win-x64.exe
+  InstallerSha256: 907DB354F2DEC01432CE0E2FB8653AA151C85A8F2A61CF4020E9A196120E7C7E
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Escanor'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/escanorlabs-source/escanor-releases/releases/download/desktop-v0.10.79/Escanor-0.10.79-win-x64.exe
+  InstallerSha256: 907DB354F2DEC01432CE0E2FB8653AA151C85A8F2A61CF4020E9A196120E7C7E
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
