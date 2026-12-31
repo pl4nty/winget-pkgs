@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PlatformLabs.Toolkit
+PackageVersion: 1.0.1
+InstallerType: inno
+Scope: machine
+ProductCode: '{4746A5DF-5BD3-4000-96BC-3ABB370D97C0}}_is1'
+AppsAndFeaturesEntries:
+- ProductCode: '{4746A5DF-5BD3-4000-96BC-3ABB370D97C0}}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PlatformLabs Toolkit'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.platformlabs.org/winget-pkgs/PlatformLabs_Toolkit/v1.0.1/PlatformLabs_Toolkit_v1.0.1_x64.exe
+  InstallerSha256: 5BF602067C93208B1B1E288444455C5D574AE1B3602AD595B9775B409CE6E109
+ManifestType: installer
+ManifestVersion: 1.28.0
