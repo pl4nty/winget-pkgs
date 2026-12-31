@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: dkrasiev.Worldkeeper
+PackageVersion: 0.3.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: worldkeeper.exe
+  PortableCommandAlias: worldkeeper
+Commands:
+- worldkeeper
+ReleaseDate: 2026-10-11
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dkrasiev/worldkeeper/releases/download/v0.3.0/worldkeeper_0.3.0_windows_amd64.zip
+  InstallerSha256: 16810967B88D5C766FC027FF54011376198E69944C581F4EB64E42B029617BA0
+- Architecture: arm64
+  InstallerUrl: https://github.com/dkrasiev/worldkeeper/releases/download/v0.3.0/worldkeeper_0.3.0_windows_arm64.zip
+  InstallerSha256: B3B50131FFED99B1FB41946737DAD635B138EF92374B54EFC87FB45BF5378BFE
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,72 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dkrasiev.Worldkeeper
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: Dmitry Krasiev
+PublisherUrl: https://github.com/dkrasiev
+PublisherSupportUrl: https://github.com/dkrasiev/worldkeeper/issues
+Author: Dmitry Krasiev
+PackageName: Worldkeeper
+PackageUrl: https://github.com/dkrasiev/worldkeeper
+License: MIT
+LicenseUrl: https://github.com/dkrasiev/worldkeeper/blob/main/LICENSE
+ShortDescription: Automatic backups for Minecraft Java Edition worlds, taken when you exit a world.
+Description: |-
+  Worldkeeper backs up your Minecraft: Java Edition worlds the moment you exit them in the game, to any folder (a NAS share, an external drive, a cloud-sync folder) or a restic repository.
+  It finds worlds from the official launcher, Prism Launcher, CurseForge and the Modrinth App, shows what is in each world and each save, and restores any save in place or as a new world.
+  It runs in the system tray with a local web UI.
+Moniker: worldkeeper
+Tags:
+- backup
+- minecraft
+- minecraft-java
+- restic
+- world-backup
+ReleaseNotes: |-
+  Automatic backups for Minecraft: Java Edition worlds, taken when you exit a world.
+  > Status: a personal project, shared as-is. There are no guarantees on support or response time.
+  Changelog
+
+  New features
+  - feat: Windows app icon, version info and Start menu entry (#74)
+  - feat: check for new releases (#58)
+  - feat: compare a save with the current world (#68)
+  - feat: daily, weekly and monthly retention for automatic saves (#69)
+  - feat: desktop notification when a backup fails (#66)
+  - feat: one main player, player switcher and names from the launcher (#72)
+  - feat: start with the system from settings and the tray (#71)
+  - feat: test builds of develop on an update channel (#64)
+  - feat: test builds of pull request branches (#67)
+  - feat: tray menu language follows the UI language (#65)
+
+  Other changes
+  - build: Worldkeeper.app bundle for macOS (#70)
+  - build: generated release notes with install instructions (#73)
+  - build: group release notes by change type (#53)
+  - build: make app and make install-app for a local Worldkeeper.app (#76)
+
+  Install
+  Download the archive for your system, unpack it, and run worldkeeper. The web UI opens at http://127.0.0.1:25599 on the first start. To upgrade, quit Worldkeeper from the tray and replace the program; your settings and saves stay where they are.
+  ───────────────────────────────┬────────────────────────────────────────────────────────────────────────────
+  System                         │Download
+  ───────────────────────────────┼────────────────────────────────────────────────────────────────────────────
+  Windows (most PCs)             │worldkeeper_0.3.0_windows_amd64.zip
+  ───────────────────────────────┼────────────────────────────────────────────────────────────────────────────
+  Windows on ARM                 │worldkeeper_0.3.0_windows_arm64.zip
+  ───────────────────────────────┼────────────────────────────────────────────────────────────────────────────
+  macOS (Apple Silicon and Intel)│Worldkeeper_0.3.0_macOS.zip: unzip and move Worldkeeper.app to Applications
+  ───────────────────────────────┼────────────────────────────────────────────────────────────────────────────
+  macOS, bare binary             │worldkeeper_0.3.0_darwin_arm64.tar.gz /
+                                 │worldkeeper_0.3.0_darwin_amd64.tar.gz
+  ───────────────────────────────┼────────────────────────────────────────────────────────────────────────────
+  Linux                          │worldkeeper_0.3.0_linux_amd64.tar.gz / worldkeeper_0.3.0_linux_arm64.tar.gz
+  ───────────────────────────────┴────────────────────────────────────────────────────────────────────────────
+  The binaries are not signed:
+  - Windows: SmartScreen warns on the first run. Click More info → Run anyway.
+  - macOS: right-click Worldkeeper.app → Open on the first launch (on macOS 15 and later: System Settings → Privacy & Security → Open Anyway). For the bare binary, clear the quarantine flag: xattr -d com.apple.quarantine ./worldkeeper.
+  See the README for setup, and all changes since v0.2.0.
+ReleaseNotesUrl: https://github.com/dkrasiev/worldkeeper/releases/tag/v0.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
