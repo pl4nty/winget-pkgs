@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ITK-SNAP.ITK-SNAP
+PackageVersion: 4.6.0
+PackageLocale: en-US
+Publisher: ITK-SNAP
+PackageName: ITK-SNAP
+PackageUrl: http://www.itksnap.org/
+License: GPL-3.0
+LicenseUrl: https://github.com/pyushkevich/itksnap?tab=GPL-3.0-1-ov-file
+ShortDescription: ITK-SNAP is a tool for segmenting anatomical structures in medical images
+Tags:
+- itksnap
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
