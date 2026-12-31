@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: gileli121.windowtop
+PackageVersion: 5.34.4
+PackageLocale: en-US
+Publisher: BiGilSoft
+PublisherUrl: https://github.com/BiGilSoft/WindowTop
+PublisherSupportUrl: https://github.com/BiGilSoft/WindowTop/issues
+PrivacyUrl: https://windowtop.info/privacy-policy
+Author: gileli121
+PackageName: WindowTop
+PackageUrl: https://windowtop.info/
+License: Copyright (c) 2019, gileli121@gmail.com
+LicenseUrl: https://github.com/WindowTop/WindowTop-App/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2017-2024, WindowTop.Info
+CopyrightUrl: https://raw.githubusercontent.com/BiGilSoft/WindowTop/master/LICENSE
+ShortDescription: WindowTop is a powerful Windows window manager and productivity tool that lets you keep any window always on top, create floating Picture-in-Picture (PiP) windows, adjust window opacity and transparency, and easily manage multiple windows with Anchors.
+Description: |-
+  WindowTop is a powerful Windows window manager and productivity tool that lets you keep any window always on top, create floating Picture-in-Picture (PiP) windows, adjust window opacity and transparency, and easily manage multiple windows with Anchors.
+
+  Whether you want to overlay transparent windows while working, watch videos while gaming, or reduce eye strain with Dark Mode, WindowTop gives you full control over your Windows desktop multitasking. Start using it for free and unlock advanced features with the Pro version!
+
+  Keep any window always on top of others and highlight it with a customizable colored border. Easily adjust frame color, thickness, and behavior from the Always on Top settings — perfect for multitasking, monitoring apps, or staying focused while working.
+
+  Need faster access to your windows? Anchors let you instantly bring windows to focus with a single click — faster than ALT+TAB and perfect for touchscreens. Instead of keeping windows always on top, use Anchors to quickly reopen minimized or background windows.
+Moniker: windowtop
+Tags:
+- theme
+- window
+- window-manager
+ReleaseNotes: |-
+  Download
+  Not sure which build you need? Use the x64 downloads below-they work on the vast majority of PCs (including many ARM64 devices via emulation). Choose ARM64 only if you run native ARM64 Windows and want the native build.
+
+  x64 (for x64 OS, or if you are unsure)
+  WindowTop v5.34.4 Setup (x64)
+  WindowTop v5.34.4 Portable (x64)
+
+  ARM64 (native ARM64 Windows only)
+  WindowTop v5.34.4 Setup (ARM64)
+  WindowTop v5.34.4 Portable (ARM64)
+
+  Get it from the Microsoft Store
+
+  Major Feature Updates (5.34)
+
+  Anchors: Always show anchors (#503 - subtask #507)
+  Thanks for @lijinpeng1980 for his great suggestions!
+  We implemented a new option that allows you to show anchors even for windows that not covered.
+  The option is available in WindowTop settings
+
+  What's Next?
+  See the roadmap #389 thread :)
+  You are talking, using with real, human developer
+
+  Minor Changes (5.34.X)
+
+  5.34.4
+  - Additional edge case fixes for dark mode DPI issues (handles #293 as well)
+
+  5.34.3
+  - Fixed: Dark Mode DPI issue https://www.reddit.com/r/WindowTop/s/PoqT4q8jiS
+    The fix from 5.34.2 was incomplete for case where the window was maximized. Reproduced, and fixed for this scenario as well
+
+  5.34.2
+  - Fixed: Dark Mode DPI issue (#499) - an additional fix when the second monitor DPI is higher than the primary monitory
+
+  5.34.1 (Beta until proven stable by users)
+  - Fixed: Dark Mode DPI issue (#499) - the fix of 5.34.0 did not pass my verification. I implemented a different fix (the old fix was AI slop, manually proven as not stable and wrong)
+  - UI of the anchors always show was improved - added missing translations, and make the image illustrations to be handmade with love (no AI generated slop)
+
+  5.34.0 (Beta until proven stable by users)
+  - Implemented feature to show anchors of windows even if they covered (#507 )
+  - Potential fix for dark mode DPI issue (#499 , also reported on https://www.reddit.com/r/WindowTop/comments/1y03tks/dpi_issues/ ) - still wait to be confirmed by more users and my manual & human testing
+ReleaseNotesUrl: https://github.com/WindowTop/WindowTop-App/releases/tag/5.34
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
