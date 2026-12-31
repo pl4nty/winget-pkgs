@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Caniko.Sorrel
+PackageVersion: 0.7.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: sorrel.exe
+  PortableCommandAlias: sorrel
+- RelativeFilePath: sorrelw.exe
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: astral-sh.uv
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/caniko/sorrel/releases/download/0.7.0/sorrel-0.7.0-x86_64-windows.zip
+  InstallerSha256: 7AEF0878464CF388CC50E0A8BB4E9DE518FF65C4D2409C6DFF2D6B7D38A32287
+ManifestType: installer
+ManifestVersion: 1.28.0
