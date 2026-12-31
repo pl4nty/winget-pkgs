@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sarmad.InstaFind
+PackageVersion: 1.2.3
+PackageLocale: en-US
+Publisher: Sarmad
+PublisherUrl: https://github.com/sarmadiq9090-coder
+PublisherSupportUrl: https://github.com/sarmadiq9090-coder/arabic-file-search/issues
+Author: Sarmad
+PackageName: InstaFind
+PackageUrl: https://github.com/sarmadiq9090-coder/arabic-file-search
+License: MIT
+LicenseUrl: https://github.com/sarmadiq9090-coder/arabic-file-search/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Saif Second
+ShortDescription: Instant file search for Windows, in Arabic and English, even inside documents.
+Description: |-
+  InstaFind (بحث سريع) indexes all your drives once and shows results while you type, even with millions of files.
+  It understands Arabic the way people actually type it: hamza forms, ta marbuta, diacritics and the "ال" prefix are ignored, and text typed on the wrong keyboard layout or in Arabizi is still found.
+  It also searches inside documents (docx, xlsx, pptx, pdf, odt, rtf, e-mail, epub, source code), inside images and scanned PDFs through the OCR built into Windows, and inside zip/7z/tar archives.
+  Extras: duplicate finder, folder sizes, thumbnails, find & replace in text files, a global hotkey, a command line (bahth --help), and optional read-only search from your phone.
+  Single portable exe, no installer. Data lives in %LOCALAPPDATA%\BahthSari. The interface is Arabic or English and follows Windows.
+Moniker: instafind
+Tags:
+- arabic
+- desktop-search
+- file-search
+- find
+- full-text-search
+- indexer
+- ocr
+- portable
+- rust
+- search
+ReleaseNotes: |-
+  InstaFind v1.2.3 — Windows stability and Unicode fixes
+
+  العربية
+  - تحسين استقرار مراقبة الملفات عند فصل قرص أثناء قراءة معلّقة.
+  - منع عرض رموز مبتورة عند اختصار أسماء الملفات في قوائم النتائج والمكررات والصور المصغّرة.
+  - تحسين إدارة ذاكرة الرسم وموارد الأيقونات ودعم قارئات الشاشة.
+
+  English
+  - Keep pending directory reads valid during drive removal.
+  - Preserve complete Unicode characters when shortening text in results, duplicate lists and thumbnail views.
+  - Improve graphics buffer checks, icon cleanup and screen reader object lifetimes.
+ReleaseNotesUrl: https://github.com/sarmadiq9090-coder/arabic-file-search/releases/tag/v1.2.3
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/sarmadiq9090-coder/arabic-file-search#english
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
