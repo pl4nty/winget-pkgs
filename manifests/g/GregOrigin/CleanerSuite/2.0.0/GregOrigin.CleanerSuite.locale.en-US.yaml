@@ -1,0 +1,50 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: GregOrigin.CleanerSuite
+PackageVersion: 2.0.0
+PackageLocale: en-US
+Publisher: GregOrigin
+PublisherUrl: https://github.com/gregorik
+PublisherSupportUrl: https://github.com/gregorik/gregorigin-cleaner-suite/issues
+PackageName: Cleaner Suite
+PackageUrl: https://github.com/gregorik/gregorigin-cleaner-suite
+License: MIT
+LicenseUrl: https://github.com/gregorik/gregorigin-cleaner-suite/blob/HEAD/LICENSE
+ShortDescription: A minimalist, native system cleaner, updater and bulk uninstaller for Windows 11.
+Tags:
+- application
+- cleaner
+- declutter
+- defrag
+- native
+- optimizer
+- suite
+- system
+- windows-11
+- windows11
+- winget
+- wrapper
+ReleaseNotes: |-
+  GregOrigin Cleaner Suite v2.0.0
+  This release publishes the final Windows WPF version of GregOrigin Cleaner Suite and replaces the older lightweight script-wrapper release with a full self-contained desktop app.
+
+  Highlights
+  - New WPF desktop app source is now published in the repository.
+  - Standalone Windows executable attached as GregOriginSuiteApp.exe.
+  - Product README rewritten with download, safety, verification, build, and support details.
+  - Added xUnit test project covering cleanup planning, startup backups, uninstall command building, and Winget parsing.
+  - Preserves the original PowerShell edition as GregOriginSuite.ps1.
+
+  Download Verification
+  - File: GregOriginSuiteApp.exe
+  - Size: 70.5 MB
+  - SHA256: 64F7B9FD672B4DA6AECD08B2294F03684EB903730D56435136AE0C0040F36B02
+
+  Validation
+  - dotnet test .\GregOriginSuite.slnx
+  - Result: 6 passed, 0 failed
+  Windows SmartScreen may show an unknown-publisher warning because this build is not code-signed.
+ReleaseNotesUrl: https://github.com/gregorik/gregorigin-cleaner-suite/releases/tag/2.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
