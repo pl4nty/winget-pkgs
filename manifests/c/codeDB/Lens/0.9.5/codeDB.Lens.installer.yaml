@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: codeDB.Lens
+PackageVersion: 0.9.5
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{6C1E2B4A-7A1D-4F57-9E0B-3C2D1B7A9F10}_is1'
+ReleaseDate: 2026-11-06
+AppsAndFeaturesEntries:
+- ProductCode: '{6C1E2B4A-7A1D-4F57-9E0B-3C2D1B7A9F10}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\codeDB Lens'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/codedb-io/codedb-lens/releases/download/v0.9.5/codedb-lens_windows_amd64_setup.exe
+  InstallerSha256: 97DFB8D2C157A5432C23F87AD66DAC5EDFF1B436A8BCAA35913E9B9C62BD5433
+ManifestType: installer
+ManifestVersion: 1.28.0
