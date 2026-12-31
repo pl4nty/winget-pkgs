@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EclipseFoundation.Eclipse.Inst
+PackageVersion: '2026.12'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: eclipse-inst.exe
+ReleaseDate: 2026-12-06
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.eclipse.org/oomph/epp/2026-12/R/eclipse-inst-jre-win64.zip
+  InstallerSha256: 390524AE4F93C3E0548177AE262C3D9C874DDC2CBFA0786BA26274F13BCE2E9F
+- Architecture: arm64
+  InstallerUrl: https://download.eclipse.org/oomph/epp/2026-12/R/eclipse-inst-jre-win-aarch64.zip
+  InstallerSha256: 33905FBACDC48C58574BBC207C4611105C9F83223747902A4982CD79CBC0F6DB
+ManifestType: installer
+ManifestVersion: 1.28.0
