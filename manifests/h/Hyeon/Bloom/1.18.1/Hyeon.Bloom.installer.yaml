@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Hyeon.Bloom
+PackageVersion: 1.18.1
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
+ProductCode: BloomLauncher
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: BloomLauncher
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\BloomLauncher'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hyeon1035298/Bloom/releases/download/v1.18.1/BloomLauncher-win-Setup.exe
+  InstallerSha256: 77A428F4418152929FA5E78654FBF4970E26BCD96B2DE0896A020ED0E32DF038
+ManifestType: installer
+ManifestVersion: 1.28.0
