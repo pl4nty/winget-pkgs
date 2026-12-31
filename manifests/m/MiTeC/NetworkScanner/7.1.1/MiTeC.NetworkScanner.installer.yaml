@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MiTeC.NetworkScanner
+PackageVersion: 7.1.1
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- NetScanner
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: NetScan.exe
+    PortableCommandAlias: NetScanner
+  InstallerUrl: https://www.mitec.cz/files/NetScan.zip
+  InstallerSha256: D702D54D07D63BA9AF920524C21FCF0E0E9D8489839518FD750A13E56A90470B
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: NetScan64.exe
+    PortableCommandAlias: NetScanner
+  InstallerUrl: https://www.mitec.cz/files/NetScan.zip
+  InstallerSha256: D702D54D07D63BA9AF920524C21FCF0E0E9D8489839518FD750A13E56A90470B
+ManifestType: installer
+ManifestVersion: 1.28.0
