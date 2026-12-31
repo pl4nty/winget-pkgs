@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.Ibex
+PackageVersion: 0.4.0
+InstallerType: portable
+Commands:
+- ibex
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dev-centr/ibex-install-builder/releases/download/v0.4.0/ibex-windows-amd64.exe
+  InstallerSha256: 57F6070219FFF3371EAEC8B16FF03C61FE3A0AE2D8326E385167A8A9DEF2C89D
+ManifestType: installer
+ManifestVersion: 1.28.0
