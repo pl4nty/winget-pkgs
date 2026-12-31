@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Raudo.RaudoIPTV
+PackageVersion: 0.3.2
+PackageLocale: en-US
+Publisher: Raudo
+PublisherUrl: https://raudoiptv.com/
+PublisherSupportUrl: https://github.com/realpdro/raudo-iptv-releases/issues
+PackageName: Raudo IPTV
+PackageUrl: https://raudoiptv.com/
+License: Proprietary
+Copyright: Copyright (c) 2026 Raudo
+ShortDescription: A native IPTV player for Windows. You bring your own M3U or Xtream Codes playlist.
+Description: |-
+  Raudo is a native IPTV player for Windows 10 and 11. It is the player — you bring your own playlist (an M3U/M3U8 link or your Xtream Codes credentials). Raudo does not include, host or provide any channels, streams or media content.
+
+  Features: catch-up and EPG guide, speed control to reach the live edge, recording and picture-in-picture, parental control, favorites and folders. Free, no account, no ads, and it updates itself.
+Moniker: raudo
+Tags:
+- epg
+- iptv
+- iptv-player
+- m3u
+- media-player
+- player
+- xtream
+- xtream-codes
+ReleaseNotes: |-
+  Nuevo
+  - Audio y subtítulos: un menú para elegir idioma y tamaño de letra. Raudo
+    recuerda lo que elijas para lo siguiente que veas. En los canales aparece
+    solo si traen más de un audio o subtítulos.
+  - Listas desde un archivo: además de con una dirección, puedes añadir una
+    lista M3U que tengas guardada en el ordenador.
+  - Informar de un problema, en Ajustes › Ayuda. Antes de enviar ves lo que
+    se manda, y los datos de tu lista se tapan.
+  - Tu cuenta: en Ajustes › Listas ves cuándo caduca y cuántas conexiones a
+    la vez permite, si tu proveedor lo indica.
+
+  Arreglado
+  - Al añadir una cuenta a punto de caducar, la aplicación no avisaba.
+  - Los errores al conectar una lista se entienden mejor.
+  La actualización es automática: la próxima vez que abras Raudo IPTV se
+  descarga sola y se instala al reiniciar la aplicación.
+ReleaseNotesUrl: https://github.com/realpdro/raudo-iptv-releases/releases/tag/v0.3.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
