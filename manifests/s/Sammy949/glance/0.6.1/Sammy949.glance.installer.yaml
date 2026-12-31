@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sammy949.glance
+PackageVersion: 0.6.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- markdown
+- md
+- mdown
+- mdx
+- mkd
+ProductCode: glance
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: glance
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\glance'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Sammy949/glance/releases/download/v0.6.1/glance_0.6.1_x64-setup.exe
+  InstallerSha256: 6D7532DB450D126E81662E20A111894D63AAB1F0A727A162B7EE4787555057D6
+ManifestType: installer
+ManifestVersion: 1.28.0

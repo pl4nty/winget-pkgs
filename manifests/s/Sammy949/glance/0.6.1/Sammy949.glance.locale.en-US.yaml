@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sammy949.glance
+PackageVersion: 0.6.1
+PackageLocale: en-US
+Publisher: Samuel Urah Yahaya
+PublisherUrl: https://github.com/Sammy949
+PublisherSupportUrl: https://github.com/Sammy949/glance/issues
+Author: Samuel Urah Yahaya
+PackageName: glance
+PackageUrl: https://github.com/Sammy949/glance
+License: MIT
+LicenseUrl: https://github.com/Sammy949/glance/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Samuel Urah Yahaya
+ShortDescription: A fast markdown viewer with a quick editor. Double-click a .md file and it opens rendered.
+Description: |-
+  glance opens markdown files rendered, in a window that stays: tabs, an outline, live reload that marks
+  what changed, folders, and a plain editor that saves back with the file's own line endings.
+  No account and no telemetry. It checks GitHub for new versions and updates itself, which can be
+  turned off in Settings.
+Moniker: glance
+Tags:
+- markdown
+- md
+- mermaid
+- preview
+- reader
+- viewer
+ReleaseNotes: |-
+  The first release to arrive through glance's own updater. Nothing else has changed since 0.6.0.
+  On 0.6.0, a green button appears in the header when this version is ready; click it to restart into 0.6.1. On 0.5.0 or older, download and run glance_0.6.1_x64-setup.exe once by hand.
+ReleaseNotesUrl: https://github.com/Sammy949/glance/releases/tag/v0.6.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
