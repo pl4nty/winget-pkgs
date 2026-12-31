@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftMaker.FlexiPDF
+PackageVersion: '2025.422'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-12-14
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\SoftMaker\FlexiPDF 2025'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.softmaker.net/down/flexipdf2025_32.exe
+  InstallerSha256: BB5E38EAFA20658D7F6043B95611C57E6254193A007042FF00C0D2ECD9DB24D7
+  ProductCode: db1c15c5-a7aa-4ae3-bd0c-0b123398aa10_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: FlexiPDF 2025 version 2025.422
+    ProductCode: db1c15c5-a7aa-4ae3-bd0c-0b123398aa10_is1
+- Architecture: x64
+  InstallerUrl: https://www.softmaker.net/down/flexipdf2025_64.exe
+  InstallerSha256: 14857520A150A40222F2161ADBB2A11CB31AAE41545AFDCAB9F43868358D943D
+  ProductCode: db1c15c5-a7aa-4ae3-bd0c-0b123498aa10_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: FlexiPDF 2025 (64) version 2025.422
+    ProductCode: db1c15c5-a7aa-4ae3-bd0c-0b123498aa10_is1
+ManifestType: installer
+ManifestVersion: 1.28.0
