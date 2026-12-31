@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stanford.Protege
+PackageVersion: 5.6.9
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Protege-5.6.9\Protege.exe
+  PortableCommandAlias: protege
+Commands:
+- protege
+FileExtensions:
+- ttl
+- xml
+ReleaseDate: 2026-03-07
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/protegeproject/protege-distribution/releases/download/protege-5.6.9/Protege-5.6.9-win.zip
+  InstallerSha256: 656DB16BBAA93EA8AC25F553E86C4AB0F2E58EDD3470301D9C79452FACC7A01C
+ManifestType: installer
+ManifestVersion: 1.28.0
