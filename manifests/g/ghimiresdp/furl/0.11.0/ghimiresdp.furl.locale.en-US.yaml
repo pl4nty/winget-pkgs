@@ -1,0 +1,41 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ghimiresdp.furl
+PackageVersion: 0.11.0
+PackageLocale: en-US
+Publisher: Sudip Ghimire
+PublisherUrl: https://github.com/ghimiresdp
+PublisherSupportUrl: https://github.com/ghimiresdp/furl-cli/issues
+PackageName: furl-cli
+PackageUrl: https://github.com/ghimiresdp/furl-cli
+License: Apache-2.0
+LicenseUrl: https://github.com/ghimiresdp/furl-cli/blob/HEAD/LICENSE
+ShortDescription: A fast, multithreaded CLI downloader built in Rust.
+Tags:
+- download-manager
+- downloader
+- file-downloader
+- network-util
+ReleaseNotes: |-
+  What's Changed
+  - feat: add HTTP Basic Authentication support (-u/--user) by @ghimiresdp in #36
+  - chore(deps): update dependencies and drop unused regex from furl-core by @ghimiresdp in #37
+  - fix(core): sanitize server-supplied filenames by @ghimiresdp in #39
+  - fix: download edge cases (chunk ranges, progress, memory, config) by @ghimiresdp in #42
+  - fix: install from the latest release instead of main by @ghimiresdp in #44
+  - fix: never install a pre-release by default by @ghimiresdp in #45
+  - fix(cli): exit with code 1 for an invalid URL by @ghimiresdp in #46
+  - fix(core): reject chunk responses that are not the requested range by @ghimiresdp in #47
+  - fix(core): stop the download when a chunk fails by @ghimiresdp in #48
+  - docs(adr): add ADR-0003 for an interactive downloader by @ghimiresdp in #38
+  - ci: publish a release when a version tag is pushed by @ghimiresdp in #49
+  - fix(core): show file sizes in readable units by @ghimiresdp in #50
+  - ci: build a static Linux binary for releases by @ghimiresdp in #51
+  - chore: release 0.11.0 by @ghimiresdp in #52
+ReleaseNotesUrl: https://github.com/ghimiresdp/furl-cli/releases/tag/v0.11.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/ghimiresdp/furl-cli/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
