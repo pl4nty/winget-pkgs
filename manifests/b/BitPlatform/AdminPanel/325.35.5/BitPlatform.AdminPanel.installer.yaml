@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BitPlatform.AdminPanel
+PackageVersion: 325.35.5
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: AdminPanel.Client.Windows
+ReleaseDate: 2026-12-30
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- Publisher: AdminPanel.Client.Windows
+  ProductCode: AdminPanel.Client.Windows
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\AdminPanel.Client.Windows'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://windows-adminpanel.bitfabric.co/325.35.5/AdminPanel.Client.Windows-win-Setup.exe
+  InstallerSha256: A756A2A44ECCF68BA5A1100563C52B2EF1B6FF17DD1FFF68F4B36DEE6D4C21DE
+ManifestType: installer
+ManifestVersion: 1.28.0
