@@ -1,0 +1,56 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CyberSecurityBA.DinoJoe
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: cyber-security.ba
+PublisherUrl: https://cyber-security.ba/
+PublisherSupportUrl: https://github.com/freedole/dino-joe/issues
+PrivacyUrl: https://github.com/freedole/dino-joe/blob/main/PRIVACY.md
+Author: Đorđe Kaurinović
+PackageName: Dino Joe - Desktop Pet
+PackageUrl: https://github.com/freedole/dino-joe
+License: MIT
+LicenseUrl: https://github.com/freedole/dino-joe/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Đorđe Kaurinović (cyber-security.ba)
+ShortDescription: A tiny dinosaur that lives on your Windows desktop, tells jokes and wants to be fed.
+Description: |-
+  Dino Joe is a small open-source desktop pet for Windows. The dino walks around your desktop, sleeps, tells jokes
+  and asks to be fed and petted. Works fully offline with no account. Choose from 4 species, 12 colors, patterns,
+  accessories and 9 personalities. Jokes come in packs (English and Serbian/Bosnian/Croatian) with an online catalog.
+  Optional AI chat with your own key (Groq, Gemini, OpenAI, Claude, OpenRouter or local Ollama). No telemetry.
+Moniker: dinojoe
+Tags:
+- desktop-pet
+- dinosaur
+- fun
+- jokes
+- open-source
+- pet
+- tamagotchi
+ReleaseNotes: |-
+  What's new in 1.2
+  - Physics: grab the dino, throw it, and it lands on top of your windows and walks on them
+  - Multi-monitor: walks across all your screens
+  - Mini games: rock-paper-scissors and guess the number
+  - My song: opens the theme song on YouTube and the dino dances (notes, moonwalk, roar, a bow at the end)
+  - Seasonal hats (Halloween, Christmas), reminders to take a break, tips
+  - Quiet mode: hides during movies, games, presentations and when the PC is locked; stays on over Remote Desktop and VMs
+  - Presentation prank (optional): pops in once during a presentation and says sorry
+  - Hotkeys: Ctrl+Alt+F joke, Ctrl+Alt+D status
+  - Designer personality (architecture and interior design humor)
+  - Cleaner menu: Care, Fun, Jokes and Settings submenus
+  - Wake-up stretch, "Only this pack" joke mode, update check, error log with "Report a problem"
+  - defaults.ini next to the exe to ship a pre-configured dino to someone
+
+  Fixes
+  - Double-click feeds again
+  - No more boxes instead of emoji
+  - The dino no longer hides on the desktop when Windows wrongly reports a fullscreen app
+  - The look you pick is no longer covered by the seasonal hat
+  Theme song: https://youtu.be/TwNurBImsg0
+  Microsoft Store: https://apps.microsoft.com/detail/9NH8W79H7S60
+ReleaseNotesUrl: https://github.com/freedole/dino-joe/releases/tag/v1.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
