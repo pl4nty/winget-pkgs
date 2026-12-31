@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BepassOrg.OblivionDesktop
+PackageVersion: 3.10.5
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: d0358ff6-75ca-5089-907c-b006d36de24b
+ReleaseDate: 2025-11-05
+AppsAndFeaturesEntries:
+- Publisher: ircfspace+kiomarzsss
+  ProductCode: d0358ff6-75ca-5089-907c-b006d36de24b
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.10.5/oblivion-desktop-win-ia32.exe
+  InstallerSha256: F645F96D6181744EE26CC61CB9EC7D58A9467355D1DA2298955C9CAB83644233
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\oblivion-desktop'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.10.5/oblivion-desktop-win-ia32.exe
+  InstallerSha256: F645F96D6181744EE26CC61CB9EC7D58A9467355D1DA2298955C9CAB83644233
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\oblivion-desktop'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.10.5/oblivion-desktop-win-x64.exe
+  InstallerSha256: F9DA8DB815B8D737CE72B4CD596CAD0E123797FA00758D1A18CDFD5E96C51B29
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\oblivion-desktop'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.10.5/oblivion-desktop-win-x64.exe
+  InstallerSha256: F9DA8DB815B8D737CE72B4CD596CAD0E123797FA00758D1A18CDFD5E96C51B29
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\oblivion-desktop'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.10.5/oblivion-desktop-win-arm64.exe
+  InstallerSha256: 69A54D0E20B485C159F7AEADB4017AEF9CB5A1DF15096D89920AFD4A16B4D897
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\oblivion-desktop'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.10.5/oblivion-desktop-win-arm64.exe
+  InstallerSha256: 69A54D0E20B485C159F7AEADB4017AEF9CB5A1DF15096D89920AFD4A16B4D897
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\oblivion-desktop'
+ManifestType: installer
+ManifestVersion: 1.28.0
