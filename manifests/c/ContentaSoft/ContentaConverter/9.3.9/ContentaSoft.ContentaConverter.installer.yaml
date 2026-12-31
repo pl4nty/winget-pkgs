@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ContentaSoft.ContentaConverter
+PackageVersion: 9.3.9
+MinimumOSVersion: 10.0.18362.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{A3B7F4E2-9C1D-4F8A-B2E5-7D3A9F6C0E14}_is1'
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: '{A3B7F4E2-9C1D-4F8A-B2E5-7D3A9F6C0E14}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://www.contenta-software.com/ContentaConverterPremium2026-Setup-9.3.9.exe
+  InstallerSha256: 50000FF013109D31E434C0175425E6C0F32F91027E0931799B288E7547847E0C
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\ContentaConverter'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://www.contenta-software.com/ContentaConverterPremium2026-Setup-9.3.9.exe
+  InstallerSha256: 50000FF013109D31E434C0175425E6C0F32F91027E0931799B288E7547847E0C
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ContentaConverter'
+ManifestType: installer
+ManifestVersion: 1.28.0
