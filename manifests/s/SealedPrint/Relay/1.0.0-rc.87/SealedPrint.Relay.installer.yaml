@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SealedPrint.Relay
+PackageVersion: 1.0.0-rc.87
+InstallerType: exe
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Commands:
+- sealedprint-relay
+ProductCode: SealedPrintRelay
+AppsAndFeaturesEntries:
+- ProductCode: SealedPrintRelay
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://www.sealedprint.com/downloads/relay/1.0.0-rc.87/sealedprint-relay-1.0.0-rc.87-win32-x64.exe
+  InstallerSha256: CF5030DFC446BD893DB37179628DB05C8FCA3FAD22E39E704895F24DC2FC9585
+  InstallerSwitches:
+    Silent: install --user --no-wait
+    SilentWithProgress: install --user --no-wait
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://www.sealedprint.com/downloads/relay/1.0.0-rc.87/sealedprint-relay-1.0.0-rc.87-win32-x64.exe
+  InstallerSha256: CF5030DFC446BD893DB37179628DB05C8FCA3FAD22E39E704895F24DC2FC9585
+  InstallerSwitches:
+    Silent: install --all-users --no-wait
+    SilentWithProgress: install --all-users --no-wait
+  ElevationRequirement: elevationRequired
+ManifestType: installer
+ManifestVersion: 1.28.0
