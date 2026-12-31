@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TransendInfo.SSDScopeApp
+PackageVersion: '4.29'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{AD8E7B8B-EAD8-4B9F-882E-7970ABFACE34}_is1'
+ReleaseDate: 2026-02-04
+AppsAndFeaturesEntries:
+- ProductCode: '{AD8E7B8B-EAD8-4B9F-882E-7970ABFACE34}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Transcend\SSDScopeApp'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://cdn.transcend-info.com/files/special/SSDScopeApp_Win_v4.29_setup.exe
+  InstallerSha256: 180E51416D213D481BE8FAFCE3B6D091BD3FE26B9FE813CB1C6D66BE75D86BE2
+ManifestType: installer
+ManifestVersion: 1.28.0
