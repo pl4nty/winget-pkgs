@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KurtZimmermann.SimilarImagesFinder
+PackageVersion: '2.000'
+InstallerType: exe
+InstallerSwitches:
+  Silent: /si /st /de
+  SilentWithProgress: /si /st /de
+UpgradeBehavior: install
+ReleaseDate: 2026-10-26
+Installers:
+- Architecture: x86
+  InstallerUrl: https://kurtzimmermann.com/files/SimilarImagesFinder.exe
+  InstallerSha256: 0904FCC3FEA0AE790E2B065BB75A90CB0015840742A3BEA29A27CA759A721999
+ManifestType: installer
+ManifestVersion: 1.28.0
