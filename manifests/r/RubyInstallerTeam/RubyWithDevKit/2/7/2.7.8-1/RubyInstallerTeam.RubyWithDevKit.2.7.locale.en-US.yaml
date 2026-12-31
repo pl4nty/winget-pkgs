@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RubyInstallerTeam.RubyWithDevKit.2.7
+PackageVersion: 2.7.8-1
+PackageLocale: en-US
+Publisher: RubyInstaller Team
+PublisherUrl: https://rubyinstaller.org/
+PublisherSupportUrl: https://github.com/oneclick/rubyinstaller2/issues
+PackageName: Ruby 2.7 with MSYS2
+PackageUrl: https://github.com/oneclick/rubyinstaller2
+License: BSD-3-Clause License
+LicenseUrl: https://github.com/oneclick/rubyinstaller2/blob/master/LICENSE.txt
+Copyright: Copyright (c) 2007-2022 RubyInstaller Team
+CopyrightUrl: https://github.com/oneclick/rubyinstaller2/blob/master/LICENSE.txt
+ShortDescription: MSYS2 based RubyInstaller for Windows
+Moniker: ruby2-7-devkit
+Tags:
+- programming
+- ruby
+- ruby-with-devkit
+ReleaseNotes: |-
+  Changed
+  - Update to ruby-2.7.8, see release notes.
+  - Update the SSL CA certificate list and to OpenSSL-1.1.1t.
+  - Add installer dialog to select per-user or all-users installation.
+    See out Wiki for further description of the install modes.
+  - Add installer options /ALLUSERS and /CURRENTUSER for silent install.
+    For silent install see: https://github.com/oneclick/rubyinstaller2/wiki/FAQ#user-content-silent-install
+  - Enable automatic private gem installation in user's home on a machine wide ruby setup, if the user doesn't have write access.
+  - List machine wide rubies in addition to per-user rubies at ridk use.
+  - Set proper permissions of MSYS /tmp directory, so that every user can create and use files, but not read or change files of other users.
+    This is needed for a machine wide installation.
+  - Check or add a system wide gemrc file at every rubygems load to prevent hijacking by another user.
+  - Avoid UNICODE characters in TMP env var to work around issues of gcc. #320
+ReleaseNotesUrl: https://github.com/oneclick/rubyinstaller2/releases/tag/RubyInstaller-2.7.8-1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
