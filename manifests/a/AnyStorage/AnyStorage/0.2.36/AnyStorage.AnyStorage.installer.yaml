@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AnyStorage.AnyStorage
+PackageVersion: 0.2.36
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{FFED638B-338F-44B9-9816-5FE8267C6BCA}'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: '{FFED638B-338F-44B9-9816-5FE8267C6BCA}'
+  UpgradeCode: '{AEC04F95-2D2D-529B-BC0D-44079F29CE67}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\AnyStorage'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/kilerd/anystorage-release/releases/download/v0.2.36/AnyStorage_0.2.36_x64_en-US.msi
+  InstallerSha256: 262656B306C293D5EB3C120738B864B9612894379F940A7479A8C771BB142F6A
+ManifestType: installer
+ManifestVersion: 1.28.0
