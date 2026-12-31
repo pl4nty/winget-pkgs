@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: the-sz.Redwood
+PackageVersion: '1.12'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Redwood.exe
+ReleaseDate: 2025-09-03
+Installers:
+- Architecture: x86
+  InstallerUrl: https://the-sz.com/products/redwood/history/1.12/Redwood.zip
+  InstallerSha256: DF4D5480AFBBA37932BCBCE69E329310426CE4EE8ABBFBFF1DB7CC233D0FD394
+ManifestType: installer
+ManifestVersion: 1.28.0
