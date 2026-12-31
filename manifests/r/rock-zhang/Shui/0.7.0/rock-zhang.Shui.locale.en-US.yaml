@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: rock-zhang.Shui
+PackageVersion: 0.7.0
+PackageLocale: en-US
+Publisher: Slash
+PublisherUrl: https://github.com/rock-zhang
+PublisherSupportUrl: https://github.com/rock-zhang/Shui/issues
+PrivacyUrl: https://shui-6d906.web.app/privacy-policy.html
+Author: Slash
+PackageName: Shui
+PackageUrl: https://github.com/rock-zhang/Shui
+License: Apache-2.0
+LicenseUrl: https://github.com/rock-zhang/Shui/blob/main/LICENSE
+ShortDescription: Cross-platform water reminder with full-screen alerts and app-aware pausing.
+Description: Shui is a free, open-source water reminder for Windows, macOS, Linux and Android. It shows full-screen or tray-based reminders on your own schedule, pauses itself while chosen apps (meetings, screen sharing) are in focus, keeps a drink log with trend charts, and stores all data locally with JSON backup and CSV export.
+Tags:
+- health
+- hydration
+- productivity
+- reminder
+- water
+ReleaseNotes: |-
+  Shui 0.7.0
+  A calmer, smarter reminder update across desktop and mobile, plus a set of reliability fixes.
+
+  ✨ Features
+  - Quiet hours on desktop — set a do-not-disturb window for reminders. The Today page, tray and widget show quiet status and when reminders will resume, and the setting syncs across devices.
+  - Reminder tone on desktop — choose between Standard and Office wording for reminders, matching the mobile presets.
+  - Smarter daily goal — get a daily goal suggestion based on your last 7 days (never applied automatically), and adjust the goal with a press-and-hold stepper on mobile.
+  - 7-day recap — a local, on-device weekly summary in Statistics: goal-hit days, week-over-week trend, the time of day you skip most, and one-tap suggestions for reminder interval or daily goal with undo. Nothing is uploaded.
+  - Nickname and avatar — account cards on desktop and mobile now show your profile nickname and avatar instead of your email.
+  - Faster reminder handoff (Pro sync) — quitting the desktop app (Cmd+Q / native Quit) or going offline hands reminders over to your phone immediately instead of waiting for the timeout; the takeover notification can now pause reminders.
+
+  🔧 Improvements
+  - Loading spinners on async action buttons for clearer feedback.
+  - Clearer sign-in error when your network cannot reach the sign-in service, including guidance for mainland China networks.
+  - App update flow improvements: background downloads with a restart prompt on Android, and App Store version checks on iOS.
+  - Refined Pro page and upgrade prompts with clearer purchase and restore error messages.
+  - Improved reminder save recovery, billing retry handling, and badge wall transitions.
+
+  🐛 Bug Fixes
+  - Esc no longer stops working in other apps after a reminder (Linux and Windows) — reminder windows now take keyboard focus and handle Esc locally instead of registering a global shortcut (#67, #40, #30). macOS keeps the global Esc shortcut with more reliable cleanup on every close path.
+  - Fixed the wrong reminder being cancelled when tapping a notification action.
+  - Fixed shared settings sync sometimes uploading an empty object, and added a one-time repair for settings damaged by the old sync layer.
+  - Fixed Apple Sign-In errors and sync device replacement edge cases.
+  - Fixed cross-device backup merge rejecting days without a goal.
+  - Fixed the 7-day recap dialog not closing with the Android back button.
+  - Fixed the swipe-to-undo button showing before the row is revealed.
+  - Fixed reminder handoff when the desktop app exits unexpectedly or is quit.
+  - Fixed desktop reminder window focus and multi-monitor edge cases.
+ReleaseNotesUrl: https://github.com/rock-zhang/Shui/releases/tag/v0.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
