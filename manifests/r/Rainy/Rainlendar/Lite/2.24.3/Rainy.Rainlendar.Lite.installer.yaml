@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rainy.Rainlendar.Lite
+PackageVersion: 2.24.3
+InstallerType: nullsoft
+Scope: machine
+ReleaseDate: 2026-12-17
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Rainlendar2'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.rainlendar.net/download/2.24.3/Rainlendar-Lite-2.24.3-64bit.exe
+  InstallerSha256: B81981BE844775F4935293C7D7FA06A32D708DEF4B832AB7FF5BEBB50C50BBD8
+ManifestType: installer
+ManifestVersion: 1.28.0
