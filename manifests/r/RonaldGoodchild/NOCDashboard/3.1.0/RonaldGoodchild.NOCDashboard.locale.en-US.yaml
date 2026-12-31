@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RonaldGoodchild.NOCDashboard
+PackageVersion: 3.1.0
+PackageLocale: en-US
+Publisher: Ronald Goodchild
+PublisherUrl: https://github.com/ronaldgoodchild
+PublisherSupportUrl: https://github.com/ronaldgoodchild/noc-dashboard/issues
+PrivacyUrl: https://github.com/ronaldgoodchild/noc-dashboard/blob/main/PRIVACY.md
+PackageName: NOC Dashboard
+PackageUrl: https://github.com/ronaldgoodchild/noc-dashboard
+License: MIT
+LicenseUrl: https://github.com/ronaldgoodchild/noc-dashboard/blob/main/LICENSE
+ShortDescription: 'Home-lab NOC: server monitoring with alerts'
+Description: 'Home-lab network operations center: uptime monitoring, outage alerts, history, and one-click shares, RDP and SSH'
+Tags:
+- dashboard
+- homelab
+- monitoring
+- network
+ReleaseNotes: |-
+  Contains web edition 5.22.0: logins for more people, two-step sign-in and a lock after wrong passwords.
+  - My programs: start your own tools from the 🖥️ Desktop menu. A noc_tools.json next to the EXE fills the list the first time.
+  - CPU, memory and disks of Windows PCs without an agent, for servers with an SMB or RDP connection that accept your Windows account.
+  - Copy the path of a share, and open the folder with the event log.
+  - Fixed: the Desktop button could be missing after a quick change of page.
+ReleaseNotesUrl: https://github.com/ronaldgoodchild/noc-dashboard/releases/tag/desktop-v3.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
