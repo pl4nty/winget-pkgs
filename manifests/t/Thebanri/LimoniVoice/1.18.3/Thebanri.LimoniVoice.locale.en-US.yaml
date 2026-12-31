@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Thebanri.LimoniVoice
+PackageVersion: 1.18.3
+PackageLocale: en-US
+Publisher: thebanri
+PublisherUrl: https://github.com/thebanri
+PublisherSupportUrl: https://github.com/thebanri/limoni-voice/issues
+PackageName: Limoni Voice
+PackageUrl: https://github.com/thebanri/limoni-voice
+License: AGPL-3.0
+LicenseUrl: https://github.com/thebanri/limoni-voice/blob/v1.17.10/LICENSE
+ShortDescription: Terminal-native, end-to-end encrypted P2P voice chat and screen sharing
+Tags:
+- e2ee
+- p2p
+- screen-sharing
+- terminal
+- voice-chat
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
