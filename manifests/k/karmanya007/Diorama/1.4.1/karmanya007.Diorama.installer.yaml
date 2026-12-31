@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: karmanya007.Diorama
+PackageVersion: 1.4.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Diorama
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: Diorama
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Diorama'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/karmanya007/Diorama/releases/download/v1.4.1/Diorama_1.4.1_x64-setup.exe
+  InstallerSha256: 714C150770C6880D227863C083FCF951FF887673E9CC11560D4867C7AFE16B39
+ManifestType: installer
+ManifestVersion: 1.28.0

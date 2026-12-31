@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: karmanya007.Diorama
+PackageVersion: 1.4.1
+PackageLocale: en-US
+Publisher: Diorama
+PublisherUrl: https://github.com/karmanya007/Diorama
+PublisherSupportUrl: https://github.com/karmanya007/Diorama/issues
+PrivacyUrl: https://github.com/karmanya007/Diorama/blob/main/PRIVACY.md
+PackageName: Diorama
+PackageUrl: https://github.com/karmanya007/Diorama
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/karmanya007/Diorama#license
+Copyright: Diorama contributors
+ShortDescription: Live wallpapers for Windows, including Wallpaper Engine content you already have.
+Description: |-
+  Diorama plays scene, video, web and image wallpapers behind your desktop icons, per monitor or spanning all of them.
+  It plays the Wallpaper Engine scenes, videos and web wallpapers you already have, pauses or unloads them behind games and fullscreen apps, and has no telemetry or accounts.
+  Scenes need an installed copy of Wallpaper Engine for its built-in shaders; videos, web wallpapers and images do not.
+Moniker: diorama
+Tags:
+- desktop
+- live-wallpaper
+- wallpaper
+- wallpaper-engine
+ReleaseNotes: |-
+  - Security: the JavaScript engine that runs wallpapers' scripts is updated. The one in all earlier versions has memory errors that a malicious wallpaper's script could use to run code outside the sandbox (RUSTSEC-2026-0709). serde_json and zbus are updated for their advisories too.
+  - Diorama can be translated: the window and the tray menu take their texts from one file per language (apps/diorama-ui/locales), follow the system's language, and Settings → Language chooses another once there is one. How to add a language is in apps/diorama-ui/locales/README.md. Asked for in #3.
+ReleaseNotesUrl: https://github.com/karmanya007/Diorama/releases/tag/v1.4.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
