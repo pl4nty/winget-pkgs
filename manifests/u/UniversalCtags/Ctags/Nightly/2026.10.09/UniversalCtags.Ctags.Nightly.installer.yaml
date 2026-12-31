@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: UniversalCtags.Ctags.Nightly
+PackageVersion: 2026.10.09
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ctags.exe
+  PortableCommandAlias: ctags
+- RelativeFilePath: readtags.exe
+  PortableCommandAlias: readtags
+Commands:
+- ctags
+- readtags
+ReleaseDate: 2026-10-09
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/universal-ctags/ctags-win32/releases/download/2026-10-09/p6.2.20260927.0-3-g8249436/ctags-2026-10-09_p6.2.20260927.0-3-g8249436-x86.zip
+  InstallerSha256: 215C62C49531BB3BE08D74C384A22F764AB9E5C73A6AFFD49E154E2A6EB9C33E
+- Architecture: x64
+  InstallerUrl: https://github.com/universal-ctags/ctags-win32/releases/download/2026-10-09/p6.2.20260927.0-3-g8249436/ctags-2026-10-09_p6.2.20260927.0-3-g8249436-x64.zip
+  InstallerSha256: 6A46C61E1185ABD53B7C28C91B31447F38CBAF56078A79B3473B223FA57AF55D
+ManifestType: installer
+ManifestVersion: 1.28.0
