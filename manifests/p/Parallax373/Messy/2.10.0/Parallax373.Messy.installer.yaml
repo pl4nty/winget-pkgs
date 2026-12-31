@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Parallax373.Messy
+PackageVersion: 2.10.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: Messy
+ReleaseDate: 2026-11-05
+AppsAndFeaturesEntries:
+- ProductCode: Messy
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Messy'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Parallax373/messy/releases/download/v2.10.0/Messy-Setup-2.10.0.exe
+  InstallerSha256: 67B46D95D8BBFEF12CC70D59A5E5351CCC67C3B708E7850D94243F21E85983AC
+ManifestType: installer
+ManifestVersion: 1.28.0
