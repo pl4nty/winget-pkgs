@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rambax.SimpleTransfer
+PackageVersion: 4.1.1
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 8f296dc3-4e37-59db-b7d3-915d72db3b68
+ReleaseDate: 2026-07-23
+AppsAndFeaturesEntries:
+- ProductCode: 8f296dc3-4e37-59db-b7d3-915d72db3b68
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://rambax.com/simpletransfer/desktop/SimpleTransfer%20Desktop-Windows-4.1.1.exe
+  InstallerSha256: 9F027A9EFA679BA0AE35C1E4B867A0E705B60B90CDCFF5ED3E8903FC42944D12
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\SimpleTransfer Desktop'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://rambax.com/simpletransfer/desktop/SimpleTransfer%20Desktop-Windows-4.1.1.exe
+  InstallerSha256: 9F027A9EFA679BA0AE35C1E4B867A0E705B60B90CDCFF5ED3E8903FC42944D12
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
