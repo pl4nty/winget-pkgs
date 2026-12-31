@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Adrifer.Sonarctl
+PackageVersion: 0.1.2
+InstallerType: portable
+Commands:
+- sonarctl
+ReleaseDate: 2026-08-24
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/adrifer/sonarctl/releases/download/v0.1.2/sonarctl.exe
+  InstallerSha256: 6AB6265CE8FAB1764360BC8B3E8B271C48FBBE158ADF0B3278CFA1B83EFEFB78
+ManifestType: installer
+ManifestVersion: 1.28.0
