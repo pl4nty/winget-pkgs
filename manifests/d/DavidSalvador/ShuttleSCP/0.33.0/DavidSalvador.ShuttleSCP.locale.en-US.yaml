@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DavidSalvador.ShuttleSCP
+PackageVersion: 0.33.0
+PackageLocale: en-US
+Publisher: David Salvador
+PublisherUrl: https://github.com/dsalvado
+PublisherSupportUrl: https://github.com/dsalvado/shuttlescp/issues
+PrivacyUrl: https://github.com/dsalvado/shuttlescp/blob/master/PRIVACY.md
+PackageName: ShuttleSCP
+PackageUrl: https://shuttlescp.dsalvado.ca/
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/dsalvado/shuttlescp/blob/master/LICENSE
+ShortDescription: A graphical SFTP and FTP client inspired by WinSCP.
+Description: |-
+  ShuttleSCP is a graphical SFTP and FTP/FTPS client for Linux, macOS and Windows, inspired by WinSCP.
+  Your computer's files are on the left and the server's on the right; copying between them is a drag,
+  a right-click or a key press away. It resumes interrupted transfers and can copy directly between
+  two servers.
+Moniker: shuttlescp
+Tags:
+- file-transfer
+- ftp
+- ftps
+- sftp
+- ssh
+ReleaseNotes: |-
+  Added
+  - Back, Forward, Up and Home buttons above each file pane, with the keys Alt+←, Alt+→,
+    Alt+↑ (or Backspace) and Alt+Home. Home is your home folder on this computer, or on a
+    server the folder you logged in to.
+
+  Changed
+  - The file lists' column titles are easier to read, and line up with the values under
+    them.
+  - "Hide finished files" moved into the row of transfer tabs, so the Queue no longer
+    gives it a line of its own. It is one setting for every connection.
+  - A transfer with actions waiting for it to complete shows them as a small badge, "When
+    complete: 2 actions", with the list in its tooltip, instead of a line cut short.
+  - The status bar shows the log level only once it is changed from the default, and the
+    update notice is easier to read in dark themes.
+  - The transfer menu's headings are grey and on the left, like the other menus', and the
+    View menu's theme names are on the left too.
+  - The Login dialog's tab switch looks the same in dark themes as in light ones, and the
+    site-to-site lists say where to save a site when there is none.
+  - Shorter buttons in the Quit dialog: "Delete and Quit" and "Keep and Quit".
+  Code signing policy · Privacy policy
+ReleaseNotesUrl: https://github.com/dsalvado/shuttlescp/releases/tag/v0.33.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
