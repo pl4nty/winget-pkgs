@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: kkamegawa.Relaypublisher
+PackageVersion: 1.1.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: relaypublisher.exe
+  PortableCommandAlias: relaypublisher
+ReleaseDate: 2026-11-11
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/kkamegawa/Relaypublisher/releases/download/v1.1.3/relaypublisher-1.1.3-win-x64.zip
+  InstallerSha256: 4AC0DDB896B0BBC155F0199A10A8C34734883A4B3232851BB9C6E6EAD165296E
+- Architecture: arm64
+  InstallerUrl: https://github.com/kkamegawa/Relaypublisher/releases/download/v1.1.3/relaypublisher-1.1.3-win-arm64.zip
+  InstallerSha256: D27B494D77C69A4D8EB3F62078A85DB48737020F1C2FC5916090010DF1B07CF4
+ManifestType: installer
+ManifestVersion: 1.28.0
