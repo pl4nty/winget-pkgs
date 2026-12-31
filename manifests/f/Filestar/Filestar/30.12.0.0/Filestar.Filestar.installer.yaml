@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Filestar.Filestar
+PackageVersion: 30.12.0.0
+MinimumOSVersion: 10.0.14393.0
+InstallerType: inno
+UpgradeBehavior: install
+Commands:
+- filestarcli
+FileExtensions:
+- recipe
+ProductCode: '{A7472187-20F3-43DD-B331-C52604BAB494}_is1'
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: '{A7472187-20F3-43DD-B331-C52604BAB494}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://release.filestar.com/releases/30.12.0.0/Filestar.30.12.0.0.win-x86.exe
+  InstallerSha256: A59D30807E47A8C0F5697D9134A92B4017999AF58E04A5B7417D01FD9ABE4D28
+  InstallerSwitches:
+    Custom: /CURRENTUSER /channel=winget
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Filestar'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://release.filestar.com/releases/30.12.0.0/Filestar.30.12.0.0.win-x86.exe
+  InstallerSha256: A59D30807E47A8C0F5697D9134A92B4017999AF58E04A5B7417D01FD9ABE4D28
+  InstallerSwitches:
+    Custom: /ALLUSERS /channel=winget
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Filestar'
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://release.filestar.com/releases/30.12.0.0/Filestar.30.12.0.0.win-x64.exe
+  InstallerSha256: 226577CB0EFE24B049B2DC91B910A7D68D1DD65FFB67DEFAA9859DC54642D35D
+  InstallerSwitches:
+    Custom: /CURRENTUSER /channel=winget
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Filestar'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://release.filestar.com/releases/30.12.0.0/Filestar.30.12.0.0.win-x64.exe
+  InstallerSha256: 226577CB0EFE24B049B2DC91B910A7D68D1DD65FFB67DEFAA9859DC54642D35D
+  InstallerSwitches:
+    Custom: /ALLUSERS /channel=winget
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Filestar'
+ManifestType: installer
+ManifestVersion: 1.28.0
