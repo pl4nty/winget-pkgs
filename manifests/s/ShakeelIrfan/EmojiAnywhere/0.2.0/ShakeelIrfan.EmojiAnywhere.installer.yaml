@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ShakeelIrfan.EmojiAnywhere
+PackageVersion: 0.2.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6F1C9E2A-4B7D-4E8A-9C3F-EA0E1D2B7A55}_is1'
+ReleaseDate: 2026-11-17
+AppsAndFeaturesEntries:
+- ProductCode: '{6F1C9E2A-4B7D-4E8A-9C3F-EA0E1D2B7A55}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Emoji Anywhere'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ShakeelIrfan/emoji-anywhere/releases/download/v0.2.0/EmojiAnywhere-Setup.exe
+  InstallerSha256: 72E67F71D966211313A7AD622A6BE580E89DD87E0E3A024F1A3A381CC007EE8C
+ManifestType: installer
+ManifestVersion: 1.28.0

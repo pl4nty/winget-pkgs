@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ShakeelIrfan.EmojiAnywhere
+PackageVersion: 0.2.0
+PackageLocale: en-US
+Publisher: Shakeel Irfan
+PublisherUrl: https://github.com/ShakeelIrfan
+PublisherSupportUrl: https://github.com/ShakeelIrfan/emoji-anywhere/issues
+PrivacyUrl: https://emoji-anywhere.vercel.app/privacy
+Author: Shakeel Irfan
+PackageName: Emoji Anywhere
+PackageUrl: https://emoji-anywhere.vercel.app/
+License: MIT
+LicenseUrl: https://github.com/ShakeelIrfan/emoji-anywhere/blob/main/LICENSE
+ShortDescription: 'Discord style emoji autocomplete for Windows. Type :fire: and get 🔥.'
+Description: |-
+  Type a colon and a few letters in the apps you type in, and a small popup shows matching emoji at your text cursor.
+  Pick with the arrow keys and Enter, or type a full code like :fire: and it converts instantly.
+  Uses the shortcodes from Discord, Slack and GitHub, skips password fields, and never connects to the internet.
+Moniker: emoji-anywhere
+Tags:
+- autocomplete
+- discord
+- emoji
+- keyboard
+- productivity
+- shortcodes
+- tray
+ReleaseNotes: |-
+  Snippets: stop retyping the same text
+  Save text once, then type a short code anywhere to insert it. ;ty becomes "Thank you so much!", ;time types the time, ;today types the date. Open the tray panel and click Edit snippets to add your own.
+  - Search popup. Type ; and a letter or two to see your snippets, then pick one with the arrow keys and Enter.
+  - Fills things in for you: {date}, {time}, {clipboard}, and {cursor} for where the cursor ends up.
+  - Fill in forms. Hi {input:Name} asks for the name first, then types the whole thing. {choice:Size|S,M,L} gives you a short list to pick from.
+  - Formatting. Bold, italic, underline, links and lists keep their formatting in Gmail, Outlook and Word.
+  - Folders you can turn on and off, snippets that only work in certain apps, and snippets inside snippets.
+  - Sync between your PCs through a folder you already sync (OneDrive, Dropbox or Google Drive). No account, nothing is sent to us.
+  - Import from espanso and Beeftext, and export to a file.
+  Snippets work in Discord and Slack too, never in password fields, and never inside Emoji Anywhere's own windows. Still no internet access at all.
+
+  Also new
+  - Ignored sites (from 0.1.2): skip windows whose title contains a word like Jira, without turning off the whole browser. Thanks @stoilms for the idea (#5).
+  - Stays quiet in more apps that have their own emoji popup: Teams, the Claude desktop app, and the web versions of Teams, Slack, Discord and Jira.
+
+  Which download?
+  - EmojiAnywhere-Setup.exe: installs for your user and starts with Windows. Recommended.
+  - EmojiAnywhere.exe: needs the .NET 8 Desktop Runtime.
+  - EmojiAnywhere-standalone.exe: runs with nothing else installed.
+  - Microsoft Store: the update is on its way through Store review.
+  Downloads aren't code signed yet, so Windows may show "Windows protected your PC". Click More info, then Run anyway. Every file is built by GitHub Actions from this code; check with gh attestation verify.
+ReleaseNotesUrl: https://github.com/ShakeelIrfan/emoji-anywhere/releases/tag/v0.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
