@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tingtmu.MeowTab
+PackageVersion: 0.4.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: meowtab\meowtab-classic.exe
+  PortableCommandAlias: meowtab-classic
+- RelativeFilePath: meowtab\meowtab.exe
+  PortableCommandAlias: meowtab
+ReleaseDate: 2026-10-27
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/tingtmu/meowtab/releases/download/v0.4.0/meowtab.zip
+  InstallerSha256: D74542CEB9D430D3D1E2AA459623A41B43035DEA2DBD4E5378D7D2573E5C7D8D
+ManifestType: installer
+ManifestVersion: 1.28.0
