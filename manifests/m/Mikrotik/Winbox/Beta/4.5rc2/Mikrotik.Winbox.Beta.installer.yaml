@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mikrotik.Winbox.Beta
+PackageVersion: 4.5rc2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: WinBox.exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ReleaseDate: 2026-10-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.mikrotik.com/routeros/winbox/4.5rc2/WinBox_Windows.zip
+  InstallerSha256: 86D9495EEF2045EAFE8017BC3098C75E5F12F798898EA870397FB750DB1AB62C
+- Architecture: arm64
+  InstallerUrl: https://download.mikrotik.com/routeros/winbox/4.5rc2/WinBox_Windows_arm64.zip
+  InstallerSha256: 67FFAA492731D5EFDCC9149CC9B2B6C9A3B44830FC1820A6F9F60481D7C9B764
+ManifestType: installer
+ManifestVersion: 1.28.0
