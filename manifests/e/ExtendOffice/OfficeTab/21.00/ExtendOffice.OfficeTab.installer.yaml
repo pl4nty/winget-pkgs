@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ExtendOffice.OfficeTab
+PackageVersion: '21.00'
+MinimumOSVersion: 10.0.0.0
+InstallerType: msi
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- oob
+ProductCode: '{9397E55B-8820-4BF1-858C-ABCE312EE88A}'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- DisplayVersion: 21.00.001
+  ProductCode: '{9397E55B-8820-4BF1-858C-ABCE312EE88A}'
+  UpgradeCode: '{F8F2C159-BC15-437E-968B-7EC49FC493BB}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\ExtendOffice\Office Tab'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.extendoffice.com/downloads/SetupOfficeTab.msi
+  InstallerSha256: 9AB2DEED43793CC128EC7DC7C8B3A678994F401C89D0C2484EAFA044C4900AAC
+ManifestType: installer
+ManifestVersion: 1.28.0
