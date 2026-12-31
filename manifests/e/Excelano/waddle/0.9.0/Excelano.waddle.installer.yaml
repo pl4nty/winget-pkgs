@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Excelano.waddle
+PackageVersion: 0.9.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: waddle.exe
+  PortableCommandAlias: waddle
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/excelano/waddle/releases/download/v0.9.0/waddle-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 31DD70F7650802DA630CF3C37F083526DD77EB7C6CCAFC00E85B83BCCCB82CBD
+ManifestType: installer
+ManifestVersion: 1.28.0
