@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NumericPath.VectorStyler
+PackageVersion: 1.4.003
+InstallerType: msi
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- AI
+- BMP
+- EPS
+- GIF
+- HDR
+- JPEG
+- PCX
+- PDF
+- PNG
+- PSD
+- RTF
+- SVG
+- TGA
+- TIFF
+- TXT
+- VSTYLER
+ProductCode: '{A44755CC-30B1-4771-B78E-BAC15AE96717}'
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- ProductCode: '{A44755CC-30B1-4771-B78E-BAC15AE96717}'
+  UpgradeCode: '{020F7BA2-45BE-4215-B442-C4046EFD82A2}'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://www.vectorstyler.com/release/release1_4_003/vectorstyler.msi
+  InstallerSha256: 19AE1E2FB2E67E842580DD5896D23C2728E4DBFA0813BBE4CA80DA0C31B6A049
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://www.vectorstyler.com/release/release1_4_003/vectorstyler.msi
+  InstallerSha256: 19AE1E2FB2E67E842580DD5896D23C2728E4DBFA0813BBE4CA80DA0C31B6A049
+ManifestType: installer
+ManifestVersion: 1.28.0
