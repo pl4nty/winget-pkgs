@@ -1,0 +1,72 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevProxy.DevProxy.Beta
+PackageVersion: 4.2.0-beta.4
+PackageLocale: en-US
+Publisher: .NET Foundation
+PublisherUrl: https://github.com/dotnet
+PublisherSupportUrl: https://github.com/dotnet/dev-proxy/issues
+PackageName: Dev Proxy Beta
+PackageUrl: https://github.com/dotnet/dev-proxy
+License: MIT License
+LicenseUrl: https://github.com/dotnet/dev-proxy/blob/HEAD/LICENSE
+ShortDescription: Dev Proxy Beta is a preview build of the command line tool for simulating APIs for testing apps
+Tags:
+- api-mocking
+- api-testing
+- chaos-engineering
+- dev-proxy
+- developer-tools
+- fault-injection
+- http
+- llm
+- mcp
+- microsoft-365
+- microsoft-graph
+- mock-server
+- openapi
+- proxy
+- resilience
+- rest
+ReleaseNotes: |-
+  What's Changed
+  - Validate symbolic links inside configured spec folders by @waldekmastykarz in #2285
+  - Add Markdown reports to Microsoft Graph and Microsoft 365 presets by @waldekmastykarz in #2286
+  - Emit recording indicator as JSONL log record in JSON output by @waldekmastykarz in #2287
+  - Hot reload config files saved by temp-file rename by @waldekmastykarz in #2291
+  - Validate more first-party plugin orders by @waldekmastykarz in #2292
+  - Keep reports of each instance of a reporting plugin. Closes #2249 by @waldekmastykarz in #2293
+  - Check retries of requests throttled inside Microsoft Graph $batch responses by @waldekmastykarz in #2294
+  - Test devproxy run with real clients and name no-traffic causes by @waldekmastykarz in #2302
+  - Fix CORS on synthesized responses by @waldekmastykarz in #2305
+  - Initialize plugins only for commands that run them by @waldekmastykarz in #2300
+  - Make defaulted plugin file settings optional in versioned schemas by @waldekmastykarz in #2306
+  - Keep ephemeral ports stable across hot reloads by @waldekmastykarz in #2288
+  - Warn when a reporting plugin's report won't be written by @waldekmastykarz in #2299
+  - Let request logs carry structured data and derive the run summary from them by @waldekmastykarz in #2301
+  - Run integration tests through Dev Proxy in one CI step by @waldekmastykarz in #2298
+  - Preserve recording and Retry-After state on config reload by @waldekmastykarz in #2296
+  - Add plugin capability interfaces and typed shared services by @waldekmastykarz in #2303
+  - Trigger the agent skill on "can't reach the API" situations by @waldekmastykarz in #2297
+  - Disable hot reload in run recorder wiring tests by @waldekmastykarz in #2314
+  - Make schema loader ordering test deterministic by @waldekmastykarz in #2313
+  - Explain common proxy connection failures by @waldekmastykarz in #2289
+  - Fix the flaky Python WebSocket smoke test on Linux by @waldekmastykarz in #2316
+  - devproxy run: set GIT_SSL_CAINFO, AWS_CA_BUNDLE and JAVA_TOOL_OPTIONS for the command by @waldekmastykarz in #2295
+  - Register Retry-After periods before sending the 429 by @waldekmastykarz in #2310
+  - Chain Dev Proxy outbound traffic through environment proxies by @waldekmastykarz in #2290
+  - Trim unrelated Graph batch tests from #2250 by @waldekmastykarz in #2317
+  - Trim certificate path advice from #2277 by @waldekmastykarz in #2318
+  - Keep PRs within the scope of their original issue by @waldekmastykarz in #2319
+  - Document enabled-by-default plugins in historical schemas by @waldekmastykarz in #2320
+  - Let plugins take their config inline and make pluginPath optional by @waldekmastykarz in #2304
+  - Prefer earlier mappings in YAML merge sequences by @waldekmastykarz in #2322
+  - Download schemas only from trusted URLs by @waldekmastykarz in #2323
+  - Test devproxy run on macOS and Windows without trust store or system proxy changes by @waldekmastykarz in #2325
+  - Grant devproxy-beta access to Abstractions internals by @waldekmastykarz in #2327
+  👉 Get started
+  👇 Download
+ReleaseNotesUrl: https://github.com/dotnet/dev-proxy/releases/tag/v4.2.0-beta.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
