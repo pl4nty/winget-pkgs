@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KurtZimmermann.HDCleaner
+PackageVersion: '2.096'
+InstallerType: exe
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: /si /st /de
+  SilentWithProgress: /si /st /de
+UpgradeBehavior: install
+ReleaseDate: 2026-10-12
+Installers:
+- Architecture: x86
+  InstallerUrl: https://kurtzimmermann.com/files/HDCleaner.exe
+  InstallerSha256: D9134B4BAE452EFABF68369A7194068AF09B55D6D545CB3948276DD5EFE8ECBF
+ManifestType: installer
+ManifestVersion: 1.28.0
