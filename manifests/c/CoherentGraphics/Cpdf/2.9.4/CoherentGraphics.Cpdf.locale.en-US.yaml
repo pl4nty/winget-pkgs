@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CoherentGraphics.Cpdf
+PackageVersion: 2.9.4
+PackageLocale: en-US
+Publisher: Coherent Graphics
+PublisherUrl: https://github.com/coherentgraphics
+PublisherSupportUrl: https://github.com/coherentgraphics/cpdf-binaries/issues
+PackageName: Cpdf
+PackageUrl: https://github.com/coherentgraphics/cpdf-binaries
+License: AGPL-3.0 License
+LicenseUrl: https://github.com/coherentgraphics/cpdf-binaries/blob/HEAD/LICENSE.md
+ShortDescription: PDF Command Line Tools
+Tags:
+- accessibility
+- cli
+- command-line-tool
+- linux
+- macos
+- pdf
+- pdf-merger
+- pdf-splitter
+- pdf-ua
+- windows
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
