@@ -1,0 +1,14 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JulienMoreau-Mathis.BabylonJSEditor
+PackageVersion: 5.5.3
+PackageLocale: en-US
+Publisher: Julien Moreau-Mathis
+PackageName: BabylonJS Editor
+License: Apache 2.0
+Copyright: Copyright © 2024 Julien Moreau-Mathis
+ShortDescription: Babylon.js Editor is a Web Application helping artists to work with Babylon.js
+ReleaseNotesUrl: https://github.com/BabylonJS/Editor/releases/tag/v5.5.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
