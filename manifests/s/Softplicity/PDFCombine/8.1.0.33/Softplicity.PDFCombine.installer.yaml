@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Dec/18
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.PDFCombine
-PackageVersion: 8.1.0.30
+PackageVersion: 8.1.0.33
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -13,13 +13,13 @@ UpgradeBehavior: install
 FileExtensions:
 - PDF
 ProductCode: PDF Combine_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-25
 AppsAndFeaturesEntries:
 - ProductCode: PDF Combine_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://www.coolutils.com/Downloads/PDFCombine.exe
-  InstallerSha256: 7D575CEC178C9B8915184948294DDBBD0ED1ABC5EB251086B00F1E93EAC1900E
+  InstallerSha256: C0002BB8E68A4FA89C0FE01875FAFF4BA799E78AB0C84BB49221FACF98C2747F
 ManifestType: installer
 ManifestVersion: 1.28.0
