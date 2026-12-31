@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: jamesbowden.qws
+PackageVersion: '1.57'
+PackageLocale: en-US
+Publisher: James Bowden
+PackageName: QWS Quick Windows Sequencer
+PackageUrl: http://www.andrelouis.com/qws/index.htm
+License: copyright (c) James Bowden
+ShortDescription: An accessible midi sequencer for windows.
+Tags:
+- accessibility
+- midi
+- music
+- sequencer
+ReleaseNotesUrl: http://www.andrelouis.com/qws/dlmain.htm
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
