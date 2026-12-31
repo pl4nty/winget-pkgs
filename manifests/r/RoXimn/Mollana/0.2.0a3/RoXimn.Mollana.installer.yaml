@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RoXimn.Mollana
+PackageVersion: 0.2.0a3
+InstallerType: inno
+InstallerSwitches:
+  Silent: /VERYSILENT /CURRENTUSER
+  SilentWithProgress: /SILENT /CURRENTUSER
+UpgradeBehavior: install
+ProductCode: '{1a0a9f40-4a60-5cdf-8866-e3aa024860a6}_is1'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: '{1a0a9f40-4a60-5cdf-8866-e3aa024860a6}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Mollana'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/roximn148/mollana/releases/download/v0.2.0a3/Mollana-0.2.0a3-win64-setup.exe
+  InstallerSha256: CD42B32AF673E4C7F3C2A3E1C37F2ABB4C494C73C9BAB22115D90255257BEB60
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/roximn148/mollana/releases/download/v0.2.0a3/Mollana-0.2.0a3-win64-setup.exe
+  InstallerSha256: CD42B32AF673E4C7F3C2A3E1C37F2ABB4C494C73C9BAB22115D90255257BEB60
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
