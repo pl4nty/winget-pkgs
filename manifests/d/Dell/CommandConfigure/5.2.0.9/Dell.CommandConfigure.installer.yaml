@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Dell.CommandConfigure
+PackageVersion: 5.2.0.9
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /s
+  SilentWithProgress: /s
+UpgradeBehavior: install
+ProductCode: '{DF3680A9-B4C6-48D1-ACEF-0FF004446314}'
+ReleaseDate: 2026-04-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.dell.com/FOLDER12902766M/2/Dell-Command-Configure-Application_MD8CJ_WIN64_5.2.0.9_A00_01.EXE
+  InstallerSha256: 75B4C3187329408571E85D2CA3D56B776C186EF5AE42258336A0DBB097501CB9
+ManifestType: installer
+ManifestVersion: 1.28.0
