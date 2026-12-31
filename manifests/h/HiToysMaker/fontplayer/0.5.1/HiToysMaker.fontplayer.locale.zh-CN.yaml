@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HiToysMaker.fontplayer
+PackageVersion: 0.5.1
+PackageLocale: zh-CN
+Publisher: HiToysMaker
+PublisherUrl: https://github.com/HiToysMaker
+PublisherSupportUrl: https://github.com/HiToysMaker/fontplayer/issues
+Author: HiToysMaker
+PackageName: 字玩
+PackageUrl: https://www.font-player.com/
+License: MIT
+LicenseUrl: https://github.com/HiToysMaker/fontplayer/blob/HEAD/License
+Copyright: 版权所有 (c) 2024 字玩
+ShortDescription: 一款开源的字体设计工具。
+Description: 一款用于生成个人字库（或图标字库）的开源创意工具。使用字玩，用户可以通过钢笔工具等图形编辑工具绘制字形，然后导出OTF字体文件。同时，字玩支持从图片中导入字形，也支持自定义字形组件功能，并提供了可编程脚本模块。字玩内嵌了一款用于测试的参数化字体模板，导入该模板，可以尝试体验字玩的参数化设计功能。字玩希望通过探索更多的创意，帮助字体（或图标）设计师或爱好者，简化设计流程，提高设计效率，为字体设计领域添砖加瓦。
+Moniker: FontPlayer
+Tags:
+- OTF
+- element-ui
+- 图形
+- 字体
+- 字体文件
+- 字体设计
+- 字玩
+- 工具
+- 开源
+- 文字
+- 设计
+ReleaseNotes: |-
+  v0.5.1更新说明：
+  1. 新增平滑连接工具
+  2. 新增多个起笔、运笔、收笔部件
+  3. bug修复与体验优化
+  下载提示：
+  Windows系统下载文件: fontplayer_0.5.1_x64-setup.exe
+  macOS Intel芯片下载文件：fontplayer_0.5.1_x64.dmg
+  macOS Apple芯片下载文件：fontplayer_0.5.1_aarch64.dmg
+  仅需下载对应操作系统的安装文件即可，不用全部下载。
+  Windows系统安装后第一次打开，点击展开详情查看证书信息，继续点击仍要打开，即可使用。
+ReleaseNotesUrl: https://github.com/HiToysMaker/fontplayer/releases/tag/v0.5.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
