@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Devolutions.PowerShell
+PackageVersion: 7.7.1.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-08
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Devolutions'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Devolutions/pwsh-distro/releases/download/v7.7.1.0/Devolutions.PowerShell-7.7.1.0-win-x64.msi
+  InstallerSha256: 944B49382E47C4A1783E345DEA9F35BAB36EEFE752E7112642127EAA64C780C6
+  ProductCode: '{7270D501-FD92-43F8-B2F2-C97871C50F33}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Devolutions PowerShell 7-x64
+    ProductCode: '{7270D501-FD92-43F8-B2F2-C97871C50F33}'
+    UpgradeCode: '{D26B2030-FE59-4BBE-9CFC-8A5F5F934B38}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/Devolutions/pwsh-distro/releases/download/v7.7.1.0/Devolutions.PowerShell-7.7.1.0-win-arm64.msi
+  InstallerSha256: 5735F3189C513D6975D3DD8AA48B817C6EBBCEF50AB8DD7F81301609016AC549
+  ProductCode: '{D1395F6D-554E-4845-AB52-453507D3A2A2}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Devolutions PowerShell 7-arm64
+    ProductCode: '{D1395F6D-554E-4845-AB52-453507D3A2A2}'
+    UpgradeCode: '{CEA78373-E1E6-425C-B8D9-CD7E18F6821E}'
+ManifestType: installer
+ManifestVersion: 1.28.0
