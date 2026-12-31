@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatPostgreSQL
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat 18 for PostgreSQL_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat 18 for PostgreSQL_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat 17 for PostgreSQL'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_de_x64.exe
+  InstallerSha256: 1DD255AF8E543CB44D8222761A35DBA80DCE6C1EC5788FF0FCB630BB43642C7E
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_de_x64.exe
+  InstallerSha256: 1DD255AF8E543CB44D8222761A35DBA80DCE6C1EC5788FF0FCB630BB43642C7E
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_en_x64.exe
+  InstallerSha256: DD2C2D614E7B4E0051C2B48D20C39CE06A05BDC31FF81AFE2219B0ADAD65EA30
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_en_x64.exe
+  InstallerSha256: DD2C2D614E7B4E0051C2B48D20C39CE06A05BDC31FF81AFE2219B0ADAD65EA30
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_es_x64.exe
+  InstallerSha256: 7D13B88F71C328AE0CB8B9C657541753FFFC04849D267BB0E86EF9341FBD3524
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_es_x64.exe
+  InstallerSha256: 7D13B88F71C328AE0CB8B9C657541753FFFC04849D267BB0E86EF9341FBD3524
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_fr_x64.exe
+  InstallerSha256: 8DBE76FB13F8FB71F03FF4342ABEEF28187F3EF4CF81344D6245C87AC5958065
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_fr_x64.exe
+  InstallerSha256: 8DBE76FB13F8FB71F03FF4342ABEEF28187F3EF4CF81344D6245C87AC5958065
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_id_x64.exe
+  InstallerSha256: B1C585416D965257FB4002CD4C5A4806BE776A7F64718CCC98090074BA5DE5D4
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_id_x64.exe
+  InstallerSha256: B1C585416D965257FB4002CD4C5A4806BE776A7F64718CCC98090074BA5DE5D4
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_jp_x64.exe
+  InstallerSha256: 96BA5BE3313DBA4972AE40D36ED77A857F2957B27D05AB5123B80CABF8D974B8
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_jp_x64.exe
+  InstallerSha256: 96BA5BE3313DBA4972AE40D36ED77A857F2957B27D05AB5123B80CABF8D974B8
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_kr_x64.exe
+  InstallerSha256: 65DAB090482D2CC7E8D72F470862BD958422BF8C08344C3B684C15F49C68BF04
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_kr_x64.exe
+  InstallerSha256: 65DAB090482D2CC7E8D72F470862BD958422BF8C08344C3B684C15F49C68BF04
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_pl_x64.exe
+  InstallerSha256: 083032B28BEA2B5C70540452BBE68657F7CDD10EC73D54FA945E1D521D46D0F1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_pl_x64.exe
+  InstallerSha256: 083032B28BEA2B5C70540452BBE68657F7CDD10EC73D54FA945E1D521D46D0F1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_ru_x64.exe
+  InstallerSha256: EC7389D76E8EA7C7BDF2CA62BB1C96566D0D94D5012716429B441366B80E0EFA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_ru_x64.exe
+  InstallerSha256: EC7389D76E8EA7C7BDF2CA62BB1C96566D0D94D5012716429B441366B80E0EFA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_th_x64.exe
+  InstallerSha256: E51CDCD828B10CC0C9ECA70CF5EF79C0FB252736503BE0BDADF3A48A4460E02B
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_th_x64.exe
+  InstallerSha256: E51CDCD828B10CC0C9ECA70CF5EF79C0FB252736503BE0BDADF3A48A4460E02B
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_cs_x64.exe
+  InstallerSha256: 94D230536C7A1222C6B8C97558BAD0512685E03CE66FDBD3CC577003125AE0B4
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_cs_x64.exe
+  InstallerSha256: 94D230536C7A1222C6B8C97558BAD0512685E03CE66FDBD3CC577003125AE0B4
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_ct_x64.exe
+  InstallerSha256: 63BF178312FD47F9EB80EDEB95972C02BC9A2754CAF2A71A515A05F4A13DC60A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_pgsql_ct_x64.exe
+  InstallerSha256: 63BF178312FD47F9EB80EDEB95972C02BC9A2754CAF2A71A515A05F4A13DC60A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
