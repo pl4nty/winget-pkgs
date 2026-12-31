@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SBDevelopment.Medley
+PackageVersion: 0.8.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Medley
+ReleaseDate: 2026-12-13
+AppsAndFeaturesEntries:
+- Publisher: sbdevelopment
+  ProductCode: Medley
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Medley'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://git.sbdevelopment.tech/SBDeveloper/medley/releases/download/v0.8.0/medley_0.8.0_windows_x86_64-setup.exe
+  InstallerSha256: D24D5D8A4B749658EA55F0396AAA0BB99E2AB3014D1574B2DB0F41519153A34F
+ManifestType: installer
+ManifestVersion: 1.28.0
