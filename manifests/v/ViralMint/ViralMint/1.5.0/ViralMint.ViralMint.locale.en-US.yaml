@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ViralMint.ViralMint
+PackageVersion: 1.5.0
+PackageLocale: en-US
+Publisher: openclaw-easy
+PublisherUrl: https://github.com/openclaw-easy
+PublisherSupportUrl: https://github.com/openclaw-easy/ViralMint/issues
+PrivacyUrl: https://viralmint.net/privacy/
+Author: ViralMint
+PackageName: ViralMint
+PackageUrl: https://github.com/openclaw-easy/ViralMint
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/openclaw-easy/ViralMint/blob/main/LICENSE
+Copyright: Copyright (c) 2026 ViralMint
+ShortDescription: Open-source video pipeline (clipper, AI video & more) for content creators.
+Description: |-
+  ViralMint is an open-source desktop video pipeline. It runs a local server with its interface in your browser and covers the path from idea to finished video: trend scouting on YouTube, TikTok and Douyin with outlier scores, video downloads, local Whisper transcription, AI clip extraction from long videos, script-to-video with stock footage, voiceover and word-by-word captions, AI video and image generation, motion graphics, and single-purpose editing tools that mostly run locally on FFmpeg.
+  Bring your own AI key (Anthropic, OpenAI, OpenRouter) or point it at any OpenAI-compatible server such as Ollama or LM Studio. Finished videos are saved locally; nothing is uploaded automatically.
+Moniker: viralmint
+Tags:
+- ai-video
+- captions
+- clipper
+- content-creation
+- ffmpeg
+- short-form-video
+- video-downloader
+- video-editing
+- whisper
+- youtube
+ReleaseNotes: |-
+  Make a video from your own recording, current AI models, and more than forty fixes. Full detail in CHANGELOG.md.
+  ✨ New
+  - My audio. Drop a voice memo, a voiceover or a podcast cut (3 seconds to 8 minutes) into Video Studio. ViralMint listens to it on your computer and opens a project with one scene per sentence, each spoken in your own recording, with footage planned for you.
+  - Smart Video is now Video Studio, the name it has on viralmint.net. Only the name changed: your projects and the MCP tool generate_smart_video are where they were.
+  - Clip Studio is now Clipper, and Library sits just above Tools, as on viralmint.net.
+  - Current AI models from Anthropic, OpenAI and Google in Settings, with new defaults. A model you saved earlier stays selected. (#66)
+
+  🐛 Fixed
+  - Motion Graphics installs on a computer without Node.js, and on a slow connection. Until now the install failed for anyone without their own Node.js. Windows no longer opens empty console windows. (#54)
+  - Downloads: Bilibili works, Shorts and TikToks come down at full size, and a download carries only its own site's sign-in. Your browser cookies are now kept encrypted instead of in a plain text file.
+  - Clipper: clips start and end on whole sentences, the AI no longer cuts the same moment twice, and "Remove silence & fillers" works in any language.
+  - Captions and transcripts: numbers stay whole, Chinese stays in Simplified characters, and a video with no speech no longer stalls the queue.
+  - Video Studio: photo scenes render several times faster, prices and links stay in one scene, and a crash or a late cancel no longer loses your work.
+  - Scout shows its best results first, and says so when a platform or a trend check failed.
+  Your projects and settings are carried over from earlier versions.
+
+  📦 Install
+  Download the installer for your platform below (macOS Apple Silicon and Intel, Windows, Linux), or run from source (python run.py). The installers are not signed: on macOS, right-click the app and choose Open the first time; on Windows, choose More info → Run anyway. Bring your own key (Anthropic, OpenAI, OpenRouter) or your own OpenAI-compatible server. No telemetry; keys go straight from your machine to the provider.
+  5,073 tests passed on this version.
+ReleaseNotesUrl: https://github.com/openclaw-easy/ViralMint/releases/tag/v1.5.0
+Documentations:
+- DocumentLabel: Website
+  DocumentUrl: https://viralmint.net/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
