@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DeskSoft.EarthView
+PackageVersion: 7.20.4
+InstallerType: exe
+InstallerSwitches:
+  Silent: -silent
+  SilentWithProgress: -silent
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.desksoft.com/Download/EVSetup.exe
+  InstallerSha256: 4BB642D5A4A3192977FDA5ED9DEE08B07CA7F429406CA87075A365CDC95A1A6F
+ManifestType: installer
+ManifestVersion: 1.28.0
