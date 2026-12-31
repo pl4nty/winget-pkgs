@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AvaCC.AvaDesktop
+PackageVersion: 4.6.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: AvaCC
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- DisplayName: AvaCC
+  Publisher: ava
+  ProductCode: AvaCC
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\AvaCC'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://ava-tauri-prod.s3.amazonaws.com/app-v4.6.0/AvaCC_4.6.0_x64-setup.exe
+  InstallerSha256: 26A12A7477DD6EFD091A0691326014F70AF6B7698F77D7CF9883B530D7DE4CA1
+ManifestType: installer
+ManifestVersion: 1.28.0
