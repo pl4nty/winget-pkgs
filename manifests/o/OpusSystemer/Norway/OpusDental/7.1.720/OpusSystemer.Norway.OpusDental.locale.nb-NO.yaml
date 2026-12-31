@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OpusSystemer.Norway.OpusDental
+PackageVersion: 7.1.720
+PackageLocale: nb-NO
+Publisher: Opus Systemer AS
+PackageName: Opus Dental (Norge)
+PackageUrl: https://www.opusdental.com/no/nedlastinger
+License: Proprietær (Krever betalt konto)
+ShortDescription: I over 30 år har vi i Opus Systemer utviklet Opus i samarbeid med tannleger og klinikker. Resultatet er et journalsystem som gir deg oversikt, fleksibilitet og faglig presisjon - med drift og økonomi samlet på ett sted.
+Tags:
+- medisinske-journaler
+- medisinskejournaler
+- opus-dental
+- pasientjournaler
+- tannhelsebransjen
+- tannklinikker
+- tannlegeklinikker
+- tannleger
+- tannrekker
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
