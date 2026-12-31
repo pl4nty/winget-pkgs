@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: hazeliscoding.XIVVault
+PackageVersion: 1.0.1
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: XivVault
+ReleaseDate: 2026-10-22
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- ProductCode: XivVault
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\XivVault'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/hazeliscoding/xiv-vault/releases/download/v1.0.1/xiv-vault-setup-win-x64.exe
+  InstallerSha256: FFAB5F29D85BE3289344783250791AB20D3891AD8C0FD57DC85D61200B316482
+ManifestType: installer
+ManifestVersion: 1.28.0
