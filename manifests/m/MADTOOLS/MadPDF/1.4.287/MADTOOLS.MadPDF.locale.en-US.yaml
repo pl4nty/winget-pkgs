@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MADTOOLS.MadPDF
+PackageVersion: 1.4.287
+PackageLocale: en-US
+Publisher: MADTOOLS
+PublisherUrl: https://getmadtools.com/
+PublisherSupportUrl: https://getmadtools.com/madpdf/#faq
+PrivacyUrl: https://getmadtools.com/privacy.html#madpdf
+PackageName: MadPDF
+PackageUrl: https://getmadtools.com/madpdf/
+License: Freeware
+LicenseUrl: https://getmadtools.com/madpdf/eula.html
+Copyright: Copyright (c) 2026 MadTools
+ShortDescription: Offline PDF editor for Windows in English and Arabic. Edit, sign, convert, OCR and protect PDFs without uploading them.
+Description: |-
+  MadPDF is a PDF editor that runs entirely on your Windows PC. Files are never uploaded and no account is needed.
+  Edit text and images, add comments and markup, fill and sign forms, combine, split, rotate and reorder pages, create PDFs from Office files and images, and export back to Word, Excel or PowerPoint.
+  OCR recognises English and Arabic text in scans and photos. The interface is available in English and Arabic, with full right-to-left layout and correct Arabic shaping.
+  It also protects and redacts documents, adds digital signatures with timestamps and long-term validation, checks and converts to PDF/A and PDF/X, and offers print tools such as Output Preview, separations and overprint simulation.
+  Creating PDFs from Office files needs the free LibreOffice on the same PC.
+Moniker: madpdf
+Tags:
+- arabic
+- merge-pdf
+- ocr
+- offline
+- pdf
+- pdf-editor
+- pdf-reader
+- pdf-to-word
+- pdfa
+- redaction
+- sign-pdf
+- split-pdf
+ReleaseNotes: |-
+  MadPDF 1.4.287 — Page flow on pages with pictures
+  - A paragraph that grows now moves the text below it on to a new page on pages with pictures too, as a word processor does: only the lines that no longer fit go to the new page, and pictures and gradients move whole.
+  - Art at the foot of a page (a skyline, a photo behind text) stays in place while the text flows on, and the new page keeps the page's background colour.
+  - Pages whose only form fields are buttons (next/back links) now flow like other pages.
+  - Text that the PDF drew as one block across a growing paragraph is split where needed, so the text under it moves correctly.
+  - Fixed: the text below a paragraph could jump down although the paragraph did not grow; side columns next to a one-line paragraph no longer break mid-paragraph; moving a gradient no longer writes a damaged command into the file.
+ReleaseNotesUrl: https://github.com/mahadyusufitfort-hue/madpdf-releases/releases/tag/v1.4.287
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

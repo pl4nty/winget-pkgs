@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MADTOOLS.MadPDF
+PackageVersion: 1.4.287
+InstallerType: wix
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6C18A7C9-9F88-4A42-93BF-898F47CE25E9}'
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- Publisher: MadPDF
+  ProductCode: '{6C18A7C9-9F88-4A42-93BF-898F47CE25E9}'
+  UpgradeCode: '{B4D44212-92A7-4452-ACD8-479793A02519}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\MadPDF\MadPDF'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mahadyusufitfort-hue/madpdf-releases/releases/download/v1.4.287/MadPDF-1.4.287-x64.msi
+  InstallerSha256: D2DBF51ACFE8B3495865A047ECAB586FB2033F388FDD504D6B927D3BBB86D04B
+ManifestType: installer
+ManifestVersion: 1.28.0
