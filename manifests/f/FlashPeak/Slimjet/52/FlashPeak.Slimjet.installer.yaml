@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FlashPeak.Slimjet
+PackageVersion: '52'
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Slimjet
+ReleaseDate: 2026-12-31
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.slimjetbrowser.com/release/sjtsetup_x86.exe
+  InstallerSha256: B5639EEB4C8FBC725CEBC5CD31337D2C3BF78BC211AB4D33543CD179235185B1
+  AppsAndFeaturesEntries:
+  - DisplayName: FlashPeak Slimjet
+    DisplayVersion: 52.0.4.0
+    ProductCode: Slimjet
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Slimjet'
+- Architecture: x64
+  InstallerUrl: https://www.slimjetbrowser.com/release/sjtsetup_x64.exe
+  InstallerSha256: B206BB08A62538DE5F50ABE973214BA69B9C5AA4F544F8A6ACA9EF0608EF7515
+  AppsAndFeaturesEntries:
+  - DisplayName: FlashPeak Slimjet 64bit
+    DisplayVersion: 52.0.4.0
+    ProductCode: Slimjet
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Slimjet'
+ManifestType: installer
+ManifestVersion: 1.28.0
