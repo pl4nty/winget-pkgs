@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rouchant.Zenit
+PackageVersion: 2.1.0
+PackageLocale: es-ES
+Publisher: Rouchant
+PublisherUrl: https://github.com/Rouchant
+PublisherSupportUrl: https://github.com/Rouchant/Zenit-Tauri/issues
+Author: Rouchant
+PackageName: Zenit
+PackageUrl: https://github.com/Rouchant/Zenit-Tauri
+License: MIT
+LicenseUrl: https://github.com/Rouchant/Zenit-Tauri/blob/HEAD/LICENSE
+ShortDescription: Aplicación de Kiosco interactiva para hardware
+Description: Zenit es una potente aplicación de kiosco diseñada para demostraciones interactivas en entornos retail. Cuenta con detección automática de especificaciones de hardware, integración dinámica de marcas (Asus, HP, Samsung) y reproducción de contenido promocional optimizado.
+Tags:
+- asus
+- hardware
+- kiosk
+- retail
+- specs
+- tauri
+ReleaseNotes: Release automática generada por GitHub Actions tras detectar cambio de versión.
+ReleaseNotesUrl: https://github.com/Rouchant/Zenit-Tauri/releases/tag/v2.1.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/Rouchant/Zenit-Tauri/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

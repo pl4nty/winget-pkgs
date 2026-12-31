@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rouchant.Zenit
+PackageVersion: 2.1.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Zenit
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- ProductCode: Zenit
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Zenit'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Rouchant/Zenit-Tauri/releases/download/v2.1.0/Zenit_2.1.0_x64-setup.exe
+  InstallerSha256: 45276CE352FA807B783676B165EBEB34F5EBF63060717D5273D3D710BEDB0CC1
+ManifestType: installer
+ManifestVersion: 1.28.0
