@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: shanuflash.ZeroZip
+PackageVersion: 2.2.1
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: uninstallPrevious
+ProductCode: '{25DF0DBC-E33E-4208-B769-5F26377CC0CC}_is1'
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- ProductCode: '{25DF0DBC-E33E-4208-B769-5F26377CC0CC}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ZeroZip'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/shanuflash/zerozip/releases/download/v2.2.1/ZeroZip-2.2.1-setup.exe
+  InstallerSha256: BA891E3299DEBDE3C7A840F8099C70D1C5860ED8491DD049DB6EADB7A16FDE57
+ManifestType: installer
+ManifestVersion: 1.28.0

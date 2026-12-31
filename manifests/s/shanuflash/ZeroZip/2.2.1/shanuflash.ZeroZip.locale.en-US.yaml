@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: shanuflash.ZeroZip
+PackageVersion: 2.2.1
+PackageLocale: en-US
+Publisher: shanuflash
+PublisherUrl: https://github.com/shanuflash
+PublisherSupportUrl: https://github.com/shanuflash/zerozip/issues
+Author: Shanu S
+PackageName: ZeroZip
+PackageUrl: https://github.com/shanuflash/zerozip
+License: MIT
+LicenseUrl: https://github.com/shanuflash/zerozip/blob/main/LICENSE
+ShortDescription: Extract huge zip and RAR files on a nearly full drive, giving the space back as it goes.
+Description: |-
+  ZeroZip installs like any other app and extracts a zip or RAR in place when the drive has no room for
+  both the archive and its contents. For a zip it works from the end of the archive, and once each file
+  is written and CRC-checked it cuts that file's data off the zip, so free space comes back during the
+  run. Split zips and RARs in parts give their space back a part at a time. Password-protected archives
+  are supported. Before starting, it shows how low free space will get, and a stopped run picks up
+  where it left off. ZeroZip updates itself when a new release is out.
+  The archive is used up: when ZeroZip finishes, it is gone.
+Moniker: zerozip
+Tags:
+- archive
+- disk-space
+- extract
+- password
+- rar
+- unzip
+- zip
+ReleaseNotes: |-
+  ZeroZip extracts a zip or RAR while giving its space back, so a 100 GB download can be unpacked on a drive that has far less than 100 GB free.
+  Download ZeroZip-2.2.1-setup.exe below and run it. If you have 2.0.0 or later, ZeroZip offers this update by itself.
+  This one is about not losing files, so it's worth updating.
+  What's new
+  - Says when files will be replaced. If the folder already has files with the same names, ZeroZip now says so before you start. Turn on Keep the old files and yours are renamed, like config (old).ini, instead of replaced.
+  - Says when a file was lost. The last screen used to count a lost file as extracted. Now it says "Done, but 1 file was lost" and names it.
+
+  Fixed
+  These two only affected zips with a file bigger than the free space, where ZeroZip removes the file from the zip as it extracts:
+  - If such a file failed before any of it was removed, for example because its temporary file couldn't be created, the next run skipped it and deleted it from the zip even though it was fine. Now it's extracted.
+  - After a lost file was skipped, stopping again left the zip impossible to resume, though the other files in it were fine. A zip stuck this way by an older version still can't be resumed.
+  The zip is used up. When ZeroZip finishes, the zip or RAR is gone.
+  RAR support uses the UnRAR source by Alexander Roshal; see the README for its license.
+  Needs Windows 10 or 11 (x64). The setup isn't code-signed yet, so Windows SmartScreen may warn the first time: choose "More info" → "Run anyway".
+  SHA-256 of ZeroZip-2.2.1-setup.exe:
+  ba891e3299debde3c7a840f8099c70d1c5860ed8491dd049db6eadb7a16fde57
+ReleaseNotesUrl: https://github.com/shanuflash/zerozip/releases/tag/v2.2.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
