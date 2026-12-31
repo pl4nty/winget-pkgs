@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Hearty.HeartyJournal
+PackageVersion: 2.612.8
+PackageLocale: zh-TW
+Publisher: 蜜思股份有限公司
+PublisherUrl: https://hearty.me/
+PublisherSupportUrl: https://hearty.me/help
+Author: 陳年
+PackageName: 溫度日記 Hearty Journal
+PackageUrl: https://hearty.me/
+License: Proprietary
+LicenseUrl: https://hearty.me/
+Copyright: 蜜思股份有限公司 Hearty Creative Inc.
+CopyrightUrl: https://nien.com/
+ShortDescription: 溫度日記 — 溫柔收藏你的每一寸時光
+Description: |-
+  溫度日記 — 溫柔收藏你的每一寸時光。雖然時間的腳步不等人，可透過寫日記，我們仍可以留住些許時光。
+  在溫度日記抒發最真實的感受，插入貼圖及相片，將日常的每一禎畫面好好珍藏，讓往後的自己能重溫有感的這一刻。
+Tags:
+- 回憶
+- 心情
+- 手帳
+- 日記
+- 生活
+- 筆記
+- 紀錄
+- 記事本
+- 記錄
+PurchaseUrl: https://hearty.me/plans
+Documentations:
+- DocumentLabel: 常見問與答
+  DocumentUrl: https://faq.hearty.me/
+ManifestType: locale
+ManifestVersion: 1.28.0
