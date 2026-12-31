@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KirraEnterprises.Presenter.Personal
+PackageVersion: 5.2.23.102
+InstallerType: inno
+Scope: machine
+ProductCode: '{9F2BB476-6DD3-4DD3-A30C-98AB752A9C9B}_is1'
+ReleaseDate: 2023-03-03
+AppsAndFeaturesEntries:
+- DisplayName: Presenter 5 Personal
+  ProductCode: '{9F2BB476-6DD3-4DD3-A30C-98AB752A9C9B}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Presenter Personal'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://presenter.software/dl/Presenter_Personal_Setup_5-2-23-102.exe
+  InstallerSha256: A64B094C4546DB2CA6BC675DF2EF9C5E5CB3CE2F5FFD8EFD3886BB9A6BDEFD42
+ManifestType: installer
+ManifestVersion: 1.28.0
