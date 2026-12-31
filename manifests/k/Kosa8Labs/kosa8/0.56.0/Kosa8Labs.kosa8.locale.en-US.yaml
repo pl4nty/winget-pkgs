@@ -1,0 +1,73 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Kosa8Labs.kosa8
+PackageVersion: 0.56.0
+PackageLocale: en-US
+Publisher: Kosa8 Labs
+PublisherUrl: https://kosa8.com/
+PublisherSupportUrl: https://docs.kosa8.com/
+PrivacyUrl: https://kosa8.com/privacy/
+PackageName: kosa8
+PackageUrl: https://kosa8.com/
+License: Proprietary
+LicenseUrl: https://github.com/AzmxAI/kosa8-releases/blob/main/LICENSE
+Copyright: Copyright (c) 2026 kosa8. All rights reserved.
+ShortDescription: Secure sandboxes for AI agents, each a sealed microVM or container with keys kept outside.
+Description: |-
+  kosa8 runs AI agents, the code they write and the tools they call in sealed sandboxes, with API keys kept
+  outside the sandbox and every step audited. This package installs the kosa8 command-line tool and kosa8d.
+  On Windows, kosa8d runs sandboxes as gVisor containers on Docker (preview); the full engine runs in WSL2
+  (kosa8 wsl setup). The CLI also drives kosa8 Cloud (kosa8 login) or a remote kosa8 host.
+Moniker: kosa8
+Tags:
+- ai
+- ai-agents
+- cli
+- containers
+- mcp
+- microvm
+- sandbox
+- security
+ReleaseNotes: |-
+  kosa8 v0.56.0 — developer preview.
+  macOS builds are signed with a Developer ID and notarized by Apple.
+  Windows builds are Authenticode-signed. checksums.txt is signed with the kosa8
+  release key (checksums.txt.sshsig; the .rpm and .apk are signed too):
+  https://docs.kosa8.com/guides/verify-release/
+  kosa8 is proprietary software, licensed under the kosa8 licence (LICENSE
+  in every archive); third-party components are listed with their licences in
+  THIRD_PARTY_NOTICES.md. Licensing: contact@kosa8.com.
+  ───────────────┬──────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Platform       │Package                                       │Contents
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS arm64    │*darwin_arm64.zip                             │kosa8 + kosa8d — full runtime
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS amd64    │*darwin_amd64.zip                             │kosa8 — the daemon is Apple Silicon only
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS app      │*macos_app.zip                                │kosa8.app — drag to Applications
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Linux          │.tar.gz .deb .rpm .apk                        │kosa8 + kosa8-guestd; kosa8d in the .tar.gz (Linux engine; on by default on x86-64, opt-in on arm64:
+                 │                                              │KOSA8_LINUX_ENGINE=1)
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Linux desktop  │kosa8-desktop_* .deb .rpm .tar.gz             │the kosa8 app (needs the kosa8 package)
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows        │*windows_*.zip                                │kosa8.exe + kosa8d.exe (sandboxes on Docker with gVisor, preview)
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Windows desktop│kosa8-setup-*.exe,                            │the kosa8 app and CLI, signed
+                 │kosa8-desktop_*windows_*.zip                  │
+  ───────────────┼──────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  JioOS          │*jioos_android_arm64.tar.gz                   │kosa8 — a remote client (KOSA8_HOST, KOSA8_TOKEN)
+  ───────────────┴──────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  macOS runs containers locally; so does Linux on x86-64 KVM. On Windows, kosa8d.exe
+  runs sandboxes as gVisor containers on Docker (preview); the engine itself
+  runs in WSL2 (kosa8 wsl setup) or on a worker (KOSA8_HOST, KOSA8_TOKEN).
+  The guest images (kosa8-guest-*.tar.gz, fetched on first use and checked
+  against checksums.txt) and the container guests are part of this release.
+  Known gaps are stated in BENCHMARKS.md rather than omitted.
+ReleaseNotesUrl: https://github.com/AzmxAI/kosa8-releases/releases/tag/v0.56.0
+Documentations:
+- DocumentLabel: Docs
+  DocumentUrl: https://docs.kosa8.com/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

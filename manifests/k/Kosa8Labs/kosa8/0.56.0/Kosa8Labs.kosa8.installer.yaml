@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Kosa8Labs.kosa8
+PackageVersion: 0.56.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: kosa8.exe
+  PortableCommandAlias: kosa8
+- RelativeFilePath: kosa8d.exe
+  PortableCommandAlias: kosa8d
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/AzmxAI/kosa8-releases/releases/download/v0.56.0/kosa8_0.56.0_windows_amd64.zip
+  InstallerSha256: 1F2B6EA76D2189FE9C45D6C247911DDDAA3EEF4AAF7FACFB179BEF4C5167E7B3
+- Architecture: arm64
+  InstallerUrl: https://github.com/AzmxAI/kosa8-releases/releases/download/v0.56.0/kosa8_0.56.0_windows_arm64.zip
+  InstallerSha256: 1B7D252AA1AFDB34D640DC0046B458E51CB2002B97887D321339EE771B804406
+ManifestType: installer
+ManifestVersion: 1.28.0
