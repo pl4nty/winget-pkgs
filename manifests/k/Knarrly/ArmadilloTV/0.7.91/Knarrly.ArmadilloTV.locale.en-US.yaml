@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Knarrly.ArmadilloTV
+PackageVersion: 0.7.91
+PackageLocale: en-US
+Publisher: Knarrly LLC
+PublisherUrl: https://armadillotv.com/
+PublisherSupportUrl: https://github.com/knarrlyllc/armadillotv-download/issues
+PackageName: Armadillo TV
+PackageUrl: https://armadillotv.com/
+License: Proprietary
+Copyright: Copyright (c) Knarrly LLC
+ShortDescription: Windows IPTV player and DVR with a phone companion. Bring your own sources.
+Description: |-
+  Armadillo TV is a Windows-first IPTV player and DVR: a live grid of up to
+  nine screens, full program guide, scheduled recordings and series passes,
+  catch-up, and VOD, plus a companion web app for browsing, watching,
+  recording, casting, and downloading from a phone on the home network. It
+  ships with no content - connect your own M3U playlist or Xtream portal
+  login, or try the built-in demo playlist of freely available channels.
+  Includes a free 30-day trial; collects no data.
+Moniker: armadillotv
+Tags:
+- dvr
+- epg
+- iptv
+- m3u
+- player
+- television
+ReleaseNotes: |-
+  Antenna channels no longer lose their tuner to a guide scan, the web page reads in plain American English, and Backup has its own place in Settings.
+  Changed
+  - Plain American English throughout the web page. Setup, Home, Library, Settings, sign-in, and the messages you see are reworded, and dates read the US way (January 5, 2027).
+  - Backup has its own row in Settings. It sits right under Sources instead of at the bottom of About, with two parts: Make a backup and Restore. It works as before.
+  - Your OpenSubtitles key travels in a backup. A backup made with a passphrase now carries the key too.
+  - The antenna guide is scanned every 3 hours at most, whatever Guide refresh is set to. A scan borrows a tuner for several minutes, and stations broadcast at least the next 12 hours.
+
+  Fixed
+  - A guide scan no longer takes the last free tuner. The scan now asks the tuner box what is in use, so a tuner held by another device counts, and a channel you want to watch finds one free.
+  - A clearer message when every tuner is busy. A refused antenna channel now says "All your antenna tuners are in use" instead of mentioning your provider, and the hub's log records the refusal.
+  - The OpenSubtitles key field is back. Settings > Playback has the field again, so Find subtitles online in the Windows app can use your key.
+  - No empty "My Library" in Sources. Settings > Sources lists My Library only once you watch a folder or add something to the library.
+
+  Upgrading
+  Hubs on 0.7.9 or later update themselves on the next launch. No database change in this release.
+  Windows 10/11, 64-bit. This release is early access until it is promoted to the stable ring.
+
+  Linux
+  The hub also runs on Linux (x64 and arm64) without a Windows PC: docker pull ghcr.io/knarrly-llc/armadillotv-hub:0.7.91,
+  or the armadillotv-hub-0.7.91-linux-<x64|arm64>.tar.gz below with its install.sh. Set-up and upgrade notes: docs/hub-linux.md.
+
+  macOS
+  On a Mac (Apple silicon or Intel, no administrator password needed): armadillotv-hub-0.7.91-osx-<arm64|x64>.tar.gz below with its install.sh,
+  which runs the hub as two launchd agents under your account. Set-up, ffmpeg and upgrade notes: docs/hub-macos.md.
+ReleaseNotesUrl: https://github.com/Knarrly-LLC/armadillotv-download/releases/tag/v0.7.91
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

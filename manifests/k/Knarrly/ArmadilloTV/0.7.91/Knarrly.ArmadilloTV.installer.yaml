@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Knarrly.ArmadilloTV
+PackageVersion: 0.7.91
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6F3A2C1E-8B4D-4E7A-9C2F-CT0Y0TE7V000}_is1'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: '{6F3A2C1E-8B4D-4E7A-9C2F-CT0Y0TE7V000}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Armadillo TV'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Knarrly-LLC/armadillotv-download/releases/download/v0.7.91/ArmadilloTV-Setup-0.7.91.exe
+  InstallerSha256: 541A5419EDA215C838CF1E2D9B5A7DBA2E667BD17A38BF72CBC7F20B753C02F2
+ManifestType: installer
+ManifestVersion: 1.28.0
