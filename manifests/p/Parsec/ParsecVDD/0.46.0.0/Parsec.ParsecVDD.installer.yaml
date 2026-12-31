@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Parsec.ParsecVDD
+PackageVersion: 0.46.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: ParsecVDD
+ReleaseDate: 2026-12-10
+AppsAndFeaturesEntries:
+- ProductCode: ParsecVDD
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Parsec Virtual Display Driver'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://builds.parsec.app/vdd/parsec-vdd-0.46.0.0.exe
+  InstallerSha256: 843AAFBE4EF9B3D26D54A056FFF1CB7C32088CA23CD082A30381F037BEFDC57B
+ManifestType: installer
+ManifestVersion: 1.28.0
