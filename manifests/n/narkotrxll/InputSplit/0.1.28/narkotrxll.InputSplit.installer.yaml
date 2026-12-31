@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: narkotrxll.InputSplit
+PackageVersion: 0.1.28
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: 28759db0-9ceb-5f80-8350-72a7dec98576
+ReleaseDate: 2026-10-16
+AppsAndFeaturesEntries:
+- ProductCode: 28759db0-9ceb-5f80-8350-72a7dec98576
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/narkotrxll/InputSplit/releases/download/v0.1.28/InputSplit.exe
+  InstallerSha256: 45AF42522D4C1A1ADBEB3E5194EF529C4C01BBF580CAC6DBCFAC361368E2C430
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\InputSplit'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/narkotrxll/InputSplit/releases/download/v0.1.28/InputSplit.exe
+  InstallerSha256: 45AF42522D4C1A1ADBEB3E5194EF529C4C01BBF580CAC6DBCFAC361368E2C430
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
