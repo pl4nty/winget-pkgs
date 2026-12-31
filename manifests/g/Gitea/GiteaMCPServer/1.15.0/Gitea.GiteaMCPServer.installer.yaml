@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gitea.GiteaMCPServer
+PackageVersion: 1.15.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: gitea-mcp.exe
+  PortableCommandAlias: gitea-mcp-server
+Commands:
+- gitea-mcp-server
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Windows_i386.zip
+  InstallerSha256: 7D02413CA391314EB90B170A99FC5D539FC6ED33B0C274E440AA236F016C79AE
+- Architecture: x64
+  InstallerUrl: https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Windows_x86_64.zip
+  InstallerSha256: DF00320CDA8D815DA6A1EDE6E6955DAF2AD64BADE2D4BC41827A0CDC58A54B40
+- Architecture: arm64
+  InstallerUrl: https://gitea.com/gitea/gitea-mcp/releases/download/v1.15.0/gitea-mcp_Windows_arm64.zip
+  InstallerSha256: A4148A3F6927756CA0656ABA4A92DF12C92314398F03A7AAC1448898F4C65F50
+ManifestType: installer
+ManifestVersion: 1.28.0
