@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FlexMusicLabs.PianoFlex
+PackageVersion: 1.3.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{7EF32F25-E08C-41BB-8079-63BF00871A74}'
+AppsAndFeaturesEntries:
+- ProductCode: '{7EF32F25-E08C-41BB-8079-63BF00871A74}'
+  UpgradeCode: '{2E7A5C1B-9F34-4D86-A0B2-6C1E8D3F5A71}'
+ElevationRequirement: elevationRequired
+Installers:
+- Architecture: x64
+  InstallerUrl: https://flexmusiclabs.com/download/PianoFlex-Setup.msi
+  InstallerSha256: 4B91D980E6BFB745C2FA6AB629A934DF7FC35826B644E920B3D170BE74C3EFB5
+ManifestType: installer
+ManifestVersion: 1.28.0
