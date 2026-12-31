@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: COMBOX.CtrlDeck
+PackageVersion: 1.8.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{B42A2F35-660B-4E3A-8D71-0C1C0DEC0075}_is1'
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: '{B42A2F35-660B-4E3A-8D71-0C1C0DEC0075}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Ctrl Deck'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.com-box.fr/CtrlDeck_Setup_x64_V1.8.1.exe
+  InstallerSha256: 218DC022026E23C5951C255F3778D11EBA19AEA54BEF81885DB09AA415F424A5
+ManifestType: installer
+ManifestVersion: 1.28.0
