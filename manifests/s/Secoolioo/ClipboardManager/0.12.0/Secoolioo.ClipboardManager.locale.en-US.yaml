@@ -1,0 +1,77 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Secoolioo.ClipboardManager
+PackageVersion: 0.12.0
+PackageLocale: en-US
+Publisher: Secoolioo
+PublisherUrl: https://github.com/Secoolioo
+PublisherSupportUrl: https://github.com/Secoolioo/clipboard-manager/issues
+PrivacyUrl: https://github.com/Secoolioo/clipboard-manager/blob/main/docs/privacy.md
+Author: Secoolioo
+PackageName: Clipboard Manager
+PackageUrl: https://secoolioo.github.io/clipboard-manager/
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/Secoolioo/clipboard-manager/blob/main/LICENSE
+Copyright: Copyright (C) 2026 Secoolioo and contributors
+ShortDescription: Fast, private clipboard history for Windows – one shortcut, instant search, local only.
+Description: |-
+  Clipboard Manager runs in the notification area and remembers the text you copy. Press Ctrl+Shift+V,
+  type a few letters and press Enter: the entry is back in your clipboard and focus returns to the app
+  you came from. The history survives restarts, pins never expire, and duplicates move to the top.
+  Everything stays on your PC: no account, no cloud, no telemetry. It respects the "do not record"
+  markers of password managers and private browser windows and hides itself from screen sharing.
+Tags:
+- clipboard
+- clipboard-history
+- clipboard-manager
+- privacy
+- productivity
+- tray
+- win-v
+ReleaseNotes: |-
+  A movable window that can stay open – asked for in #12.
+  Thanks @Peter362187!
+  Added
+  - The history window can be moved: drag its search row (around the box) or the hint bar at the
+    bottom. It opens at that spot from then on, also after a restart; a double-click there, or
+    Settings → History window → Reset position, puts it back. A spot that no screen shows any more
+    (monitor unplugged, layout changed) falls back to the default.
+  - Keep open: the pin next to the gear (or Settings → History window) keeps the window visible
+    and on top when you click into another app. Clicking an entry or pressing Enter
+    copies it and gives the focus back to that app, so Ctrl+V pastes there; the
+    window stays. New copies appear in the list while you are not in the window or pointing at it,
+    and the search, the selection and Undo are kept. The shortcut brings the window back to the
+    front; Esc, the new ✕ button or a click on the tray icon close it. Off by default:
+    without the pin the window closes on a click elsewhere, as before.
+
+  Changed
+  - The window keeps its left edge when Tab switches the preview, once it was moved.
+  - An open window gets its new size right away when the Windows text size or the displays change.
+  - Screen readers announce the gear button in the window's language ("Einstellungen" in German).
+
+  Download
+  ───────────────────────────────┬─────────────────────────────────────────────────────────────────
+  File                           │For
+  ───────────────────────────────┼─────────────────────────────────────────────────────────────────
+  ClipboardManager.exe           │Windows 10 / 11, x64 – just run it, no installer, no admin rights
+  ───────────────────────────────┼─────────────────────────────────────────────────────────────────
+  ClipboardManager-arm64.exe     │Windows 11 on ARM
+  ───────────────────────────────┼─────────────────────────────────────────────────────────────────
+  ClipboardManager-x64.zip       │the x64 EXE plus license files, smaller download
+  ───────────────────────────────┴─────────────────────────────────────────────────────────────────
+  Already installed? Settings → About → Check for updates installs new versions in place (from
+  0.10.0 on); settings and history are kept.
+  Note
+  The EXE is not code-signed yet, so Windows SmartScreen may show Windows protected your PC:
+  click More info → Run anyway. Verify the download with SHA256SUMS.txt or
+  gh attestation verify ClipboardManager.exe -R Secoolioo/clipboard-manager.
+  Clipboard Manager is free and stays free. If it saves you time and you'd like to support further
+  development, a small Solana donation is
+  welcome – entirely optional; a ⭐, a bug report or telling a friend helps just as much.
+ReleaseNotesUrl: https://github.com/Secoolioo/clipboard-manager/releases/tag/v0.12.0
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/Secoolioo/clipboard-manager#readme
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
