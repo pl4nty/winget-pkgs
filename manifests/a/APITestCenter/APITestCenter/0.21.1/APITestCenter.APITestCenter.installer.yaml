@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: APITestCenter.APITestCenter
+PackageVersion: 0.21.1
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: da063b5d-da36-52b9-be7a-5b9cacd8254d
+ReleaseDate: 2026-11-07
+AppsAndFeaturesEntries:
+- ProductCode: da063b5d-da36-52b9-be7a-5b9cacd8254d
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/apitestcenter/apitestcenter/releases/download/v0.21.1/APITestCenter-Setup-0.21.1.exe
+  InstallerSha256: 87BB6CBBD60FE0B7E0234AE833A3A981E666D5A0F950BB4A9197A39D71D64197
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\APITestCenter'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/apitestcenter/apitestcenter/releases/download/v0.21.1/APITestCenter-Setup-0.21.1.exe
+  InstallerSha256: 87BB6CBBD60FE0B7E0234AE833A3A981E666D5A0F950BB4A9197A39D71D64197
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
