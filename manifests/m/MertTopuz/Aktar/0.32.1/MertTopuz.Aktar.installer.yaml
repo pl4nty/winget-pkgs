@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MertTopuz.Aktar
+PackageVersion: 0.32.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Aktar
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: Aktar
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Aktar'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/getaktar/desktop/releases/download/v0.32.1/Aktar_0.32.1_x64-setup.exe
+  InstallerSha256: 2B8939FDA0A5AC28813D18B4472157530DC7CAC5AC29B47EFAE8F67A60CC120B
+ManifestType: installer
+ManifestVersion: 1.28.0
