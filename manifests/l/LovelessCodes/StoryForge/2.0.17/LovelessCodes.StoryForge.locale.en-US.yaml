@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LovelessCodes.StoryForge
+PackageVersion: 2.0.17
+PackageLocale: en-US
+Publisher: LovelessCodes
+PublisherUrl: https://github.com/LovelessCodes
+PublisherSupportUrl: https://github.com/LovelessCodes/StoryForge/issues
+Author: LovelessCodes
+PackageName: Story Forge
+PackageUrl: https://github.com/LovelessCodes/StoryForge
+License: GPL-3.0-only
+LicenseUrl: https://github.com/LovelessCodes/StoryForge/blob/release/LICENSE
+ShortDescription: A modern desktop launcher and mod manager for Vintage Story.
+Description: |-
+  Story Forge is a modern desktop app for Vintage Story players, designed to make switching between game versions, modpacks, servers, and accounts effortless.
+
+  Features include version management with a resumable download queue, optional Optimum performance builds, one-click imports from other launchers, mod browsing and lifecycle tools (enable/disable, presets, dependency installs, update checks), modpack support, server favourites and hosting tools, deep links (storyforge://install?mod=<id>), pack locks with SHA-256 verification, and a built-in auto-updater.
+Moniker: storyforge
+Tags:
+- game
+- launcher
+- mod-manager
+- vintage-story
+ReleaseNotes: |-
+  Fixed
+  - Mod downloads work again after a ModDB API change: ModDB now returns release mainfile values as root-relative paths such as /download//name.zip, which failed while building the download request. Story Forge now rebuilds the canonical ModDB download URL from the release's fileid and filename, falling back to resolving relative URLs against ModDB, so installing, updating and dependency downloads work again.
+ReleaseNotesUrl: https://github.com/LovelessCodes/StoryForge/releases/tag/storyforge-v2.0.17
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
