@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SiberSystems.GoodSync
+PackageVersion: 12.12.2.2
+MinimumOSVersion: 10.0.0.0
+Installers:
+- Architecture: x86
+  InstallerType: msi
+  InstallerUrl: https://services.goodsync.com/download/GoodSync-vsub-Setup.msi
+  InstallerSha256: 2A33BFAED3EFD8215607E3D9CBAAB63C4F56A01F21D6F3A90DDBE9E24CE4CAD2
+  ProductCode: '{D9379E21-D1A7-40E0-8F78-561289BDA28E}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{D9379E21-D1A7-40E0-8F78-561289BDA28E}'
+    UpgradeCode: '{1E08EFA2-EE78-499D-8FAE-0C37727FCD51}'
+- Architecture: x86
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://services.goodsync.com/download/GoodSync-vsub-Setup.exe
+  InstallerSha256: 7FD53A0264BC5F7226655C53FC25BBFD30DF2405B7B97CAE1FE0CEB309E4A526
+ManifestType: installer
+ManifestVersion: 1.28.0
