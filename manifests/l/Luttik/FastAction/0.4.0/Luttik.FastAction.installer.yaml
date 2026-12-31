@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Luttik.FastAction
+PackageVersion: 0.4.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{8BAA4D31-36A8-4CD8-B009-E0FB17D84108}_is1'
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- DisplayName: Fast Actions 0.4.0
+  ProductCode: '{8BAA4D31-36A8-4CD8-B009-E0FB17D84108}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\FastAction'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Luttik/fast-action/releases/download/v0.4.0/FastActionSetup-0.4.0-x64.exe
+  InstallerSha256: 6CCB8A53378342FBD0ABED6AC3A64F60127EA3EED0AECF4205F6CF82A6AB3C1B
+ManifestType: installer
+ManifestVersion: 1.28.0
