@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HollowbitStudio.Diskshaper
+PackageVersion: 1.1.1
+PackageLocale: en-US
+Publisher: Hollowbit Studio
+PublisherUrl: https://hollowbit.dev/
+PublisherSupportUrl: https://github.com/hollowbit-dev/diskshaper/issues
+PrivacyUrl: https://hollowbit.dev/diskshaper/privacy.html
+Author: Elvis Zygmanta
+PackageName: Diskshaper
+PackageUrl: https://hollowbit.dev/diskshaper/
+License: MIT
+LicenseUrl: https://github.com/hollowbit-dev/diskshaper/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Hollowbit Studio
+ShortDescription: Storage cleaner that shows what is eating your drive and only moves safe items to the Recycle Bin.
+Description: 'Diskshaper scans your drive in seconds and sorts what it finds into plain groups: shader caches, Steam and Epic leftovers, Premiere and DaVinci Resolve caches, old installers, duplicate photos and huge forgotten files. Each group is marked Safe or Check first, and everything you clean goes to the Recycle Bin so it can be undone. Free and open source; nothing about you or your files is sent.'
+Moniker: diskshaper
+Tags:
+- cleanup
+- disk-cleaner
+- duplicate-photos
+- open-source
+- privacy
+- shader-cache
+- steam
+- storage
+ReleaseNotes: Adds a separate publik edition (files ending in -publik), which opens with Sign in with publik for the publik catalog. The normal downloads are unchanged and need no account.
+ReleaseNotesUrl: https://github.com/hollowbit-dev/diskshaper/releases/tag/v1.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
