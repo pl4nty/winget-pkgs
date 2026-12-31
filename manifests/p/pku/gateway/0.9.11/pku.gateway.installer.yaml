@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: pku.gateway
+PackageVersion: 0.9.11
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+ProductCode: 3c95ff2c-6240-50d5-84b3-1e9b6634f646
+ReleaseDate: 2022-04-21
+AppsAndFeaturesEntries:
+- ProductCode: 3c95ff2c-6240-50d5-84b3-1e9b6634f646
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://its.pku.edu.cn/pku_gateway_apps/win/dist/PKU_Gateway_win_0.9.11.exe
+  InstallerSha256: A34B213331EE3DED517CC75ABCDC659AD3DE6D040F9DC71092FD9B38FC6D0875
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PKU_Gateway'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://its.pku.edu.cn/pku_gateway_apps/win/dist/PKU_Gateway_win_0.9.11.exe
+  InstallerSha256: A34B213331EE3DED517CC75ABCDC659AD3DE6D040F9DC71092FD9B38FC6D0875
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
