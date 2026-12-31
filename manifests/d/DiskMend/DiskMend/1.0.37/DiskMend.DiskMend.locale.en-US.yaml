@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DiskMend.DiskMend
+PackageVersion: 1.0.37
+PackageLocale: en-US
+Publisher: Mahir Gündüz
+PublisherUrl: https://diskmend.com/
+PublisherSupportUrl: https://diskmend.com/en/support
+PrivacyUrl: https://diskmend.com/en/privacy
+Author: Mahir Gündüz
+PackageName: DiskMend
+PackageUrl: https://diskmend.com/en
+License: Proprietary
+LicenseUrl: https://diskmend.com/en/terms
+Copyright: Copyright (c) 2026 Mahir Gündüz
+ShortDescription: Recover deleted and lost files from hard drives, SSDs, USB flash drives, memory cards and CDs/DVDs.
+Description: |-
+  DiskMend is a data recovery tool for Windows. It scans internal and external drives, USB flash drives, memory cards and CDs/DVDs for deleted and lost files, including drives that show up as RAW or ask to be formatted.
+  It reads NTFS, FAT/FAT32 and exFAT file tables, as well as APFS and HFS+ (Mac) disks, to bring files back with their names and folders, and finds photos, videos, documents and archives by their content when the file table is damaged.
+  The source drive is only read, never written to. Scanning and previews are free; saving recovered files requires a license (lifetime or one year).
+Moniker: diskmend
+Tags:
+- apfs
+- data-recovery
+- deleted-files
+- exfat
+- fat32
+- file-recovery
+- memory-card
+- ntfs
+- partition-recovery
+- photo-recovery
+- raw-drive
+- recovery
+- sd-card
+- undelete
+- usb
+ReleaseNotes: |-
+  DiskMend 1.0.37
+  English
+  - The free recovery allowance now stops the scan as soon as enough lost data has been found, instead of at the end of the whole scan.
+  - Updates: the new version is installed even if the old one was reopened while the update was running.
+  - Internal disks: the confirmation screen no longer asks you to unplug a disk that cannot be unplugged.
+  - Partly unreadable devices: the check before scanning finishes sooner.
+  Türkçe
+  - Ücretsiz kurtarma hakkı dolacak kadar kayıp veri bulunduğunda tarama artık hemen duruyor; eskiden bütün tarama bitince duruyordu.
+  - Güncelleme: güncelleme sürerken eski sürüm yeniden açılsa bile yeni sürüm kuruluyor.
+  - İç diskler: onay ekranı artık çıkarılamayan bir diski çıkarmanızı istemiyor.
+  - Kısmen okunamayan cihazlar: taramadan önceki kontrol daha kısa sürüyor.
+ReleaseNotesUrl: https://github.com/mhrgndz/diskmend-releases/releases/tag/v1.0.37
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
