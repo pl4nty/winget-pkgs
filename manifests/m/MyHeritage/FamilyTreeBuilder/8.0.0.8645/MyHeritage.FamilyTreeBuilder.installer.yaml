@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MyHeritage.FamilyTreeBuilder
+PackageVersion: 8.0.0.8645
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: /S
+ProductCode: Family Tree Builder
+ReleaseDate: 2024-06-04
+AppsAndFeaturesEntries:
+- ProductCode: Family Tree Builder
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\MyHeritage'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ftb.mhcache.com/FP/FamilyTreeBuilder/family_tree_builder_8645.exe
+  InstallerSha256: 4969392C206B292C1EFEC98D99B9D9811485D5CCFB4E04819C4AE8EDF3B06C00
+ManifestType: installer
+ManifestVersion: 1.28.0
