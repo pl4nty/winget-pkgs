@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AhaSend.CLI
+PackageVersion: 0.6.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ahasend.exe
+  PortableCommandAlias: ahasend
+Commands:
+- ahasend
+ReleaseDate: 2026-11-20
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/AhaSend/ahasend-cli/releases/download/v0.6.0/ahasend_0.6.0_windows_amd64.zip
+  InstallerSha256: 4CE417F97AD34119F1A108DC250BE4090F29349E6E1A5EE392045C81A1E044DB
+- Architecture: arm64
+  InstallerUrl: https://github.com/AhaSend/ahasend-cli/releases/download/v0.6.0/ahasend_0.6.0_windows_arm64.zip
+  InstallerSha256: 67C492C1536D6965B004A347AB7661CEBB5BC4E118A6C013BFEA30C5479A2023
+ManifestType: installer
+ManifestVersion: 1.28.0
