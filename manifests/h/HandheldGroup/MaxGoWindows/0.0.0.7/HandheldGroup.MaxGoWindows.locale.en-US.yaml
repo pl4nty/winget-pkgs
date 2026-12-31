@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: HandheldGroup.MaxGoWindows
+PackageVersion: 0.0.0.7
+PackageLocale: en-US
+Publisher: Handheld Group
+PackageName: MaxGoWindows
+License: None
+ShortDescription: Control radio settings and function keys on handheld's Windows tablets
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

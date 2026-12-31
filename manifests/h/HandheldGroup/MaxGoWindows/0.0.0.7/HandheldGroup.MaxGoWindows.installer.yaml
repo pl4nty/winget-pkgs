@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HandheldGroup.MaxGoWindows
+PackageVersion: 0.0.0.7
+InstallerType: msi
+ProductCode: '{93F7408E-420C-48D8-8160-FFEDF99A3AF2}'
+ReleaseDate: 2025-04-10
+AppsAndFeaturesEntries:
+- DisplayName: MaxGoWindowsSetup
+  Publisher: Default Company Name
+  DisplayVersion: 1.0.3
+  ProductCode: '{93F7408E-420C-48D8-8160-FFEDF99A3AF2}'
+  UpgradeCode: '{F7EC377A-88F0-405B-B537-8CB7E79C3C0F}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.handheldgroup.com/apps/MaxGoWindows/MaxGoWindowsSetupv0.0.0.7.msi
+  InstallerSha256: DB4EF46DE272014D8266BE1BBB3AAA75ACE62573BEDC0C1D86CDCDC3B1DB0B89
+ManifestType: installer
+ManifestVersion: 1.28.0
