@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CINCSoftware.Workstation
+PackageVersion: 26.4.2
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+ProductCode: '{4792DC0D-F6C5-4514-A758-7028821D4AF6}'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- DisplayVersion: 26.4.2.1
+  ProductCode: '{4792DC0D-F6C5-4514-A758-7028821D4AF6}'
+  UpgradeCode: '{E02B87D0-EC9F-4D36-99DE-711B1C6747B1}'
+InstallationMetadata:
+  DefaultInstallLocation: cinc-project
+Installers:
+- Architecture: x64
+  InstallerUrl: https://packages.cinc.sh/files/stable/cinc-workstation/26.4.2/windows/2012r2/cinc-workstation-26.4.2-1-x64.msi
+  InstallerSha256: 11E4053832F57E64B64330CA4E912C28E5A88EE6571AFD6CE2259E3CDA2890D4
+ManifestType: installer
+ManifestVersion: 1.28.0
