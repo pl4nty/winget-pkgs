@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NekoWeave.NekoWeave
+PackageVersion: 1.1.9.0
+PackageLocale: en-US
+Publisher: NekoWeave
+PublisherUrl: https://nekoweave.top/
+PublisherSupportUrl: https://nekoweave.top/
+PrivacyUrl: https://nekoweave.top/#privacy
+Author: NekoWeave
+PackageName: NekoWeave
+PackageUrl: https://nekoweave.top/
+License: Proprietary
+LicenseUrl: https://nekoweave.top/
+Copyright: Copyright NekoWeave
+ShortDescription: Background music and scheduled commercial announcements manager
+Description: Nekoweave is a professional software solution designed for background music management adn scheduled commercial announcements.
+Moniker: nekoweave
+Tags:
+- music, audio, automation
+ReleaseNotes: |-
+  🚀 ### Що нового у версії 1.1.9:
+  🛡️ Адаптивний режим мовлення тривоги: Диференціація рівнів небезпеки (Smart-режим для Жовтого рівня, повна тиша під час Червоного).
+  📊 Вимоги Нацради: Нова колонка «Примітки / Події» у звітах CSV/HTML та автоматична фіксація динамічних переходів між рівнями тривоги.
+  🔀 Режими відтворення: Чесний алгоритм випадкового порядку Shuffle (без повторів), зациклення Repeat (Всі / Один / Вимк) та історія перемикання треків для кнопки «Попередній».
+  🌐 Повна локалізація: Переклад та глибокий аудит модуля звітності 3 мовами (UK, RU, EN).
+  ⏱️ Оптимізація сирен: Диференційовані інтервали повторів сирен для Жовтого і Червоного рівнів та пріоритет мікрофона (Talkover).
+  🎨 Покращення інтерфейсу: Виправлено відображення заголовків у редакторі завдань планувальника.
+ReleaseNotesUrl: https://github.com/nekoweave/app/releases/tag/1.1.9
+InstallationNotes: Thank you for installing NekoWeave. You can now launch the application from the Start Menu.
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/nekoweave/app/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
