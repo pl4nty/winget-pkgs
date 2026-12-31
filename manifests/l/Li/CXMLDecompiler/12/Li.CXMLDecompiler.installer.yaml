@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Li.CXMLDecompiler
+PackageVersion: '12'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: CXMLDecompiler.exe
+ReleaseDate: 2026-04-07
+Installers:
+- Architecture: x86
+  InstallerUrl: https://git.silica.codes/Li/cxml-decompiler/releases/download/v12/CXMLDecompilerv12.zip
+  InstallerSha256: 961E827666EF1064A2B565D7663B2EDAF137FA804803927AD9C22AAC5E10979A
+ManifestType: installer
+ManifestVersion: 1.28.0
