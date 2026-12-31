@@ -1,0 +1,190 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PremiumSoft.NavicatPremium
+PackageVersion: 18.0.10
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Navicat Premium 18_is1
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- Publisher: Navicat
+  ProductCode: Navicat Premium 18_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PremiumSoft\Navicat Premium 17'
+Installers:
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_de_x64.exe
+  InstallerSha256: AB79E93C04788883F5B2B8599E220601BFC9F9DDE022CFA50C821DE63CF5F3AA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: de-DE
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_de_x64.exe
+  InstallerSha256: AB79E93C04788883F5B2B8599E220601BFC9F9DDE022CFA50C821DE63CF5F3AA
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_en_x64.exe
+  InstallerSha256: B8516A67C837E47A6F611EC1DC0E19D6F6706C3801F198231A6458A7AA2C1667
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: en-US
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_en_x64.exe
+  InstallerSha256: B8516A67C837E47A6F611EC1DC0E19D6F6706C3801F198231A6458A7AA2C1667
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_es_x64.exe
+  InstallerSha256: 1893CD1CD6C6826ECED1A30BBB0BFDEA97C2C79B1362BDE0771B5AA6D0B03EC1
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: es-ES
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_es_x64.exe
+  InstallerSha256: 1893CD1CD6C6826ECED1A30BBB0BFDEA97C2C79B1362BDE0771B5AA6D0B03EC1
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_fr_x64.exe
+  InstallerSha256: 0563D07CD4840DB74D2407C5ECE375905E1DEBA401584D672D1C9E708DA75351
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: fr-FR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_fr_x64.exe
+  InstallerSha256: 0563D07CD4840DB74D2407C5ECE375905E1DEBA401584D672D1C9E708DA75351
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_id_x64.exe
+  InstallerSha256: BFDF3D93F78293D3D7299E51B08101BD2516AECA709B0EB1BAB82E64042E4CE0
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: id-ID
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_id_x64.exe
+  InstallerSha256: BFDF3D93F78293D3D7299E51B08101BD2516AECA709B0EB1BAB82E64042E4CE0
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_jp_x64.exe
+  InstallerSha256: D6C29E70230F77EF7BDB0456875EB4C5A09E71E86F1B475781E3C20E1A54C343
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ja-JP
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_jp_x64.exe
+  InstallerSha256: D6C29E70230F77EF7BDB0456875EB4C5A09E71E86F1B475781E3C20E1A54C343
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_kr_x64.exe
+  InstallerSha256: 2BA29323B5A3DA546748A48D1AC62A62EE1312F93158B0BD93ABF9B4914E5A17
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ko-KR
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_kr_x64.exe
+  InstallerSha256: 2BA29323B5A3DA546748A48D1AC62A62EE1312F93158B0BD93ABF9B4914E5A17
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_pl_x64.exe
+  InstallerSha256: 0FE0466C5637F270348379B28A73771731D2A975A84B2823579B0A8C58EAD4B6
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: pl-PL
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_pl_x64.exe
+  InstallerSha256: 0FE0466C5637F270348379B28A73771731D2A975A84B2823579B0A8C58EAD4B6
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_ru_x64.exe
+  InstallerSha256: AB6D414142E8F5256598773145D586C19DDB81F05A428A5821B0866D8958BFC0
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: ru-RU
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_ru_x64.exe
+  InstallerSha256: AB6D414142E8F5256598773145D586C19DDB81F05A428A5821B0866D8958BFC0
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_th_x64.exe
+  InstallerSha256: 25DA13C601422F4166129DA5AC5E3DADEFFAFC13177124BF10E4F77D69445C6A
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: th-TH
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_th_x64.exe
+  InstallerSha256: 25DA13C601422F4166129DA5AC5E3DADEFFAFC13177124BF10E4F77D69445C6A
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_cs_x64.exe
+  InstallerSha256: DDCA06599BEB1D62C7E9905A60286393AEFAEE0F30B9324F4EFA90E14778B304
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-CN
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_cs_x64.exe
+  InstallerSha256: DDCA06599BEB1D62C7E9905A60286393AEFAEE0F30B9324F4EFA90E14778B304
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: user
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_ct_x64.exe
+  InstallerSha256: 45BBBD6A148804C15600F3EEE23DABAF2197353C7D0185AB5B0D6C26A1DF75E9
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- InstallerLocale: zh-TW
+  Architecture: x64
+  Scope: machine
+  InstallerUrl: https://download3.navicat.com/download/navicat18_premium_ct_x64.exe
+  InstallerSha256: 45BBBD6A148804C15600F3EEE23DABAF2197353C7D0185AB5B0D6C26A1DF75E9
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0
