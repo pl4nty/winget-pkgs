@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EasyABC.EasyABC
+PackageVersion: 1.4.0.0
+InstallerType: inno
+Scope: machine
+ProductCode: '{964A5677-C80C-47DB-A333-672AC7D7D70A}}_is1'
+ReleaseDate: 2026-11-06
+AppsAndFeaturesEntries:
+- Publisher: Frédéric Aupépin
+  ProductCode: '{964A5677-C80C-47DB-A333-672AC7D7D70A}}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EasyABC'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/easyabc/files/EasyABC/1.4.0/EasyABC-1.4.0.0.exe/download
+  InstallerSha256: FC2D2E37564039FECF8819E34B7470C8C5FEF7889C0DFB15FDAB2C5976D43ADD
+ManifestType: installer
+ManifestVersion: 1.28.0
