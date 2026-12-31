@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Scanoss.SBOM-Workbench
+PackageVersion: 1.41.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 6e501074-b851-5e0e-8481-34065535e317
+ReleaseDate: 2026-09-30
+AppsAndFeaturesEntries:
+- ProductCode: 6e501074-b851-5e0e-8481-34065535e317
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\scanoss-workbench'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/scanoss/sbom-workbench/releases/download/v1.41.1/sbom-workbench-1.41.1-win-x64-installer.exe
+  InstallerSha256: 88E2D89DAC4496658FBAE717F510DECD65F8873A5A4D07934CFB1AA76DB7EE47
+ManifestType: installer
+ManifestVersion: 1.28.0
