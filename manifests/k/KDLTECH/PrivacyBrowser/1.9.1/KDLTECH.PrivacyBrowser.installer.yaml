@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDLTECH.PrivacyBrowser
+PackageVersion: 1.9.1
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: fd79676d-cbb5-57ab-a37d-7d44c62b1055
+ReleaseDate: 2026-12-06
+AppsAndFeaturesEntries:
+- DisplayName: KDL Privacy Dev Browser 1.9.1
+  ProductCode: fd79676d-cbb5-57ab-a37d-7d44c62b1055
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://kdl-tech.fr/telechargements/KDL-Privacy-Browser-Setup-1.9.1.exe
+  InstallerSha256: 7FD551C4D42E48BA3A12FDFCC750BF046698B1A141D3284771FD0DBDC2D6360F
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\KDL Privacy Dev Browser'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://kdl-tech.fr/telechargements/KDL-Privacy-Browser-Setup-1.9.1.exe
+  InstallerSha256: 7FD551C4D42E48BA3A12FDFCC750BF046698B1A141D3284771FD0DBDC2D6360F
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
