@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sigstore.RekorCLI
+PackageVersion: 1.5.6
+PackageLocale: en-US
+Publisher: sigstore
+PublisherUrl: https://www.sigstore.dev/
+PublisherSupportUrl: https://github.com/sigstore/rekor/issues
+PackageName: rekor-cli
+PackageUrl: https://github.com/sigstore/rekor
+License: Apache-2.0
+LicenseUrl: https://github.com/sigstore/rekor/blob/HEAD/LICENSE
+ShortDescription: CLI for interacting with Rekor, Sigstore's signature transparency log
+Description: Rekor is a cryptographically secure, immutable append-only log of signatures. The rekor CLI records signed metadata to the transparency log, verifies entries and inclusion proofs, and retrieves entries by public key or artifact.
+Moniker: rekor-cli
+Tags:
+- security
+- signing
+- sigstore
+- supply-chain
+- transparency-log
+ReleaseNotes: |-
+  What's Changed
+  - update builder image in #3030
+  - Update distroless base image in .ko.yaml in #3032
+  - Validate the helm chart hash algorithm before it becomes a leaf in #2981
+  - Add robots.txt in #3033
+  - feat: batch MySQL search index writes in #3054
+  - handle 0 treeID correctly, convert to sentinel err in #3055
+  - update changelog/release process in #3063
+ReleaseNotesUrl: https://github.com/sigstore/rekor/releases/tag/v1.5.6
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
