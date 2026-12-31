@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Grishachev.Thermiqra
+PackageVersion: 1.1.1
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SP- /SILENT /SUPPRESSMSGBOXES /NORESTART
+UpgradeBehavior: install
+ProductCode: '{8E09F24C-EBAB-4D7A-A41E-B324B10E8E17}_is1'
+ReleaseDate: 2026-11-21
+AppsAndFeaturesEntries:
+- ProductCode: '{8E09F24C-EBAB-4D7A-A41E-B324B10E8E17}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Thermiqra'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/grishachev/Thermiqra/releases/download/v1.1.1/Thermiqra_Setup_1.1.1.exe
+  InstallerSha256: 6219673B3BD4DE7EB796B63FEAE7D32DB5BCCC4BBD94E90CEE22ACA8BBB4CA0B
+ManifestType: installer
+ManifestVersion: 1.28.0

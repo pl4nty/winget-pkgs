@@ -1,0 +1,57 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Grishachev.Thermiqra
+PackageVersion: 1.1.1
+PackageLocale: en-US
+Publisher: Thermiqra
+PublisherUrl: https://github.com/grishachev
+PublisherSupportUrl: https://github.com/grishachev/Thermiqra/issues
+Author: Konstantin Grishachev
+PackageName: Thermiqra
+PackageUrl: https://github.com/grishachev/Thermiqra
+License: Proprietary
+LicenseUrl: https://github.com/grishachev/Thermiqra/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Konstantin Grishachev. All rights reserved.
+CopyrightUrl: https://github.com/grishachev/Thermiqra/blob/main/LICENSE
+ShortDescription: Hardware monitoring and diagnostics for Windows
+Description: Thermiqra is a Windows 10/11 hardware monitoring and diagnostics application. It provides real-time monitoring of CPU, GPU, RAM, storage devices and logical drives, detailed system information, local statistics and history, configurable hardware alerts, storage analysis, hardware change detection, diagnostic reports, CSV export and HTML summary reports. Thermiqra supports English and Russian, multiple interface themes, system tray operation, Windows autostart and built-in automatic updates.
+Moniker: thermiqra
+Tags:
+- cpu-monitoring
+- disk-usage
+- gpu-monitoring
+- hardware-diagnostics
+- hardware-monitoring
+- ram-monitoring
+- storage-analysis
+- system-information
+- system-monitoring
+- temperature-monitoring
+ReleaseNotes: |-
+  Highlights
+  - Fixed premature cutoffs in the AppData association search during leftover checks.
+  - Fresh history checks now clear outdated association-search timeout warnings.
+  - Protected paths, shared data and cleanup ownership checks remain enforced.
+  - Russian update highlights also work in the already published 1.0.0 updater.
+
+  Fixed: repeated inspection-limit warnings
+  In 1.1.0, the additional file-identity association search could stop after two seconds or after reaching fixed folder counts. On a busy or slower PC, this could mark otherwise completed checks of different applications as limited. The warning could also persist in saved history after a later inspection.
+  Version 1.1.1 completes that configured shallow AppData search on the existing background worker, rather than making completeness depend on those cutoffs. It also inspects entries beyond the former per-folder limits. The scope remains two directory levels under the supported AppData roots; protected locations and links remain excluded.
+  After updating, run “Find leftovers” again for an affected history entry. A fresh inspection discards the obsolete search-timeout warning. Genuine read failures and unrelated inspection limitations remain visible. A previously saved report is not silently rewritten as a successful scan.
+  The warning did not mean that deleted files had returned. This update does not broaden cleanup permissions or weaken ownership, fingerprint, shared-data or system-path protections. The contents-validation limits used before deletion are unchanged.
+
+  Compatibility and validation
+  Release highlights now include hidden language headings understood by the original 1.0.0 updater, as well as the newer summary format. The visible GitHub description remains English-only. The 1.1.0 release description has received the same text-only compatibility correction.
+  Regression checks exercise enumeration delayed beyond the old deadline, an association after more than 1,500 child folders and beyond the old executable cutoff, genuine access failures, stale-warning removal and a verbatim copy of the published 1.0.0 summary parser.
+  The installer and updater continue to use the project's existing signing key. Download the .exe to install manually; .signature.json and .sha256 are verification files. Windows 10/11 x64 is required.
+
+  Installer checksum
+  6219673b3bd4de7eb796b63feae7d32db5bccc4bbd94e90cee22aca8bbb4ca0b  Thermiqra_Setup_1.1.1.exe
+ReleaseNotesUrl: https://github.com/grishachev/Thermiqra/releases/tag/v1.1.1
+InstallationNotes: Thermiqra requires administrator privileges for full hardware access. The installer also installs or updates the PawnIO system driver required for supported low-level hardware monitoring.
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/grishachev/Thermiqra/blob/main/README.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
