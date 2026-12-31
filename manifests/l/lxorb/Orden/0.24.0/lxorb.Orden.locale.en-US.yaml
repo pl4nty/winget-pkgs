@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: lxorb.Orden
+PackageVersion: 0.24.0
+PackageLocale: en-US
+Publisher: lxorb
+PublisherUrl: https://github.com/lxorb
+PublisherSupportUrl: https://github.com/lxorb/orden/issues
+Author: lxorb
+PackageName: Orden
+PackageUrl: https://orden.so/
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/lxorb/orden/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 lxorb
+CopyrightUrl: https://github.com/lxorb/orden/blob/HEAD/LICENSE
+ShortDescription: Markdown editor with live preview
+Description: |-
+  Orden is a small markdown editor that formats what you write as you write it.
+  There is no split screen and no preview pane: headings, emphasis, lists, tables,
+  code and math take their final shape in the same window you type in, and the
+  markdown underneath stays plain text you can open anywhere. Notes are plain .md
+  files in folders on disk, they sync across devices, and the same editor runs in
+  a browser at orden.so.
+Moniker: orden
+Tags:
+- cross-platform
+- desktop-app
+- knowledge-base
+- live-preview
+- markdown
+- markdown-editor
+- note-taking
+- notes
+- obsidian-alternative
+- rust
+- tauri
+- writing
+- wysiwyg
+- wysiwyg-editor
+ReleaseNotes: |-
+  Orden 0.24. 1927 bugs fixed since v0.23.4, and much of the code beneath rebuilt to be simpler and safer.
+  Please note
+  - Coming from a version before 0.22? Install 0.23.4 first to keep your settings.
+  - Claude in Orden now uses your own Claude Code setup: commands, skills, hooks and rules. In a space shared with others only your own settings count, never the folder's.
+  - OpenCode, the Vim mode and plan mode are gone, and so is JavaScript inside notes. <style> in a note no longer changes anything outside it.
+  - Pass: email aliases are gone. The ones you had are now logins.
+  - An invitation to a whole space now needs an account.
+  - Every import goes into a new folder of its own.
+
+  New
+  - Sync shows how far it is, and says it is done only once everything has arrived.
+  - The pen is new: one ink engine for notebooks, canvases and PDFs, and its bar docks to any edge.
+  - A note opens the way it was last open, for reading or for writing.
+  - Todos can have a start and a deadline with a time, and Travel in time shows how they stand on a later day.
+  - Outlines of notes, PDFs and notebooks fold and follow where you are.
+  - Chat: polls, blocking, a side chat you can minimize, and phone messages only once the desktop was left alone.
+  - As many panes side by side as the screen has room for.
+  - Search is on Ctrl+K, the sidebars on Ctrl+B and Ctrl+. and Spaces on Ctrl+Shift+S (Cmd on a Mac).
+  - A web tab always says what is going on: waiting, failing or blocked.
+  - Colours are picked with Orden's own picker, and Graphite is the default theme.
+  - Pass and protected notes lock when the machine sleeps or the screen is locked.
+  - Pictures can be cropped in notes and on canvases.
+  - Show me around walks you through your first note.
+  - Macs with an Apple chip always get the Apple build.
+
+  Fixed
+  - On Macs and Windows, a PDF or notebook keeps its highlights when a rename changes only its capitals.
+ReleaseNotesUrl: https://github.com/lxorb/orden/releases/tag/v0.24.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
