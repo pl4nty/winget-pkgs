@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Contraband.SpotGlow
+PackageVersion: 0.2.0
+PackageLocale: en-US
+Publisher: Saimun-jd
+PublisherUrl: https://github.com/Saimun-jd
+PublisherSupportUrl: https://github.com/Saimun-jd/spotglow/issues
+PackageName: spotglow
+PackageUrl: https://github.com/Saimun-jd/spotglow
+License: MIT License
+ShortDescription: SpotGlow
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
