@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: V0Visualizer.V0Visualizer
+PackageVersion: 0.12.11
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- v0visualizer
+ProductCode: V0 Visualizer
+ReleaseDate: 2026-12-14
+AppsAndFeaturesEntries:
+- ProductCode: V0 Visualizer
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\V0 Visualizer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/V0-Visualizer/V0-Visualizer-App/releases/download/v0.12.11/V0-Visualizer-Setup-0.12.11.exe
+  InstallerSha256: 75FD35B836CC0E858FBDBD0821B0879A0BC86A6C6A74FA756AD75CC103CABDAD
+ManifestType: installer
+ManifestVersion: 1.28.0
