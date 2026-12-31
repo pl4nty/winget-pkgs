@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FireBlade.ClipboardEdit
+PackageVersion: v1.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ClipboardEdit.exe
+ReleaseDate: 2026-12-04
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/FireBlade211/ClipboardEdit/releases/download/v1.1/ClipboardEdit.zip
+  InstallerSha256: 1A98EED52C365C23786A990E7C348552FFBA38FDA58E1814AFB0413E995FF6A5
+ManifestType: installer
+ManifestVersion: 1.28.0
