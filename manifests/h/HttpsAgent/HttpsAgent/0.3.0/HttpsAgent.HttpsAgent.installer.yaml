@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: HttpsAgent.HttpsAgent
+PackageVersion: 0.3.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: httpsagent.exe
+  PortableCommandAlias: httpsagent
+Commands:
+- httpsagent
+ReleaseDate: 2026-11-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/httpsagent/httpsagent/releases/download/v0.3.0/httpsagent-0.3.0-win-x64.zip
+  InstallerSha256: ECF88E880B56AB7C3386DEA6063B6EBF8004B2E624A4013ACA1968F90D820812
+- Architecture: arm64
+  InstallerUrl: https://github.com/httpsagent/httpsagent/releases/download/v0.3.0/httpsagent-0.3.0-win-arm64.zip
+  InstallerSha256: 2399157D64E4DBFD0EC7F521A0559217F4E1D79A0C3FD3B8437F73AC8417395C
+ManifestType: installer
+ManifestVersion: 1.28.0
