@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Moralia.Leve
+PackageVersion: 0.6.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- markdown
+- md
+- mdown
+- mkd
+ProductCode: Leve
+ReleaseDate: 2026-11-10
+AppsAndFeaturesEntries:
+- ProductCode: Leve
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Leve'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/moraliasp/leve/releases/download/v0.6.1/Leve_0.6.1_x64-setup.exe
+  InstallerSha256: 241E99B85C77A1833A22799AB58AC9C20B0A72F050A0FB537CE6F44C6BEF10D4
+ManifestType: installer
+ManifestVersion: 1.28.0
