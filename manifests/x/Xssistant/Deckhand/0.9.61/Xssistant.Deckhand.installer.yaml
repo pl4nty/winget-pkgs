@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Xssistant.Deckhand
+PackageVersion: 0.9.61
+InstallerType: portable
+Commands:
+- deckhand
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ReleaseDate: 2026-12-04
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/AuZzii-Xssistant/Deckhand/releases/download/v0.9.61/Deckhand.exe
+  InstallerSha256: CA4296810528AFAFA87E48A2F3AE5130D83E85B2666BB320C0A853E6435E18BA
+ManifestType: installer
+ManifestVersion: 1.28.0
