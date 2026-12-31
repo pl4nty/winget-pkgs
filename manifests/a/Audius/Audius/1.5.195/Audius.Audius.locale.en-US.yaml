@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Audius.Audius
+PackageVersion: 1.5.195
+PackageLocale: en-US
+Publisher: Audius
+PublisherUrl: https://audius.co/
+PrivacyUrl: https://audius.co/legal/privacy-policy
+Author: Audius, Inc.
+PackageName: Audius
+PackageUrl: https://audius.co/download
+License: Apache 2.0
+LicenseUrl: https://github.com/AudiusProject/audius-protocol/blob/main/LICENSE
+Copyright: c 2023 Audius, Inc. All Rights Reserved.
+ShortDescription: The Audius decentralized application
+Moniker: audius
+Tags:
+- audio
+- audius
+- defi
+- music
+- token
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

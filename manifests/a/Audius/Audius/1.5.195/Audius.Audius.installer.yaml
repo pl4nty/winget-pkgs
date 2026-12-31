@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Audius.Audius
+PackageVersion: 1.5.195
+InstallerType: nullsoft
+Scope: user
+ProductCode: 4a32a258-5ef1-5a07-a133-9704add4303d
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: 4a32a258-5ef1-5a07-a133-9704add4303d
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\audius-client'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.audius.co/Audius%20Setup%201.5.195.exe
+  InstallerSha256: B36BBC372C92789903EC642E1EDCA042FC3339B3983734EE64FF5CA78A851D0C
+ManifestType: installer
+ManifestVersion: 1.28.0
