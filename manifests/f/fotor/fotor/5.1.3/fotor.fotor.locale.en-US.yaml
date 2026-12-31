@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: fotor.fotor
+PackageVersion: 5.1.3
+PackageLocale: en-US
+Publisher: Fotor
+PublisherUrl: https://www.fotor.com/
+PrivacyUrl: https://www.fotor.com/privacypolicy
+Author: Everimaging
+PackageName: Fotor
+PackageUrl: https://www.fotor.com/windows/index.html
+License: Proprietary
+Copyright: Copyright (c) 2021 Everimaging. All Rights Reserved.
+ShortDescription: Fotor is a powerful image editing program
+Moniker: fotor
+Tags:
+- design-maker
+- editor
+- photo
+- photo-editor
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
