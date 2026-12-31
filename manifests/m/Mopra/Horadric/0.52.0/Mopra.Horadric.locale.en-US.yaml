@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mopra.Horadric
+PackageVersion: 0.52.0
+PackageLocale: en-US
+Publisher: Morten Pradsgaard
+PublisherUrl: https://github.com/Mopra
+PublisherSupportUrl: https://github.com/Mopra/horadric.dev/issues
+PrivacyUrl: https://github.com/Mopra/horadric.dev/blob/main/docs/PRIVACY.md
+Author: Morten Pradsgaard
+PackageName: Horadric
+PackageUrl: https://horadric.dev/
+License: MIT
+LicenseUrl: https://github.com/Mopra/horadric.dev/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Morten Pradsgaard
+ShortDescription: Every Claude Code session as a tile on the Windows desktop, lit when it needs you.
+Description: |-
+  Horadric shows every Claude Code session you have running as a small tile on the Windows desktop, grouped by project.
+  A tile turns amber when its agent needs you, and a click opens the session.
+  Written in Rust on Win32 and Direct2D.
+Moniker: horadric
+Tags:
+- ai
+- claude-code
+- coding-agent
+- desktop
+- rust
+- terminal
+ReleaseNotes: |-
+  A chat can now run on a model on your own PC, so what you say in it stays on your network and costs no Claude tokens.
+  Horadric finds Ollama by itself. Pick a local model for one chat in that chat's Model list, or for new sessions under Model in the usage window or Settings. Moving a local chat to Claude asks first, since it sends the whole conversation to Anthropic. LM Studio and llama.cpp are looked for too, but we have not tried them in practice.
+  "Local models" is a new choice, Auto or Off, and it is Off until you change it. On Auto, small jobs such as titles, bulk reading of files and simple quests can go to your local model.
+  This is new, so expect rough edges. Local models are weaker than Claude, and one larger than your graphics card is slow. Anthropic does not support Claude Code on other models, so an update of Claude Code can break this.
+  Picking a model in the usage window or Settings now counts for new sessions only. It no longer switches the ones that are running; change those in their own chat.
+  A resumed session now follows your current default model, unless you picked one for it in its chat. It tells you when that is another model than it last ran on.
+  Esc now belongs to the program in front of you, so pressing it in a game no longer cuts off the Hireling. Pressing it twice still stops the Hireling while it is working. To silence it, press Ctrl+Alt+PageDown, or set another shortcut in Settings, Keys.
+  Horadric now starts and stays responsive when a project folder never answers, such as one on a network drive that is gone, and when a session's background process has frozen. A command run with your saved secrets no longer hangs when Horadric drops it.
+  Thanks to AJ-Optipeople for the first version of local models and for the fix to resumed sessions.
+ReleaseNotesUrl: https://github.com/Mopra/horadric.dev/releases/tag/v0.52.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
