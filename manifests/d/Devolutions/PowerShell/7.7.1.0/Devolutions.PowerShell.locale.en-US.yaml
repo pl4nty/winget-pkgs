@@ -1,0 +1,66 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Devolutions.PowerShell
+PackageVersion: 7.7.1.0
+PackageLocale: en-US
+Publisher: Devolutions
+PublisherUrl: https://devolutions.net/
+PublisherSupportUrl: https://github.com/Devolutions/pwsh-distro/issues
+PrivacyUrl: https://devolutions.net/legal/privacy
+Author: Devolutions
+PackageName: Devolutions PowerShell
+PackageUrl: https://github.com/Devolutions/pwsh-distro
+License: MIT
+LicenseUrl: https://github.com/Devolutions/pwsh-distro/blob/master/LICENSE
+ShortDescription: PowerShell distribution built and signed by Devolutions, installed side by side with Microsoft PowerShell.
+Tags:
+- devolutions
+- powershell
+- pwsh
+- shell
+ReleaseNotes: |-
+  Devolutions PowerShell v7.7.1.0
+  ────────────────────────────────┬─────────────────────────────────────────────
+  Field                           │Value
+  ────────────────────────────────┼─────────────────────────────────────────────
+  Package ID                      │Devolutions.PowerShell.SDK
+  ────────────────────────────────┼─────────────────────────────────────────────
+  Package version                 │7.7.1.0
+  ────────────────────────────────┼─────────────────────────────────────────────
+  PowerShell channel              │7.7
+  ────────────────────────────────┼─────────────────────────────────────────────
+  PowerShell target framework     │net11.0
+  ────────────────────────────────┼─────────────────────────────────────────────
+  PowerShell upstream release     │v7.7.1
+  ────────────────────────────────┼─────────────────────────────────────────────
+  PowerShell upstream source ref  │upstream/v7.7.1
+  ────────────────────────────────┼─────────────────────────────────────────────
+  PowerShell downstream source ref│downstream/v7.7.1
+  ────────────────────────────────┼─────────────────────────────────────────────
+  PowerShell source commit        │17e5d44
+  ────────────────────────────────┼─────────────────────────────────────────────
+  Code signed                     │true
+  ────────────────────────────────┼─────────────────────────────────────────────
+  CLI archives                    │8
+  ────────────────────────────────┼─────────────────────────────────────────────
+  MSI installers                  │2
+  ────────────────────────────────┼─────────────────────────────────────────────
+  Microsoft-payload MSI installers│2
+  ────────────────────────────────┼─────────────────────────────────────────────
+  MSIX bundle                     │Devolutions.PowerShell-7.7.1.0-win.msixbundle
+  ────────────────────────────────┼─────────────────────────────────────────────
+  App Installer feed              │Devolutions.PowerShell.appinstaller
+  ────────────────────────────────┼─────────────────────────────────────────────
+  Linux packages                  │8
+  ────────────────────────────────┼─────────────────────────────────────────────
+  macOS pkg installers            │2
+  ────────────────────────────────┼─────────────────────────────────────────────
+  Patch file                      │powershell-patch-7.7.1.0.patch
+  ────────────────────────────────┴─────────────────────────────────────────────
+  Microsoft.PowerShell-.msi contains unmodified Microsoft binaries, packaged and installer-signed by Devolutions when code signing is enabled.
+  These install to C:\Program Files\PowerShell\7 and upgrade the original Microsoft stable MSI installation. Devolutions.PowerShell-.msi installs the downstream build separately under C:\Program Files\Devolutions\PowerShell\7.
+  Microsoft-payload MSIs do not include downstream patches or Devolutions installer remoting/Terminal-fragment integrations. Configure remoting with the upstream PowerShell tools if required.
+ReleaseNotesUrl: https://github.com/Devolutions/pwsh-distro/releases/tag/v7.7.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
