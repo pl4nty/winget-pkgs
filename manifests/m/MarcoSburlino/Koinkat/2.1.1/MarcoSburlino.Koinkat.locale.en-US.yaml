@@ -1,0 +1,69 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: MarcoSburlino.Koinkat
+PackageVersion: 2.1.1
+PackageLocale: en-US
+Publisher: Marco Sburlino
+PublisherUrl: https://github.com/MarcoSburlino
+PublisherSupportUrl: https://github.com/MarcoSburlino/Koinkat/issues
+PrivacyUrl: https://github.com/MarcoSburlino/Koinkat/blob/main/docs/privacy-policy.md
+PackageName: Koinkat
+PackageUrl: https://github.com/MarcoSburlino/Koinkat
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/MarcoSburlino/Koinkat/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Marco Sburlino
+ShortDescription: Local-first multi-currency personal finance manager.
+Description: Koinkat is a local-first desktop app for tracking personal finances across multiple currencies and bank accounts. All data stays on your device. Connect European banks via PSD2 (Enable Banking), or use it manually. No cloud sync, no telemetry, no accounts.
+Moniker: koinkat
+Tags:
+- desktop
+- local-first
+- open-banking
+- personal-finance
+- privacy
+- psd2
+- react
+- rust
+- sqlite
+- tauri
+- typescript
+ReleaseNotes: |-
+  New in 2.1.1
+
+  Fixed
+  - Transactions that a bank lists late are no longer missed. Some banks add
+    the money to your balance at once but list the transaction days later with
+    an earlier booking date, for example over a public holiday. A sync now looks
+    14 days behind the previous one instead of 1. Transactions you already have
+    are recognised and skipped. If you deleted an imported transaction from the
+    last 14 days, the next sync can bring it back.
+
+  Security
+  - Updated bundled libraries with published advisories: React Router 7.18.8,
+    hono 4.13.28, cross-spawn 7.1.2, serde_json 1.0.157, url 2.5.9 and
+    cookie 0.18.4.
+
+  Also new: 2.1.0 (not released separately)
+
+  Added
+  - Close an account you no longer use (the archive icon on its Dashboard
+    card). Unlike deleting it, closing keeps every transaction, so past
+    spending, budgets and reports stay as they were. The account leaves your
+    accounts list, net worth and the account pickers; any money still in it
+    stops counting from the closing date. A bank-linked account stops
+    syncing, and when it was the only account on that bank connection,
+    Koinkat also cancels the consent at Enable Banking. Closed accounts are
+    listed under "Show closed accounts", where you can reopen them.
+
+  Changed
+  - The read-only MCP server lists closed accounts with closedAt and
+    leaves them out of its account totals. It now supports databases through
+    migration v17.
+  Install notes - the full guide is in the README:
+  - Windows: the installer is not code-signed, so SmartScreen shows "Windows protected your PC". Click "More info", then "Run anyway". Installing with winget install MarcoSburlino.Koinkat avoids the warning entirely.
+  - macOS (universal, Apple Silicon and Intel): signed with an Apple Developer ID certificate and notarized, so it should open normally. If you do get an "unidentified developer" block, use System Settings > Privacy & Security > Open Anyway.
+  - Linux: the AppImage needs chmod +x before it runs; if it reports a FUSE error, install libfuse2 (sudo apt install libfuse2) or run it with --appimage-extract-and-run. deb and rpm install normally.
+ReleaseNotesUrl: https://github.com/MarcoSburlino/Koinkat/releases/tag/v2.1.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
