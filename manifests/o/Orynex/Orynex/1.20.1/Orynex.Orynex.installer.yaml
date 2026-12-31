@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Orynex.Orynex
+PackageVersion: 1.20.1
+MinimumOSVersion: 10.0.22000.0
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: Orynex
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- Publisher: ceruleancircle
+  ProductCode: Orynex
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Orynex'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/70cacao/Orynex/releases/download/v1.20.1/Orynex_1.20.1_x64-setup.exe
+  InstallerSha256: EDD7FD4A34A523307E36E8611AD5C9C00EBB063E8A2F0A2DFA92C96A94CA280B
+ManifestType: installer
+ManifestVersion: 1.28.0
