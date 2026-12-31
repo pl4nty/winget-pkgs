@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Loomd.Loom
+PackageVersion: 0.9.31
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+ProductCode: Loom
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: Loom
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Loom'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/loomd/loom/releases/download/v0.9.31/Loom_0.9.31_x64-setup.exe
+  InstallerSha256: 8A61B7DBF806E16D9C7F93E5D729DCF29E8868996A8471C4AA603640220D5D81
+ManifestType: installer
+ManifestVersion: 1.28.0
