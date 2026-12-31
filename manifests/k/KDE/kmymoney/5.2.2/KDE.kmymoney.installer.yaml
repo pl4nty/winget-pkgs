@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.kmymoney
+PackageVersion: 5.2.2
+InstallerType: nullsoft
+Scope: machine
+ProductCode: KMyMoney
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- Publisher: KDE e.V.
+  DisplayVersion: '5.2'
+  ProductCode: KMyMoney
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\KMyMoney'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/kmymoney-5.2-6416-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: 9C403DA07B908FB87AD6F9BF9A8C7CAFD4411109F71DADA5C73716A34A98CE92
+ManifestType: installer
+ManifestVersion: 1.28.0
