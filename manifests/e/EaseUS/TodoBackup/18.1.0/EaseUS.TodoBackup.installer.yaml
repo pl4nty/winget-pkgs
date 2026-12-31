@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EaseUS.TodoBackup
+PackageVersion: 18.1.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: EaseUS Todo Backup_is1
+ReleaseDate: 2026-07-27
+AppsAndFeaturesEntries:
+- DisplayName: EaseUS Todo Backup 2026
+  DisplayVersion: '2026.2'
+  ProductCode: EaseUS Todo Backup_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\EaseUS\Todo Backup'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d1.easeus.com/tb/free/TodoBackup18.1.0_free.exe
+  InstallerSha256: B412CCEA03A2ABCF2B84472301F69CCCDE353441F47AE4085113B1154258140F
+ManifestType: installer
+ManifestVersion: 1.28.0
