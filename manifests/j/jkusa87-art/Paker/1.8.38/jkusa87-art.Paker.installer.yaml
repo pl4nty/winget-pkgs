@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jkusa87-art.Paker
+PackageVersion: 1.8.38
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- 7z
+- arj
+- bz2
+- gz
+- lz
+- rar
+- tar
+- tgz
+- xz
+- zip
+- zipx
+- zst
+ProductCode: Paker
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- DisplayName: Paker by Paker – ZIP, RAR, 7z
+  Publisher: pakersoft.com
+  ProductCode: Paker
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Paker'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jkusa87-art/Paker/releases/download/v1.8.38/Paker-Setup-1.8.38.exe
+  InstallerSha256: 36A82E731F4958EB550A6FCE75E192B2563CDB5FFA4AB949C191173231551A2F
+ManifestType: installer
+ManifestVersion: 1.28.0

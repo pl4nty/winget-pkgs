@@ -1,0 +1,54 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: jkusa87-art.Paker
+PackageVersion: 1.8.38
+PackageLocale: en-US
+Publisher: Jacek Kusa
+PublisherUrl: https://github.com/jkusa87-art
+PublisherSupportUrl: https://github.com/jkusa87-art/Paker/issues
+PrivacyUrl: https://github.com/jkusa87-art/Paker/blob/main/PRIVACY.md
+Author: Jacek Kusa
+PackageName: Paker
+PackageUrl: https://github.com/jkusa87-art/Paker
+License: MIT
+LicenseUrl: https://github.com/jkusa87-art/Paker/blob/main/LICENSE.txt
+ShortDescription: Free, open-source file archiver for ZIP, RAR and 7z – no ads, no trial.
+Description: |-
+  Paker extracts ZIP, RAR (including RAR5 and multi-part archives), 7z, TAR, GZ, BZ2, XZ, ZST, LZ, ARJ and ZIPX,
+  and creates ZIP (including AES-256 password protection), 7z, TAR, TAR.GZ, TAR.BZ2 and GZ archives.
+  It adds "Extract here" and "Add to archive…" to the File Explorer right-click menu, including the full Windows 11 menu.
+  Per-user installation without admin rights, 14 languages, free for personal, business, school and government use.
+Moniker: paker
+Tags:
+- 7z
+- archive
+- archiver
+- compression
+- extract
+- rar
+- tar
+- unrar
+- unzip
+- zip
+ReleaseNotes: |-
+  Szybkie pobieranie / Quick download
+  ────────────────────────────────────┬──────────────────────────
+  Platforma / Platform                │Pobierz / Download
+  ────────────────────────────────────┼──────────────────────────
+  💻 Windows 10/11                    │Paker-Windows.exe
+  ────────────────────────────────────┼──────────────────────────
+  📱 Android 8+                       │Paker-Android.apk
+  ────────────────────────────────────┼──────────────────────────
+  🐧 Linux (AppImage)                 │Paker-Linux.AppImage
+  ────────────────────────────────────┼──────────────────────────
+  🎮 SteamOS (Steam Deck, tryb        │Paker-SteamOS.flatpak
+  pulpitu)                            │
+  ────────────────────────────────────┴──────────────────────────
+  Pozostałe pliki (wersja przenośna, .deb, .rpm, tar.gz) są niżej w sekcji Assets.
+  📜 Code signing policy / Zasady podpisywania kodu · Privacy policy / Prywatność
+  Nowość na Windows i Linuxie: naprawa uszkodzonych plików ZIP oraz dokumentów Word, Excel, PowerPoint i LibreOffice. Wybierz „Polecenia → Napraw uszkodzony plik…”. Gdy uszkodzony plik nie chce się otworzyć, Paker sam to zaproponuje. Odzyskuje wszystko, co ocalało, mówi, czego brakuje, i zapisuje nowy plik obok. Oryginału nie zmienia. Plików z hasłem, RAR i 7z jeszcze nie naprawia.
+  New on Windows and Linux: repair of damaged ZIP files and Word, Excel, PowerPoint and LibreOffice documents. Choose “Commands → Repair a damaged file…”. When a damaged file will not open, Paker offers this by itself. It recovers everything that survived, tells you what is missing and saves a new file next to the original. The original is not changed. Password-protected files, RAR and 7z cannot be repaired yet.
+ReleaseNotesUrl: https://github.com/jkusa87-art/Paker/releases/tag/v1.8.38
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
