@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: LSoftTechnologies.ActiveKillDisk.Professional
+PackageVersion: 27.0.5
+PackageLocale: en-US
+Publisher: LSoft Technologies Inc
+PublisherSupportUrl: https://www.killdisk.com/support.htm
+PackageName: Active@ KillDisk Professional
+PackageUrl: https://www.killdisk.com/killdisk-pro.htm
+License: Proprietary
+LicenseUrl: https://www.killdisk.com/eula.htm
+Copyright: 1999-2026 © LSoft Technologies Inc. All rights reserved.
+ShortDescription: |
+  Powerful and compact software that allows you to destroy all data on Hard Disks, SSD & USB disks completely, excluding any possibility of future recovery of deleted files and folders.
+Description: |
+  It's a hard disk drive sanitizing tool & partition eraser supporting 24 international erase standards and compliant with DoD 5220.22 M. Licensing implies no additional cost per erase!
+ReleaseNotesUrl: https://www.killdisk.com/history.htm#responsive-example-table
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
