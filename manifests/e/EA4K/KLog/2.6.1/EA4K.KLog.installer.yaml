@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: EA4K.KLog
+PackageVersion: 2.6.1
+InstallerType: exe
+InstallerSwitches:
+  Silent: --mode unattended --unattendedmodeui none
+  SilentWithProgress: --mode unattended --unattendedmodeui minimal
+  InstallLocation: --prefix "<INSTALLPATH>"
+ReleaseDate: 2026-12-31
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ea4k/klog/releases/download/2.6.1/KLog-2.6.1-win64.exe
+  InstallerSha256: 908C10D4848696CCCFF33851151AF19741C278C2F4A749672466750CCC9CD7D0
+ManifestType: installer
+ManifestVersion: 1.28.0

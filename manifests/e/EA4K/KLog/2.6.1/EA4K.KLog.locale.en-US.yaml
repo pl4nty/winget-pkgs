@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EA4K.KLog
+PackageVersion: 2.6.1
+PackageLocale: en-US
+Publisher: EA4K
+PublisherUrl: https://github.com/ea4k
+PublisherSupportUrl: https://github.com/ea4k/klog/issues
+Author: EA4K
+PackageName: KLog
+PackageUrl: https://github.com/ea4k/klog
+License: GPL-3.0
+LicenseUrl: https://github.com/ea4k/klog/blob/master/COPYING
+Copyright: Copyright (c) EA4K
+ShortDescription: KLog is a multiplatform free hamradio logger. It runs natively on Linux, macOS and Windows.
+Tags:
+- amateur-radio
+- dxcluster
+- free
+- gplv3
+- hamradio
+- logger
+- lotw
+- qsl
+- radiomateur
+ReleaseNotes: |-
+  Dec 2026 - 2.6.1
+  - Bugfix: QSOs received from WSJT-X while working a satellite were logged as terrestrial. KLog now only takes the TX frequency from WSJT-X, and keeps the satellite, the SAT propagation mode, the RX frequency and the split. After adding a QSO they are kept if it was logged automatically or if "Keep this data" is checked in the Satellites tab (Closes #1170)
+  - Bugfix: Once a QSO was logged, the station still selected in WSJT-X was shown again in KLog, marked as a dupe.
+  - Enhancement: The RST RX is filled as soon as the report is decoded by WSJT-X, without waiting for the QSO to be logged there.
+  - Bugfix: Adding a QSO before logging it in WSJT-X filled the form again with the same station, and the next QSO was saved with the date and time of the previous one.
+  - Bugfix: QSOs received from JTDX were saved with the UTC time shifted by the local time offset.
+  - Bugfix: Accepting the Setup, or updating the satellites, removed the satellite in use and the SAT propagation mode (Closes #1170)
+  - Bugfix: Upgrading the DB could fail with "UNIQUE constraint failed" when two QSOs with the same call, date and band in different modes swapped their mode ids. The upgrade did not finish and KLog asked to upgrade again on every start.
+  - Bugfix: Upgrading the DB to 0.032 could loop forever while "Updating mode information..." and assign wrong modes to the QSOs. The log was updated while it was still being read; it is now read first and updated in one transaction (all or nothing).
+  - Enhancement: Added the JTTY submode of MFSK, new in ADIF 3.1.8. The DB is updated automatically on the next start (Closes #1160)
+  - Bugfix: MFSK128 and MFSK128L were defined as one single submode ("MFSK128 MFSK128L"), so neither of them was accepted. They are now two different submodes (Closes #1160)
+  - Reject HTML error pages when downloading the country file. (TNX YL3GBC)
+  - Do not tell the user TQSL succeeded when it may have failed. (TNX YL3GBC)
+  - Refresh the awards panel after a LoTW download. (TNX YL3GBC)
+  - Translations: Catalan (TNX Txema), Latvian (TNX YL3GBC), Spanish (EA4K)
+ReleaseNotesUrl: https://github.com/ea4k/klog/releases/tag/2.6.1
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/ea4k/klog/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
