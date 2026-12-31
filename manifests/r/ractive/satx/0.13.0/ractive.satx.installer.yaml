@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ractive.satx
+PackageVersion: 0.13.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: satx.exe
+  PortableCommandAlias: satx
+InstallModes:
+- silent
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ractive/saturnus/releases/download/v0.13.0/satx-v0.13.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 702EE4DB5E45C215BD46A11DA9A1FE88F9206537584F4E6262547F9BF85B8009
+- Architecture: arm64
+  InstallerUrl: https://github.com/ractive/saturnus/releases/download/v0.13.0/satx-v0.13.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 5263CF08247B124D509113532FC3F323C3A00104683D91657EB94F13A624C26E
+ManifestType: installer
+ManifestVersion: 1.28.0
