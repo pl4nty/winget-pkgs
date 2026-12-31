@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SharkLabs.ClownfishVoiceChanger
+PackageVersion: 2.16.0.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: ClownfishVoiceChanger
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: ClownfishVoiceChanger
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ClownfishVoiceChanger'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://clownfish-translator.com/voicechanger/download/VoiceChanger64f(2.16).exe
+  InstallerSha256: 57E9A7F04756CFC133A000CFF2AA2D73ABBA3CECC60D699140258A1356B45645
+ManifestType: installer
+ManifestVersion: 1.28.0
