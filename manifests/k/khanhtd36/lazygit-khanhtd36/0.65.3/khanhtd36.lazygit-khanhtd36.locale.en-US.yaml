@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: khanhtd36.lazygit-khanhtd36
+PackageVersion: 0.65.3
+PackageLocale: en-US
+Publisher: khanhtd36
+PublisherUrl: https://github.com/khanhtd36
+PackageName: lazygit-khanhtd36
+PackageUrl: https://github.com/khanhtd36/lazygit
+License: MIT License
+LicenseUrl: https://github.com/khanhtd36/lazygit/blob/HEAD/LICENSE
+ShortDescription: khanhtd36's fork of lazygit
+ReleaseNotes: |-
+  What's Changed
+
+  Other Changes
+  - Add a keybinding to collapse the parent directory of the selected file by @khanhtd36 in #1
+  Full Changelog: https://github.com/khanhtd36/lazygit/commits/v0.65.3
+ReleaseNotesUrl: https://github.com/khanhtd36/lazygit/releases/tag/v0.65.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
