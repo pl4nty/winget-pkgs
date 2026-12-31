@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Genymobile.Genymotion
+PackageVersion: 3.12.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  - PackageIdentifier: Oracle.VirtualBox
+ProductCode: '{6D180286-D4DF-40EF-9227-923B9C07C08A}_is1'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{6D180286-D4DF-40EF-9227-923B9C07C08A}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Genymobile\Genymotion'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.genymotion.com/releases/genymotion-3.12.0/genymotion-3.12.0.exe
+  InstallerSha256: E77D52D854AFF776E1FCDDB5BD8556F0D9AED6E289E52AE16FBC4262CD0837CC
+ManifestType: installer
+ManifestVersion: 1.28.0
