@@ -1,0 +1,79 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ABB.RobotStudio
+PackageVersion: '2026.4'
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: RobotStudio\setup.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /s /v"/qn /norestart"
+  SilentWithProgress: /s /v"/qb /norestart"
+  InstallLocation: /v"INSTALLDIR=""<INSTALLPATH>"""
+  Log: /v"/log ""<LOGPATH>"""
+  Custom: /clone_wait
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1150
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1201
+  ReturnResponse: diskFull
+- InstallerReturnCode: 1203
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1601
+  ReturnResponse: contactSupport
+- InstallerReturnCode: 1602
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1618
+  ReturnResponse: installInProgress
+- InstallerReturnCode: 1623
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1625
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1628
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1633
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1638
+  ReturnResponse: alreadyInstalled
+- InstallerReturnCode: 1639
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1640
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1641
+  ReturnResponse: rebootInitiated
+- InstallerReturnCode: 1643
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1644
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1649
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1650
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1654
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+UpgradeBehavior: install
+ProductCode: '{31D5B6F0-BF9B-4564-9541-2B2ABD5968FF}'
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- DisplayName: ABB RobotStudio 2026.4
+  DisplayVersion: 26.4.11931.0
+  ProductCode: '{31D5B6F0-BF9B-4564-9541-2B2ABD5968FF}'
+  UpgradeCode: '{B4774103-DFCC-444F-8689-C7D774ADB9C3}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://robotstudiocdn-b9d5faapereue4ef.a03.azurefd.net/install/RobotStudio_2026.4.zip
+  InstallerSha256: 95390D8FF2D48C1693B02D8C00732056915D08CED81E00BC2B3BFA5DFE6CD952
+ManifestType: installer
+ManifestVersion: 1.28.0
