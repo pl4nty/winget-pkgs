@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: aHash97.Orbit
+PackageVersion: 0.5.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Halo
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- DisplayName: Halo
+  ProductCode: Halo
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Halo'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/aHash97/orbit-desktop/releases/download/v0.5.0/Halo_0.5.0_x64-setup.exe
+  InstallerSha256: 8811E801338BE28C18F1C82DE28A4549070E765E4C3FCC7823EB589D2A74C9AB
+ManifestType: installer
+ManifestVersion: 1.28.0
