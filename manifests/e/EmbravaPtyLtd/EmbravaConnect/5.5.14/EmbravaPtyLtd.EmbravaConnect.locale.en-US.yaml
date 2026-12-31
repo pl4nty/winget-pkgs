@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: EmbravaPtyLtd.EmbravaConnect
+PackageVersion: 5.5.14
+PackageLocale: en-US
+Publisher: Embrava Pty Ltd
+PublisherUrl: https://embrava.com/
+PublisherSupportUrl: https://embrava.com/support
+PrivacyUrl: https://cdn.shopify.com/s/files/1/0244/8061/files/embrava-privacy-policy.pdf?980
+PackageName: Embrava Connect
+PackageUrl: https://embrava.com/support
+License: Proprietary
+Copyright: © 2023 Embrava. All Rights Reserved
+ShortDescription: Allows control of Embrava Blynclight products.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
