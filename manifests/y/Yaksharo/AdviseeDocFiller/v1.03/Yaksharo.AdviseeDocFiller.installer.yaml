@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Yaksharo.AdviseeDocFiller
+PackageVersion: v1.03
+InstallerType: inno
+Scope: machine
+ProductCode: '{7E2B9C41-5A83-4D1F-9B67-A2BAD5F11E01}_is1'
+ReleaseDate: 2026-07-19
+AppsAndFeaturesEntries:
+- ProductCode: '{7E2B9C41-5A83-4D1F-9B67-A2BAD5F11E01}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Yaksharo Solutions\Advisee Document Filler'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Yaksharo/appraisal-filler/releases/download/v1.03/AdviseeDocFiller-Setup-v1.03.exe
+  InstallerSha256: 45AEE9232E927E8CA639373624141E06F9709C190A3802C51BD13F0D0632A7CD
+ManifestType: installer
+ManifestVersion: 1.28.0
