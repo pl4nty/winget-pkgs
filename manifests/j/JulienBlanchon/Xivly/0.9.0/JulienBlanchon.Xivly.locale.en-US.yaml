@@ -1,0 +1,44 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JulienBlanchon.Xivly
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: Julien Blanchon
+PublisherUrl: https://github.com/julien-blanchon
+PublisherSupportUrl: https://github.com/julien-blanchon/xivly/issues
+PrivacyUrl: https://github.com/julien-blanchon/xivly/blob/main/CODE_SIGNING.md#privacy
+Author: Julien Blanchon
+PackageName: Xivly
+PackageUrl: https://github.com/julien-blanchon/xivly
+License: MIT
+LicenseUrl: https://github.com/julien-blanchon/xivly/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Julien Blanchon
+CopyrightUrl: https://github.com/julien-blanchon/xivly/blob/main/LICENSE
+ShortDescription: Read, annotate and organize research papers, without distraction.
+Description: |-
+  Xivly is a reader, annotator and library for research papers.
+  Your library is a plain folder: each paper is its PDF (annotations are saved inside it, as standard PDF annotations) and a paper.json with its metadata, readable by you, your scripts and coding agents.
+  Add papers from arXiv links or PDF files; Xivly fills in titles, authors, links to code, models and citations, and runs your own hook scripts on library events.
+Moniker: xivly
+Tags:
+- annotation
+- arxiv
+- library
+- papers
+- pdf
+- pdf-reader
+- reference-manager
+- research
+ReleaseNotes: |-
+  macOS (Apple silicon + Intel, macOS 26.2+): install or update with Homebrew
+  brew install --cask julien-blanchon/tap/xivly
+  brew upgrade --cask xivly
+  or download Xivly_0.9.0_universal.dmg.
+  Linux (x86_64, glibc 2.39+: Ubuntu 24.04, Debian 13, Fedora 40 or newer): Xivly_0.9.0_amd64.AppImage, Xivly_0.9.0_amd64.deb or the .rpm.
+  Windows (10 and 11, x64): Xivly_0.9.0_x64-setup.exe or the .msi. Not code-signed yet: SmartScreen asks once (More info → Run anyway).
+  Chrome extension (Chrome, Edge, Brave, Arc): from the Chrome Web Store (updates arrive after the store's review), or Xivly_0.9.0_chrome.zip loaded unpacked at chrome://extensions (Developer mode).
+  Linux, in one line: curl -fsSL https://raw.githubusercontent.com/julien-blanchon/xivly/main/install.sh | sh
+ReleaseNotesUrl: https://github.com/julien-blanchon/xivly/releases/tag/v0.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
