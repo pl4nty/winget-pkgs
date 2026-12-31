@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftOrbits.PhotoRetoucher
+PackageVersion: '15.3'
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Photo Retoucher_is1
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: Photo Retoucher_is1
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.softorbits.com/filesNew/v/15.3/SORetoucher.exe
+  InstallerSha256: 90CCB9FAAC881C9236D26B5B30D9FDA8A4E6E1200D80B1433B1EDF040C14469A
+ManifestType: installer
+ManifestVersion: 1.28.0
