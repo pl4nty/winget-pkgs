@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Colitu.Colitu
+PackageVersion: 3.2.7
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{B7B06C4E-1D5A-482F-A781-0F6C6C8A2B67}_is1'
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: '{B7B06C4E-1D5A-482F-A781-0F6C6C8A2B67}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Colitu VPN'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/colitu/windows/releases/download/v3.2.7/ColituVPN-Setup-3.2.7-x64.exe
+  InstallerSha256: 71B065175EF942A19567299827EB31EE9D2B860A4B77CB43F0512A6AA41204D8
+ManifestType: installer
+ManifestVersion: 1.28.0
