@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: KDE.KDiff3.AppX
+PackageVersion: 1.1470.2299.0
+PackageLocale: en-US
+Publisher: KDE e.V.
+PackageName: KDiff3
+License: GPL-2.0-or-later
+ShortDescription: Compares and merges 2 or 3 files or directories
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
