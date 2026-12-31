@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NickJohn.EnergyStarX
+PackageVersion: 1.0.20.0
+Platform:
+- Windows.Desktop
+- Windows.Universal
+MinimumOSVersion: 10.0.22000.0
+InstallerType: msix
+UpgradeBehavior: install
+PackageFamilyName: 14463NickJohn.214685D9CE7ED_23j36sa9jtp8y
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2026-02-06
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/JasonWei512/EnergyStarX/releases/download/v1.0.20/EnergyStarX_1.0.20.0_x64.Msix
+  InstallerSha256: 66D72BBA263BA675443113A061ADB03DDD5F59AA43479ABF738AB939F6ECFD43
+  SignatureSha256: A800CD380E9DD50F3152C922F790E1934EEB6D42DEAFFCBB5268461E52C15F3E
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\14463NickJohn.214685D9CE7ED_1.0.20.0_x64__23j36sa9jtp8y'
+- Architecture: arm64
+  InstallerUrl: https://github.com/JasonWei512/EnergyStarX/releases/download/v1.0.20/EnergyStarX_1.0.20.0_arm64.Msix
+  InstallerSha256: 61AED214FAB3EBB3AD8614D48CA71C7DA7E675EF632823DB6492FD12699FD3A2
+  SignatureSha256: 6D366F8C417089F0A9D1DA3453FD47026AB98ECBEE89A18B8E06E7BE3C5F0D23
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WindowsApps\14463NickJohn.214685D9CE7ED_1.0.20.0_arm64__23j36sa9jtp8y'
+ManifestType: installer
+ManifestVersion: 1.28.0
