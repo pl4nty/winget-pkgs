@@ -1,0 +1,63 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ktsu.BlastMerge
+PackageVersion: 1.13.3
+PackageLocale: en-US
+Publisher: ktsu.dev
+PublisherUrl: https://github.com/ktsu-dev
+PublisherSupportUrl: https://github.com/ktsu-dev/BlastMerge/issues
+Author: ktsu.dev
+PackageName: BlastMerge
+PackageUrl: https://github.com/ktsu-dev/BlastMerge
+License: MIT
+LicenseUrl: https://github.com/ktsu-dev/BlastMerge/blob/HEAD/LICENSE.md
+Copyright: Copyright (c) ktsu.dev
+ShortDescription: Cross-repository file synchronization through intelligent iterative merging
+Description: |-
+  BlastMerge is a revolutionary file synchronization tool that uses intelligent iterative merging to unify multiple versions of files across repositories, directories, and codebases.
+  Unlike traditional diff tools, BlastMerge progressively merges file versions by finding the most similar pairs and resolving conflicts interactively, ultimately synchronizing entire file ecosystems into a single, unified version.
+
+  Key Features:
+  - Smart Discovery: Automatically finds all versions of a file across directories/repositories
+  - Hash-Based Grouping: Groups identical files and identifies unique versions
+  - Similarity Analysis: Calculates similarity scores between all version pairs
+  - Optimal Merge Order: Progressively merges the most similar versions first to minimize conflicts
+  - Interactive Resolution: Visual TUI for resolving conflicts block-by-block
+  - Cross-Repository Sync: Updates all file locations with the final merged result
+Moniker: blastmerge
+Tags:
+- cli
+- diff
+- files
+- git
+- merge
+- repository
+- sync
+- synchronization
+- tui
+- version-control
+ReleaseNotes: |-
+  v1.13.3 (patch)
+  Changes since v1.13.2:
+  - Replace the nested ternary in UnmergedBinaryMessage with statements [patch] (Claude)
+  - Stop reporting binary or non-UTF-8 versions a batch left alone as merged [patch] (Claude)
+  - Share one hash-grouping helper between the grouping methods (Claude)
+  - Test that the console lists an unreadable file it skipped (Claude)
+  - Build the unreadable-file test paths with native separators (Claude)
+  - Use Path.Join for the unreadable-file test paths (Claude)
+  - Skip and list unreadable files in direct compare and iterative merge [patch] (Claude)
+  - Validate file patterns when a batch is edited or imported [patch] (Claude)
+  - Report a partial command instead of opening the interactive menu [patch] (Claude)
+
+  What's Changed
+  - Report a partial command instead of opening the interactive menu [patch] by @matt-edmondson in #201
+  - Validate file patterns when a batch is edited or imported [patch] by @matt-edmondson in #202
+  - Skip and list unreadable files in direct compare and iterative merge [patch] by @matt-edmondson in #203
+  - Stop reporting binary or non-UTF-8 versions a batch left alone as merged [patch] by @matt-edmondson in #205
+ReleaseNotesUrl: https://github.com/ktsu-dev/BlastMerge/releases/tag/v1.13.3
+Documentations:
+- DocumentLabel: README
+  DocumentUrl: https://github.com/ktsu-dev/BlastMerge/blob/main/README.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
