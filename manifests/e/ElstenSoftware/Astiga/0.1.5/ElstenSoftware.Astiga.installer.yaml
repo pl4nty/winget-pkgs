@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ElstenSoftware.Astiga
+PackageVersion: 0.1.5
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: c15fc251-33f3-5a70-aaaa-9dcbcef7615f
+ReleaseDate: 2026-11-10
+AppsAndFeaturesEntries:
+- ProductCode: c15fc251-33f3-5a70-aaaa-9dcbcef7615f
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\astiga'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://s3.eu-central-1.wasabisys.com/astiga-dist/astiga%20Web%20Setup%200.1.5.exe
+  InstallerSha256: 3938A186B202C8967E8B19836994733CEA8B77053626ACABC4860AADF849ED3F
+ManifestType: installer
+ManifestVersion: 1.28.0
