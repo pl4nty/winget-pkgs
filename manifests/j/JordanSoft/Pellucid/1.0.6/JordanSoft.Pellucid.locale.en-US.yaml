@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: JordanSoft.Pellucid
+PackageVersion: 1.0.6
+PackageLocale: en-US
+Publisher: JordanSoft LLC
+PublisherUrl: https://jordansoft.net/
+PublisherSupportUrl: https://pellucid-pdf.com/help/
+PrivacyUrl: https://pellucid-pdf.com/privacy/
+PackageName: Pellucid
+PackageUrl: https://pellucid-pdf.com/
+License: Proprietary
+LicenseUrl: https://pellucid-pdf.com/license/
+Copyright: Copyright © JordanSoft LLC
+ShortDescription: Annotate, fill, and organize PDFs in a native desktop workspace.
+Description: Pellucid is a desktop PDF application for reading, annotation, form filling and design, and page organization. One license covers up to three computers across Windows, macOS, and Linux in any combination. Includes a 14-day full-feature trial, a one-time license price, and 12 months of updates and email support.
+Moniker: pellucid
+Tags:
+- annotate
+- cross-platform
+- forms
+- pdf
+ReleaseNotesUrl: https://pellucid-pdf.com/downloads/
+PurchaseUrl: https://pellucid-pdf.com/pricing/
+InstallationNotes: Start the 14-day trial or activate your license inside Pellucid under Settings > Pellucid license.
+Documentations:
+- DocumentLabel: Help
+  DocumentUrl: https://pellucid-pdf.com/help/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
