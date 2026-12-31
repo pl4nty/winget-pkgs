@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tibbo.ioninja
+PackageVersion: 6.0.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-01
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ioninja.com/downloads/archive/ioninja/ioninja-6.0.0/ioninja-6.0.0-windows-x86-core.msi
+  InstallerSha256: 9D1AC65661541F67E33A8B9E50D4F5B815A2ADCCB8D0C380D4FC28489D0286D3
+  ProductCode: '{25DEDF4C-3062-427E-964E-582AEB92F8C7}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{25DEDF4C-3062-427E-964E-582AEB92F8C7}'
+    UpgradeCode: '{35FB317B-2BA9-4174-9BF9-CBA59489946F}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Tibbo\IO Ninja'
+- Architecture: x64
+  InstallerUrl: https://ioninja.com/downloads/archive/ioninja/ioninja-6.0.0/ioninja-6.0.0-windows-amd64-core.msi
+  InstallerSha256: 0DC72B770082A8DCCA3E79A6E41EF9700ADE52C85F753E8EDBEED752680E123A
+  ProductCode: '{0D9F0EDF-4CD4-40BE-8C92-E747CF695D13}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{0D9F0EDF-4CD4-40BE-8C92-E747CF695D13}'
+    UpgradeCode: '{A683EB2F-4D1F-48BA-9C43-36777B5BF19F}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Tibbo\IO Ninja'
+- Architecture: arm64
+  InstallerUrl: https://ioninja.com/downloads/archive/ioninja/ioninja-6.0.0/ioninja-6.0.0-windows-arm64-core.msi
+  InstallerSha256: E1849BF0D1D510DA3A80242DC8624EE54980E3CD3EB26D8A8E9AAF4F2B8215F1
+  ProductCode: '{17250D24-91CD-44F7-9EB3-2CBB8AED0EF6}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{17250D24-91CD-44F7-9EB3-2CBB8AED0EF6}'
+    UpgradeCode: '{35FB317B-2BA9-4174-9BF9-CBA59489946F}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Tibbo\IO Ninja'
+ManifestType: installer
+ManifestVersion: 1.28.0
