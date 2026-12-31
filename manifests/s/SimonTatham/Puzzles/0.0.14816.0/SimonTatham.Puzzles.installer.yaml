@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SimonTatham.Puzzles
+PackageVersion: 0.0.14816.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{1185A394-CFD8-4104-B1CA-71C996EDE69F}'
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: '{1185A394-CFD8-4104-B1CA-71C996EDE69F}'
+  UpgradeCode: '{B6926FB9-F8D2-4333-80DE-355A97B918DB}'
+InstallationMetadata:
+  DefaultInstallLocation: "%ProgramFiles%\\Simon Tatham's Portable Puzzle Collection"
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles-20261229.0cc7c85-installer.msi
+  InstallerSha256: B7532ACEB76B1E172EB2B544928BB339AFDB9A0A4EA9041440CDA88DBD79EB15
+ManifestType: installer
+ManifestVersion: 1.28.0
