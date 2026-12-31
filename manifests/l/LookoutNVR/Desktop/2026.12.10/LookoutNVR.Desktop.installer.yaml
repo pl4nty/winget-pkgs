@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: LookoutNVR.Desktop
+PackageVersion: 2026.12.10
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+  InstallLocation: /DIR="<INSTALLPATH>"
+  Log: /LOG="<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: '{C4F8A2D6-3B7E-4A19-9E52-6F1B8C0D4A73}_is1'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: '{C4F8A2D6-3B7E-4A19-9E52-6F1B8C0D4A73}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\LookoutNVR'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/LookoutNVR/downloads/releases/download/v2026.12.10/LookoutNVR-Desktop-2026.12.10-x64.exe
+  InstallerSha256: 140F8FDF6694B9222786EDF040600F0BD0B85A82695E8BEFC53344BA776A32F1
+ManifestType: installer
+ManifestVersion: 1.28.0
