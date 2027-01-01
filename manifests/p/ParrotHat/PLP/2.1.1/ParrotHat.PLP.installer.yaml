@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ParrotHat.PLP
+PackageVersion: 2.1.1
+InstallerType: inno
+Scope: user
+ProductCode: Pars Local Player_is1
+ReleaseDate: 2025-12-31
+AppsAndFeaturesEntries:
+- ProductCode: Pars Local Player_is1
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Pars Local Player'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/parrothat/plp/releases/download/2.1.1/plp-2.1.1-installer-x64.exe
+  InstallerSha256: EDCA249CE241A0B2AC8028AC3D5391BD703FC7DC517A2A4294711BAE84503DFD
+ManifestType: installer
+ManifestVersion: 1.28.0
