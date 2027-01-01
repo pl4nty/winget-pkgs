@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: PwrDrvr.PwrAgent
+PackageVersion: 1.6.41
+PackageLocale: en-US
+Publisher: PwrDrvr LLC
+PublisherUrl: https://pwrdrvr.com/
+PublisherSupportUrl: https://github.com/pwrdrvr/PwrAgent/issues
+PrivacyUrl: https://pwragent.ai/#privacy
+PackageName: PwrAgent
+PackageUrl: https://pwragent.ai/
+License: MIT
+LicenseUrl: https://github.com/pwrdrvr/PwrAgent/blob/v1.5.1/LICENSE
+ShortDescription: Thread-centric coding agent desktop app
+Tags:
+- agentic-development-environment
+- agentic-engineering
+- ai-development
+- codex
+- discord
+- feishu
+- grok-build
+- kimi-code
+- lark
+- mattermost
+- qwen-code
+- slack
+- telegram
+ReleaseNotes: |-
+  - Federation - Restore live updates for to-dos and thread dependencies on paired computers, recover subscriptions after reconnecting, and load large thread histories more reliably.
+  - Remote Git and Pull Requests - Restore Git writes in both directions and support the available PR merge methods on paired computers.
+  - Factory and Setup - Review setup proposals on paired computers, see deadlines with their time zones, and find eligible alternatives when a Factory model is unavailable.
+  - Threads and Search - Save and sync explicit model overrides when a turn starts. Apply search filters using the thread's actual unread, turn, and approval state.
+  - Messaging and iPhone - Report whether a remote reply was queued or refused and why. Keep an in-flight reply's receipt when the iPhone reconnects.
+  - Windows Projects - Recognize equivalent paths to the same project and reduce Git subprocesses in StackGit.
+ReleaseNotesUrl: https://github.com/pwrdrvr/PwrAgent/releases/tag/v1.6.41
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

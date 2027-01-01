@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PwrDrvr.PwrAgent
+PackageVersion: 1.6.41
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: 04da42a9-e540-5150-a77d-2108fce3c8e9
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- ProductCode: 04da42a9-e540-5150-a77d-2108fce3c8e9
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/pwrdrvr/PwrAgent/releases/download/v1.6.41/PwrAgent-1.6.41-windows-x64-setup.exe
+  InstallerSha256: 33213CC95D9B58DA21CDFFC9A0A3A933FF135BA238AF19942F373ADD388F07DF
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\PwrAgent'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/pwrdrvr/PwrAgent/releases/download/v1.6.41/PwrAgent-1.6.41-windows-x64-setup.exe
+  InstallerSha256: 33213CC95D9B58DA21CDFFC9A0A3A933FF135BA238AF19942F373ADD388F07DF
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
