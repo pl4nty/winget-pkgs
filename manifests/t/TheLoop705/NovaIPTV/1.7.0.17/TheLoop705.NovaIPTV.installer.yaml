@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TheLoop705.NovaIPTV
+PackageVersion: 1.7.0.17
+MinimumOSVersion: 10.0.19041.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+  InstallLocation: /D=<INSTALLPATH>
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: fe2e40c8-7caa-574f-a658-82593e3535bc
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- ProductCode: fe2e40c8-7caa-574f-a658-82593e3535bc
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/TheLoop705/nova-iptv/releases/download/v1.7.0.17/Nova-windows-x64-Setup.exe
+  InstallerSha256: 718AC261EAB36E123067310759A703505E3EF165D321DE533CFC5435F513D82D
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Nova'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/TheLoop705/nova-iptv/releases/download/v1.7.0.17/Nova-windows-x64-Setup.exe
+  InstallerSha256: 718AC261EAB36E123067310759A703505E3EF165D321DE533CFC5435F513D82D
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
