@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Stevenaaus.ScidvsPC
+PackageVersion: '4.27'
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Scid vs PC_is1
+ReleaseDate: 2026-06-25
+AppsAndFeaturesEntries:
+- ProductCode: Scid vs PC_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%SystemDrive%\Scid vs PC-4.27'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://sourceforge.net/projects/scidvspc/files/windows/Scid%20vs%20PC-4.27.exe/download
+  InstallerSha256: 50FD016B07E3FEA1ED5DEF7A78E8897D875F4996E11D2386717D1E57A3E6CD54
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/scidvspc/files/windows-64bit/Scid%20vs%20PC-4.27.x64.exe/download
+  InstallerSha256: 5807A13AE466FDAE0AF7795C55A076C7A798E68E66517AC1F588B32CE363BE3F
+ManifestType: installer
+ManifestVersion: 1.28.0
