@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VolkerFischer.Jamulus
+PackageVersion: 3.12.6
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Jamulus
+ReleaseDate: 2026-11-08
+AppsAndFeaturesEntries:
+- ProductCode: Jamulus
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Jamulus'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/jamulussoftware/jamulus/releases/download/r3_12_6/jamulus_3.12.6_win.exe
+  InstallerSha256: BDD1E2094E1007012538C306661A9E9771C4A795C1265337251E7BE8AC5A53EE
+ManifestType: installer
+ManifestVersion: 1.28.0
