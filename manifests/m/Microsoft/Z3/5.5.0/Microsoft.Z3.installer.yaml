@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.Z3
+PackageVersion: 5.5.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: z3-5.5.0-x86-win\bin\z3.exe
+    PortableCommandAlias: z3
+  InstallerUrl: https://github.com/Z3Prover/z3/releases/download/z3-5.5.0/z3-5.5.0-x86-win.zip
+  InstallerSha256: 7F81C4E5A48F9C45631CBFA6352CFE4326C8F2785ECCC6AFD89BDD8C69A0748A
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: z3-5.5.0-x64-win\bin\z3.exe
+    PortableCommandAlias: z3
+  InstallerUrl: https://github.com/Z3Prover/z3/releases/download/z3-5.5.0/z3-5.5.0-x64-win.zip
+  InstallerSha256: 973A2821A7DF4E4F2DF78CA689F8380CAD98A7A119F4449F80AA141D6001EE5A
+- Architecture: arm64
+  NestedInstallerFiles:
+  - RelativeFilePath: z3-5.5.0-arm64-win\bin\z3.exe
+    PortableCommandAlias: z3
+  InstallerUrl: https://github.com/Z3Prover/z3/releases/download/z3-5.5.0/z3-5.5.0-arm64-win.zip
+  InstallerSha256: 1247EFE202C630CA7661DD8772D28F4AF1CF4C230C74A074C6566019FDFF4289
+ManifestType: installer
+ManifestVersion: 1.28.0
