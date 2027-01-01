@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: QoreDB.QoreDB
+PackageVersion: 0.1.44
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: QoreDB
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- Publisher: rapha
+  ProductCode: QoreDB
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\QoreDB'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/QoreDB/QoreDB/releases/download/v0.1.44/QoreDB_0.1.44_x64-setup.exe
+  InstallerSha256: 690E95B564C45200CAB3CD07D9B49E8F6DF0191A41598EC2516287DA58EBFB26
+ManifestType: installer
+ManifestVersion: 1.28.0
