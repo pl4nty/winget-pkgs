@@ -1,0 +1,70 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: TMHSDigital.WindowsAutoclicker
+PackageVersion: 1.7.0
+PackageLocale: en-US
+Publisher: TM Hospitality Strategies
+PublisherUrl: https://github.com/TMHSDigital
+PublisherSupportUrl: https://github.com/TMHSDigital/autoclicker/issues
+PackageName: Windows Autoclicker
+PackageUrl: https://tmhsdigital.github.io/autoclicker/
+License: CC BY-NC 4.0
+LicenseUrl: https://github.com/TMHSDigital/autoclicker/blob/main/LICENSE
+ShortDescription: A fast, careful autoclicker with safety stops on by default.
+Description: 'A fast, careful autoclicker for Windows: fixed points, sequences, hold and key actions, profiles and a command line, with safety stops on by default.'
+Tags:
+- autoclicker
+- automation
+- clicker
+- mouse
+- productivity
+ReleaseNotes: |-
+  Install: download WindowsAutoclicker.exe below and run it (no installer), or with Scoop: scoop bucket add tmhs https://github.com/TMHSDigital/autoclicker, then scoop install tmhs/windows-autoclicker.
+  A new dark control-panel window. Click a button wherever it appears on screen, saved in profiles and runnable from the command line, and start or stop at a time of day. Safer edges: no run can start with its stop keys released, a paused run still ends on time, and image clicks never land where the image used to be. Settings lock while clicking, and the screen is searched about three times faster.
+  Added
+  - Image target mode: press Capture and drag a rectangle around a button; each click then goes wherever that image is found nearby (searched within a margin around the capture), and the run waits while it isn't on screen. Matching is exact and needs no extra dependencies (#87).
+  - Image profiles: a profile saved in Image mode keeps its own captured image, and exporting profiles embeds the picture in the file so it works on another PC. --image runs the captured image from the command line, also with --headless and --profile (#98).
+  - Image mode: a Tolerance setting (0 to 64, 0 = exact as before) finds a button whose colors shift slightly, such as under HDR or Night light; a thumbnail shows the captured image, and Clear forgets it (#123).
+  - Start at a time of day (Timing, or --start-at 09:30): Start counts down to that time on the wall clock, cancellable like any countdown, claiming the global stop keys only for the last minute. The README explains running on a schedule with Task Scheduler (#121).
+  - Spread: each click can land at a random spot up to N pixels (0 to 50) from its target, like variation does for timing. Works for fixed points, sequence steps and image targets (staying on the image), also as --spread and in profiles (#120).
+  - Portable mode: with a portable.txt file next to WindowsAutoclicker.exe, settings, logs and captured images stay in a data folder beside it instead of %APPDATA%. Releases include a ready-made WindowsAutoclicker-portable.zip, smoke-tested in CI (#122).
+  - Sequences: Edit... (or double-click or right-click a step) re-picks a step's point, changes its button or single/double click, sets its wait or duplicates it, without removing and re-adding it. Delete, Alt+Up and Alt+Down work on the step list, and Undo (Ctrl+Z) brings back the steps from before the last Remove or Record (#175).
+  - With Windows High Contrast on, the window takes the system's colors instead of its own dark palette, custom-drawn controls included (#181).
+  - The tray menu has a Profiles submenu that loads a saved profile into the window, greyed out while a run, countdown or recording is on (#178).
+  - While a run with limits is going, the Clicks readout shows progress such as 57 / 200, the Runtime caption counts down to the earliest time limit (auto-stop minutes or Stop at), and the tray tooltip says the same (#173).
+  - Image mode: Stop if not seen for N seconds (or --image-timeout N) ends the run once the image has been missing that long in a row, instead of waiting forever; 0, the default, keeps waiting. Saved in profiles (#174).
+  - Stop at a time of day (Timing, or --stop-at 17:30), the counterpart to Start at: the run ends the next time the clock shows that time, across midnight too, or earlier if a click or minute limit comes first (#177).
+  - --list-profiles prints the saved profiles with a one-line summary each, and a --profile name that doesn't exist now lists the saved ones. --headless --json prints the result as one JSON object (reason, message, clicks, seconds, exit_code) for scripts (#176).
+  - Open data folder in the menu opens the folder with your settings, logs and captured images, in portable mode too (#180).
+
+  Changed
+  - New dark control-panel window. A large Start/Stop button carries the hotkey and turns amber while counting down and red while running; Clicks, Runtime and Rate readouts and a status line that describes the click settings sit beside it. Target and Click are side-by-side panels with segmented controls; Timing and Safety collapse to a one-line summary of their non-default values; the tray and update toggles live in the footer. The light theme and the sun/moon toggle are gone, and a saved theme setting is ignored. Import/Export profiles and Check for updates now moved to the menu in the top-right corner. The success-rate figure no longer shows in the window (it is still in Copy diagnostics).
+  - The unused theme setting is no longer written to new settings files, and autoclicker.utils.coordinate_picker (the old name of autoclicker.utils.profiles) is scheduled for removal in 2.0 (#172).
+  - Installing from source or the Python package now asks for the dependency versions CI tests: Pillow 12 or newer (older ones have known image-decoder vulnerabilities), pywin32 306+, pyautogui 0.9.54+, pystray 0.19.5+ and sv-ttk 2.6.1+. The release exe is unaffected (#155).
+  - Running from source needs Python 3.11 or newer. Python 3.10 reached end of life in October 2026 and Pillow 13 no longer supports it; the release exe already ships with 3.11 and is unaffected.
+  - First launch shows a short hint with the ways to stop a run, using your own keys (stop key, emergency key, and the screen corners if the failsafe is on) until you press Got it. The update-check question moved into that hint as an unticked checkbox instead of a separate dialog (#124).
+  - The settings are locked while a countdown or run is in progress, since changes would not reach the running clicks; section headers still open. Action choices a target mode can't run are greyed out (Hold and Key in Sequence, Key in Image), switching to such a mode falls back to Click, and X/Y are off when Key is chosen. The status bar's target line follows what you type in X, Y and Key (#102).
+
+  Fixed
+  - Typing inf or nan into a number field, or passing it on the command line (--minutes inf), no longer crashes the panel summaries or startup; the value counts as unset (#147).
+  - The numbers above the Start button show in their large type again, and the labels in the header and status line no longer sit on gray boxes: the theme's own colors and fonts were being overridden at startup.
+  - High Contrast: buttons, fields and the Timing and Safety headers take the system colors too, instead of light gray (the headers were white on gray and hard to read) (#181).
+  - Hold and Key are shown dimmed where a mode does not allow them (as in Sequence mode), instead of looking like raised buttons.
+  - The sequence step list is wider and its lines shorter ("wait 500 ms"), so a step's button, click type and wait are no longer cut off.
+  - If a hotkey could not be registered at startup (say F6 is taken by another program), every hotkey stopped working for the session, Stop and Emergency stop included, and the "Hotkey unavailable" message was lost. Now only the taken key is missing and the message shows once the window is up (#144).
+  - A settings file that is not UTF-8 (say, saved as ANSI from Notepad) is now moved aside as a .corrupt- copy with a warning, like invalid JSON, instead of being replaced by defaults at the next save or stopping the app from starting. A settings file that can't be opened (locked by another program) loads defaults with a warning and is not saved over during that session. A hand-edited max_cps_ceiling that isn't a number no longer stops the app from starting (#146).
+  - A settings change that can't be written (full disk, read-only folder, antivirus lock) now shows "Settings not saved" in the status line instead of only in the log, and the Hotkeys dialog says the new keys apply to this session only (#151).
+  - The Runtime and Rate readouts keep the last run's figures instead of counting on after it ended (they changed when a countdown was cancelled or Stop was pressed while idle), and the Timing summary no longer lists the start delay when Start at is set, since Start counts down to that time instead (#148).
+  - A speed limit below 8 clicks per second now stops the run at the first press over the limit; before, the guard waited for 8 presses in a second whatever the limit (#149).
+  - --headless claims the Stop and Emergency keys before the first click instead of just after clicking started (#150).
+  - Captured and imported images are only ever read as PNG, the format the app writes, so other image decoders never run on a shared profile (#157).
+  - Image mode: Start no longer freezes the window for a second or two with a large capture (preparing a full-screen image went from about 1 to 2 s to about 0.1 s, and later Starts reuse it), searches with a Tolerance are about a third faster, and a slow wide-margin search no longer keeps a processor core busy for the whole run (#161, #162).
+  - Image mode only opens images from its own images folder, where captures and imported profile images are kept; a settings or profile entry that points anywhere else asks you to capture the image again.
+  - The window appears sooner: PyAutoGUI and the update checker's web client are no longer imported at startup (PyAutoGUI loads in the background once the window is up), which saves 0.3 to 1 s per launch when running from source and a little in the exe (#163).
+  - The exe no longer bundles mouseinfo and pymsgbox (GPLv3+, optional pyautogui imports the app never used) or pyperclip. Releases now ship THIRD_PARTY_NOTICES.txt with the license of every bundled package, inside the exe, in the portable zip and as a release download (#153).
+  - Stopping a run (button, hotkey, tray, Quit) no longer freezes the window for about a second, and Stop while recording no longer blocks it for up to two seconds. Background threads now hand their updates to the window through a queue instead of calling it directly (#145).
+  - Hint, summary and error text now meet WCAG AA contrast (the gray was 2.9:1, the error red 3.2:1) (#104).
+ReleaseNotesUrl: https://github.com/TMHSDigital/autoclicker/releases/tag/v1.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
