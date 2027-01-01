@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AMSSoftware.PhotoWorks
+PackageVersion: '24.0'
+InstallerType: inno
+Scope: machine
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+ProductCode: '{56427331-F94A-4C86-9C96-C8928EB5478B}_is1'
+ReleaseDate: 2026-11-17
+AppsAndFeaturesEntries:
+- ProductCode: '{56427331-F94A-4C86-9C96-C8928EB5478B}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\PhotoWorks'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ams-photo-software.com/install/PhotoWorksAMS.exe
+  InstallerSha256: F500979CB13F8D75A253BF370DEDB04A883FC93E96706E0421BF425AD01E59D3
+ManifestType: installer
+ManifestVersion: 1.28.0
