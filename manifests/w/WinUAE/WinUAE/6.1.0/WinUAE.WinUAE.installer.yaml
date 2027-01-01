@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WinUAE.WinUAE
+PackageVersion: 6.1.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: APPLICATIONROOTDIRECTORY="<INSTALLPATH>"
+UpgradeBehavior: install
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.abime.net/winuae/releases/InstallWinUAE6100.msi
+  InstallerSha256: 76089080F8072E8BD5F3C2C796B9261B42F2E5F64B40B9DA3384E5CE30B557BD
+  ProductCode: '{143D0E8F-C542-48E2-BA8E-DDDF917A3D30}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{143D0E8F-C542-48E2-BA8E-DDDF917A3D30}'
+    UpgradeCode: '{88C6D045-E416-4AEA-9EE9-0B7A53EE0F16}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\WinUAE'
+- Architecture: x64
+  InstallerUrl: https://download.abime.net/winuae/releases/InstallWinUAE6100_x64.msi
+  InstallerSha256: BC60B3B1047ACA927087D9059D4E659337A1B9715C4A2952251C1D164FC00EAA
+  ProductCode: '{AF0D71B1-5ABF-4ED1-BCBD-C9187A3F4A64}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{AF0D71B1-5ABF-4ED1-BCBD-C9187A3F4A64}'
+    UpgradeCode: '{F71425D0-9491-4273-BBC8-FED20F6492A2}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\WinUAE'
+ManifestType: installer
+ManifestVersion: 1.28.0
