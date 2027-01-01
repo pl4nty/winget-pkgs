@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PrinceJain.Launchpad
+PackageVersion: 1.2.0
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 7de8a1aa-0603-5162-9522-e99a91749456
+ReleaseDate: 2026-03-14
+AppsAndFeaturesEntries:
+- DisplayVersion: 1.2.1
+  ProductCode: 7de8a1aa-0603-5162-9522-e99a91749456
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/product-noob/launchpad-app/releases/download/1.2.0/Launchpad.Setup.1.2.1.exe
+  InstallerSha256: 2D00D09B3BC4525DE169F07197DB520E3BC49461A81EF1667535BB6547CFE7CF
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Launchpad'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/product-noob/launchpad-app/releases/download/1.2.0/Launchpad.Setup.1.2.1.exe
+  InstallerSha256: 2D00D09B3BC4525DE169F07197DB520E3BC49461A81EF1667535BB6547CFE7CF
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
