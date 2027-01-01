@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: zz85.SpaceRadar
+PackageVersion: 6.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: SpaceRadar.exe
+  PortableCommandAlias: spaceradar
+ReleaseDate: 2026-02-05
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/zz85/space-radar/releases/download/v6.0.0/SpaceRadar-6.0.0-win-x64.zip
+  InstallerSha256: E5B96E8259F5733FCEAC3AAFE170299C6FCEB454CC2318DE3C53AA80B079D3A3
+ManifestType: installer
+ManifestVersion: 1.28.0
