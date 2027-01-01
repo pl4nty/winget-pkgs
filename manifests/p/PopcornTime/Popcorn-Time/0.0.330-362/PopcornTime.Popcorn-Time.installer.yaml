@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PopcornTime.Popcorn-Time
+PackageVersion: 0.0.330-362
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{FF68ACEE-B7F5-43DF-9B65-401456365A09}'
+ReleaseDate: 2026-09-04
+AppsAndFeaturesEntries:
+- DisplayName: Popcorn Time Nightly
+  DisplayVersion: 0.0.330
+  ProductCode: '{FF68ACEE-B7F5-43DF-9B65-401456365A09}'
+  UpgradeCode: '{48A3B28B-006F-5722-B893-D21C782701E6}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Popcorn Time Nightly'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://get.popcorntime.app/nightly/0.0.330-362/windows/x86_64/Popcorn_Time_Nightly_0.0.330_x64_en-US.msi
+  InstallerSha256: 47A31A3E952011FAF7D5B5ADD86B4544E6E8A125B549F8E6978E3542F105B9ED
+ManifestType: installer
+ManifestVersion: 1.28.0
