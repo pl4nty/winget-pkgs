@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ruffle.Ruffle.Nightly
+PackageVersion: 0.9.0.27001
+InstallerType: zip
+ReleaseDate: 2027-01-01
+Installers:
+- Architecture: x86
+  NestedInstallerType: wix
+  NestedInstallerFiles:
+  - RelativeFilePath: setup.msi
+  Scope: machine
+  InstallerUrl: https://github.com/ruffle-rs/ruffle/releases/download/nightly-2027-01-01/ruffle-nightly-2027_01_01-windows-x86_32.zip
+  InstallerSha256: EAA2D69ADA5BBE4F99C999BC2CF7954FD1DCE2723B6CC0DBBB26F86B6B3ED345
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{84340D1B-E3BB-428E-91FC-72D4CD1DB2DD}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{84340D1B-E3BB-428E-91FC-72D4CD1DB2DD}'
+    UpgradeCode: '{C6A4BA50-FA08-4B87-9B55-D81A1C730D25}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\ruffle'
+- Architecture: x86
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: ruffle.exe
+  InstallerUrl: https://github.com/ruffle-rs/ruffle/releases/download/nightly-2027-01-01/ruffle-nightly-2027_01_01-windows-x86_32.zip
+  InstallerSha256: EAA2D69ADA5BBE4F99C999BC2CF7954FD1DCE2723B6CC0DBBB26F86B6B3ED345
+- Architecture: x64
+  NestedInstallerType: wix
+  NestedInstallerFiles:
+  - RelativeFilePath: setup.msi
+  Scope: machine
+  InstallerUrl: https://github.com/ruffle-rs/ruffle/releases/download/nightly-2027-01-01/ruffle-nightly-2027_01_01-windows-x86_64.zip
+  InstallerSha256: 1B2299BB6CDF7F08F7014D8D3767919FAAC5621EC6E8BE01D9B756897D711916
+  InstallerSwitches:
+    InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+  ProductCode: '{319504CA-8E48-46B0-A244-89513C604576}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{319504CA-8E48-46B0-A244-89513C604576}'
+    UpgradeCode: '{C6A4BA50-FA08-4B87-9B55-D81A1C730D25}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ruffle'
+- Architecture: x64
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: ruffle.exe
+  InstallerUrl: https://github.com/ruffle-rs/ruffle/releases/download/nightly-2027-01-01/ruffle-nightly-2027_01_01-windows-x86_64.zip
+  InstallerSha256: 1B2299BB6CDF7F08F7014D8D3767919FAAC5621EC6E8BE01D9B756897D711916
+ManifestType: installer
+ManifestVersion: 1.28.0

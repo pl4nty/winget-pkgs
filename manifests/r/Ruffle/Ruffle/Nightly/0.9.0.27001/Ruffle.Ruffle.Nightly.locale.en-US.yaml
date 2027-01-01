@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Ruffle.Ruffle.Nightly
+PackageVersion: 0.9.0.27001
+PackageLocale: en-US
+Publisher: Ruffle
+PublisherUrl: https://github.com/ruffle-rs
+PublisherSupportUrl: https://github.com/ruffle-rs/ruffle/issues
+PackageName: Ruffle (Nightly)
+PackageUrl: https://github.com/ruffle-rs/ruffle
+License: Apache-2.0 + MIT
+LicenseUrl: https://github.com/ruffle-rs/ruffle/blob/HEAD/LICENSE.md
+ShortDescription: A Flash Player emulator written in Rust.
+Tags:
+- emulator
+- flash
+- hacktoberfest
+- reimplementation
+- rust
+- swf
+ReleaseNotes: |-
+  What's Changed
+  - core: Find XML entities in linear time by @SuchAFuriousDeath in #25902
+  - avm2: Implement System.disposeXML by @shwne1 in #25395
+  - avm2: Make the global AS3 namespace an instance of Namespace by @kjarosh in #25875
+  - chore: Use split_once instead of splitting strings by hand by @SuchAFuriousDeath in #25907
+  - core: Update text field variables only for AVM1 fields by @SuchAFuriousDeath in #25906
+
+  New Contributors
+  - @shwne1 made their first contribution in #25395
+ReleaseNotesUrl: https://github.com/ruffle-rs/ruffle/releases/tag/nightly-2027-01-01
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/ruffle-rs/ruffle/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
