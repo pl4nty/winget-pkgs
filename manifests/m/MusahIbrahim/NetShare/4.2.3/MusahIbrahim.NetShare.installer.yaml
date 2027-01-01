@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MusahIbrahim.NetShare
+PackageVersion: 4.2.3
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: 3c68b1f1-e0e4-5e09-8c06-7fe6f0ca41b6
+AppsAndFeaturesEntries:
+- ProductCode: 3c68b1f1-e0e4-5e09-8c06-7fe6f0ca41b6
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\NetShare'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://netshare421.netlify.app/downloads/NetShare-4.2.3-Setup.exe
+  InstallerSha256: E0E10C3C7E0F7DC7BF02F1F6EA19B4DFE7F1AA77D22DE7D1DE6CD2194B76EDB6
+ManifestType: installer
+ManifestVersion: 1.28.0
