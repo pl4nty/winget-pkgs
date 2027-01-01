@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tented.Tented
+PackageVersion: 0.15.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- tented
+ProductCode: Tented
+ReleaseDate: 2026-12-09
+AppsAndFeaturesEntries:
+- ProductCode: Tented
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Tented'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/tented-app/tented-releases/releases/download/v0.15.1/Tented_0.15.1_x64-setup.exe
+  InstallerSha256: 411A0223DBC84BDF247742D6F976CFBA2746C588A8C8F0136EFAAAE9E68BD931
+ManifestType: installer
+ManifestVersion: 1.28.0
