@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Reolink.Reolink
+PackageVersion: 8.21.32
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: 3e633401-0468-5835-935c-33d2b4b2a764
+ReleaseDate: 2026-10-29
+AppsAndFeaturesEntries:
+- Publisher: Reolink Technology Co., Ltd.
+  ProductCode: 3e633401-0468-5835-935c-33d2b4b2a764
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://home-cdn.reolink.us/files/client/electron-release/reolink_setup_8.21.32_0-0.exe
+  InstallerSha256: E3AA47DD2C42FA1F9770C3ED406B6F941561BF675281C584AD77FB9FAFC3C746
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Reolink'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://home-cdn.reolink.us/files/client/electron-release/reolink_setup_8.21.32_0-0.exe
+  InstallerSha256: E3AA47DD2C42FA1F9770C3ED406B6F941561BF675281C584AD77FB9FAFC3C746
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
