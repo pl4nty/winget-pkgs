@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: subamanis.mezura
+PackageVersion: 3.5.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: mezura-v3.5.0-windows-x86_64\mezura-mcp.exe
+  PortableCommandAlias: mezura-mcp
+- RelativeFilePath: mezura-v3.5.0-windows-x86_64\mezura.exe
+  PortableCommandAlias: mezura
+Commands:
+- mezura
+- mezura-mcp
+ReleaseDate: 2026-11-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/subamanis/mezura/releases/download/v3.5.0/mezura-v3.5.0-windows-x86_64.zip
+  InstallerSha256: 55A431C519E6B951AA3E9A1F0E2E83D6FAD243EDA2FAD8B4FF05E6B6B5D7C482
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: subamanis.mezura
+PackageVersion: 3.5.0
+PackageLocale: en-US
+Publisher: subamanis
+PublisherUrl: https://github.com/subamanis
+PublisherSupportUrl: https://github.com/subamanis/mezura/issues
+PrivacyUrl: https://github.com/subamanis/mezura/blob/main/PRIVACY.md
+Author: Petros Papatheodorou
+PackageName: mezura
+PackageUrl: https://github.com/subamanis/mezura
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/subamanis/mezura#license
+Copyright: Copyright (c) 2021 Petros Papatheodorou
+ShortDescription: A fast and accurate lines-of-code counter. Splits every line into code, comments and blanks per language, separates test code, counts user-defined keywords like classes and structs, and compares the figures between runs and git revisions.
+Description: A fast and accurate lines-of-code counter. Splits every line into code, comments and blanks per language, separates test code from production code, counts user-defined keywords like classes and structs, and compares the figures between runs and between git revisions. Command line program and MCP server.
+Moniker: mezura
+Tags:
+- analytics
+- cli
+- code
+- counting
+- lines-of-code
+- linux
+- rust
+- statistics
+- tracking
+- windows
+ReleaseNotes: |-
+  v3.5.0 - 2026-11-12
+    55,975 Total lines  -  37,600 Code lines
+  Main changes:
+    -> The parser is rewritten. Counting is faster, most of all on an x86-64 with AVX2 or AVX-512.
+        Building mezura needs Rust 1.89 or newer.
+    -> HTML's quotes are read as strings inside a tag, so a '<!--' written in an attribute value no
+        longer opens a comment; outside a tag an apostrophe in the text is text as before. A
+        language file may confine its strings to a pair of symbols with the new 'Strings only
+        between' block.
+    -> The markup of a PHP file after a '?>', up to the next '<?' or the end of the file, is counted
+        as HTML, with its scripts and styles as JavaScript and CSS. A 'Nested language' opener ending
+        in '>' matches whole, and an end without '>' matches as written.
+    -> A regular expression literal of JavaScript or TypeScript is read as a string, so a quote or a
+        '//' inside '/.../' opens nothing. A language file declares them with the new 'Regular
+        expression symbols' and 'Regular expression after' blocks.
+    -> The holes of an interpolated string are code: '{x}' in C#'s '$"..."' and '$"""..."""',
+        '${x}' in the template literals of JavaScript, TypeScript, JSX and TSX. A language file
+        declares them with the new 'Interpolated string openers' and 'Interpolation hole' blocks,
+        and a 'String symbols' entry of several bytes, such as '$"', names a prefix and its quote.
+    -> The structs of C and the classes and structs of C++ are counted where they are defined: the
+        word, any names, and then '{' (or ':' before a base list in C++), so a declaration or a
+        parameter adds nothing, and 'enum class' and 'enum struct' count as neither. A language file
+        declares the rule with the new 'FOLLOWED BY' and 'NOT AFTER' lines of a keyword block; a
+        keyword without them counts every occurrence.
+ReleaseNotesUrl: https://github.com/subamanis/mezura/releases/tag/v3.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
