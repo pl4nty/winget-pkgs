@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ThePowderToy.ThePowderToy
+PackageVersion: '100.1'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Powder.exe
+  PortableCommandAlias: powder
+ReleaseDate: 2026-08-08
+Installers:
+- Architecture: x64
+  InstallerUrl: https://powdertoy.co.uk/Download/Builds/Build-400/powder.zip
+  InstallerSha256: C96094E9F5EBB416CF1F1385830FBFB77792F89354AF00880F7EBFDD8DAA0DC0
+ManifestType: installer
+ManifestVersion: 1.28.0
