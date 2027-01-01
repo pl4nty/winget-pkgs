@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RakTikoo.stranger-suite
+PackageVersion: 0.2.0
+InstallerType: portable
+Commands:
+- fresh-eyes
+ReleaseDate: 2026-12-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/RakTikoo/stranger-suite/releases/download/v0.2.0/fresh-eyes.exe
+  InstallerSha256: BE065424BAF9153D22909F000112D74ABED1713D52956AA7FBCC6AC3C9252A8C
+ManifestType: installer
+ManifestVersion: 1.28.0
