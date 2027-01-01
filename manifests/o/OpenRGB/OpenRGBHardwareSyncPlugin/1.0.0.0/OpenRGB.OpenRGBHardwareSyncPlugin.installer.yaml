@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenRGB.OpenRGBHardwareSyncPlugin
+PackageVersion: 1.0.0.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: OpenRGB.OpenRGB
+    MinimumVersion: 0.9.1646
+ProductCode: '{ED23F607-F7B1-42DA-BB97-51E71AC974F0}'
+ReleaseDate: 2026-09-12
+AppsAndFeaturesEntries:
+- ProductCode: '{ED23F607-F7B1-42DA-BB97-51E71AC974F0}'
+  UpgradeCode: '{FA294ED8-733C-5537-A372-04467571A167}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OpenRGB\plugins'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://codeberg.org/OpenRGB/OpenRGBHardwareSyncPlugin/releases/download/release_1.0/OpenRGBHardwareSyncPlugin_1.0_Windows_64_d999417.msi
+  InstallerSha256: 88A2D7F77E5DC09F49BA3C4D6AF45FC98B474605AB8234B694885CD118ADDFBB
+ManifestType: installer
+ManifestVersion: 1.28.0
