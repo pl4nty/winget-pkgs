@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RyzenControllerTeam.RyzenController
+PackageVersion: 2.6.0
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 8907e46f-2265-5ed5-98af-d6a560955949
+AppsAndFeaturesEntries:
+- ProductCode: 8907e46f-2265-5ed5-98af-d6a560955949
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Ryzen Controller'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gitlab.com/ryzen-controller-team/ryzen-controller/-/jobs/3178939815/artifacts/raw/dist/win/Ryzen%20Controller%20Setup%202.6.0.exe
+  InstallerSha256: B54B8F0B73CD967A2AE8F346F71C025C5582F2C8D9BF14EF0630E2F53263852D
+ManifestType: installer
+ManifestVersion: 1.28.0
