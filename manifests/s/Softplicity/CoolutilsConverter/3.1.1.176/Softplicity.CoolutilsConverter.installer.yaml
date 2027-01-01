@@ -1,8 +1,8 @@
-# Automatically updated by the winget bot at 2026/Dec/18
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Softplicity.CoolutilsConverter
-PackageVersion: 3.1.1.173
+PackageVersion: 3.1.1.176
 InstallerType: inno
 Scope: machine
 InstallModes:
@@ -33,13 +33,13 @@ FileExtensions:
 - XLT
 - XPS
 ProductCode: Coolutils Converter_is1
-ReleaseDate: 2026-11-09
+ReleaseDate: 2026-12-25
 AppsAndFeaturesEntries:
 - ProductCode: Coolutils Converter_is1
 ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x64
   InstallerUrl: https://www.coolutils.com/Downloads/CoolutilsConverter.exe
-  InstallerSha256: 2C1C8708DB1BB89E6F242B32B97737321818A4794C2642E2243B6595C5991143
+  InstallerSha256: E734F8C1B4F7B43AECA7F8A509974CB7ACAEA3C0217931E40113E94E7A359E43
 ManifestType: installer
 ManifestVersion: 1.28.0
