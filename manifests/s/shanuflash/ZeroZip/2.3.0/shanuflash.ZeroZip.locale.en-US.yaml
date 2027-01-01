@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: shanuflash.ZeroZip
+PackageVersion: 2.3.0
+PackageLocale: en-US
+Publisher: shanuflash
+PublisherUrl: https://github.com/shanuflash
+PublisherSupportUrl: https://github.com/shanuflash/zerozip/issues
+Author: Shanu S
+PackageName: ZeroZip
+PackageUrl: https://github.com/shanuflash/zerozip
+License: MIT
+LicenseUrl: https://github.com/shanuflash/zerozip/blob/main/LICENSE
+ShortDescription: Extract huge zip and RAR files on a nearly full drive, giving the space back as it goes.
+Description: |-
+  ZeroZip installs like any other app and extracts a zip or RAR in place when the drive has no room for
+  both the archive and its contents. For a zip it works from the end of the archive, and once each file
+  is written and CRC-checked it cuts that file's data off the zip, so free space comes back during the
+  run. Split zips and RARs in parts give their space back a part at a time. Password-protected archives
+  are supported. Before starting, it shows how low free space will get, and a stopped run picks up
+  where it left off. ZeroZip updates itself when a new release is out.
+  The archive is used up: when ZeroZip finishes, it is gone.
+Moniker: zerozip
+Tags:
+- archive
+- disk-space
+- extract
+- password
+- rar
+- unzip
+- zip
+ReleaseNotes: |-
+  ZeroZip extracts a zip or RAR while giving its space back, so a 100 GB download can be unpacked on a drive that has far less than 100 GB free.
+  Download ZeroZip-2.3.0-setup.exe below and run it. If you have 2.0.0 or later, ZeroZip offers this update by itself.
+  What's new
+  - Resume in one click. Resume now starts extracting right away. It only stops to ask if something has changed that could cost you a file, or if it needs the password.
+  - Unfinished jobs on the first screen. An archive that was stopped or interrupted is listed there with a Resume button, so you don't have to find it again. The list stays on your PC and leaves out network drives.
+  - Tells you when it's finished. If a job finishes or fails while you're in another window, Windows shows a notification.
+  - Space pauses and resumes.
+  - Not enough space? If another drive has room, ZeroZip names it.
+
+  Fixed
+  - If a job finished while ZeroZip was minimised, the window came back with a big empty gap at the bottom.
+  The zip is used up. When ZeroZip finishes, the zip or RAR is gone.
+  RAR support uses the UnRAR source by Alexander Roshal; see the README for its license.
+  Needs Windows 10 or 11 (x64). The setup isn't code-signed yet, so Windows SmartScreen may warn the first time: choose "More info" → "Run anyway".
+  SHA-256 of ZeroZip-2.3.0-setup.exe:
+  27da44537af17afecb41a8d8808fc2c59389766eeba26ce21600e21d7b142632
+ReleaseNotesUrl: https://github.com/shanuflash/zerozip/releases/tag/v2.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
