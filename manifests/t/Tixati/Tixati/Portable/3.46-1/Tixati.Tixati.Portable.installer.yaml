@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tixati.Tixati.Portable
+PackageVersion: 3.46-1
+InstallerType: zip
+NestedInstallerType: portable
+Protocols:
+- magnet
+FileExtensions:
+- torrent
+ReleaseDate: 2026-12-17
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: Tixati_portable\tixati_Windows32bit.exe
+  InstallerUrl: https://download.tixati.com/tixati-3.46-1.portable.zip
+  InstallerSha256: 81093FDFC4A29CCB7D5926656148D3D720E1242AFF34C18D4F12D560FEB4F421
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: Tixati_portable\tixati_Windows64bit.exe
+  InstallerUrl: https://download.tixati.com/tixati-3.46-1.portable.zip
+  InstallerSha256: 81093FDFC4A29CCB7D5926656148D3D720E1242AFF34C18D4F12D560FEB4F421
+ManifestType: installer
+ManifestVersion: 1.28.0
