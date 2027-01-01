@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenZFS.OpenZFS
+PackageVersion: 2.4.4p1
+InstallerType: inno
+Scope: machine
+ProductCode: '{61A38ED1-4D3F-4869-A8D5-87A58A301D56}_is1'
+ReleaseDate: 2026-12-11
+AppsAndFeaturesEntries:
+- ProductCode: '{61A38ED1-4D3F-4869-A8D5-87A58A301D56}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OpenZFS On Windows'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/openzfsonwindows/openzfs/releases/download/zfswin-2.4.4p1/OpenZFSOnWindows-2.4.4p1.exe
+  InstallerSha256: 239D656EF1D2ADC1C6D848B943011294ACBBD55943183DF34043BC1A00CC5178
+- Architecture: arm64
+  InstallerUrl: https://github.com/openzfsonwindows/openzfs/releases/download/zfswin-2.4.4p1/OpenZFSOnWindows-ARM64-2.4.4p1.exe
+  InstallerSha256: FA343F230E6F437699C3F12F5616A46D8741CF0128F84001AD1050242CF83ECF
+ManifestType: installer
+ManifestVersion: 1.28.0
