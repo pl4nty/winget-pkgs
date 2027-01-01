@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: vividos.winLAME
+PackageVersion: 2.26.1.179
+PackageLocale: en-US
+Publisher: Michael Fink
+PublisherUrl: https://winlame.sourceforge.io/
+PublisherSupportUrl: https://sourceforge.net/projects/winlame/support
+Author: Michael Fink
+PackageName: winLAME
+PackageUrl: https://winlame.sourceforge.io/
+License: GPL-2.0
+LicenseUrl: https://raw.githubusercontent.com/vividos/winLAME/main/COPYING
+ShortDescription: winLAME is an easy to use encoder for many audio formats, including MP3, Opus, Ogg Vorbis and more.
+Moniker: winlame
+Tags:
+- audio
+- encoder
+- mp3
+- opus
+ReleaseNotes: |-
+  Today I released winLAME 2026 release 1, which corresponds to the build number 2.26.1.179. The release contains the following updates since the version "2025 release 1":
+  The following bug fixes are included:
+  - delete temp and output files when input or output module reports an error
+  - fixed decoding speex ultra-wideband encoded files
+  - fixed decoding .aac file with APE tag at the end of the file
+  - enabled creating FLAC, Ogg Vorbis and Opus via libsndfile again
+  - fixed number of track displayed in CD extract task description
+  The following (encoding) library were updated:
+  - LAME 4.1
+  - FAAC 2.0
+  - FAAD2 2.11.4
+  - mpg123 1.34.1
+  - Opus 1.6.1
+  - OpusEnc 0.3
+  - TagLib 1.3.2
+  - zlib 1.4
+  - BASS 2.4.18.3
+  - BASSCD 2.4.8
+ReleaseNotesUrl: https://github.com/vividos/winLAME/releases/tag/winlame-2026-release-1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
