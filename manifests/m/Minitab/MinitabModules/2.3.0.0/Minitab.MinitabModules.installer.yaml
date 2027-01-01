@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Minitab.MinitabModules
+PackageVersion: 2.3.0.0
+InstallerType: zip
+NestedInstallerType: msi
+NestedInstallerFiles:
+- RelativeFilePath: minitabmodules2.3.0.0setup.x64.msi
+ProductCode: '{A2FAFD2E-8DA7-49F7-B99D-D39D58DB961F}'
+ReleaseDate: 2026-07-13
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files3.minitab.com/prodinstalls/minitabmodules/choosers/2.3.0.0/win/massdeploy/minitabmodules2.3.0.0.x64.zip
+  InstallerSha256: 5546AD98E66E7A6C805E52E9859ECDA3B06CE7927AB4E0F11C4B86C598291822
+ManifestType: installer
+ManifestVersion: 1.28.0
