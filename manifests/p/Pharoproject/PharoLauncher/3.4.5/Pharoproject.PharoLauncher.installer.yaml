@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Pharoproject.PharoLauncher
+PackageVersion: 3.4.5
+InstallerType: msi
+Scope: machine
+ProductCode: '{2DE6860E-ACEA-44A9-9008-655D0E2F70E0}'
+ReleaseDate: 2026-10-08
+AppsAndFeaturesEntries:
+- ProductCode: '{2DE6860E-ACEA-44A9-9008-655D0E2F70E0}'
+  UpgradeCode: '{D853B6C6-AC27-40E0-A567-71E590FCBBDC}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Pharo Launcher'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://files.pharo.org/pharo-launcher/3.4.5/pharo-launcher-3.4.5.msi
+  InstallerSha256: 86F8580F4350FD5BC223AF846F4366E35463B87EEEE8FE919C4483344CD16D3E
+ManifestType: installer
+ManifestVersion: 1.28.0
