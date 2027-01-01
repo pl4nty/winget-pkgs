@@ -1,0 +1,72 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: StandardCode.StandardCode
+PackageVersion: 0.1.4
+PackageLocale: en-US
+Publisher: StandardCode OSS
+PublisherUrl: https://github.com/admin001-bit/standardcode
+PublisherSupportUrl: https://github.com/admin001-bit/standardcode/issues
+PackageName: StandardCode
+PackageUrl: https://github.com/admin001-bit/standardcode
+License: Apache-2.0
+LicenseUrl: https://github.com/admin001-bit/standardcode/blob/main/LICENSE
+Copyright: Copyright (c) StandardCode OSS contributors
+ShortDescription: Open-source CLI coding agent (generic multi-protocol providers).
+Description: |-
+  StandardCode is an open-source terminal coding agent with a generic multi-protocol
+  provider layer, sandboxed tool execution, and a slash-command driven surface.
+  Distributed as a single-file binary (Bun compile, ADR-0047); no installer lifecycle
+  scripts, zero privilege escalation on install.
+Moniker: standardcode
+Tags:
+- ai
+- cli
+- coding-agent
+- developer-tools
+- terminal
+ReleaseNotes: |-
+  StandardCode v0.1.4
+  修复版（全仓代码审查修复轮，2026-10-01）：68 条审查发现全部修复（首轮 skill 7＋8 分片 61，三大系统性主题分十批落地，每批带回归测试与变异判别）；审查后新核出的 man -P 只读面（pager 可换任意命令）随 M9 立项。三平台单文件产物按发布 commit 树重建，与 npm 在线的 @standardcode-oss/cli@0.1.4 同版本。
+
+  本版要点
+  - 权限面四连：复合 Bash 整串 glob 改逐段评估（deny/ask 任一段命中即拦、allow 须全段通过）；Plan 硬门补 env 穿透与 find/sort 写旗标识别；子代理接入 guard/fileHistory；EOF 空串与空行分离（不再映射 once 放行）。
+  - 中断链修复：六个标准工具恢复 Ctrl+C（tool-factory 合并 env/signal 签名，修复"传了 signal 被单参闭包丢弃"）；沙箱臂 abort 监听成对摘除；spawn 前置 aborted 检查；/loop /batch 作用域化 AbortController；重试退避监听成对摘除。
+  - 信任门与转录脱敏：未信任仓库嵌套 env/env.* 同过信任门；会话转录脱敏覆盖 tool_use.input/thinking/compact 块；marketplace 与嵌套 plugins 门控；/config 拒 __proto__ 类键。
+  - Rust 沙箱：Linux bwrap 首个 -- 边界修正＋真 bwrap E2E；Windows carveout 非提权 fail-closed（不再静默放行）；子进程句柄白名单 STARTUPINFOEX（替代全句柄继承）；ACL「快照-整段替换-还原」全局互斥（并发互踩修复）；seccomp socket 拒集随网络档。
+  - 状态与转录：auto-compact 补写基准改 appendFrom（修复 Stop 续轮 JSONL 重复，e2e 钉恰一次）；session goal/skills/id 跨会话残留清理；settings 并发锁（O_EXCL＋陈旧抢占）＋ temp+rename 原子写；compact partial 边界吸附工具配对（孤儿 tool_result 不再致每 turn invariant 必抛）。
+  - 测试与发布脚本：测试家目录/环境变量/语言隔离修复（"CI 绿本机红"型）；evals direct 维度 N/A 语义；checksum 零命中 fail-closed；install.sh rc 选择；rpm Version 消费宏＋文件名硬断言；打包临时文件 O_EXCL 独占。
+
+  验证
+  - 全量测试 1556 过／7 已知环境红（失败∩变更集=∅）；八包 tsc rc=0；cargo Windows 全绿＋clippy -D warnings 0＋fmt OK；WSL2 真 bwrap 套件绿。
+  - 三平台单文件重建自证：checksum verify PASSED，Windows exe 与 WSL2 linux 实跑 standardcode 0.1.4。
+
+  资产（四件）
+  ────────────────────────────┬────────────────────────────────
+  资产                        │平台
+  ────────────────────────────┼────────────────────────────────
+  standardcode-windows-x64.exe│Windows x64
+  ────────────────────────────┼────────────────────────────────
+  standardcode-linux-x64      │Linux x64
+  ────────────────────────────┼────────────────────────────────
+  standardcode-darwin-arm64   │macOS（Apple Silicon）
+  ────────────────────────────┼────────────────────────────────
+  SHA256SUMS.txt              │SHA-256 校验清单（覆盖上述三件）
+  ────────────────────────────┴────────────────────────────────
+
+  完整性校验（未签名）
+  本版发行不做代码签名 / 公证：Windows SmartScreen 与 macOS Gatekeeper 可能提示"来源未知"，属预期行为。完整性以 SHA-256 为通道——安装前请先校验：
+  # Linux / macOS（需三个平台文件与 SHA256SUMS.txt 齐备，方可三行全 OK）
+  shasum -a 256 -c SHA256SUMS.txt
+  # Windows
+  Get-FileHash .\standardcode-windows-x64.exe -Algorithm SHA256   # 与 SHA256SUMS.txt 逐条比对
+
+  安装
+  - npm（全平台首选）：npm install -g @standardcode-oss/cli（该通道完整性由 npm registry 承担）
+  - 独立二进制（免 Node 运行时）：下载上表对应平台单文件 → 校验 → 加入 PATH
+  - Homebrew（macOS Apple Silicon）：brew install admin001-bit/tap/standardcode
+  - Linux 安装脚本：scripts/install.sh（零提权，装到用户目录；PATH 写入需显式确认 "yes"）
+  详见仓库 README「安装」节。
+ReleaseNotesUrl: https://github.com/admin001-bit/standardcode/releases/tag/v0.1.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

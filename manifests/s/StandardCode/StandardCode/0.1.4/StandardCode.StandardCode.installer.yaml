@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: StandardCode.StandardCode
+PackageVersion: 0.1.4
+InstallerType: portable
+Commands:
+- standardcode
+ReleaseDate: 2026-10-01
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/admin001-bit/standardcode/releases/download/v0.1.4/standardcode-windows-x64.exe
+  InstallerSha256: 93DBAC039A2BC959759B0A9BA5C6012A511F3D33558525A1308014FFE125FCC1
+ManifestType: installer
+ManifestVersion: 1.28.0
