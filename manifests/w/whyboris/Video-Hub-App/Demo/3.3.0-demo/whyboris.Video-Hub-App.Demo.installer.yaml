@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: whyboris.Video-Hub-App.Demo
+PackageVersion: 3.3.0-demo
+InstallerType: nullsoft
+Scope: machine
+ProductCode: 79469367-342e-5909-86a5-7284a8d907bf
+ReleaseDate: 2026-09-01
+AppsAndFeaturesEntries:
+- DisplayVersion: 3.3.0
+  ProductCode: 79469367-342e-5909-86a5-7284a8d907bf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Video Hub App 3 DEMO'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/whyboris/Video-Hub-App/releases/download/v3.3.0/Video.Hub.App.3.DEMO.Setup.3.3.0.exe
+  InstallerSha256: C5523C5C8EC57BFA3903F00E97EA6B55AB5CC6BD3B10920F7332DBE1B4B00E5E
+ManifestType: installer
+ManifestVersion: 1.28.0
