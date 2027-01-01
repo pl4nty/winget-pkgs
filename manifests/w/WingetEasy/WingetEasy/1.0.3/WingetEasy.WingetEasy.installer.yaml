@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WingetEasy.WingetEasy
+PackageVersion: 1.0.3
+InstallerType: exe # Velopack
+Scope: user
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: WingetEasy
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: WingetEasy
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\WingetEasy'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/WingetEasy/WingetEasy/releases/download/v1.0.3/WingetEasy-win-Setup.exe
+  InstallerSha256: 283B5884C60526B68C3D8D20A0DBE4348C1BFAFDD0C250FEBDFDD4E57661615C
+ManifestType: installer
+ManifestVersion: 1.28.0
