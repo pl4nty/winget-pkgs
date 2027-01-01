@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Thumbrella.Server
+PackageVersion: 3.0.0
+PackageLocale: en-US
+Publisher: Thumbrella
+PublisherUrl: https://thumbrella.dev/
+PublisherSupportUrl: https://github.com/thumbrella-dev/thumbrella/issues
+PackageName: Thumbrella Server
+PackageUrl: https://thumbrella.dev/
+License: Apache-2.0
+LicenseUrl: https://github.com/thumbrella-dev/thumbrella/blob/v2.7.0/LICENSE
+ShortDescription: Fast thumbnail server for online media
+Description: Thumbrella is a fast thumbnail server for online media, supporting 100+ formats including photos, video, documents, and 3D models through a simple HTTP API.
+Moniker: thumbrella
+Tags:
+- http
+- images
+- media
+- server
+- thumbnail
+- video
+ReleaseNotes: |-
+  Websocket uploads allow thumbnails from local data
+  - Uploaded media through /upload urls with websockets
+  - Remove media url from results
+  - Remove legacy /thumb endpoint alias for /thumb.jpeg
+  - Use /warm and /check endpoints as descriptive aliases for /health
+ReleaseNotesUrl: https://github.com/thumbrella-dev/thumbrella/releases/tag/v3.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

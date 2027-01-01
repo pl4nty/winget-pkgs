@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Thumbrella.Server
+PackageVersion: 3.0.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: thumbrella.exe
+  PortableCommandAlias: thumbrella
+InstallModes:
+- silent
+Commands:
+- thumbrella
+ReleaseDate: 2027-01-01
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/thumbrella-dev/thumbrella/releases/download/v3.0.0/thumbrella-v3.0.0-windows-x86_64.zip
+  InstallerSha256: 9AFAD00E06448A8944190D15FFEEDD863271F9A23BA6C222099A5378F279827F
+ManifestType: installer
+ManifestVersion: 1.28.0
