@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VMPK.VMPK
+PackageVersion: 0.9.3
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: VMPK-0.9.3
+ReleaseDate: 2026-11-06
+AppsAndFeaturesEntries:
+- Publisher: vmpk.sourceforge.net
+  ProductCode: VMPK-0.9.3
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\VMPK-0.9.3'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sourceforge.net/projects/vmpk/files/vmpk/0.9.3/VMPK-v0.9.3-Windows-x64.exe/download
+  InstallerSha256: 2D8477B674C1E444A3E786FE0EDA30F5C52979964C708DF3A2BDC84A0B850622
+- Architecture: arm64
+  InstallerUrl: https://sourceforge.net/projects/vmpk/files/vmpk/0.9.3/VMPK-v0.9.3-Windows-arm64.exe/download
+  InstallerSha256: CC791BB2493BCACB3AE36B2E748A7512BCA190D3E51D5D8D5F36B7AC70D1645D
+ManifestType: installer
+ManifestVersion: 1.28.0
