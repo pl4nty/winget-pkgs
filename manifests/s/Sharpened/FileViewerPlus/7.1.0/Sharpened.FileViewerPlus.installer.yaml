@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sharpened.FileViewerPlus
+PackageVersion: 7.1.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{9E1130DD-0039-4937-B19B-6A3540DEB7C0}_is1'
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- DisplayName: File Viewer Plus 7
+  ProductCode: '{9E1130DD-0039-4937-B19B-6A3540DEB7C0}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\File Viewer Plus 7'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://objects.liquidweb.services/fvp/fvp_setup_7.1.0.40fvp.exe
+  InstallerSha256: 6CC02747CEA30172F4E30205A94474CC24953EA78BBA3B1EBAFE39E04306C5FD
+ManifestType: installer
+ManifestVersion: 1.28.0
