@@ -1,0 +1,85 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Nihitdev.yoo
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Nihitdev
+PublisherUrl: https://github.com/nihitdev
+PublisherSupportUrl: https://github.com/nihitdev/yo-cli/issues
+PackageName: yoo
+PackageUrl: https://github.com/nihitdev/yo-cli
+License: GPL-3.0
+LicenseUrl: https://github.com/nihitdev/yo-cli/blob/HEAD/LICENSE
+ShortDescription: Local CLI for project, Git, and development environment information.
+Tags:
+- cargo
+- cli
+- developer-tools
+- environment
+- git
+- productivity
+- project
+- rust
+- terminal
+ReleaseNotes: |-
+  yoo 1.2.0
+
+  Added
+  - Inspect another directory with global -C / --directory, including repeated relative paths.
+  - Discover mixed-language and nested projects with project --all and check their tools with doctor --all.
+  - Check declared Rust, Node, Python and Go versions with actionable doctor failures and warnings for unsupported expressions.
+  - Capture project-aware runtime and package-manager versions in backwards-compatible snapshots and compare tool changes.
+  - Add versioned JSON output for doctor and every snapshot action; document the schemas and refresh shell completions.
+
+  Release automation
+  - Canonicalize APT Release bytes before signing and reject differences between Release and the verified InRelease payload.
+  - Publish the signed APT and openSUSE repositories after GitHub Releases, following Alpine publication.
+  - Build and install-test Void XBPS packages from the checkout and attach them to releases.
+  - Generate Void templates with SHA-256 source checksums and the correct source directory.
+  - Use the built-in GitHub token for openSUSE publication and safely retry repository pushes over unrelated changes.
+  - Validate the RPM signing key and import its public key before package signature verification.
+
+  Project detection and snapshot fixes
+  - Detect Zig, Ruby, PHP, Swift, Dart, Elixir and CMake-based C/C++ projects, with matching doctor checks and package/build tool labels.
+  - Update the website with expanded project support, a snapshot walkthrough, corrected privacy copy, and mobile layout fixes.
+  - Recognize Python projects using requirements.txt, Pipfile, setup.py or setup.cfg.
+  - Count the added languages' source extensions and exclude their common generated directories.
+  - Parse Cargo package metadata as TOML, including commented table headers and quoted keys.
+  - Create a self-ignoring snapshot directory without modifying project ignore rules.
+  - Preserve all snapshots when concurrent saves select the same timestamp.
+  - Avoid repeating project detection and Git inspection when collecting snapshot tool versions.
+
+  Git improvements
+  - Show Git upstream ahead/behind counts, active operations, conflicts, and warnings for large tracked deletions in terminal and JSON project reports.
+  - Compare selected snapshot IDs or compare a saved snapshot with the current project without saving another snapshot.
+  - Display snapshot IDs and latest-commit changes in snapshot output.
+
+  Changed
+  - Select doctor tool checks from the detected project instead of requiring Rust tooling in every directory.
+
+  Fixed
+  - Bound command output capture independently of inherited handles, and clean up command process trees.
+  - Use the raw Windows executable's checksum for Chocolatey and include its metadata in the release packaging bundle.
+  - Report Git failures/timeouts explicitly and recognize repositories before their first commit.
+  - Verify npm downloads against release checksums with timeouts, bounded redirects, and atomic installation.
+  - Return a failing exit status from doctor when checks fail.
+  - Count mixed-language sources while respecting ignore rules and excluding generated files.
+  - Align README examples, configuration paths, command aliases, and exit semantics with the CLI.
+
+  Try the new commands
+  yoo -C ~/projects/example project --all
+  yoo doctor --all --json
+  yoo snapshot list --json
+  yoo snapshot compare --current --json
+
+  Validation
+  - 93 Rust tests pass, including CLI coverage for workspace discovery, version mismatches, directory selection, and snapshot JSON.
+  - Formatting, Clippy, npm wrapper tests, packaging script tests, and completion consistency checks pass.
+  - CI passes on Linux, macOS, and Windows, with Rust 1.85 compatibility and website checks.
+ReleaseNotesUrl: https://github.com/nihitdev/yo-cli/releases/tag/v1.2.0
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://github.com/nihitdev/yo-cli/blob/main/docs/README.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
