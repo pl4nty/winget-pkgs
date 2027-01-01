@@ -1,0 +1,60 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Warp.Warp
+PackageVersion: v0.2026.12.30.08.15.stable_01
+InstallerType: inno
+Protocols:
+- warp
+ProductCode: warp-terminal-stable_is1
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: warp-terminal-stable_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://app.warp.dev/download/windows?version=v0.2026.12.30.08.15.stable_01&arch=x86_64
+  InstallerSha256: FBC430EFED1FEF91B9A2789A40BBCB1F6D71D9189065BA51E4F4EAECE28F7D92
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Warp'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://app.warp.dev/download/windows?version=v0.2026.12.30.08.15.stable_01&arch=x86_64
+  InstallerSha256: FBC430EFED1FEF91B9A2789A40BBCB1F6D71D9189065BA51E4F4EAECE28F7D92
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Warp'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://app.warp.dev/download/windows?version=v0.2026.12.30.08.15.stable_01&arch=arm64
+  InstallerSha256: 061E70F1A6B363CD24E0A96613B7C1D2376B5CFB6B5F153DF341B6588D1A3D34
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Warp'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://app.warp.dev/download/windows?version=v0.2026.12.30.08.15.stable_01&arch=arm64
+  InstallerSha256: 061E70F1A6B363CD24E0A96613B7C1D2376B5CFB6B5F153DF341B6588D1A3D34
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Warp'
+ManifestType: installer
+ManifestVersion: 1.28.0
