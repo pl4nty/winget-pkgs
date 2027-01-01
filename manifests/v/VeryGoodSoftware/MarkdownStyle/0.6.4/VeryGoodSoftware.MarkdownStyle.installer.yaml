@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VeryGoodSoftware.MarkdownStyle
+PackageVersion: 0.6.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: markdown-style.exe
+  PortableCommandAlias: markdown-style
+ReleaseDate: 2026-12-28
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/very-good-software-ltd/markdown-style/releases/download/0.6.4/markdown-style-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 5183FB514DAD3ED1E87FA7E485CFBA15AB4C013181E870EA614DF2139F52436E
+ManifestType: installer
+ManifestVersion: 1.28.0
