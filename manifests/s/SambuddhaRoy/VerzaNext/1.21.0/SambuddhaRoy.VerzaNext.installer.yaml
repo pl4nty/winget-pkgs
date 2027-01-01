@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SambuddhaRoy.VerzaNext
+PackageVersion: 1.21.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Verza Next
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: Verza Next
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Verza Next'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/SambuddhaRoy/Verza-Next-releases/releases/download/v1.21.0/VerzaNext_1.21.0_x64-setup.exe
+  InstallerSha256: 4E85D9C3EC00312A6139866BB9C675A62EFFBAB2103C62223E6EA0240F7C4586
+ManifestType: installer
+ManifestVersion: 1.28.0

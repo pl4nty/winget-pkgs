@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SambuddhaRoy.VerzaNext
+PackageVersion: 1.21.0
+PackageLocale: en-US
+Publisher: Sambuddha Roy
+PublisherUrl: https://github.com/SambuddhaRoy
+PublisherSupportUrl: https://github.com/SambuddhaRoy/Verza-Next-releases/issues
+PackageName: Verza Next
+PackageUrl: https://github.com/SambuddhaRoy/Verza-Next-releases
+License: Proprietary
+Copyright: Copyright (c) 2026 Sambuddha Roy
+ShortDescription: All of YouTube Music with no ads, plus 3D covers, lossless downloads and lyrics in time.
+Description: |-
+  Verza plays all of YouTube Music, full length, with no ads.
+
+  Album covers move in 3D as you move the pointer. Download songs, in lossless if you like,
+  and follow lyrics line by line. Home and mixes are built from what you play. A ten-band
+  equalizer, crossfade, a sleep timer and media keys are included.
+
+  Verza is independent and is not affiliated with YouTube or Google.
+Moniker: verza
+Tags:
+- audio
+- music
+- music-player
+- player
+- streaming
+- youtube-music
+ReleaseNotes: |-
+  Meet Random: press one button and get an endless playlist you didn't see coming.
+  - Click the wall of glass on the new Random page. It turns, folds up and lands on a genre: jersey club, bedroom pop, enka, corridos tumbados and 188 more, each with songs from playlists people made for it.
+  - Nothing plays until you press Play. More songs come as you listen.
+  - Not feeling it? Press Reroll. What's playing carries on until you play the new pick.
+  - Save keeps up to 100 songs as a playlist, named after the genre.
+  - Pick the languages your music comes in, on the page or in Settings. There are ten, from English and Hindi to Korean and Japanese.
+ReleaseNotesUrl: https://github.com/SambuddhaRoy/Verza-Next-releases/releases/tag/v1.21.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
