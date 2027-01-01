@@ -1,0 +1,77 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Microsoft.VisualStudio.2022.RemoteTools
+PackageVersion: 17.14.47
+MinimumOSVersion: 6.1.7601.17514
+InstallerType: burn
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  Log: /log <LOGPATH>
+ReleaseDate: 2026-12-11
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/ced55bd0-7b56-4221-832d-ba87f2f40e8c/3a31e658b40d4cd7881d028195c5fda1d995e15ec5dac70983d9c4365ead340f/VS_RemoteTools.exe
+  InstallerSha256: 3A31E658B40D4CD7881D028195C5FDA1D995E15EC5DAC70983D9C4365EAD340F
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 17.0.38010.16
+    ProductCode: '{EA84504B-67AA-4BD2-940B-2E925281D7AB}'
+    UpgradeCode: '{E82613B1-252A-3574-A134-B932244120D0}'
+    InstallerType: burn
+  - ProductCode: '{0C3DFECC-EFCA-4965-97BC-7CFA1B64B13D}'
+    InstallerType: wix
+  - DisplayName: Visual Studio Graphics Analyzer (x64)
+    ProductCode: '{9C2C238F-20A3-35D2-8AD6-0B44E51BCDDC}'
+    InstallerType: wix
+- Architecture: x64
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/ced55bd0-7b56-4221-832d-ba87f2f40e8c/c7286c7823858ccbbaeb50cfbadf921db1a628eade0978e998260c41018d8cb6/VS_RemoteTools.exe
+  InstallerSha256: C7286C7823858CCBBAEB50CFBADF921DB1A628EADE0978E998260C41018D8CB6
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 17.0.38010.16
+    ProductCode: '{F31826C7-CF6F-44DC-9881-B710103287F2}'
+    UpgradeCode: '{E82613B1-252A-3574-A134-B932244120D0}'
+    InstallerType: burn
+  - ProductCode: '{A3289D90-4D8B-3DB3-A48F-56BFBF75F1FE}'
+    InstallerType: wix
+  - ProductCode: '{042CCEF5-8496-3439-B412-9E9457D7AE68}'
+    InstallerType: wix
+  - ProductCode: '{14448047-8F80-42D3-B224-2E9EE1C9028C}'
+    InstallerType: wix
+  - ProductCode: '{0B689606-CF87-4D96-9D3A-2DBA1D1CAFE8}'
+    InstallerType: wix
+  - ProductCode: '{0A58A8B8-DE11-44B9-A451-F744C040173B}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 2022 VsGraphics Remote Dependencies
+    ProductCode: '{1C530550-F1E5-37DC-80DF-6DFC96E08CF9}'
+    InstallerType: wix
+  - DisplayName: Microsoft Visual Studio 2022 VsGraphics Remote Dependencies- ENU
+    ProductCode: '{EBAD28E0-5E68-365E-A229-E9650C157591}'
+    InstallerType: wix
+  - DisplayName: Visual Studio Graphics Analyzer (x64)
+    ProductCode: '{9C2C238F-20A3-35D2-8AD6-0B44E51BCDDC}'
+    InstallerType: wix
+- Architecture: arm64
+  InstallerUrl: https://download.visualstudio.microsoft.com/download/pr/ced55bd0-7b56-4221-832d-ba87f2f40e8c/d9432d748f6c3b4b10c299ae3e2d9f70ef35a611d87ccf72326c272cd94d329b/VS_RemoteTools.exe
+  InstallerSha256: D9432D748F6C3B4B10C299AE3E2D9F70EF35A611D87CCF72326C272CD94D329B
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 17.0.38010.16
+    ProductCode: '{DCF2FDA0-52F0-4777-AFD8-EB24A55CCFF1}'
+    UpgradeCode: '{E82613B1-252A-3574-A134-B932244120D0}'
+    InstallerType: burn
+  - ProductCode: '{79B59E64-165C-3642-B861-52BA281D7C45}'
+    InstallerType: wix
+  - ProductCode: '{1C45F08E-EB90-3009-87A1-1BB5DC77FDA5}'
+    InstallerType: wix
+  - ProductCode: '{4AA0F94F-C0A8-4059-9EC4-35EBD3382374}'
+    InstallerType: wix
+  - DisplayName: Remote Tools Registration for Visual Studio 2022
+    ProductCode: '{D9A5B671-4CFF-4F71-9F35-3B2F35D2AC11}'
+    InstallerType: wix
+ManifestType: installer
+ManifestVersion: 1.28.0

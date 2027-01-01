@@ -1,6 +1,8 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
 PackageIdentifier: Microsoft.VisualStudio.2022.RemoteTools
-PackageVersion: 17.14.46
+PackageVersion: 17.14.47
 PackageLocale: en-US
 Publisher: Microsoft Corporation
 PublisherUrl: https://www.microsoft.com/
@@ -15,9 +17,8 @@ Copyright: Copyright (c) Microsoft Corporation. All rights reserved.
 ShortDescription: Remote Tools for Visual Studio 2022 enables app deployment, remote debugging, remote testing, performance profiling, and unit testing on computers that do not have Visual Studio installed.
 Moniker: vs2022-remotetools
 Tags:
-- visualstudio
-- remote
 - ext
+- remote
+- visualstudio
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
-
+ManifestVersion: 1.28.0
