@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: yartat.AchievementCaretaker
+PackageVersion: 2.4.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: AchievementCaretaker
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- ProductCode: AchievementCaretaker
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\AchievementCaretaker'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/yartat/AchievementCaretaker/releases/download/v2.4.0/achievement-caretaker-2.4.0-win-x86-setup.exe
+  InstallerSha256: 1D105BD7AF4C10663D02AF941906D7EAD10B9F6DCC9D70F6A105CB556F5407BA
+- Architecture: x64
+  InstallerUrl: https://github.com/yartat/AchievementCaretaker/releases/download/v2.4.0/achievement-caretaker-2.4.0-win-x64-setup.exe
+  InstallerSha256: 9B39F61B7CE86FE5FD207D7A388F1B22D35E79F6AC1FD6DBFECA64D6903BFE96
+ManifestType: installer
+ManifestVersion: 1.28.0
