@@ -1,0 +1,68 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RubyInstallerTeam.RubyWithDevKit.2.7
+PackageVersion: 2.7.8-1
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+FileExtensions:
+- rb
+- rbw
+ReleaseDate: 2023-04-01
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.7.8-1/rubyinstaller-devkit-2.7.8-1-x86.exe
+  InstallerSha256: 74A3A1DC5EEEEC1E9909BA87C8743FA13CF7853DC24A17D0DEF521AE72E3C267
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  ProductCode: RubyInstaller-2.7-i386-mingw32_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: Ruby 2.7.8-1-x86
+    ProductCode: RubyInstaller-2.7-i386-mingw32_is1
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Ruby27
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.7.8-1/rubyinstaller-devkit-2.7.8-1-x86.exe
+  InstallerSha256: 74A3A1DC5EEEEC1E9909BA87C8743FA13CF7853DC24A17D0DEF521AE72E3C267
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  ProductCode: RubyInstaller-2.7-i386-mingw32_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: Ruby 2.7.8-1-x86
+    ProductCode: RubyInstaller-2.7-i386-mingw32_is1
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Ruby27
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.7.8-1/rubyinstaller-devkit-2.7.8-1-x64.exe
+  InstallerSha256: B14A5DF348A1794A86B9930FE97F895FB779FDF8B78DD1EE6FF5F2A1890B11EB
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  ProductCode: RubyInstaller-2.7-x64-mingw32_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: Ruby 2.7.8-1-x64
+    ProductCode: RubyInstaller-2.7-x64-mingw32_is1
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Ruby27-x64
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.7.8-1/rubyinstaller-devkit-2.7.8-1-x64.exe
+  InstallerSha256: B14A5DF348A1794A86B9930FE97F895FB779FDF8B78DD1EE6FF5F2A1890B11EB
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  ProductCode: RubyInstaller-2.7-x64-mingw32_is1
+  AppsAndFeaturesEntries:
+  - DisplayName: Ruby 2.7.8-1-x64
+    ProductCode: RubyInstaller-2.7-x64-mingw32_is1
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Ruby27-x64
+ManifestType: installer
+ManifestVersion: 1.28.0
