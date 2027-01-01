@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: REALSIGNAL.PacketCapturePro
+PackageVersion: 3.10.3
+PackageLocale: en-US
+Publisher: REALSIGNAL PTE. LTD.
+PublisherUrl: https://github.com/REALSIGNAL
+PublisherSupportUrl: https://github.com/REALSIGNAL/packet-capture-pro-app/issues
+PackageName: Packet Capture Pro
+PackageUrl: https://github.com/REALSIGNAL/packet-capture-pro-app
+License: Proprietary
+ShortDescription: HTTP/HTTPS packet capture and API debugging proxy
+Tags:
+- android-app
+- capture
+- debugging-tool
+- desktop-app
+- http
+- https
+- ios-app
+- packetcapture
+- websocket
+ReleaseNotes: |-
+  Windows & macOS
+
+  What's New
+  - 🆕 [NEW] Added free usage quotas for debugging, rewrite rules, scripts, and breakpoints.
+  - ✨ [OPT] Improved how membership benefits are displayed.
+  - ✨ [OPT] Streamlined common workflows to make the app easier to use.
+
+  更新内容
+  - 🆕 [NEW] 新增调试、重写、脚本、断点等功能的免费使用额度。
+  - ✨ [OPT] 优化会员权益展示。
+  - ✨ [OPT] 优化操作体验，提升使用便捷性。
+  📖 Official Website
+ReleaseNotesUrl: https://github.com/REALSIGNAL/packet-capture-pro-app/releases/tag/v3.10.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
