@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Strem.App
+PackageVersion: 0.11.68
+PackageLocale: en-US
+Publisher: Strem
+PublisherUrl: https://github.com/strem-app
+PublisherSupportUrl: https://github.com/strem-app/strem/issues
+PackageName: Strem Application
+PackageUrl: https://github.com/strem-app/strem
+License: MIT
+LicenseUrl: https://github.com/strem-app/strem/blob/HEAD/LICENSE
+ShortDescription: An automation tool for streamers.
+Moniker: strem
+Tags:
+- application
+- automation
+- blazor
+- csharp
+- livestreaming
+- obs
+- photino
+- twitch
+ReleaseNotes: |-
+  Since the recent change to support Twitch Event Sub we have now added more triggers making use of this such as:
+  - Twitch Goals
+  - Twitch Predictions
+  - Twitch Polls
+  - Twitch Cheers
+  - Charity Campaign Donation
+  You may need to disconnect and reconnect from twitch for some of these triggers as certain read scopes were not requested before, but now have been added.
+  > Also remember there is an outstanding issue #103 where the event sub websocket will zombie if you disconnect and reconnect without restarting the app, again this is an upstream issue and needs a new release from TwitchLib which we are waiting on to fix.
+ReleaseNotesUrl: https://github.com/strem-app/strem/releases/tag/0.11.x05
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
