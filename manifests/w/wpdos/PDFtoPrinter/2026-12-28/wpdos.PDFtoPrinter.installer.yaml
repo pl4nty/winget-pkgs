@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: wpdos.PDFtoPrinter
+PackageVersion: 2026-12-28
+InstallerType: inno
+Scope: machine
+InstallerSwitches:
+  Silent: /SILENT
+  SilentWithProgress: /SILENT
+UpgradeBehavior: install
+ProductCode: '{F251CF9D-B01D-474F-80F0-9A28E470D7D5}_is1'
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- DisplayVersion: 2026.12.28
+  ProductCode: '{F251CF9D-B01D-474F-80F0-9A28E470D7D5}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PDFtoPrinter'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://mendelson.org/PDFtoPrinter-Installer.exe
+  InstallerSha256: 4EB97A5354AD01B7C551E1BEE4FE44ABC5CA6C524BB1C9C25DDF0A422D0A3F38
+ManifestType: installer
+ManifestVersion: 1.28.0
