@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ratgirl.Thoughtfall
+PackageVersion: 0.2.1
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{D43775B7-822E-4C71-8A54-041708E0EE2D}_is1'
+ReleaseDate: 2026-11-06
+AppsAndFeaturesEntries:
+- ProductCode: '{D43775B7-822E-4C71-8A54-041708E0EE2D}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Thoughtfall'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/rattus-ratgirl/Thoughtfall/releases/download/v0.2.1/Thoughtfall-0.2.1-win-x64-setup.exe
+  InstallerSha256: 7FDCD0A9E03617BCC1D905D72F1A1C2C06ADE7AC5526344C6C4F577F8CFF5596
+ManifestType: installer
+ManifestVersion: 1.28.0
