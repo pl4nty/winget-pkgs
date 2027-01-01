@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PearTreeForge.SparkDown
+PackageVersion: 0.4.10
+InstallerType: nullsoft
+Scope: user
+Commands:
+- sparkdown
+FileExtensions:
+- cfg
+- conf
+- csv
+- env
+- htm
+- html
+- ini
+- json
+- log
+- markdown
+- md
+- mkd
+- properties
+- svg
+- toml
+- toon
+- tsv
+- txt
+- xml
+- yaml
+- yml
+ProductCode: SparkDown
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: SparkDown
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\SparkDown'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sparkdown/sparkdown/releases/download/v0.4.10/SparkDown_0.4.10_x64-setup.exe
+  InstallerSha256: A85996D4DEAC543BF8EB4BE051662F086704CB917EBE68D94B853E5268BAD95A
+ManifestType: installer
+ManifestVersion: 1.28.0
