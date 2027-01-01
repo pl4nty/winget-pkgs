@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: WestWind.MarkdownMonster
+PackageVersion: 4.8.6.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- silent
+UpgradeBehavior: install
+Commands:
+- markdownmonster
+- mm
+- mmcli
+FileExtensions:
+- markdown
+- md
+- mdcrypt
+- mdproj
+- mkdown
+ProductCode: E3476879-4D00-405A-B058-90D4AEAD7C4A_is1
+AppsAndFeaturesEntries:
+- ProductCode: E3476879-4D00-405A-B058-90D4AEAD7C4A_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Markdown Monster'
+Installers:
+- Architecture: neutral
+  InstallerUrl: https://github.com/RickStrahl/MarkdownMonsterReleases/raw/2d35bcab861ad25997cd5ec3fb3a35c4a9b6aaa5/CurrentRelease/MarkdownMonsterSetup.exe
+  InstallerSha256: 4757AE5BB0DD890EA070C92016DD5C0C15616FEB3B718206920CB4AE1E1E2A4F
+ManifestType: installer
+ManifestVersion: 1.28.0
