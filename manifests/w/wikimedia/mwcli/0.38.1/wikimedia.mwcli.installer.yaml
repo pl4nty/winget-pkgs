@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: wikimedia.mwcli
+PackageVersion: 0.38.1
+InstallerType: portable
+Commands:
+- mwcli
+ReleaseDate: 2026-12-13
+Installers:
+- Architecture: x64
+  InstallerUrl: https://gitlab.wikimedia.org/api/v4/projects/16/packages/generic/mwcli/v0.38.1/mw_v0.38.1_windows_amd64.exe
+  InstallerSha256: 28106C10BD01128CA9E6168CF59F3FE9FD5A30A5400CF4133F047ADB8989CFD8
+ManifestType: installer
+ManifestVersion: 1.28.0
