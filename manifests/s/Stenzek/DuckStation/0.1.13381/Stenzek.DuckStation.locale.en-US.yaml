@@ -1,0 +1,135 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Stenzek.DuckStation
+PackageVersion: 0.1.13381
+PackageLocale: en-US
+Publisher: Stenzek
+PublisherUrl: https://github.com/stenzek
+PublisherSupportUrl: https://github.com/stenzek/duckstation/issues
+PackageName: DuckStation
+PackageUrl: https://github.com/stenzek/duckstation
+License: CC BY-NC-ND 4.0
+LicenseUrl: https://github.com/stenzek/duckstation/blob/HEAD/LICENSE
+ShortDescription: Fast PlayStation 1 emulator for x86-64/AArch64.
+Tags:
+- emulator
+- enhancements
+- hardware-renderers
+- jit-compiler
+- opengl
+- playstation-1
+- playstation-one
+- playstation1
+- playstationone
+- ps1
+- psone
+- psx
+- vulkan
+ReleaseNotes: |-
+  Commits
+  - cd25295 GameList: Add Automatic icon source
+  - 1b857c6 GameList: Support category properties
+  - 51c4125 Qt: Add favorites and categories to the game list
+  - 19686d5 Qt: Define fixed Sort By menu actions in mainwindow.ui
+  - 14db582 GameList: Fix custom properties of games in relative scan directories
+  - 164f833 Build: Don't compile AVX2 rasterizer into SSE2 builds
+  - da4c122 Android: Update translation strings
+  - bb256f2 Hotkeys: Fix string missing translation
+  - 3271025 GameDB: Add missing line detect mode entry
+  - 7dbc389 GPU/HW: List the hash of the duplicate texture when loading
+  - db9e980 Android: Update translation strings
+  - abab1b3 Deps: Update to 20261220
+  - d645cd0 GPUBackend: Fix screenshots without a swap chain
+  - 998e136 GPU: Match hardware for overlapping VRAM copies
+  - dfd6f97 GPU: Update sprite and VRAM copy costs from new measurements
+  - c9225fd GPU/HW: Fix copies straight down onto themselves
+  - e52870d GPU/HW: Fix masked copies overwriting masked pixels
+  - 4e6bcce Tests: Add hardware renderer tests
+  - cdc2eef GPU/HW: Fix rectangle edges with MSAA at 1x
+  - f945994 GPU/HW: Fix flipped textured rectangles at 1x
+  - 78a41b1 GPU/HW: Fix masked uploads exhausting depth values
+  - 276e480 Qt: Hide game list toolbar widgets when window is too small
+  - 60f1fd4 Qt: Add flag icons to BIOS region labels
+  - e8b88ab SPU: Generate pending samples before reading KON/KOFF
+  - f195ec3 SPU: Add immediate key on/off option
+  - 098649a FullscreenUI: Allow InlineRun to use other fonts
+  - 34c4f22 ImGuiOverlays: Make stats OSD easier to read
+  - 835aaf6 ImGuiOverlays: Match media capture box to stats OSD
+  - 0a8c6dc ImGuiOverlays: Match settings and input overlays to stats OSD
+  - 7876430 ImGuiOverlays: Show texture filter when only sprites are filtered
+  - 1e19fc4 Qt: Fix a few message boxes with missing icons
+  - 33bd572 Qt: Swap out a few icons
+  - 516b36e gitignore: Add Visual Studio project-only build logs
+  - b974749 InputManager: Move input binding types from core to util
+  - c848557 Qt: Move InputDeviceListModel to its own file
+  - d2c1afe Misc: Reduce header dependencies to improve compile times
+  - ed663d2 Common: Add precompiled header
+  - e21b06a MSBuild: Add CMakeLists.txt to projects
+  - 01e413b SPU: Move CoreAudioStream to core and drop AudioStreamParameters
+  - 1b930a0 CoreAudioStream: Separate writer and audio thread state onto cache lines
+  - 46ff971 Tests: Expand CoreAudioStream and audio settings coverage
+  - 4dec932 CMake: Add DISABLE_PCH option and tidy up configure warnings
+  - 73c36cb Misc: Add missing includes found by building without PCH
+  - fd4960a CoreAudioStream: Load SoundTouch dynamically
+  - 017931b VideoPresenter: Remove redundant flush after failed present
+  - 15ba54a D3D12Device: Submit command list when skipping present
+  - c5728f0 Android: Update translation strings
+  - 7b84426 Qt: Add additional placeholder icons
+  - 34f40ad Qt: Reapply settings after reloading patch files
+  - d58c5b2 Cheats: Add OverrideCPUOverclockWith patch metadata
+  - 984454a Util/Sockets: Fix missed disconnect when a stale error is set
+  - 39d4984 Settings: Support default values for string settings
+  - 96c255e Qt: Add command line option to override DataRoot
+  - 510d54a GPU/HW: Fix stale VRAM reads when falling back from texture cache
+  - 2bfeb04 GPU/HW: Don't copy VRAM for gaps between texture reads
+  - ff5ff5a PostProcessing/FX: Clear render targets on creation
+  - cf8210e VulkanDevice: Stop waiting for presents after a failure
+  - 0d67424 Util/Sockets: Add async connect, name lookup and direct reads
+  - 3a61f63 Scripts: Add script to resize RAM of save states
+  - 6230212 Qt: Rename PercentSelector to ValueSelector, support other units
+  - 9e15fc6 Qt: Move parallel port settings to new Link & Expansion page
+  - a2a1e91 Sockets: Add ListenSocket::CloseWithClients()
+  - 075651e Sockets: Fix sockets being dropped from poll() when reusing a slot
+  - f9208fa Sockets: Initialize Winsock before resolving addresses
+  - e0d058a System: Share socket multiplexer between users
+  - 5034fd1 SIO: Rewrite serial port emulation and add link cable support
+  - e5ee7e2 CMake: Enable -Wextra for Clang and GCC
+  - 7e07568 GPU/HW: Fix stale mask bit after reset
+  - a3ebf77 Cheats: Don't count hidden patches in OSD message
+  - 3afd00b Qt: Give generically-named UI elements descriptive names
+  - 6fcf5c2 Qt: Rename MemoryCardEditorDialog UI class to MemoryCardEditorWindow
+  - 4037ea8 GameDB: More link cable games
+  - c5a0ba9 README: Update feature list
+  - 0421aad Update duckstation-qt_ru.ts (#3849)
+  - 51b01a0 CompressHelpers: Enable checksums for Zstandard
+  - afa2d2d ObjectArchive: Fix overflow in index entry bounds check
+  - f03b2f2 ObjectArchive: Remove partial entry from end of index when opening
+  - 732f6ce CompressHelpers: Fix decompressing Deflate to a caller-provided buffer
+  - 7879aba CompressHelpers: Fix size returned for XZ and failed size lookups
+  - 41b9659 GPU/HW: Fix broken textures after disabling PGXP
+  - 6aec6d8 GPU/HW: Fix color interpolation after enabling texture correction
+  - 05ca423 System: Apply PGXP transparent depth test changes at runtime
+  - 5f09d37 GPU/HW: Fix stale VRAM reads after changing settings
+  - d87fb35 GPU/HW: Fix stale depth after loading memory states
+  - 5d7bb47 GPU/HW: Fix stale VRAM reads after loading state
+  - b9b20cf Update duckstation-qt_es.ts (#3850)
+  - 4e0534b Tests: Seek to start of disc in CDROM test image
+  - abd5594 CDImagePPF: Fix disc length and initial position
+  - e90c668 GPU/HW: Don't copy VRAM for recursive reads that fit in texture cache
+  - 7d9b119 Android: Update translation strings
+  - 3d559ec GameDB: Add disc sets for Strider 2 (Europe/USA)
+  - 25b66a8 Misc: Add issue templates
+  - d9f3b18 FullscreenUI: Small optimizations for Waves background
+  - e182d89 Scripts: Make state_ram_resize.py change 0x888 too
+  - 323a0dc Cheats: Add OverridePGXPCPUMode flag
+  - d29b756 GPU/HW: Don't copy VRAM for small polygons with large UV ranges
+  - 8ab5b4d VulkanDevice: Use smaller render areas when drawing to VRAM
+  - b09d761 RegTest: Unbind render targets after each frame
+  - c9c53b0 Spanish (Spain) update 2026/12/25 (#3857)
+ReleaseNotesUrl: https://github.com/stenzek/duckstation/releases/tag/v0.1-13381
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/stenzek/duckstation/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
