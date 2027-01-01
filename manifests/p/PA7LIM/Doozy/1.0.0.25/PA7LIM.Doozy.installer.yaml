@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PA7LIM.Doozy
+PackageVersion: 1.0.0.25
+InstallerType: zip
+NestedInstallerType: msi
+NestedInstallerFiles:
+- RelativeFilePath: Doozy-1.0.0.25.msi
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{84EF59FB-314E-4680-85AF-A6E24092A889}'
+ReleaseDate: 2026-09-30
+AppsAndFeaturesEntries:
+- DisplayVersion: 1.0.25
+  ProductCode: '{84EF59FB-314E-4680-85AF-A6E24092A889}'
+  UpgradeCode: '{FACD6E88-BE28-482A-A2C9-593F271CF129}'
+InstallationMetadata:
+  DefaultInstallLocation: Doozy
+Installers:
+- Architecture: x86
+  InstallerUrl: https://software.pa7lim.nl/Doozy/beta/Doozy-1.0.0.25.zip
+  InstallerSha256: B480A38D2341F61A1B4E3C923D864A31071DD802924274BC40821CBE9EA7DA98
+ManifestType: installer
+ManifestVersion: 1.28.0
