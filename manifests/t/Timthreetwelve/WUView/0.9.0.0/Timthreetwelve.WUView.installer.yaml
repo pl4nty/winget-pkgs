@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Timthreetwelve.WUView
+PackageVersion: 0.9.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.Runtime.6
+ProductCode: '{3A152885-8378-4FDE-AFCC-85D096B16A1D}_is1'
+ReleaseDate: 2026-12-05
+AppsAndFeaturesEntries:
+- ProductCode: '{3A152885-8378-4FDE-AFCC-85D096B16A1D}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\T_K\Windows Update Viewer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Timthreetwelve/WUView/releases/download/v0.9.0/WindowsUpdateViewer_0.9.0_SC_x64_Setup.exe
+  InstallerSha256: B0DB8CB022C6079A3486BE406D533A740B007AD24924A9D1FAAF27D9AE661461
+ManifestType: installer
+ManifestVersion: 1.28.0
