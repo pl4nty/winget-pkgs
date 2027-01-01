@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: OrbxSimulationSystems.OrbxCentral
+PackageVersion: 4.5.50
+PackageLocale: en-US
+Publisher: Orbx Simulation Systems Pty Ltd
+PublisherUrl: https://orbxdirect.com/
+PublisherSupportUrl: https://orbxdirect.com/support
+PrivacyUrl: https://orbxdirect.com/privacy
+PackageName: Orbx Central
+PackageUrl: https://orbxdirect.com/central
+License: Proprietary
+LicenseUrl: https://orbxdirect.com/eula
+Copyright: Copyright © 2022 Orbx Simulation Systems Pty Ltd
+ShortDescription: Orbx's all-in-one purchase and installation platform.
+Moniker: orbx-central
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
