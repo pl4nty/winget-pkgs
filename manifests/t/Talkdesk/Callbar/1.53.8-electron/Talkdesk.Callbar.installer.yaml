@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Talkdesk.Callbar
+PackageVersion: 1.53.8-electron
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+UpgradeBehavior: install
+ProductCode: 8895b31e-df2f-5d09-bee3-5b09b1fa5cf9
+ReleaseDate: 2023-05-29
+AppsAndFeaturesEntries:
+- ProductCode: 8895b31e-df2f-5d09-bee3-5b09b1fa5cf9
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Callbar'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloadcallbar.talkdesk.com/Callbar%20Setup%201.53.8-electron.exe
+  InstallerSha256: 8AC5C10DA6F54825AAD3807D4C7F0B130695E19E175677A23127D1412E5DAE30
+ManifestType: installer
+ManifestVersion: 1.28.0
