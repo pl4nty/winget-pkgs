@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VisualSVNSoftwareLtd.VisualSVNRepositoryConfigurator
+PackageVersion: 6.0.0.0
+InstallerType: wix
+Scope: machine
+ProductCode: '{39C3618F-B2A4-42C9-A4B9-D0E8FE2E14A0}'
+ReleaseDate: 2026-11-12
+AppsAndFeaturesEntries:
+- ProductCode: '{39C3618F-B2A4-42C9-A4B9-D0E8FE2E14A0}'
+  UpgradeCode: '{0D931E1D-588B-4ADC-ABC8-AAE4BB7F0044}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\VisualSVN Repository Configurator'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.visualsvn.com/files/VisualSVN-Repository-Configurator-6.0.0-x64.msi
+  InstallerSha256: 6C756140A238533D1DD27E072CA0082D56C882FD45F25335C8EE5168159CB541
+ManifestType: installer
+ManifestVersion: 1.28.0
