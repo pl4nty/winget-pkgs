@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RemoveBG.RemoveBG
+PackageVersion: 3.0.2
+InstallerType: exe # Squirrel
+Scope: user
+InstallModes:
+- interactive
+InstallerSwitches:
+  Silent: --silent no
+  SilentWithProgress: --silent no
+UpgradeBehavior: install
+ProductCode: remove.bg
+ReleaseDate: 2026-10-29
+AppsAndFeaturesEntries:
+- ProductCode: remove.bg
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\remove.bg'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://storage.googleapis.com/removebg-static/download/removebg-for-windows-3.0.2.exe
+  InstallerSha256: A5526FE3D6BB4DADC6C474C212E20BFED2EF2739A1E6D006E61BBB88E16F0987
+ManifestType: installer
+ManifestVersion: 1.28.0
