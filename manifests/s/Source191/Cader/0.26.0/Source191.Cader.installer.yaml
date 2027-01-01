@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Source191.Cader
+PackageVersion: 0.26.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: cader.exe
+  PortableCommandAlias: cader
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Git.Git
+  - PackageIdentifier: Microsoft.PowerShell
+  - PackageIdentifier: Microsoft.WindowsTerminal
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Source191/cader/releases/download/v0.26.0/cader_0.26.0_win-x64.zip
+  InstallerSha256: CC4AB87895D8F0A731347BBE378B3409F0852B228956D72AD71E18DA2FFC44BA
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Source191.Cader
+PackageVersion: 0.26.0
+PackageLocale: en-GB
+Publisher: Source191
+PublisherUrl: https://github.com/Source191/cader
+PublisherSupportUrl: https://github.com/Source191/cader/issues
+PrivacyUrl: https://github.com/Source191/cader/blob/main/docs/user-guide.md#privacy
+Author: Simon Vane
+PackageName: Cader
+PackageUrl: https://github.com/Source191/cader
+License: Apache-2.0
+LicenseUrl: https://github.com/Source191/cader/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Simon Vane
+ShortDescription: 'Cader keeps every Claude Code session on Windows in one place: one tab that lists every session on the machine, rings when one needs you, and opens any of them in its own coloured tab.'
+Description: Cader is a Terminal.Gui console for Claude Code sessions and git worktrees on Windows. One tab lists every Claude Code session on the machine with its state, repository, pull request and age; rings the terminal bell when a session needs you; and opens any session in its own coloured Windows Terminal tab. A second tab lists git worktrees and their health, and lets you start a session in one, open its folder in your editor or solution, or remove it safely. Cader checks for updates daily and upgrades itself with winget. It needs Claude Code 2.1.309 or later, Windows Terminal, PowerShell 7 and git.
+Moniker: cader
+Tags:
+- claude
+- claude-code
+- git-worktree
+- terminal
+- windows
+- windows-terminal
+ReleaseNotes: |-
+  Changed
+  - U opens What's new at once with Update now as the default, so Enter updates; with no newer release known it shows what's new in the version you run while it asks GitHub, and the answer goes on the status line (#448)
+  - After an update made outside Cader, such as running the install command again or winget, the sessions load straight away and the status line says Cader was updated and to press U to see what's new, rather than What's new opening first; an update made with U says nothing more on its first start (#448)
+  - The update tab clears the shell's start-up text and says which version it updates to which while it waits for Cader to close (#448)
+  - On a copy installed by hand, Update now opens the release page to download the new version (#448)
+
+  Removed
+  - The Release page button in What's new: a copy that cannot update itself opens the page from Update now, and notes that could not be read give the page's address (#448)
+
+  What's Changed
+  - Propose simplify-update-flow by @simonvane in #445
+  - Simplify the update flow (0.26.0) by @simonvane in #448
+ReleaseNotesUrl: https://github.com/Source191/cader/releases/tag/v0.26.0
+InstallationNotes: 'Run cader to start. Cader needs Claude Code 2.1.309 or later, which this package does not install: see https://code.claude.com/docs/en/overview. Upgrade with no Cader open.'
+Documentations:
+- DocumentLabel: Read Me
+  DocumentUrl: https://github.com/Source191/cader/blob/main/README.md
+- DocumentLabel: User Guide
+  DocumentUrl: https://github.com/Source191/cader/blob/main/docs/user-guide.md
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
