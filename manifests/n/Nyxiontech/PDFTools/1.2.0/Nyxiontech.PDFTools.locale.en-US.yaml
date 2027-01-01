@@ -1,0 +1,80 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Nyxiontech.PDFTools
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Nyxiontech
+PublisherUrl: https://nyxiontech.com/
+PublisherSupportUrl: https://github.com/jurecki007/nyxiontech-tools/issues
+PrivacyUrl: https://github.com/jurecki007/nyxiontech-tools/blob/master/PRIVACY.md
+PackageName: Nyxiontech PDF Tools
+PackageUrl: https://tools.nyxiontech.com/
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/jurecki007/nyxiontech-tools/blob/master/LICENSE
+Copyright: Copyright (c) 2026 Nyxiontech
+ShortDescription: Twenty-five PDF and image tools that run on your own computer. No upload, no account, no internet needed.
+Description: |-
+  A desktop app for everyday PDF work: merge, split, rotate, compress, convert PDFs to Word
+  or images and images to PDF, add a signature, redact text so it is really gone, strip
+  metadata, set or remove a password, compare two files, and make a scanned page searchable
+  with OCR in Polish or English.
+  Every file is processed inside the app window. Nothing is uploaded, there is no account
+  and no server, and the app works with no internet connection at all. The interface is
+  available in English, Polish, German, Spanish, French and Ukrainian, and follows the
+  system language.
+  The same code also runs as a web app at tools.nyxiontech.com, where it still processes
+  files in the browser rather than on a server. Source under AGPL-3.0-or-later.
+Moniker: nyxiontech-pdf-tools
+Tags:
+- compress-pdf
+- convert
+- merge-pdf
+- metadata
+- ocr
+- offline
+- pdf
+- pdf-editor
+- privacy
+- redact
+- signature
+- split-pdf
+ReleaseNotes: |-
+  Added
+  - The self-hosting image is published for linux/amd64 and linux/arm64 at ghcr.io/jurecki007/nyxiontech-tools, so running a copy no longer means building one: docker run --rm -p 8080:80 ghcr.io/jurecki007/nyxiontech-tools:edge. :edge follows the default branch, :latest and a version tag are created for a published release, and :sha-<commit> is created for every build and never moves. Nothing is pushed until the image has been started and asked for real pages, and npm run images:check fails the build if the README or this file names an image tag the registry does not have.
+  - The README links the guides and asks for a star: nothing on it asked for anything before, and its first link sent a visitor to the company site rather than to the tools. A star helps other people find the project, which is the only thing this repository wants from a reader.
+  - npm run docs:check resolves every repository-relative link and every heading reference in the project's Markdown, and the build fails on one that leads nowhere.
+  - A page that lists the guides: /guides in English, /pl/poradniki in Polish, grouped by the tool each one is about, with a line under every link saying what it covers. The sidebar links to it, as does every tool page and every guide. Until now a guide could only be found from its own tool page or the sitemap.
+  - Two English guides: comparing two PDFs (how the text diff and the pixel diff differ, what the red and green mean, and the page shift that makes every page look rewritten) and splitting a PDF (ranges against extract, the open-ended 7- range, and what a split drops).
+  - Every tool has its own address, such as tools.nyxiontech.com/merge-pdf or /compress-pdf, that can be bookmarked and shared, and a page search engines can find (title, description, how-to and questions for that tool). Old #/tool/… links still work and switch to the new address. The desktop app is unchanged.
+  - Polish pages for every tool, such as /pl/polacz-pdf or /pl/kompresuj-pdf, and a Polish home page at /pl/. They open the same app.
+  - Polish interface: under /pl/ every button, message and dialog is in Polish, and an EN / PL switch at the bottom of the sidebar opens the same page in the other language. The Windows app follows the system language and remembers a choice made with the switch. Translators can add a language: see TRANSLATING.md.
+  - German, Spanish, French and Ukrainian interface in the Windows app: it follows the system language, and the language switch at the bottom of the sidebar lists all of them. The website stays English and Polish, because there the address decides the language.
+  - Unknown addresses show a "Page not found" page with a 404 status instead of the dashboard.
+  - The sitemap is generated from the list of tools and includes both languages.
+  - Windows app: "Check for updates automatically" under About (on by default). When it's off, the app never contacts GitHub on its own; "Check now" checks on request.
+  - Privacy policy (PRIVACY.md), also shown on the installer's licence page.
+  - README: a short demo, a comparison with other PDF tools, and "Why does Windows warn me?" (the SmartScreen warning for the not yet code-signed installers, and how to check a download's SHA-256). The release notes on GitHub explain the warning too.
+  - Tests cover PDFs with JPEG 2000 and JBIG2 images, checking that they actually render.
+  - Detailed tests for the Convert and Security tools: every option's effect on the output file, AES-256 encryption details and permissions, and redaction leaks in text, file bytes, metadata, outlines, comments, form fields and attachments.
+  - "Files stay on this device" in the sidebar opens a new Privacy tab in About: how the files stay local, the site's actual connect-src policy (read from the server configuration at build time), and how to check it yourself offline or in DevTools. When the connection drops, the line says so and that tools you've used still work.
+  - After you save a result, a small note offers a GitHub star or a Ko-fi tip: at most once per browser session, and not again for a week once dismissed. The sidebar's GitHub link now reads "Star on GitHub".
+  - vite preview sends the same Cache-Control as nginx for /assets/ and /vendor/, so tests see what browsers cache in production.
+  - The web app can be installed (Chrome, Edge): an "Install app" link appears in the sidebar when the browser offers it. Once installed, PDFs and images can be opened with it from the operating system, or shared to it from other apps. A small service worker receives shared files and hands them to the page; it caches nothing and sends nothing anywhere.
+  - Each tool links to its guide, where one exists, in the language of the page. The guides were there before but only search engines could find them.
+  - Guide on removing a password from a PDF (/guides/remove-pdf-password). A PDF can carry two different locks and the advice on this subject almost never says which one it means, so the guide starts there: an open password stops the file opening at all, while a permissions password lets it open and blocks printing or copying. The second case needs the step nobody mentions, which is to leave the password box empty, and the guide is equally plain that an unknown password cannot be recovered by this or any other tool.
+  - Guide on password-protecting a PDF (/guides/password-protect-pdf). It covers the password that decrypts the file against the owner password that governs the permissions, and why leaving the owner field blank means a random one is used, so nobody you send the file to can lift the restrictions and neither can you. On the permission checkboxes it gives the honest answer rather than the reassuring one: they are instructions to the reader, form filling and screen reader access are granted whatever you tick, and a password is the wrong instrument for data the recipient should not see at all.
+  - Guide on why text copied from a PDF pastes as gibberish (/guides/pdf-text-pastes-as-gibberish). It starts with one click that tells four cases apart: a scan with no text layer, a password, a copy-protection flag that is a flag rather than encryption, and a broken character map, which is the one that makes the page look perfect and the paste look like nonsense. It explains why converting to Word, changing the font in Acrobat and trying another reader all fail on that last case, and the setting almost every other guide leaves out: "Skip pages that already contain text" is ticked by default and skips any page with more than twenty characters, so on a page full of the wrong characters OCR does nothing at all.
+  - Guide on why phone photos come out sideways in a PDF (/guides/photos-sideways-in-pdf). The camera sensor cannot turn, so the phone writes an orientation tag instead, and programs that ignore it show the sensor's version. A PDF page has no such tag, so whatever the tool decided on the way in is what everyone sees. It covers why rotating the pages afterwards is a poor repair, and the page size, orientation and margin settings, with what each does to the result.
+  - Every page now has its own link preview. Paste the address of a tool or a guide into a chat, a post or a message and the card shows that page's own heading and first sentence, in its own language, instead of the one site-wide picture every address used to share.
+  - Polish guide on copying text out of a PDF that will not let you (/pl/poradnik/skopiuj-tekst-z-pdf). It starts with one click that tells the four cases apart, because every piece of advice on this skips that step: a scan with no text layer, a copy-protection flag that text extraction ignores anyway since it is a flag and not encryption, a broken character map that makes text paste as nonsense and that only OCR can get past (with "skip pages that already have text" unticked), and a file that will not open without a password at all.
+  - Polish guide on shrinking a photo before sending it (/pl/poradnik/zmniejsz-zdjecie-i-usun-exif). It explains what EXIF carries, GPS coordinates included, and why the tool has no "remove EXIF" button: the photo is decoded to pixels and written as a new file, so there is nothing left to strip. The rotation is applied on the way, which is the one thing worth keeping. It also covers the quality and dimension settings and how to land under a form's size limit.
+  - Polish guide on filling in a PDF form (/pl/poradnik/wypelnij-formularz-pdf). It separates the two files people both call a form, a PDF with real fields and a flat page with lines drawn on it, and explains the thing that makes Polish forms infuriating: many of them name one of the 14 standard PDF fonts, which have no ą, ę or ł, so the letters fall out as you type. Fill PDF form rebuilds every field's appearance with an embedded font that has them. It also covers read-only fields, when to flatten and what to do when there are no fields at all.
+  - Polish guide on comparing two versions of a contract (/pl/poradnik/porownaj-wersje-umowy-pdf). It covers the line diff and the pixel diff and why neither finds everything on its own, what counts as a change, and the cases where the result is noise: two separate scans of the same page, or a document re-exported by another program with substituted fonts.
+  - Polish guide on turning phone photos of documents into one PDF (/pl/poradnik/zdjecia-dokumentow-do-pdf). It covers the page size, orientation and margin options and what each one does to the result, and the EXIF rotation that makes photos come out sideways in readers that ignore it, which is why the tool re-encodes every photo before embedding it.
+ReleaseNotesUrl: https://github.com/jurecki007/nyxiontech-tools/releases/tag/v1.2.0
+Documentations:
+- DocumentLabel: Guides
+  DocumentUrl: https://tools.nyxiontech.com/guides
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
