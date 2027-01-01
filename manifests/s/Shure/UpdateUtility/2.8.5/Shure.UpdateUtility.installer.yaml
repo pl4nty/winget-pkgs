@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Shure.UpdateUtility
+PackageVersion: 2.8.5
+InstallerType: nullsoft
+Scope: machine
+ProductCode: Shure Update Utility
+ReleaseDate: 2024-03-05
+AppsAndFeaturesEntries:
+- ProductCode: Shure Update Utility
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Shure\Shure Update Utility'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://content-files.shure.com/Software/shure-update-utility/2-8-5/Shure-Update-Utility-win-2.8.5.exe
+  InstallerSha256: C342EB393331C06BE4C767C3EFF579E98240C5C277FEB350A070CFD1089398A8
+ManifestType: installer
+ManifestVersion: 1.28.0
