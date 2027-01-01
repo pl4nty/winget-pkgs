@@ -1,10 +1,11 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Syncplify.Server
-PackageVersion: 7.1.3
+PackageVersion: 8.15.0
 PackageLocale: en-US
 Publisher: Syncplify
-PublisherUrl: https://www.syncplify.me
+PublisherUrl: https://www.syncplify.me/
 PublisherSupportUrl: https://syngo.me/support
 Author: Syncplify, Inc.
 PackageName: Syncplify Server!
@@ -15,14 +16,14 @@ ShortDescription: A dependable, mission-critical, HIPAA compliant SFTP and FTP(E
 Description: Syncplify Server! is a dependable, mission-critical, HIPAA compliant SFTP and FTP(E/S) server.
 Moniker: syncplifyserver
 Tags:
-- syncplify-server
-- syncplifyserver
 - ftp-server
 - ftpserver
 - sftp-server
 - sftpserver
 - ssh
+- syncplify-server
+- syncplifyserver
+ReleaseNotesUrl: https://blog.syncplify.com/p/syncplify-server-v8150-released
 PurchaseUrl: https://cc.syncplify.com/shop/order-choice
-ReleaseNotesUrl: https://blog.syncplify.com/p/syncplify-server-v713-released
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0

@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Syncplify.Server
+PackageVersion: 8.15.0
+InstallerType: zip
+NestedInstallerType: exe
+NestedInstallerFiles:
+- RelativeFilePath: ss-setup.exe
+ReleaseDate: 2026-12-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dm.syncplify.com/ss-win-cli
+  InstallerSha256: A89423E2C25328FE1BDE6ADD7B30FD6316D0A217CDF9F13B09880F8CCF6F252E
+ManifestType: installer
+ManifestVersion: 1.28.0
