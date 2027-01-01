@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PrimateLabs.GeekbenchAI
+PackageVersion: 1.9.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: Geekbench AI
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: Geekbench AI
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Geekbench AI'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.geekbench.com/GeekbenchAI-1.9.0-WindowsSetup.exe
+  InstallerSha256: 50CFA59578B1A87CBA49FCEAA0A2E3CF240DBCFC4B4F3804F664A227F14F7DD2
+ManifestType: installer
+ManifestVersion: 1.28.0
