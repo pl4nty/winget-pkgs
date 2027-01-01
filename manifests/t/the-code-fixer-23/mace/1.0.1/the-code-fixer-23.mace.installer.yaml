@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: the-code-fixer-23.mace
+PackageVersion: 1.0.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: mace.exe
+  PortableCommandAlias: mace
+ReleaseDate: 2026-08-03
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/louiss0/mace/releases/download/v1.0.1/mace_1.0.1_windows_amd64.zip
+  InstallerSha256: 40121DDA95761367837EBFE399E2A5E383E785C2F3A23008EAAFED67706D7631
+- Architecture: arm64
+  InstallerUrl: https://github.com/louiss0/mace/releases/download/v1.0.1/mace_1.0.1_windows_arm64.zip
+  InstallerSha256: 5EB703ACBC644C47D04CE8960193743F5395AED226C6854A67A794B7BBC9F56C
+ManifestType: installer
+ManifestVersion: 1.28.0
