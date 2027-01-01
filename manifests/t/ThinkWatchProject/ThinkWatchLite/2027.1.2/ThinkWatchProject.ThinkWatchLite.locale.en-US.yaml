@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ThinkWatchProject.ThinkWatchLite
+PackageVersion: 2027.1.2
+PackageLocale: en-US
+Publisher: ThinkWatchProject
+PublisherUrl: https://github.com/ThinkWatchProject
+PublisherSupportUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/issues
+PrivacyUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/blob/main/PRIVACY.md
+Author: ThinkWatchProject
+PackageName: ThinkWatch Lite
+PackageUrl: https://thinkwat.ch/lite
+License: MIT
+LicenseUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/blob/main/LICENSE
+ShortDescription: A local AI API gateway that shows what each request cost, which upstream served it, and what was sent.
+Description: |-
+  ThinkWatch Lite runs a local AI API gateway from the notification area. Claude Code, Codex and other clients of the Anthropic, OpenAI and Gemini APIs send their requests to it, and Lite shows what each request cost, which upstream served it and why, and what was sent along with it.
+  It can point supported clients at the gateway and restore them afterwards, route between several upstreams, and redact secrets in outgoing requests.
+Moniker: thinkwatch-lite
+Tags:
+- ai
+- anthropic
+- api-gateway
+- claude
+- llm
+- openai
+- proxy
+ReleaseNotes: |-
+  - Upstreams → Model test now combines inference speed, live fingerprints and pasted replies. Live mode estimates the cost before sending three numeric prompts to each selected provider. You can stop subsequent requests. Paste mode works with answers from separate Codex chats and makes no inference requests.
+  - Each provider gets its own top three matches. Scores measure similarity within the reference set and cannot verify which model served a request. Answers are analyzed on the connected Core.
+  - The Model data tab keeps price sheets and adds per-source model counts, parsing details, update status and manual refresh. Automatic updates include the Dubias reference set.
+  - Bundles Core 0.109.0 and streamlines CI. If you use a remote Core, upgrade it to 0.109.0 for control API 63.
+  Thanks to Ikaleio and the Dubias contributors for the reference data and approach. ThinkWatch implements the scoring independently in Rust.
+  Downloads
+  ─────────────────────────┬────────────────────────────────────────────────────────
+  Platform                 │File
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  macOS, Apple silicon     │ThinkWatch-Lite-2027.1.2-darwin-arm64.dmg
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  Windows, x64, installer  │ThinkWatch-Lite-2027.1.2-windows-x64-setup.exe
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  Windows, x64, portable   │ThinkWatch-Lite-2027.1.2-windows-x64-portable.zip
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  Windows, ARM64, installer│ThinkWatch-Lite-2027.1.2-windows-arm64-setup.exe
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  Windows, ARM64, portable │ThinkWatch-Lite-2027.1.2-windows-arm64-portable.zip
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  Linux, x86_64            │ThinkWatch-Lite-2027.1.2-linux-x86_64.AppImage
+  ─────────────────────────┼────────────────────────────────────────────────────────
+  Linux, aarch64           │ThinkWatch-Lite-2027.1.2-linux-aarch64.AppImage
+  ─────────────────────────┴────────────────────────────────────────────────────────
+  Each file is published with a .sha256 file beside it. latest.json is the manifest for in-app updates, and install.sh is the Linux install script.
+  On Windows, the portable ZIP runs without installation or administrator rights: extract it to any writable folder and start ThinkWatch Lite.exe. Its settings stay in the data folder beside it, separate from an installed copy, and it updates itself in place.
+  On macOS, Homebrew installs the same disk image:
+  brew install --cask thinkwatchproject/tap/thinkwatch-lite
+  On Linux, the install script downloads the AppImage for the machine's architecture, checks its SHA-256 and installs it as ~/Applications/ThinkWatch-Lite.AppImage:
+  curl -fsSL https://github.com/ThinkWatchProject/ThinkWatch-Lite/releases/latest/download/install.sh | sh
+  Both commands install the latest release. First-launch steps for each platform, such as removing the quarantine attribute from a copy downloaded on macOS, are described in the README.
+  The ThinkWatch Lite page describes each feature, and the documentation covers installing, connecting clients and routing.
+
+  Verifying a download
+  A .sha256 file holds the SHA-256 of the file followed by its name. With both files in the current directory, on macOS:
+  shasum -a 256 -c ThinkWatch-Lite-2027.1.2-darwin-arm64.dmg.sha256
+  On Linux:
+  sha256sum -c ThinkWatch-Lite-2027.1.2-linux-x86_64.AppImage.sha256
+  On Windows, in PowerShell, the following prints True when the installer matches:
+  (Get-FileHash .\ThinkWatch-Lite-2027.1.2-windows-x64-setup.exe).Hash -eq (Get-Content .\ThinkWatch-Lite-2027.1.2-windows-x64-setup.exe.sha256).Split()[0]
+  The Homebrew cask and the Linux install script check the SHA-256 themselves.
+
+  What's Changed
+  - chore: sync main (v2027.1.1) into dev by @fylorn in #510
+  - chore(release): ThinkWatch Lite 2027.1.2 by @fylorn in #511
+ReleaseNotesUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/releases/tag/v2027.1.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

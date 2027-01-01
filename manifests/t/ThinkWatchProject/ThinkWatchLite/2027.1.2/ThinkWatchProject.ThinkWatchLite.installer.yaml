@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ThinkWatchProject.ThinkWatchLite
+PackageVersion: 2027.1.2
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Protocols:
+- thinkwatch
+ProductCode: ThinkWatch Lite
+ReleaseDate: 2027-01-01
+AppsAndFeaturesEntries:
+- Publisher: thinkwatch
+  ProductCode: ThinkWatch Lite
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ThinkWatch Lite'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/releases/download/v2027.1.2/ThinkWatch-Lite-2027.1.2-windows-x64-setup.exe
+  InstallerSha256: E387A558655A3F2DF56DC286CE9F32F22AAAB8F607B3BFC5EF4A547D4B9289CF
+- Architecture: arm64
+  InstallerUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/releases/download/v2027.1.2/ThinkWatch-Lite-2027.1.2-windows-arm64-setup.exe
+  InstallerSha256: 3C01A7797A65CA8ED44F48BD795E286699125B8D62C8428D3FCC6199B131D512
+ManifestType: installer
+ManifestVersion: 1.28.0
