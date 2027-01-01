@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Nyan4eg.Futuretray
+PackageVersion: 1.12.0
+PackageLocale: en-US
+Publisher: Nyan4eg
+PublisherUrl: https://github.com/Nyan4eg
+PublisherSupportUrl: https://github.com/Nyan4eg/Futuretray/issues
+PackageName: Futuretray
+PackageUrl: https://github.com/Nyan4eg/Futuretray
+License: GPL-3.0
+LicenseUrl: https://github.com/Nyan4eg/Futuretray/blob/main/LICENSE
+ShortDescription: App groups on the Windows taskbar and desktop — a fast alternative to taskbar-groups.
+Description: |-
+  Futuretray puts groups of apps, folders and websites behind a single taskbar icon.
+  Popups open in about 120 ms next to the taskbar on any side, show which apps are running,
+  and can also live as a tray on the desktop. Includes hotkeys, search across groups,
+  Microsoft Store apps, folder-synced groups and import from Taskbar Groups.
+Moniker: futuretray
+Tags:
+- dock
+- groups
+- launcher
+- productivity
+- taskbar
+- windows-11
+ReleaseNotes: |-
+  - Группа из открытых окон: кнопка рядом с «+» в редакторе (и пункт в меню значка в трее) собирает
+    все открытые программы в новую группу и сразу запоминает, где стоят их окна. Рабочее пространство —
+    за одно нажатие: остаётся переименовать группу и закрепить её на панели задач.
+  - Программы берутся такими же, как в меню «Пуск» — с привычными названиями и значками. Discord, Element,
+    Slack и другие программы на Squirrel запускаются через свой Update.exe, поэтому не ломаются после
+    обновления, и у них правильные значки.
+  - «Добавить в группу» из поиска по открытому окну тоже находит программу в меню «Пуск».
+ReleaseNotesUrl: https://github.com/Nyan4eg/Futuretray/releases/tag/v1.12.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
