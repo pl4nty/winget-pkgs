@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: WowUp.Wowup.Beta
+PackageVersion: 2.27.0-beta.2
+PackageLocale: en-US
+Publisher: WowUp LLC
+PublisherUrl: https://github.com/WowUp/WowUp
+PublisherSupportUrl: https://github.com/WowUp/WowUp/issues
+Author: Jliddev
+PackageName: WowUp
+PackageUrl: https://github.com/WowUp/WowUp
+License: GPL-3.0
+LicenseUrl: https://raw.githubusercontent.com/WowUp/WowUp/master/LICENSE
+Copyright: Copyright © 2025 WowUp LLC
+CopyrightUrl: https://raw.githubusercontent.com/WowUp/WowUp/master/LICENSE
+ShortDescription: World of Warcraft addon updater. (Beta versions)
+Tags:
+- world-of-warcraft
+- world-of-warcraft-addon
+ReleaseNotes: |-
+  Changes
+  - macOS: WowUp no longer offers updates that need a newer version of macOS than yours, and tells you why
+  - Update All keeps going when one addon fails to update
+  - Syncing addons at startup is much faster for large installs and no longer rewrites your addon list for every addon
+  - WowUp now accepts -q as a short form of --quit
+  - Addon syncing now runs in WowUp's background process, and the automatic check no longer runs on top of a manual refresh
+  - WowUp's window no longer has direct access to your files, only the background process does
+
+  Fixes
+  - Fix addons on exFAT and other external drives on macOS showing a toc name mismatch warning and no version
+  - Fix installing an addon from a zip made on macOS picking up a hidden metadata file instead of the addon's toc
+  - Fix the missing dependency warning showing for addons that only depend on Blizzard's own addons
+  - Linux: fix starting WowUp with your computer launching the wrong AppImage
+  - Fix the footer still showing an addon count when no addons are installed
+ReleaseNotesUrl: https://github.com/WowUp/WowUp/releases/tag/v2.27.0-beta.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
