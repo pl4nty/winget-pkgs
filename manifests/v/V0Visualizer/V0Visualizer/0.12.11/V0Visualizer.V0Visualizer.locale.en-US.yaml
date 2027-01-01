@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: V0Visualizer.V0Visualizer
+PackageVersion: 0.12.11
+PackageLocale: en-US
+Publisher: V0 Visualizer
+PublisherUrl: https://v0visualizer.com/
+PublisherSupportUrl: https://v0visualizer.com/
+PrivacyUrl: https://v0visualizer.com/privacy
+PackageName: V0 Visualizer
+PackageUrl: https://v0visualizer.com/
+License: Proprietary
+LicenseUrl: https://v0visualizer.com/terms
+Copyright: Copyright © V0 Visualizer
+ShortDescription: Your music, on your desktop.
+Description: V0 Visualizer turns your Last.fm listening into a profile of your own. The desktop app keeps it in a window of its own, with what you are playing in the title bar, a mini player and the tray, Discord Rich Presence, notifications and automatic updates.
+Moniker: v0-visualizer
+Tags:
+- discord
+- last-fm
+- music
+- stats
+ReleaseNotes: |-
+  What's new
+  - Title bar: shows the year's events as the website does: V0 Encore and Sound of 2026 sit beside your widgets with their countdowns, and hovering one shows a key that hides it.
+  - Title bar: What's new names a release you have not read yet, as the website does.
+  - Fixed: the Windows app installs and stays installed again.
+  - Fixed: installed from the Microsoft Store, the app's icon in the taskbar, Start and search shows at full size, without a coloured square around it.
+
+  Download
+  ───────────────────────────────────────────┬──────────────────────────────────────────────
+  Platform                                   │Download
+  ───────────────────────────────────────────┼──────────────────────────────────────────────
+  Windows 10 and 11 (x64)                    │V0-Visualizer-Setup-0.12.11.exe
+  ───────────────────────────────────────────┼──────────────────────────────────────────────
+  macOS 11 or later (Apple Silicon and Intel)│V0-Visualizer-0.12.11-macOS-universal.dmg
+  ───────────────────────────────────────────┴──────────────────────────────────────────────
+  Installed apps update themselves. The .sig files, latest.yml and the .app.tar.gz are for those updates; you do not need them.
+  To check a download, compare it with SHA256SUMS.txt: sha256sum -c SHA256SUMS.txt --ignore-missing on Linux, shasum -a 256 -c SHA256SUMS.txt --ignore-missing on macOS, or Get-FileHash in PowerShell.
+
+  First launch
+  - Windows: if SmartScreen says "Windows protected your PC", choose More info, then Run anyway. The installer is not code-signed yet.
+  - macOS: drag the app to Applications and open it. It is signed and notarized by Apple.
+  Scoop and Homebrew can install it too: see the README.
+ReleaseNotesUrl: https://github.com/V0-Visualizer/V0-Visualizer-App/releases/tag/v0.12.11
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
