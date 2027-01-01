@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tamvcspk.tgmirror
+PackageVersion: 0.3.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: tgmirror\tgmirror.exe
+  PortableCommandAlias: tgmirror
+ReleaseDate: 2026-10-24
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/tamvcspk/tgmirror/releases/download/v0.3.0/tgmirror-0.3.0-windows-x64.zip
+  InstallerSha256: 8859FEA2C202290DAE545657BF1F14E73B8836EB34CA7F31DE24BDBAF4540E74
+ManifestType: installer
+ManifestVersion: 1.28.0
