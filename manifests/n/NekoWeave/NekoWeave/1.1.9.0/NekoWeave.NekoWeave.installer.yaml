@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NekoWeave.NekoWeave
+PackageVersion: 1.1.9.0
+InstallerType: inno
+ProductCode: '{631BBA06-6208-45EF-B294-4F191E54F93B}_is1'
+ReleaseDate: 2026-11-29
+AppsAndFeaturesEntries:
+- Publisher: C4TZ.DEV
+  ProductCode: '{631BBA06-6208-45EF-B294-4F191E54F93B}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/nekoweave/app/releases/download/1.1.9/NekoWEAVE_Setup.exe
+  InstallerSha256: CAD762DC721E91DC63CF70F6C240136036CEEC8605FB7B08CCF426D43EF725DD
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\NekoWeave'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/nekoweave/app/releases/download/1.1.9/NekoWEAVE_Setup.exe
+  InstallerSha256: CAD762DC721E91DC63CF70F6C240136036CEEC8605FB7B08CCF426D43EF725DD
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\NekoWeave'
+ManifestType: installer
+ManifestVersion: 1.28.0
