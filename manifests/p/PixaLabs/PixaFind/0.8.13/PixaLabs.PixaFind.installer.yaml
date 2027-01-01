@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PixaLabs.PixaFind
+PackageVersion: 0.8.13
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{D26D62D0-C01D-4FEE-A20C-A26A167BD8B1}'
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: '{D26D62D0-C01D-4FEE-A20C-A26A167BD8B1}'
+  UpgradeCode: '{02D4E0A7-B686-5D7C-970B-5424DE61349A}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\PixaFind'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Ishannaik/pixafind-releases/releases/download/v0.8.13/PixaFind_0.8.13_x64_en-US.msi
+  InstallerSha256: 0B6A3AD70F94B963E3F60F9D8FA0D3C2DE96AFCB417659C8F37BBBB106A98824
+ManifestType: installer
+ManifestVersion: 1.28.0
