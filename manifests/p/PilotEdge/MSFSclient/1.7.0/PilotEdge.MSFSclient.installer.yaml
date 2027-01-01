@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PilotEdge.MSFSclient
+PackageVersion: 1.7.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: PilotEdge Pilot Client
+ReleaseDate: 2026-04-02
+AppsAndFeaturesEntries:
+- ProductCode: PilotEdge Pilot Client
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\PilotEdge\Pilot Client'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://assets.pilotedge.net/clients/msfs/PilotEdgePilotClient-Setup-1.7.0.exe
+  InstallerSha256: 90C50248B254EDBC957B23D8D2C911A2D42C3515CC32E08CEFE120637AEC0612
+ManifestType: installer
+ManifestVersion: 1.28.0
