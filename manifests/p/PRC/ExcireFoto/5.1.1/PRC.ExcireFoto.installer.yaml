@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PRC.ExcireFoto
+PackageVersion: 5.1.1
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Excire Foto
+ReleaseDate: 2026-11-18
+AppsAndFeaturesEntries:
+- DisplayName: Excire Foto
+  Publisher: PRC GmbH
+  ProductCode: Excire Foto
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Excire Foto'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.excire.com/downloads/excire-foto/ExcireFoto-5.1.1-x64.exe
+  InstallerSha256: E1B83BEDA2F7D01336B59075D23380BA4FFCA2B132547E779B7BF09F04665BF5
+ManifestType: installer
+ManifestVersion: 1.28.0
