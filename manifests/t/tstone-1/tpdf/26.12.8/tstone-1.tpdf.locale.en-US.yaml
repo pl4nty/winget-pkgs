@@ -1,0 +1,187 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: tstone-1.tpdf
+PackageVersion: 26.12.8
+PackageLocale: en-US
+Publisher: Timo Stein
+PublisherUrl: https://github.com/tstone-1
+PublisherSupportUrl: https://github.com/tstone-1/tpdf/issues
+PackageName: tpdf
+PackageUrl: https://github.com/tstone-1/tpdf
+License: MIT
+LicenseUrl: https://github.com/tstone-1/tpdf/blob/main/LICENSE
+ShortDescription: A fast, lightweight PDF viewer and editor.
+Description: View, annotate, fill, sign and redact PDF documents. Documents are parsed in sandboxed worker processes, and every command is reachable from the command palette. Includes a command-line tool.
+Tags:
+- pdf
+- pdf-editor
+- pdf-viewer
+- redaction
+- signature
+ReleaseNotes: |-
+  Downloads
+  ───────────────────┬───────────────────────────────────
+  Platform           │Download
+  ───────────────────┼───────────────────────────────────
+  Windows x64        │Installer (.exe)
+  ───────────────────┼───────────────────────────────────
+  macOS Apple silicon│Disk image (.dmg)
+  ───────────────────┼───────────────────────────────────
+  Linux x64          │AppImage or Debian package
+  ───────────────────┼───────────────────────────────────
+  Linux ARM64        │AppImage or Debian package
+  ───────────────────┴───────────────────────────────────
+  What this is. A lightweight PDF reader and editor with search,
+  selection, an outline, thumbnails, session restore and printing.
+  PDFium parsing and rendering run in worker processes. On macOS,
+  workers cannot read arbitrary user files or access the network;
+  Windows workers use low integrity and resource-limited jobs; Linux
+  workers run under Landlock and seccomp. Linux AppImages can be updated
+  with AppImageUpdate. For the Debian package, install the new version.
+  Redactions made with 26.11.14 or earlier. A QR code could
+  retain an accented name after verification reported success. Marking
+  all search results could miss unsearchable pages or mark a different
+  search. If either case could apply, redo the redaction from the
+  original with 26.11.15 or later. If the earlier copy was shared,
+  treat the information as potentially disclosed.
+  Details: https://github.com/tstone-1/tpdf/blob/main/SECURITY.md#redactions-made-with-261114-or-earlier
+  Redacted with 26.11.11 or earlier? Redact the originals again.
+  A redacted file from those versions can still hold a copy of what
+  was removed, even where tpdf said verified. Updating tpdf does not
+  change files it has already written: redo the redaction from the
+  original with 26.11.15 or later and use the new file. If the older
+  file was already sent, assume it can still hold what was redacted.
+  Details: https://github.com/tstone-1/tpdf/blob/main/SECURITY.md#redactions-made-with-261111
+  New in 26.12.8. Apply one page's measurement scale to all pages
+  that have no scale of their own. Text stays sharp and in place when
+  you move the window between screens with different scaling. The hidden
+  text check keeps numbers such as 4,250.00 together. This release
+  also improves screen reader support and fixes two security issues
+  in the Linux component that passes PDFs to a running instance.
+  New in 26.12.7. Find and replace text in a document or a selection.
+  To edit text with a double-click, choose Double-click text to edit
+  in the command palette. The default still selects a word. This
+  release adds a Turkish interface and improves editing in PDFs
+  created by Word and macOS. Thanks to mrtcai
+  for the translation, fixes and suggestions.
+  New in 26.12.6. On Windows, tpdf ignores WebView2 settings
+  inherited from the program that started it. They could open its
+  window to other programs on the computer through a debugging port;
+  settings made by Windows policy still apply. The report after a
+  redaction that is not verified names each object once, groups the
+  reasons and no longer covers the page.
+  New in 26.12.5. Several comment notes can be open at once, each
+  with a line to the text it belongs to, and a note can be dragged
+  aside by its header. A note no longer opens on top of a highlight
+  that runs across the page. On Windows, tpdf closes with a message
+  when its web view ends under it, where the window used to stay black.
+  New in 26.12.4. A maintenance release with routine dependency
+  updates. The README now says what tpdf timestamp sends to the
+  timestamp authority.
+  New in 26.12.3. A maintenance release. The PDF engine is built
+  from the branch Chrome 160 ships. Signature checks use an RSA
+  library whose arithmetic is constant-time, and ecdsa 0.17.1 is a
+  security release. The update check and timestamp requests offer
+  post-quantum key exchange. A saved file writes a whole-number value
+  as 72.0 instead of 72; readers treat both alike.
+  New in 26.12.2. Returning to a tab keeps how far the page was
+  scrolled sideways, and the next launch remembers it too. A second
+  press on the mark whose note is open puts the keyboard back in the
+  note. serde_json 1.0.157 fixes three advisories in JSON parsing.
+  New in 26.12.1. tpdf timestamp adds a document timestamp to a
+  PDF that has no signature, and with --long-term also the
+  validation data that keeps it verifiable for the long term.
+  tpdf verify --strict --accept-timestamps passes such a file when
+  its timestamps check out and its pages are unchanged since the first.
+  New in 26.12.0. A maintenance release: Tauri 2.13, and a Rust
+  dependency that replaces a withdrawn version with a memory-safety bug.
+  On Linux the window toolkit bindings move to GTK 0.19. The PDF engine
+  is rebuilt from the head of its branch, with its code unchanged.
+  New in 26.11.18. AppImageUpdate can download just the changes
+  for both x86-64 and ARM64 Linux AppImages. On Windows, choose
+  tpdf_26.11.18_x64-setup.exe for the standard installer. The
+  separate Store installer includes the offline WebView2 runtime.
+  New in 26.11.17. The x86-64 AppImage runs on Ubuntu 22.04 and
+  includes the OCR engine. Native ARM64 deb and AppImage packages
+  require glibc 2.39 or newer. Changing the zoom turns off scroll-wheel
+  paging so you can scroll within the page. Saving immediately after
+  a multi-page highlight or paste keeps the whole edit. Internal page
+  links keep their destinations on save, and in-place redaction checks
+  the reopened file against the verified output.
+  New in 26.11.16. Comments and replies support bold, italic,
+  underline, strikethrough, subscript and superscript. The View menu
+  lets you turn whole pages with the scroll wheel at any zoom. On
+  macOS, tpdf remembers the window position, size and maximized state.
+  Switching tabs preserves unfinished drawings. This release also
+  improves text editing, redaction and signature verification.
+  New in 26.11.15. Crop to content accounts for page scale and
+  prompts you to save pending artwork. Form creation tracks pending
+  field names and radio choices. Saving and reloading preserve comment
+  edits and form answers more reliably. Redaction verification follows
+  the saved page order and reports incomplete searches. This release
+  also improves text editing, printing and certificate signing.
+  New in 26.11.14. Tagged words stay editable after saving, and
+  correcting a centred heading keeps it in place. Copying an annotation
+  between documents preserves its size and draft note. Zooming and
+  resizing keep the reader on the same page. Printing follows the
+  requested page order, including repeated pages. Fitted PNGs keep
+  their physical size when converted back to PDF. This release also
+  improves form saving, signature checks and OCR verification.
+  New in 26.11.13. Saving, reloading and switching between PDFs
+  now preserve form answers and unfinished edits. The base document keeps
+  the bookmarks and page labels of its surviving pages. Appendix
+  bookmarks and page labels are omitted during merging. Adding
+  a filled form as an appendix keeps its answers visible. Print
+  preview counts duplex sheets and poster pages correctly on Windows.
+  Compression estimates include unsaved edits and check the size of
+  the finished copy. Redaction review shows the words under each mark
+  on cropped pages, and the command-line tool verifies its output
+  before replacing the destination. This release also fixes text
+  layout, OCR, attachment export and session restore.
+  New in 26.11.11. A redaction is checked more thoroughly. A
+  removed word is now found however its text is stored: with
+  accented letters, in hexadecimal or with escapes, broken by
+  letter spacing, or drawn as several pieces. Text drawn through a
+  composite font, which is most output of Word and LaTeX, is read
+  through the font's own character map, so such a document can
+  now read verified; until now it never could. An LZW or ASCII85
+  stream that stops part way, and a font that places letters at
+  its own codes, are reported as not verified, with the reason.
+  The image-only copy checks every page with no marked region for
+  the removed words. A result that is not verified now groups its
+  reasons under three headings, each with its next step: still in
+  the file, not read in pictures, and could not be checked.
+  Dependency updates.
+  New in 26.11.10. A redaction is checked more strictly. A
+  picture stored losslessly, a stream the check could not decode
+  as a viewer does, and the image-only copy of a document with a
+  QR code were reported as verified without having been read;
+  they are now reported as not verified, with the reason. A
+  document that holds a figure or a logo on any page therefore
+  reads not verified for a redaction anywhere in it, because
+  pictures are not read. A redaction also reads the QR codes on
+  every page of the file it wrote, removes more copies of the
+  removed words (inside forms, in the file's trailer, in inline
+  form fields and replies), and its verdict is no longer replaced
+  by a later message about links or a file changed on disk. A
+  redaction or drawing dragged onto the next page stays on the
+  page it started on. Print and the copy commands include a form
+  answer still being typed. Saving over a read-only or locked file
+  is refused before the document is closed. The signature panel
+  says which timestamps and revocation data it could not read.
+  In the command-line tool, verify --strict fails a document whose
+  list of signatures may be incomplete, and redact --force refuses
+  to leave an earlier output in place when nothing matched.
+  Explorer's preview pane ends a page it no longer shows. The PDF
+  engine is PDFium 8154, the branch Chrome 159 ships. Dependency
+  updates.
+  New in 26.11.9. A screen reader now hears the command
+  palette: NVDA and VoiceOver say what a command asks for, the
+  preview of the value as it is typed, the reason one is refused,
+  and the page by the number printed on it ("Page 2 of 8, printed
+  as ii"). Typing a printed number where a position is asked is
+  answered with the position ("Printed as ii: type 2"). Extract
+ReleaseNotesUrl: https://github.com/tstone-1/tpdf/releases/tag/v26.12.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
