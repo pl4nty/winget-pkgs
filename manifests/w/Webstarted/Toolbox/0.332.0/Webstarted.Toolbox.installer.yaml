@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Webstarted.Toolbox
+PackageVersion: 0.332.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: Webstarted Toolbox
+ReleaseDate: 2026-12-23
+AppsAndFeaturesEntries:
+- ProductCode: Webstarted Toolbox
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Webstarted Toolbox'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/webstarted/webstarted-toolbox-builds/releases/download/v0.332.0/WebstartedToolbox-windows-setup.exe
+  InstallerSha256: 5F8440B9431FE6099E65115F30A73FB852CB46022035F47105002DE2A38E17DC
+ManifestType: installer
+ManifestVersion: 1.28.0
