@@ -1,8 +1,8 @@
-# Created with komac v2.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Malcat.MalcatLite
-PackageVersion: 0.9.11
+PackageVersion: 0.9.15
 PackageLocale: en-US
 Publisher: Malcat
 PublisherUrl: https://malcat.fr/
@@ -29,7 +29,7 @@ Moniker: malcat
 Tags:
 - disassembler
 - editor
-ReleaseNotesUrl: https://malcat.fr/blog/0911-is-out-arm-and-macho-analysis/
+ReleaseNotesUrl: https://malcat.fr/blog.html
 PurchaseUrl: https://malcat.fr/download.html
 Documentations:
 - DocumentLabel: Blog
@@ -39,4 +39,4 @@ Documentations:
 - DocumentLabel: Malcat’s documentation
   DocumentUrl: https://doc.malcat.fr/
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
