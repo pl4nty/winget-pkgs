@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mingo.Mingo
+PackageVersion: 2027.1.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: bd661032-3d34-50f1-a6c1-a9c0933cb9cd
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: bd661032-3d34-50f1-a6c1-a9c0933cb9cd
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Mingo'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/mingo-app/mingo/releases/download/v2027.1.0/Mingo-Setup-2027.1.0.exe
+  InstallerSha256: 9DD0D0255DF2AF42DFC41165E611B82B230E774093B861D0D9B562B4F8CA993D
+ManifestType: installer
+ManifestVersion: 1.28.0
