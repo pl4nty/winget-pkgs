@@ -1,8 +1,8 @@
-# Created using wingetcreate 1.28.1.0
+# Created by Anthelion using komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: SolarWinds.SolarWindsTFTPServer
-PackageVersion: 11.4.0.60030
+PackageVersion: 11.4.0.60035
 PackageLocale: en-US
 Publisher: SolarWinds
 PublisherUrl: https://www.solarwinds.com/
