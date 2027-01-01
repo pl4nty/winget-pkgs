@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: SubZeroDev.HotCorners.Preview
+PackageVersion: 1.0.0-preview.4
+PackageLocale: en-US
+Publisher: SubZeroDev
+PublisherUrl: https://subzerodev.com/
+PublisherSupportUrl: https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases/issues
+PackageName: Hot Corners (Preview)
+PackageUrl: https://hotcorners.subzerodev.com/
+License: Proprietary
+LicenseUrl: https://hotcorners.subzerodev.com/license
+Copyright: Copyright (c) 2026 SubZeroDev. All rights reserved.
+ShortDescription: Hot corners utility for Windows
+Description: Hot Corners runs an action when the pointer rests in a screen corner. It offers a dwell feedback ring, appearance themes, profiles, per-display corner settings and safe corner testing. This is a preview build of a commercial product; the preview is free to use for evaluation.
+Tags:
+- hot-corners
+- productivity
+- utility
+- windows
+ReleaseNotes: |-
+  Hot Corners 1.0.0-preview.4
+  Fourth preview.
+  - A single click on the tray icon opens Settings.
+  - Control outlines and dark-theme error text meet WCAG contrast. In high contrast, cards are outlined.
+  - Buttons show keyboard focus as a separate ring, so focusing a button no longer shifts the layout. Tabs and text boxes outline on hover, and text boxes also outline on keyboard focus.
+  - Screen readers announce status and update-progress changes, and the corner editor, update windows and import buttons have stable automation names.
+  - The build and release now run on the SubZeroDev runners.
+ReleaseNotesUrl: https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases/releases/tag/v1.0.0-preview.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

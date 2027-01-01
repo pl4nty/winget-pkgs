@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SubZeroDev.HotCorners.Preview
+PackageVersion: 1.0.0-preview.4
+InstallerType: wix
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{03C323EF-282E-4095-9DE0-CAE560C7203A}'
+ReleaseDate: 2026-12-01
+AppsAndFeaturesEntries:
+- DisplayName: SubZeroDev.HotCorners
+  DisplayVersion: 1.0.0.0
+  ProductCode: '{03C323EF-282E-4095-9DE0-CAE560C7203A}'
+  UpgradeCode: '{982E31BF-8BAE-5FD4-A4BB-8A7BB6502101}'
+InstallationMetadata:
+  DefaultInstallLocation: SubZeroDev.HotCorners
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases/releases/download/v1.0.0-preview.4/SubZeroDev.HotCorners-1.0.0-preview.4-win-preview.msi
+  InstallerSha256: C23067DFDD3673C2E65DC1576684DB1EDABA3538DBE78AE213A80646B681A09A
+ManifestType: installer
+ManifestVersion: 1.28.0
