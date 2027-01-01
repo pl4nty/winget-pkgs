@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenBB-finance.OpenBBTerminal
+PackageVersion: 3.2.5
+InstallerType: nullsoft
+Scope: user
+ReleaseDate: 2024-03-14
+InstallationMetadata:
+  DefaultInstallLocation: '%UserProfile%\OpenBB'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/openbq-org/OpenBB/releases/download/v3.2.5/Windows.OpenBB.Terminal.v3.2.5.exe
+  InstallerSha256: 0DF9D4AAC1EB4D878BD6F7CE31468715B9B48F301A3DB32FC0D7AE93B3D5D8EE
+ManifestType: installer
+ManifestVersion: 1.28.0
