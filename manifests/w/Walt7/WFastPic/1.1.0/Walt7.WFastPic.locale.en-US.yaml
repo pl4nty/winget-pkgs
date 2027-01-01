@@ -1,0 +1,70 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Walt7.WFastPic
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: Walt7
+PublisherUrl: https://github.com/Walt7
+PublisherSupportUrl: https://github.com/Walt7/WFastPic/issues
+PrivacyUrl: https://github.com/Walt7/WFastPic/blob/master/PRIVACY.en.md
+Author: Walter
+PackageName: WFastPic
+PackageUrl: https://github.com/Walt7/WFastPic
+License: MIT
+LicenseUrl: https://github.com/Walt7/WFastPic/blob/master/LICENSE
+Copyright: Copyright (c) 2026 Walter
+ShortDescription: An open source tribute to Picasa for Windows - pick and fix hundreds of photos fast, HEIC included.
+Description: |-
+  WFastPic is an open source tribute to Picasa for Windows, made for large HEIC photo collections
+  from today's phones. Keep the good shots with the space bar, reject the rest, fix them with one
+  click and export JPEGs.
+  - Very fast selection: thumbnails, bursts, stars, rejects, keyboard shortcuts.
+  - Automatic rating and reject suggestions for shaken or blurry photos, always separate from yours.
+  - Quick non-destructive fixes: crop with suggested crops, straighten, auto contrast and color.
+  - Folders by year, photo map with place names, optional on-device face recognition.
+  - Everything runs on your PC: no account, no telemetry, your photos never leave it.
+  Not affiliated with Google: Picasa is a trademark of Google LLC.
+Moniker: wfastpic
+Tags:
+- face-recognition
+- heic
+- image-viewer
+- photo
+- photo-organizer
+- photo-viewer
+- picasa
+ReleaseNotes: |-
+  🇮🇹 Italiano · 🇬🇧 English below
+  Ricerca dei doppioni come in Picasa, anche tra cartelle diverse, e una nota chiara su cosa resta sul PC.
+  Novità
+  - Doppioni, come "Mostra file duplicati" di Picasa. Nuovo filtro Doppioni (anche con Tab) con le foto presenti più volte, divise per gruppi, anche con copie nelle altre cartelle che hai già aperto ("anche in «Puglia»": quelle cartelle vengono solo lette, mai toccate). Trova i file identici e anche la stessa foto salvata di nuovo più piccola o ricompressa (copia WhatsApp, foto esportata); due scatti diversi di una raffica non sono doppioni.
+  - In ogni gruppo la copia da tenere ha la spunta verde: quella che hai scelto tu, altrimenti l'originale più grande con la data di scatto. Scarta le copie (con conferma) o Shift+Space sulla copia da tenere segnano le altre come scarti: niente viene cancellato senza passare da Gestisci scarti.
+  - Nota sulla privacy (PRIVACY.md): cosa resta sul PC, cosa esce, verso chi, quando e come spegnerlo. Si apre anche da Informazioni → Privacy.
+  - Moduli per le segnalazioni su GitHub: "Problema" e "Proposta", in italiano e inglese.
+  - Il pacchetto di installazione ora viene costruito da GitHub direttamente dai sorgenti pubblicati, e ogni modifica viene compilata e provata in automatico.
+
+  Come si installa
+  - WFastPic-1.1.0-win-x64-setup.exe (consigliato): doppio clic e avanti. Se hai già la 1.0.0, installa sopra: foto, sidecar e impostazioni restano.
+  - WFastPic-1.1.0-win-x64.zip: versione portatile, scompatta e avvia WFastPic.App.exe.
+  Windows 10 1809 o successivo, 64 bit. Per le foto HEIC servono le estensioni "HEIF" e "HEVC" del Microsoft Store, se Windows non le ha già. Il setup è stato provato prima della pubblicazione (installazione, avvio, disinstallazione).
+  Code signing policy: la firma gratuita del codice è stata richiesta alla SignPath Foundation ed è in attesa, quindi questa release non è ancora firmata: se Windows mostra "Windows ha protetto il PC", scegli "Ulteriori informazioni" → "Esegui comunque". Dettagli nella Code signing policy.
+  Non affiliato a Google: Picasa è un marchio di Google LLC, citato solo per dire a cosa si ispira il progetto. Elenco completo delle versioni nel CHANGELOG.
+  Duplicate search like in Picasa, also across folders, and a clear note on what stays on your PC.
+
+  What's new
+  - Duplicates, like Picasa's "Show duplicate files". New Duplicates filter (also with Tab) with the photos that are there more than once, split into groups, also with copies in the other folders you have already opened ("also in «Puglia»": those folders are only read, never touched). It finds identical files and also the same photo saved again smaller or recompressed (WhatsApp copy, exported photo); two different shots of a burst are not duplicates.
+  - In each group the copy to keep has a green tick: the one you chose, otherwise the largest original with the shooting date. Reject the copies (with confirmation) or Shift+Space on the copy to keep mark the others as rejects: nothing is deleted without going through Manage rejects.
+  - Privacy note (PRIVACY.en.md): what stays on your PC, what leaves it, to whom, when and how to turn it off. Also opens from About → Privacy.
+  - GitHub issue forms: "Bug report" and "Feature request", in Italian and English.
+  - The installer is now built by GitHub directly from the published sources, and every change is compiled and tested automatically.
+
+  How to install
+  - WFastPic-1.1.0-win-x64-setup.exe (recommended): double-click and next. If you already have 1.0.0, install over it: photos, sidecars and settings stay.
+  - WFastPic-1.1.0-win-x64.zip: portable version, unzip and run WFastPic.App.exe.
+  Windows 10 1809 or later, 64-bit. HEIC photos need the "HEIF" and "HEVC" extensions from the Microsoft Store if Windows does not already have them. The installer was tested before publishing (install, start, uninstall).
+  Code signing policy: free code signing has been requested from the SignPath Foundation and is pending, so this release is not signed yet: if Windows shows "Windows protected your PC", choose "More info" → "Run anyway". Details in the Code signing policy.
+  Not affiliated with Google: Picasa is a trademark of Google LLC, mentioned only to say what inspired this project. Full version history in the CHANGELOG.
+ReleaseNotesUrl: https://github.com/Walt7/WFastPic/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
