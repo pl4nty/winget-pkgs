@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Vromans.ChordPro
+PackageVersion: 6.111.1.1
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Custom: /NORESTART
+UpgradeBehavior: install
+ProductCode: '{F8D1018C-AAE3-45E6-9447-5997F512F932}_is1'
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- ProductCode: '{F8D1018C-AAE3-45E6-9447-5997F512F932}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ChordPro/chordpro/releases/download/R6.111.1/ChordPro-Installer-6-111-1-1-msw-x64.exe
+  InstallerSha256: C48E3A29BF9F0B664D6E6040FBF6C15B02D59FB3D40675142A047EC2F065D4A3
+ManifestType: installer
+ManifestVersion: 1.28.0
