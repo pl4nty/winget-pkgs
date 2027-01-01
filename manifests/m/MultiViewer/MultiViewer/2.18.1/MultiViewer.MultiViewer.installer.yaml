@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MultiViewer.MultiViewer
+PackageVersion: 2.18.1
+Installers:
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: MultiViewer.exe
+  InstallerUrl: https://releases.multiviewer.app/v/2.18.1/1/QxWW0467FgJvNWafvjdWJOst-YbOtAZU/MultiViewer-win32-x64-2.18.1.zip
+  InstallerSha256: D00C60BA3F344C86E604E0538C560F7CE7744E238B909DB399F3ADB055EEE765
+- Architecture: x64
+  InstallerType: exe # Squirrel
+  Scope: user
+  InstallerUrl: https://releases.multiviewer.app/v/2.18.1/1/3668yUaYcntCVoDvbzKSd7ADoZnKPVYr/MultiViewer-2.18.1-x64-Setup.exe
+  InstallerSha256: 873C40050331BD92D37CBCB5D1037D059BE1CA6BD50FF52B99BE8DDF04527D6B
+  InstallerSwitches:
+    Silent: --silent
+    SilentWithProgress: --silent
+  ProductCode: multiviewer
+  AppsAndFeaturesEntries:
+  - DisplayName: MultiViewer
+    Publisher: MultiViewer
+    ProductCode: multiviewer
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\multiviewer'
+ManifestType: installer
+ManifestVersion: 1.28.0
