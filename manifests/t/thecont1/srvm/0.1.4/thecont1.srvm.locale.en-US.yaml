@@ -1,0 +1,129 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: thecont1.srvm
+PackageVersion: 0.1.4
+PackageLocale: en-US
+Publisher: thecont1
+PublisherUrl: https://github.com/thecont1
+PublisherSupportUrl: https://github.com/thecont1/srvm/issues
+PackageName: srvm
+PackageUrl: https://github.com/thecont1/srvm
+License: MIT
+LicenseUrl: https://github.com/thecont1/srvm/blob/HEAD/LICENSE
+ShortDescription: Zero-config universal app launcher
+Tags:
+- command-line-tool
+- localhost
+- productivity
+- server
+- utility
+ReleaseNotes: |-
+  srvm v0.1.4
+  Security-audit remediation for the v0.1.3 baseline. No remotely exploitable
+  issue was found — every finding is Low or Info. This release patches a TLS
+  dependency advisory, makes several behaviours match the contract they already
+  documented, and hardens input handling.
+  Audit reference: findings F-01–F-14; the reproduced guarantees live in
+  tests/audit_regressions.rs (14 tests, now green on macOS, Linux and Windows).
+
+  Upgrade notes
+  - Exit status changed. srvm now exits with the child's nonzero code instead
+    of always 1. Anything branching on srvm's exit status should be rechecked.
+    (F-02)
+  - Static server concurrency. 16 workers and a 128-request queue (was 4/32).
+    A saturated queue answers 503 Service Unavailable with Retry-After: 1
+    rather than resetting connections. (F-01)
+  - Host header. [::1]:port and trailing-dot forms are accepted; an empty
+    Host is 400 Bad Request (previously 403). Absolute-form request targets
+    (GET http://host/path) now have their authority validated against loopback
+    and the bound port before serving or redirecting. (F-05)
+  - Symlinked index.html is served. It was discovered and then 404'd;
+    symlinked directories are still refused, so there is no directory escape.
+    (F-04)
+  - Script detection recognises names like dev:web / serve:api whose first
+    token is a verb. (F-13)
+  - Symlinked node_modules now prints where installs will write, instead of
+    writing through the link silently. (F-14)
+
+  Security / dependencies
+  - rustls-webpki 0.103.16 + webpki-roots 1.0.10 (via rustls 0.23.46) —
+    fixes RUSTSEC-2026-0382 and RUSTSEC-2026-0381, which could accept distrusted
+    emSign intermediate certificates on the runtime-download path. (F-06)
+  - The three zip advisories (RUSTSEC-2026-0367/0368/0369) are not reachable:
+    srvm never calls ZipArchive::extract(). Recorded with justification in
+    .cargo/audit.toml.
+  - Checksum verification of downloaded runtimes remains same-origin integrity,
+    not authenticity. This is now stated explicitly in the README and
+    TECH-SPEC instead of being left to implication. (F-08)
+
+  Hardening
+  - Control characters and ANSI escapes in filenames and child output are
+    escaped, so a hostile name cannot rewrite a terminal line or impersonate
+    another app in the summary. (F-09, F-18)
+  - Marker probes refuse non-regular files, so a FIFO can no longer block
+    detection, and reads stay capped at 1 MiB. (F-16)
+  - Archive extraction is bounded to 8 GiB against bytes actually decompressed,
+    not the sizes the archive declares. (F-17)
+  - The Windows cmd /C start browser fallback is only used for URLs with no cmd
+    metacharacter (quotes, & | ; % < > ^); anything else falls back to
+    rundll32. (F-10)
+
+  Documentation corrections
+  - README no longer claims --no-install installs nothing: it skips bootstrap
+    commands but still provisions a missing runtime. (F-07)
+  - The teardown guarantee is scoped to the process group. A setsid()-detached
+    descendant is documented as out of scope rather than promised impossible.
+    (F-03)
+  - The deliberate absence of CORS headers is documented. (F-12)
+  - The tag-vs-manifest rule is documented, and the release workflow now refuses
+    to publish when they disagree. (F-11)
+
+  CI
+  - New Dependency audit job (rustsec/audit-check) with checks: write
+    scoped to that job only.
+  - Release workflow gains the manifest/tag guard.
+  - The Windows runtime-fetch regressions now execute on windows-2022 and
+    windows-11-arm. Both pass, which retires the audit's "Windows behaviour
+    not verified" caveat for the fetch path.
+
+  Not claimed
+  - Release tags are unsigned.
+  - Reproducibility of the published archives has not been verified.
+
+  Install srvm 0.1.4
+
+  Install prebuilt binaries via shell script
+  curl --proto '=https' --tlsv1.2 -LsSf https://github.com/thecont1/srvm/releases/download/v0.1.4/srvm-installer.sh | sh
+
+  Install prebuilt binaries via powershell script
+  powershell -ExecutionPolicy Bypass -c "irm https://github.com/thecont1/srvm/releases/download/v0.1.4/srvm-installer.ps1 | iex"
+
+  Install prebuilt binaries via Homebrew
+  brew install thecont1/srvm/srvm
+
+  Download srvm 0.1.4
+  ──────────────────────────────────────────┬───────────────────┬─────────────
+  File                                      │Platform           │Checksum
+  ──────────────────────────────────────────┼───────────────────┼─────────────
+  srvm-aarch64-apple-darwin.tar.xz          │Apple Silicon macOS│checksum
+  ──────────────────────────────────────────┼───────────────────┼─────────────
+  srvm-x86_64-apple-darwin.tar.xz           │Intel macOS        │checksum
+  ──────────────────────────────────────────┼───────────────────┼─────────────
+  srvm-aarch64-pc-windows-msvc.zip          │ARM64 Windows      │checksum
+  ──────────────────────────────────────────┼───────────────────┼─────────────
+  srvm-x86_64-pc-windows-msvc.zip           │x64 Windows        │checksum
+  ──────────────────────────────────────────┼───────────────────┼─────────────
+  srvm-aarch64-unknown-linux-gnu.tar.xz     │ARM64 Linux        │checksum
+  ──────────────────────────────────────────┼───────────────────┼─────────────
+  srvm-x86_64-unknown-linux-gnu.tar.xz      │x64 Linux          │checksum
+  ──────────────────────────────────────────┴───────────────────┴─────────────
+
+  Verifying GitHub Artifact Attestations
+  The artifacts in this release have attestations generated with GitHub Artifact Attestations. These can be verified by using the GitHub CLI:
+  gh attestation verify <file-path of downloaded artifact> --repo thecont1/srvm
+  You can also download the attestation from GitHub and verify against that directly:
+  gh attestation verify <file-path of downloaded artifact> --bundle <file-path of downloaded attestation>
+ReleaseNotesUrl: https://github.com/thecont1/srvm/releases/tag/v0.1.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

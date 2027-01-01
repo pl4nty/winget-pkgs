@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: thecont1.srvm
+PackageVersion: 0.1.4
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: srvm.exe
+ReleaseDate: 2026-10-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/thecont1/srvm/releases/download/v0.1.4/srvm-x86_64-pc-windows-msvc.zip
+  InstallerSha256: F74738C42710BA6C21567EB04A66AF3629878846135FDCFD6F9EFD2DEDD170D1
+- Architecture: arm64
+  InstallerUrl: https://github.com/thecont1/srvm/releases/download/v0.1.4/srvm-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 51520C7199E413D3CEE42B057ECDE54D7556FA8236B1BCD76C74B8B6F2325D63
+ManifestType: installer
+ManifestVersion: 1.28.0
