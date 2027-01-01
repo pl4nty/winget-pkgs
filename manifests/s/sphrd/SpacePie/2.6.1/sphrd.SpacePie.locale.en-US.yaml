@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sphrd.SpacePie
+PackageVersion: 2.6.1
+PackageLocale: en-US
+Publisher: sphrd
+PublisherUrl: https://github.com/sphrd
+PublisherSupportUrl: https://github.com/sphrd/SpacePie/issues
+Author: sphrd
+PackageName: SpacePie
+PackageUrl: https://sphrd.github.io/SpacePie/
+License: MIT
+LicenseUrl: https://github.com/sphrd/SpacePie/blob/main/LICENSE
+ShortDescription: Fast, free and open-source disk space analyzer and cleaner.
+Description: SpacePie shows where your disk space went and helps you free it. It scans a whole drive in seconds (reading the NTFS master file table when run as administrator), shows folders and files as a pie chart or treemap, suggests caches and temporary files that can be removed, finds big, old and duplicate files, and uninstalls apps together with the files they leave behind. One small portable app, nothing to install.
+Moniker: spacepie
+Tags:
+- cleaner
+- disk-cleanup
+- disk-space
+- disk-space-analyzer
+- disk-usage
+- duplicate-finder
+- storage
+- treemap
+ReleaseNotes: |-
+  Trash
+  - The right size: the Trash shows the space emptying it really frees on this drive, read again when the scan is out of date. When Finder shows more (files kept only in iCloud, copies sharing their data), the note says how much and why.
+  - Only your own Trash: on an external drive, only your own hidden Trash folder is emptied, never other accounts'.
+  Deleting (macOS)
+  - Space that does not come back: after a permanent delete, free space is read again. If Time Machine local snapshots still hold the deleted files, SpacePie offers to delete them (macOS removes them first, the way it does when it needs space).
+  - Suggestions update by themselves right after a delete.
+  - Safer deletes: a drive or disk image mounted inside a folder is never entered, also not by Delete as administrator. A file in two suggestions is deleted and counted once. A suggestion's own row deletes only its checked items.
+  - Safer uninstall: uninstalling an app no longer takes the files of a similar app (Chrome vs Chrome Canary), nor folders other apps share.
+  Accuracy
+  - Hard links counted once: also after live updates, rescans and deletes (macOS), and in C:\Windows without administrator rights (Windows).
+  - A drive plugged in while the startup disk is watched is no longer counted as part of it; changes made during a first scan are applied too.
+  Fixes
+  - The selection stays on the same item when a list is refilled (searching, filtering): a delete never acts on another file.
+  - Windows: the Recycle Bin is emptied before items are moved into it, so they are not lost; Suggestions no longer freeze the window; a folder scanned on its own is not counted twice; picking a drive during a scan shows it.
+  - Crash fixes, CSV export safe to open in Excel or Numbers, the update window no longer stays blank.
+  Update from inside the app (Check for updates).
+  SHA-256 (check with Get-FileHash .\SpacePie.exe / shasum -a 256 SpacePie-macOS.dmg):
+  SpacePie.exe: baf2c7d68573735ab14c90039a755183075f8d858e5bf7d559be28a0c47d7489
+  SpacePie-macOS.dmg: 46c6805447896323451c1f30eb50c8fa02caa4aa13f812d63dc6a83a80c64e49
+ReleaseNotesUrl: https://github.com/sphrd/SpacePie/releases/tag/v2.6.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
