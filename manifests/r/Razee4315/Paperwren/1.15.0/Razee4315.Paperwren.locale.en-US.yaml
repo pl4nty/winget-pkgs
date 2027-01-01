@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Razee4315.Paperwren
+PackageVersion: 1.15.0
+PackageLocale: en-US
+Publisher: Saqlain Abbas
+PublisherUrl: https://github.com/Razee4315
+PublisherSupportUrl: https://github.com/Razee4315/Paperwren/issues
+PrivacyUrl: https://razee4315.github.io/Paperwren/privacy/
+Author: Saqlain Abbas
+PackageName: Paperwren
+PackageUrl: https://razee4315.github.io/Paperwren/
+License: MIT
+LicenseUrl: https://github.com/Razee4315/Paperwren/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Paperwren contributors
+ShortDescription: A small, offline viewer for PDF and Office files that can also fill, sign, merge and split PDFs.
+Description: |-
+  Paperwren opens PDF, Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, Markdown, CSV, text and image files.
+  It also fills in and signs PDFs, and merges, splits and organizes them. Each tool saves a new copy.
+  Everything happens on the device. The app has no network access, no account and no ads.
+Moniker: paperwren
+Tags:
+- document-viewer
+- epub
+- office
+- pdf
+- pdf-reader
+- pdf-signature
+- viewer
+ReleaseNotes: |-
+  Paperwren now speaks Italian. Thank you to Orlando Giammarino (@Furasco) for the translation.
+  - Settings has tabs across the top. Only the section you choose loads.
+  - Fill & sign lets you duplicate a mark across pages and undo or redo changes.
+  - Scanned PDFs reopen at the right width for the page you were reading.
+  - Word and PowerPoint show more embedded pictures. Word also keeps more of the original layout.
+  - Notes check for edits in other windows and offer a recovery copy if saving fails.
+  Release notes · Full changelog
+  Downloads for Windows, macOS, Linux and Android are attached below.
+ReleaseNotesUrl: https://github.com/Razee4315/Paperwren/releases/tag/v1.15.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
