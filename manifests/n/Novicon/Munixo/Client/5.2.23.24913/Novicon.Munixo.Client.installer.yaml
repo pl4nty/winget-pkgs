@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Novicon.Munixo.Client
+PackageVersion: 5.2.23.24913
+MinimumOSVersion: 10.0.0.0
+InstallerType: msi
+Scope: machine
+InstallModes:
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: APPDIR=<INSTALLPATH>
+  Log: /lv <LOGPATH>
+ProductCode: '{058EBBE6-33F4-4C0D-A094-0BB9FB5DC938}'
+ReleaseDate: 2023-08-04
+AppsAndFeaturesEntries:
+- ProductCode: '{058EBBE6-33F4-4C0D-A094-0BB9FB5DC938}'
+  UpgradeCode: '{3214383E-409D-485F-8B7F-E2207F569228}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\munixo\Client'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://update.munixo.com/client_windows_stable/munixo-Client.latest.msi
+  InstallerSha256: 2838C1CAFF3EB8A48736FC8947B085B5C435FCEDC309E07CB2DED9233DD1A00B
+ManifestType: installer
+ManifestVersion: 1.28.0
