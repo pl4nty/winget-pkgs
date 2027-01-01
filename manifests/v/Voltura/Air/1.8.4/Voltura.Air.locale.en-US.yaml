@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Voltura.Air
+PackageVersion: 1.8.4
+PackageLocale: en-US
+Publisher: Voltura AB
+PublisherUrl: https://voltura.se/
+PublisherSupportUrl: https://github.com/voltura/voltura-air/issues
+PackageName: Voltura Air
+PackageUrl: https://voltura.se/air/
+License: MIT
+LicenseUrl: https://github.com/voltura/voltura-air/blob/v1.7.7/LICENSE
+ShortDescription: Use your phone as a webcam, view your Windows 11 screen, and transfer photos and files.
+Description: Scan a QR code with a phone or tablet to control a Windows 11 PC from a browser. View the screen with PC audio, move photos and files in both directions, or use the phone as a trackpad, keyboard, media remote or presentation clicker. The optional Phone Webcam component adds a Windows camera. No phone app or Voltura account is required.
+Tags:
+- file-transfer
+- keyboard
+- media-remote
+- mouse
+- phone
+- presentation
+- remote-control
+- screen-sharing
+- trackpad
+- webcam
+- windows-remote
+ReleaseNotes: |-
+  What's new
+  - Phone Webcam keeps a working camera connected when the browser reports
+    frozen video counters. It checks for moving frames before switching cameras
+    and stops retrying if Windows never receives video.
+  - Phone Webcam shows when the browser pauses your microphone and does less
+    work while video is flowing smoothly, especially in expanded view.
+  - View PC screen resumes paused video when you return to Air. If the browser
+    blocks playback, tap Show video to continue on the same connection.
+    Switching connections is faster once the new picture arrives.
+  Voltura Air is free software from Voltura AB. If it helps you, optional support is available through Ko-fi or PayPal.
+  Installers carry a timestamped Voltura AB signature using a self-signed certificate. This does not establish public publisher trust or SmartScreen reputation; Windows may still show an unknown-publisher or Microsoft Defender SmartScreen warning. Download release files only from the official Voltura Air website or GitHub release page.
+
+  Downloads
+  - VolturaAir-Setup-1.8.4-win-x64.exe: compact installer; downloads required .NET 10 components if they are missing.
+  - VolturaAir-Setup-1.8.4-win-x64-full.exe: offline installer with all required runtimes bundled.
+  - VolturaAir-1.8.4-win-x64.zip: portable package.
+ReleaseNotesUrl: https://github.com/voltura/voltura-air/releases/tag/v1.8.4
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

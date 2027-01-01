@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Voltura.Air
+PackageVersion: 1.8.4
+MinimumOSVersion: 10.0.22000.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: Voltura Air
+ReleaseDate: 2026-12-29
+AppsAndFeaturesEntries:
+- ProductCode: Voltura Air
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Voltura Air'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/voltura/voltura-air/releases/download/v1.8.4/VolturaAir-Setup-1.8.4-win-x64-full.exe
+  InstallerSha256: 943A915D3F2AF49391471DE35EADA1B6107666B60307AB8D3CB08756DBB06707
+ManifestType: installer
+ManifestVersion: 1.28.0
