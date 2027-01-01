@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sigstore.RekorCLI
+PackageVersion: 1.5.6
+InstallerType: portable
+Commands:
+- rekor-cli
+ReleaseDate: 2026-11-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sigstore/rekor/releases/download/v1.5.6/rekor-cli-windows-amd64.exe
+  InstallerSha256: 23A29831A99DEAB1FD384FB9AFBADB4B8695DE7B6503E378536F036EE4E68A80
+ManifestType: installer
+ManifestVersion: 1.28.0
