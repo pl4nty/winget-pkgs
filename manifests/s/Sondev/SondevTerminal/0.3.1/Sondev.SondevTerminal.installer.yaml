@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sondev.SondevTerminal
+PackageVersion: 0.3.1
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{6F3C2A1E-8B7D-4E59-9A3F-2C1D5E7B9A40}_is1'
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- ProductCode: '{6F3C2A1E-8B7D-4E59-9A3F-2C1D5E7B9A40}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Sondev Terminal'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/ImaKento/Sondev-Terminal/releases/download/v0.3.1/SondevTerminal-setup-0.3.1.exe
+  InstallerSha256: F3F62DDCECBDF29027402C1A403ED3328A1DB01F576D0FDD33ACAD06AB4D90F2
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/ImaKento/Sondev-Terminal/releases/download/v0.3.1/SondevTerminal-setup-0.3.1.exe
+  InstallerSha256: F3F62DDCECBDF29027402C1A403ED3328A1DB01F576D0FDD33ACAD06AB4D90F2
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0

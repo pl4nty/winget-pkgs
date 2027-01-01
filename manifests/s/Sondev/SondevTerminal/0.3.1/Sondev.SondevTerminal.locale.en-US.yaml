@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sondev.SondevTerminal
+PackageVersion: 0.3.1
+PackageLocale: en-US
+Publisher: Sondev
+PublisherUrl: https://github.com/ImaKento
+PublisherSupportUrl: https://github.com/ImaKento/Sondev-Terminal/issues
+PrivacyUrl: https://github.com/ImaKento/Sondev-Terminal/blob/main/PRIVACY.md
+PackageName: Sondev Terminal
+PackageUrl: https://github.com/ImaKento/Sondev-Terminal
+License: MIT OR Apache-2.0
+ShortDescription: A lightweight, workspace-centric terminal for Windows, built for working alongside AI agents such as Claude Code.
+Description: |-
+  Sondev Terminal keeps your projects in workspaces with tabs, splits and a built-in browser pane.
+  It shows whether Claude Code, Codex and other agents are working or waiting for you,
+  restores folders, conda environments and Claude sessions on restart,
+  and renders with the GPU for a fast, low-memory terminal.
+Moniker: sondev
+Tags:
+- ai
+- claude-code
+- conpty
+- console
+- terminal
+- workspace
+ReleaseNotes: |-
+  What's Changed
+  - Release: winget の登録確認が「未登録」のときに失敗しないようにする by @ImaKento in #27
+  - 貼り付けた画像のサムネイルを、入力欄のすぐ上に出す by @ImaKento in #28
+  - ブラウザを何も指定せずに開いたら Google の検索欄を出す by @ImaKento in #29
+  - 終了する前にブラウザを閉じて、GitHub などのログインが消えないようにする by @ImaKento in #30
+ReleaseNotesUrl: https://github.com/ImaKento/Sondev-Terminal/releases/tag/v0.3.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
