@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RHash.RHash
+PackageVersion: 1.4.7
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-14
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: RHash-1.4.7-win32\rhash.exe
+  InstallerUrl: https://sourceforge.net/projects/rhash/files/rhash/1.4.7/rhash-1.4.7-win32.zip/download
+  InstallerSha256: 621B7957DE0A03172F92333A7FCEFB9C2D41238498ACF333A93DCE29614B5CBA
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: RHash-1.4.7-win64\rhash.exe
+  InstallerUrl: https://sourceforge.net/projects/rhash/files/rhash/1.4.7/rhash-1.4.7-win64.zip/download
+  InstallerSha256: 7EFCB69FF4E06C58AD68792ABDC30C4416A4635E031C1855AB6E84832D9BC8A2
+ManifestType: installer
+ManifestVersion: 1.28.0
