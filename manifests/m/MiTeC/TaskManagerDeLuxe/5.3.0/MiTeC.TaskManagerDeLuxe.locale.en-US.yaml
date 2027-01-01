@@ -1,8 +1,8 @@
-# Created with komac v2.12.1
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: MiTeC.TaskManagerDeLuxe
-PackageVersion: 4.9.0
+PackageVersion: 5.3.0
 PackageLocale: en-US
 Publisher: MiTeC
 PublisherUrl: https://www.mitec.cz/
@@ -36,15 +36,12 @@ Description: |-
   - user account list
   - monitor layout view
   - windows available updates
-  
+
   Free to use for private, educational and non-commercial purposes. For other usage you should buy commercial license.
 Moniker: tmx
 Tags:
 - Task-Manager
+ReleaseNotesUrl: https://www.mitec.cz/xml/app_tmx_vh.xml
 PurchaseUrl: https://www.paypal.com/ncp/payment/6RAYBXZ7CMWBJ
-ReleaseNotesUrl: https://www.mitec.cz/wp/xml/vh_tmx.xml
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
-
-
-
+ManifestVersion: 1.28.0

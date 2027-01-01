@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MiTeC.TaskManagerDeLuxe
+PackageVersion: 5.3.0
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- tmx
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: DeskExp.exe
+  - RelativeFilePath: TMX.exe
+  InstallerUrl: https://www.mitec.cz/files/TMX.zip
+  InstallerSha256: B417589C11103C0DCDEF9F38A9F7142DC760CA084714EEAD23B951422663F767
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: DeskExp64.exe
+    PortableCommandAlias: DeskExp
+  - RelativeFilePath: TMX64.exe
+    PortableCommandAlias: TMX
+  InstallerUrl: https://www.mitec.cz/files/TMX.zip
+  InstallerSha256: B417589C11103C0DCDEF9F38A9F7142DC760CA084714EEAD23B951422663F767
+ManifestType: installer
+ManifestVersion: 1.28.0
