@@ -1,0 +1,52 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SCIENindustries.RadiacodeCompanion
+PackageVersion: 0.1.5
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{87395999-8BD5-4DBD-A9A6-3619E8227426}_is1'
+ReleaseDate: 2026-11-16
+AppsAndFeaturesEntries:
+- ProductCode: '{87395999-8BD5-4DBD-A9A6-3619E8227426}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/SCIEN-00/RadiacodeCompanion/releases/download/v0.1.5/radiacode-companion_0.1.5_win-x64_setup.exe
+  InstallerSha256: CD393FDA87BACE31CB8E65D4DC35EFB21FE15C180411F81AEB8F0484D32EDF0F
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Radiacode Companion'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/SCIEN-00/RadiacodeCompanion/releases/download/v0.1.5/radiacode-companion_0.1.5_win-x64_setup.exe
+  InstallerSha256: CD393FDA87BACE31CB8E65D4DC35EFB21FE15C180411F81AEB8F0484D32EDF0F
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Radiacode Companion'
+- Architecture: arm64
+  Scope: user
+  InstallerUrl: https://github.com/SCIEN-00/RadiacodeCompanion/releases/download/v0.1.5/radiacode-companion_0.1.5_win-arm64_setup.exe
+  InstallerSha256: C1B51B59A74D18DA0879A9E675B99A3A1B112881C9589C9E8CF9C7717519C3F6
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Radiacode Companion'
+- Architecture: arm64
+  Scope: machine
+  InstallerUrl: https://github.com/SCIEN-00/RadiacodeCompanion/releases/download/v0.1.5/radiacode-companion_0.1.5_win-arm64_setup.exe
+  InstallerSha256: C1B51B59A74D18DA0879A9E675B99A3A1B112881C9589C9E8CF9C7717519C3F6
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Radiacode Companion'
+ManifestType: installer
+ManifestVersion: 1.28.0
