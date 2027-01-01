@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Orynex.Orynex
+PackageVersion: 1.20.1
+PackageLocale: en-US
+Publisher: Orynex
+PublisherUrl: https://github.com/70cacao
+PublisherSupportUrl: https://github.com/70cacao/Orynex/issues
+PrivacyUrl: https://github.com/70cacao/Orynex/blob/main/docs/en/privacy.md
+PackageName: Orynex
+PackageUrl: https://github.com/70cacao/Orynex
+License: Proprietary
+LicenseUrl: https://github.com/70cacao/Orynex/blob/HEAD/LICENSE
+ShortDescription: A Windows 11 desktop assistant that answers, acts on the machine and keeps what it learns on the machine.
+Description: Orynex is a desktop AI assistant for Windows 11 that lives at the edge of your screen. It works with your own API key or a local model, with no account and no server of its own in between.
+Moniker: orynex
+Tags:
+- ai
+- assistant
+- desktop-assistant
+- llm
+ReleaseNotes: |-
+  Orynex 1.20.1: widgets that make way for each other
+  A small update. Everything new came with 1.20.0.
+  Fixed
+  - Music and lyrics no longer lie on each other. While nothing plays, both are one line high; with a song they grow. If they stood a little apart, or one beside the edge of the other, they grew into each other. Now the other one makes way, up or down, and goes back to exactly the place you gave it when it is quiet. The same goes for weather, your next event and the timer.
+  - Where the screen has no room for all of it, the lyrics show the line that is being sung instead of three.
+  - What you put on top of each other on purpose stays like that. Nothing about your arrangement is changed or saved anew.
+  - Help: the entry Nothing shall go out now leads to the privacy policy.
+
+  Known limits
+  - The limits of 1.20.0 still hold.
+
+  Checksum
+  Orynex_1.20.1_x64-setup.exe — SHA-256 edd7fd4a34a523307e36e8611ad5c9c00ebb063e8a2f0a2dfa92c96a94ca280b
+ReleaseNotesUrl: https://github.com/70cacao/Orynex/releases/tag/v1.20.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
