@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: 63BeetleSmurf.PinnyNotes
+PackageVersion: 1.18.2
+ReleaseDate: 2026-12-31
+Installers:
+- Architecture: x64
+  InstallerType: msi
+  Scope: user
+  InstallerUrl: https://github.com/63BeetleSmurf/PinnyNotes/releases/download/v1.18.2/PinnyNotes-Setup-1.18.2-x64.msi
+  InstallerSha256: 17EB2EE16C6A29539D40DDE0379652731726DDDCBF630EE3D5C91027DA6C94C0
+  ProductCode: '{048B04D6-5010-4741-9946-660D1C9E631A}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{048B04D6-5010-4741-9946-660D1C9E631A}'
+    UpgradeCode: '{00EE94A1-B733-4C39-90EF-4F9348EFD074}'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Pinny Notes\Pinny Notes.exe
+  InstallerUrl: https://github.com/63BeetleSmurf/PinnyNotes/releases/download/v1.18.2/PinnyNotes-Portable-1.18.2-x64.zip
+  InstallerSha256: C42C5F4C177221B65B11817375592FFAF4DF879294721AE4FEBD23C47BDE9243
+ManifestType: installer
+ManifestVersion: 1.28.0
