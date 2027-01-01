@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Sylin.Ghostlight
+PackageVersion: 3.0.2
+PackageLocale: en-US
+Publisher: Sylin
+PublisherUrl: https://sylin.org/
+PublisherSupportUrl: https://github.com/sylin-org/ghostlight/issues
+PackageName: Ghostlight
+PackageUrl: https://github.com/sylin-org/ghostlight
+License: Apache-2.0 OR MIT
+LicenseUrl: https://github.com/sylin-org/ghostlight/blob/main/LICENSING.md
+ShortDescription: Visible local browser automation in your signed-in Chromium profile.
+Description: Ghostlight gives AI clients a governed, visible tab group in the signed-in Chromium profile you already use.
+Moniker: ghostlight
+Tags:
+- ai-agent
+- browser-automation
+- mcp
+ReleaseNotes: |-
+  Ghostlight 3.0.2 adds a desktop launch path for Linux systems such as Guix that lack the conventional glibc loader. The CLI and service remain static. The desktop uses the same published executable for each CPU.
+  Guix desktop setup
+  Keep your WebKitGTK for GTK 3 and libappindicator packages rooted in the Guix store. Run the runtime setup script once as the desktop user, passing those two package directories in that order. Run the release installer to refresh the application entry. The runtime links live under ~/.ghostlight/desktop-runtime. No global loader or executable patch is required.
+  The Chrome adapter remains at 3.0.1. Existing compatible adapters can stay installed.
+ReleaseNotesUrl: https://github.com/sylin-org/ghostlight/releases/tag/v3.0.2
+InstallationNotes: Run 'ghostlight install' once. It installs Ghostlight into ~/.ghostlight/bin, registers your browsers and agents, and shows what is next. After 'winget upgrade', run 'ghostlight install' again.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

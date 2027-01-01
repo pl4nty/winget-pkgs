@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sylin.Ghostlight
+PackageVersion: 3.0.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ghostlight-v3.0.2-x86_64-pc-windows-msvc\ghostlight-desktop.exe
+- RelativeFilePath: ghostlight-v3.0.2-x86_64-pc-windows-msvc\ghostlight-service.exe
+- RelativeFilePath: ghostlight-v3.0.2-x86_64-pc-windows-msvc\ghostlight.exe
+  PortableCommandAlias: ghostlight
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sylin-org/ghostlight/releases/download/v3.0.2/ghostlight-v3.0.2-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 16AC0EE1E9B78F2D7B743F8FE395299E31B8EDCE7EF70263468427BF4E27D63B
+ManifestType: installer
+ManifestVersion: 1.28.0
