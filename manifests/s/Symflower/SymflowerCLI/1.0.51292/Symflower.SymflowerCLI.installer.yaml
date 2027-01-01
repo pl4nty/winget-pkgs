@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Symflower.SymflowerCLI
+PackageVersion: 1.0.51292
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+ProductCode: '{E32E258A-A222-4380-974A-A68DB327BDB4}'
+ReleaseDate: 2025-07-15
+AppsAndFeaturesEntries:
+- ProductCode: '{E32E258A-A222-4380-974A-A68DB327BDB4}'
+  UpgradeCode: '{339C486C-0832-442C-B49B-44C07364C466}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Symflower'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.symflower.com/local/latest/symflower-windows-x86_64.msi
+  InstallerSha256: 6434B7A1A0C562F819815415EE56595D7E97F8D9F9AD4611E1D0F7427CB4147F
+ManifestType: installer
+ManifestVersion: 1.28.0
