@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NoSQLBooster.NoSQLBooster
+PackageVersion: 11.2.4
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: '{227bc20d-e19b-5c52-9f1d-31ef30b24843}'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: '{227bc20d-e19b-5c52-9f1d-31ef30b24843}'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\nosqlbooster4mongo'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://s3.nosqlbooster.com/download/releasesv11/nosqlbooster4mongo-11.2.4-x64.exe
+  InstallerSha256: DBF239C26799CB5CB7D6F758C9A5FF8E5CA740DE1C0706FDA2947B649EEE7127
+ManifestType: installer
+ManifestVersion: 1.28.0
