@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VinnovateIT.LatchCLI
+PackageVersion: 1.5.3
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: latch-cli-1.5.3-windows-x64\latch-cli.exe
+  PortableCommandAlias: latch-cli
+Commands:
+- latch-cli
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vinnovateit/latch/releases/download/v1.5.3/latch-cli-1.5.3-windows-x64.zip
+  InstallerSha256: D3B71DA2B2A84E25ADA9AD970E34ED97B359A5F10BA42C3A37885FB6BE1138C3
+ManifestType: installer
+ManifestVersion: 1.28.0
