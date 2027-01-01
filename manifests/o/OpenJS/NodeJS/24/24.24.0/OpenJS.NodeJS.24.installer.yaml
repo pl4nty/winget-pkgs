@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpenJS.NodeJS.24
+PackageVersion: 24.24.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+Commands:
+- corepack
+- node
+- npm
+- npx
+FileExtensions:
+- cjs
+- js
+- mjs
+ReleaseDate: 2026-12-09
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\nodejs'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://nodejs.org/dist/v24.24.0/node-v24.24.0-x64.msi
+  InstallerSha256: 50F26AD6F4EDF20C2E85800D344ADDC9C8173B174C2920CB926D4514282622C6
+  ProductCode: '{9614A3A5-1D63-4854-8032-304FD88DB2F1}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Node.js
+    ProductCode: '{9614A3A5-1D63-4854-8032-304FD88DB2F1}'
+    UpgradeCode: '{47C07A3A-42EF-4213-A85D-8F5A59077C28}'
+- Architecture: arm64
+  InstallerUrl: https://nodejs.org/dist/v24.24.0/node-v24.24.0-arm64.msi
+  InstallerSha256: 6D67440DBBFD65F23CB5C6A59F55B4AE36C9B224DCC79D32E7F9B2EF8267AFF4
+  ProductCode: '{4AB9B835-12D6-43C1-A809-1BED840079A3}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Node.js
+    ProductCode: '{4AB9B835-12D6-43C1-A809-1BED840079A3}'
+    UpgradeCode: '{47C07A3A-42EF-4213-A85D-8F5A59077C28}'
+ManifestType: installer
+ManifestVersion: 1.28.0
