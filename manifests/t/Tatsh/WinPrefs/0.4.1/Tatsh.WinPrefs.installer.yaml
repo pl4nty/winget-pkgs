@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tatsh.WinPrefs
+PackageVersion: 0.4.1
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-05-04
+Installers:
+- Architecture: x86
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://github.com/Tatsh/winprefs/releases/download/v0.4.1/winprefs-0.4.1-win32-Release.exe
+  InstallerSha256: 32E30A77DFB67ACE79765C2BA3F68815D5D1FB3B17452B8645770F7FAC6690DB
+  UpgradeBehavior: install
+  ProductCode: winprefs
+  AppsAndFeaturesEntries:
+  - ProductCode: winprefs
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramData%\winprefs'
+- Architecture: x64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://github.com/Tatsh/winprefs/releases/download/v0.4.1/winprefs-0.4.1-win64-Release.exe
+  InstallerSha256: 4E9925427F35E9BB19614D601A914689BB73E8D8C04D6E20440560C93D88F0D8
+  UpgradeBehavior: install
+  ProductCode: winprefs
+  AppsAndFeaturesEntries:
+  - ProductCode: winprefs
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramData%\winprefs'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: winprefs-0.4.1-win64-Release\bin\winprefs.exe
+    PortableCommandAlias: winprefs
+  - RelativeFilePath: winprefs-0.4.1-win64-Release\bin\winprefsw.exe
+    PortableCommandAlias: winprefsw
+  InstallerUrl: https://github.com/Tatsh/winprefs/releases/download/v0.4.1/winprefs-0.4.1-win64-Release.zip
+  InstallerSha256: 8061EE0448A9C32AB424BDA447CEA04B34EF5AB0E8C8ECDB56A74A0027FB3237
+- Architecture: arm64
+  InstallerType: nullsoft
+  Scope: machine
+  InstallerUrl: https://github.com/Tatsh/winprefs/releases/download/v0.4.1/winprefs-0.4.1-winarm64-Release.exe
+  InstallerSha256: 36765122C4C04462AD08F36BC60615304B3BF8690EB60F6AA4A79C71487C1738
+  UpgradeBehavior: install
+  ProductCode: winprefs
+  AppsAndFeaturesEntries:
+  - ProductCode: winprefs
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramData%\winprefs'
+ManifestType: installer
+ManifestVersion: 1.28.0
