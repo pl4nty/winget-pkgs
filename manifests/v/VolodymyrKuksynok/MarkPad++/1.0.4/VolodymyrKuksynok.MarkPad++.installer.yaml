@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VolodymyrKuksynok.MarkPad++
+PackageVersion: 1.0.4
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+FileExtensions:
+- markdown
+- md
+- mdx
+ProductCode: '{8F3A1C42-5D7E-4B19-9A60-7C2E4F8B1D33}_is1'
+ReleaseDate: 2026-09-28
+AppsAndFeaturesEntries:
+- ProductCode: '{8F3A1C42-5D7E-4B19-9A60-7C2E4F8B1D33}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\MarkPad++'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/vkuksynok/MarkPadPP/releases/download/v1.0.4/MarkPadPP-1.0.4-x64-setup.exe
+  InstallerSha256: D2FA254C4CF8A1A0AD81B74DB34EC8F7FE29583841E3697C2F4E8C2172033B6F
+ManifestType: installer
+ManifestVersion: 1.28.0
