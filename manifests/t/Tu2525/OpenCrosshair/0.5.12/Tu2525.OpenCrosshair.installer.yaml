@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Tu2525.OpenCrosshair
+PackageVersion: 0.5.12
+InstallerType: exe
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+UpgradeBehavior: install
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- Publisher: OpenCrosshair
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Tu2525/OpenCrosshair/releases/download/v0.5.12/OpenCrosshair-Setup.exe
+  InstallerSha256: 44AB740E019DAD457EDCD8B9066CB1630B3AFA44F68F10C19AEB2F1FDEF927ED
+ManifestType: installer
+ManifestVersion: 1.28.0
