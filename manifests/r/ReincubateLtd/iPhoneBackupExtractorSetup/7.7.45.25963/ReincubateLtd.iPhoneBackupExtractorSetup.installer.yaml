@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ReincubateLtd.iPhoneBackupExtractorSetup
+PackageVersion: 7.7.45.25963
+InstallerType: exe
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+Installers:
+- Architecture: x86
+  InstallerUrl: https://releases.reincubate.com/iphonebackupextractor-latest.exe
+  InstallerSha256: D03E34D3854F8F0C99EAA46844EF0649A529FA08801383E02CFACB696AEEB691
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,0 +1,13 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ReincubateLtd.iPhoneBackupExtractorSetup
+PackageVersion: 7.7.45.25963
+PackageLocale: en-US
+Publisher: Reincubate Software Ltd.
+PackageName: iPhone Backup Extractor
+License: Trialware
+Copyright: Copyright (C) 2015
+ShortDescription: Extract iPhone backups and download iCloud backups
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
