@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Scalebrowser.Scalebrowser
+PackageVersion: 0.43.0
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: 89254fac-19a8-50b6-b39b-6407415ce4ac
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: 89254fac-19a8-50b6-b39b-6407415ce4ac
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://updates.scalebrowser.net/desktop/latest/Scalebrowser-Desktop-Setup-0.43.0.exe
+  InstallerSha256: 56F70D108D118ADDAFBC54B961B9B8DC8C39F83562DD2DB8B02EDA3BF8C90734
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Scalebrowser'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://updates.scalebrowser.net/desktop/latest/Scalebrowser-Desktop-Setup-0.43.0.exe
+  InstallerSha256: 56F70D108D118ADDAFBC54B961B9B8DC8C39F83562DD2DB8B02EDA3BF8C90734
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
