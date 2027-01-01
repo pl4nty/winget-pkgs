@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OpusSystemer.Norway.OpusDental
+PackageVersion: 7.1.720
+InstallerType: msi
+Scope: machine
+InstallerSwitches:
+  Silent: /qn
+  SilentWithProgress: /qn
+ProductCode: '{C7AC5A25-91FD-498A-A61E-B720C510759A}'
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- DisplayName: OpusDental71720norway
+  ProductCode: '{C7AC5A25-91FD-498A-A61E-B720C510759A}'
+  UpgradeCode: '{0EA937D3-2BB8-4B8D-ABE3-C2E88F269C0B}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\OpusDental\71no'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://ftp3.opusdental.se/no/OpusDental71720norway.msi
+  InstallerSha256: 2CEC7783176571F0C9C4D18F516EAA2E83315DEC9EBB1EC2140D4BF3A0F95B51
+ManifestType: installer
+ManifestVersion: 1.28.0

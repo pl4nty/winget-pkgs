@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: OpusSystemer.Norway.OpusDental
+PackageVersion: 7.1.720
+PackageLocale: en-US
+PackageName: Opus Dental (Norway)
+License: Proprietary (Requires paid account)
+ShortDescription: Overview and journal tool designed for use by Norwegian dental clinics. Note that the program is in Norwegian only.
+Tags:
+- dental-clinics
+- dental-offices
+- dentalclinics
+- dentaloffices
+- medical-records
+- medicalrecords
+- opus-dental
+- tooth-positions
+- tooth-rows
+- toothpositions
+ManifestType: locale
+ManifestVersion: 1.28.0
