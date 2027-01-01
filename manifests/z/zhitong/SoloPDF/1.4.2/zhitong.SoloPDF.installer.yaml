@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: zhitong.SoloPDF
+PackageVersion: 1.4.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- azw3
+- cbr
+- cbz
+- djv
+- djvu
+- epub
+- fb2
+- fbz
+- mobi
+- pdf
+- tif
+- tiff
+ReleaseDate: 2026-12-27
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\SoloPDF'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/zhitongblog/solopdf/releases/download/v1.4.2/SoloPDF_1.4.2_x64_en-US.msi
+  InstallerSha256: 62D19D945AA9965A705A142CB12B949B69C56D7F2B2FF7A798F11B73A3F48B7C
+  ProductCode: '{F6045E35-DB5F-4588-9FBF-DC24313612F9}'
+  AppsAndFeaturesEntries:
+  - Publisher: alexlee
+    ProductCode: '{F6045E35-DB5F-4588-9FBF-DC24313612F9}'
+    UpgradeCode: '{57C15692-56C5-5932-A356-7FEB5A1F6D5A}'
+- Architecture: arm64
+  InstallerUrl: https://github.com/zhitongblog/solopdf/releases/download/v1.4.2/SoloPDF_1.4.2_arm64_en-US.msi
+  InstallerSha256: 60D1415F1A7D3294AAF77643810117F030B87696201CF563D69D1099D105EF3E
+  ProductCode: '{FE1816DC-80D5-4587-A3E8-65BAA3506622}'
+  AppsAndFeaturesEntries:
+  - Publisher: alexlee
+    ProductCode: '{FE1816DC-80D5-4587-A3E8-65BAA3506622}'
+    UpgradeCode: '{57C15692-56C5-5932-A356-7FEB5A1F6D5A}'
+ManifestType: installer
+ManifestVersion: 1.28.0
