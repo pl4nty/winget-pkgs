@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftwareOK.WinScan2PDF
+PackageVersion: '9.83'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: WinScan2PDF.exe
+ReleaseDate: 2026-12-06
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.softwareok.com/Download/WinScan2PDF.zip
+  InstallerSha256: 15B7D1A375A342BF302F93B76E07F5EF88FC4DDE8AA638CF4F471EA395E9B99E
+ManifestType: installer
+ManifestVersion: 1.28.0
