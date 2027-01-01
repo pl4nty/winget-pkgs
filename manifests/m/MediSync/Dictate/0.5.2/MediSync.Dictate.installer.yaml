@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MediSync.Dictate
+PackageVersion: 0.5.2
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+ProductCode: c5f55124-4328-50b0-8202-cf0f0887ac0f
+ReleaseDate: 2026-12-22
+AppsAndFeaturesEntries:
+- ProductCode: c5f55124-4328-50b0-8202-cf0f0887ac0f
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\medisync-dictate'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.medisync.me/dictate/stable/MediSync-Dictate-Setup-0.5.2.exe
+  InstallerSha256: C448E697D66C7F026B7D0365999A65BF1973AF6BCFD16A1A08EC4343C2C25A0D
+ManifestType: installer
+ManifestVersion: 1.28.0
