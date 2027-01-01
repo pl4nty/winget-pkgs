@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: PenguinLabs.Cacher
+PackageVersion: 2.47.9
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: f56eaa4b-e04a-5c6c-8258-fc0c068093d9
+ReleaseDate: 2025-08-05
+AppsAndFeaturesEntries:
+- Publisher: Cacher Online Services LLC
+  ProductCode: f56eaa4b-e04a-5c6c-8258-fc0c068093d9
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\cacher'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://s3.amazonaws.com/download.cacher.io/Cacher%20Setup%202.47.9.exe
+  InstallerSha256: 1DC5E9D09A749CB4A570B9231F5427EC3CEB2789C047B645BE13D119CF3D0AA6
+ManifestType: installer
+ManifestVersion: 1.28.0
