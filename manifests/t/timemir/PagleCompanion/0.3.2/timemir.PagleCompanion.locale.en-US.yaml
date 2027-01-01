@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: timemir.PagleCompanion
+PackageVersion: 0.3.2
+PackageLocale: en-US
+Publisher: Pagle
+PublisherUrl: https://github.com/timemir
+PublisherSupportUrl: https://github.com/timemir/pagle-companion/issues
+PrivacyUrl: https://pagle.app/privacy
+PackageName: Pagle Companion
+PackageUrl: https://github.com/timemir/pagle-companion
+License: MIT
+LicenseUrl: https://github.com/timemir/pagle-companion/blob/HEAD/LICENSE
+ShortDescription: Uploads your Pagle Catch logs from World of Warcraft to Pagle.
+Tags:
+- classic-wow
+- companion
+- companion-app
+- linux
+- rust
+- steam-deck
+- tauri
+- tauri-app
+- windows
+- wow
+- wow-forever
+- wowaddon
+ReleaseNotes: 'Pagle Companion 0.3.2: accept G1 Party Catches in Recovery replacements (LOG-R115, pagle-2026j)'
+ReleaseNotesUrl: https://github.com/timemir/pagle-companion/releases/tag/v0.3.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
