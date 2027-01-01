@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NanJingWangYa.OsMonitor
+PackageVersion: 10.6.25
+InstallerType: inno
+Scope: machine
+ProductCode: OsMonitor Server_is1
+ReleaseDate: 2026-06-02
+AppsAndFeaturesEntries:
+- DisplayName: OsMonitor Server 10.6.25
+  ProductCode: OsMonitor Server_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OsMonitor Server'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.os-monitor.com/OsMonitorServerSetup10.6.25.exe
+  InstallerSha256: AE8910C90C2953A91E6FC503684AF513ECD5D4AFBF233B4C16EDD6B8494B0A6A
+ManifestType: installer
+ManifestVersion: 1.28.0
