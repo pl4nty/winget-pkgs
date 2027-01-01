@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: xeroz369.BKStudyDesk
+PackageVersion: 1.3.1
+PackageLocale: en-US
+Publisher: xeroz369
+PublisherUrl: https://github.com/xeroz369
+PublisherSupportUrl: https://github.com/xeroz369/bk-study-desk/issues
+PrivacyUrl: https://github.com/xeroz369/bk-study-desk/blob/main/PRIVACY.md
+PackageName: BK Study Desk
+PackageUrl: https://github.com/xeroz369/bk-study-desk
+License: AGPL-3.0
+LicenseUrl: https://github.com/xeroz369/bk-study-desk/blob/main/LICENSE.md
+ShortDescription: Unofficial study app for HCMUT students that brings BK-LMS and MyBK into one window.
+Description: |-
+  BK Study Desk is an unofficial, read-only desktop app for students of Ho Chi Minh City University of Technology (HCMUT).
+  It shows deadlines, timetable, exams, course files and grades from BK-LMS and MyBK in one window, reminds you of due dates,
+  downloads course documents into subject folders, and has a Practice section for self-made quizzes and saved LMS quizzes.
+  It never submits work or changes data on university systems.
+Moniker: bkstudydesk
+Tags:
+- education
+- hcmut
+- lms
+- moodle
+- student
+- study
+ReleaseNotes: |-
+  Bản sửa lỗi nhỏ. Người đang dùng 1.3.0 được tự cập nhật, dữ liệu giữ nguyên.
+  Cài: Windows tải Setup-x64.exe (máy ARM: Setup-arm64.exe); Linux tải .AppImage; macOS tải .pkg. Cách cài: xem README.
+  - Từ bản này app chỉ phát hành trên GitHub, bản Microsoft Store đã gỡ khỏi Store. Ai đang dùng bản Store: xuất quiz tự soạn ra file, gỡ bản đó rồi cài bộ cài ở đây.
+  - Cửa sổ Tải tài liệu dọn hết tài nguyên khi đóng.
+  - Nâng WebView lên 12.1.1 và ProtectedData lên 10.0.14.
+  - Mã gọn hơn: bỏ comment và đoạn mã không dùng, build tự kiểm để giữ như vậy.
+ReleaseNotesUrl: https://github.com/xeroz369/bk-study-desk/releases/tag/v1.3.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
