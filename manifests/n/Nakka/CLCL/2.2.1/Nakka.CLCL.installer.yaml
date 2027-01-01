@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nakka.CLCL
+PackageVersion: 2.2.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: CLCL.exe
+- RelativeFilePath: CLCLSet.exe
+Commands:
+- clcl
+- clclset
+ReleaseDate: 2026-10-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://nakka.com/soft/clcl/download/clcl221.zip
+  InstallerSha256: E198EC98A603E5AF67E3F32D24B29287A1B70FA2454F2252D130907C913CCF96
+ManifestType: installer
+ManifestVersion: 1.28.0
