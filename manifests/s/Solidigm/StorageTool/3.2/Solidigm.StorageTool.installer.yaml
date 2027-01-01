@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Solidigm.StorageTool
+PackageVersion: '3.2'
+InstallerType: zip
+NestedInstallerType: exe # Advanced Installer
+NestedInstallerFiles:
+- RelativeFilePath: Solidigm_Storage_Tool_3.2.352.exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /exenoui /quiet
+  SilentWithProgress: /exenoui /passive /quiet
+  InstallLocation: APPDIR="<INSTALLPATH>"
+  Log: /log "<LOGPATH>"
+  Custom: /norestart
+ExpectedReturnCodes:
+- InstallerReturnCode: -1
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 87
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1601
+  ReturnResponse: contactSupport
+- InstallerReturnCode: 1602
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1618
+  ReturnResponse: installInProgress
+- InstallerReturnCode: 1623
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1625
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1628
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1633
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 1638
+  ReturnResponse: alreadyInstalled
+- InstallerReturnCode: 1639
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1640
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1641
+  ReturnResponse: rebootInitiated
+- InstallerReturnCode: 1643
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1644
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1649
+  ReturnResponse: blockedByPolicy
+- InstallerReturnCode: 1650
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1654
+  ReturnResponse: systemNotSupported
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+UpgradeBehavior: install
+ProductCode: '{847265F5-7873-4D8A-BF07-77448AEE47EB}'
+ReleaseDate: 2026-11-11
+AppsAndFeaturesEntries:
+- DisplayName: Solidigm(TM) Storage Tool
+  Publisher: Solidigm
+  DisplayVersion: 3.2.352.994
+  ProductCode: '{847265F5-7873-4D8A-BF07-77448AEE47EB}'
+  UpgradeCode: '{C5511C5A-F2B3-40E4-8DE8-441D58CEC7E4}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Solidigm\Solidigm(TM) Storage Tool'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sdmsdfwdriver.blob.core.windows.net/files/kba-gcc/drivers-downloads/ka-00085/sst--3-2/sst-gui-cli-windows--3-2.zip
+  InstallerSha256: B7862CD299E13D8F709481038DC4F7AB7DD09642350EF78911BCFD80E61CC592
+ManifestType: installer
+ManifestVersion: 1.28.0
