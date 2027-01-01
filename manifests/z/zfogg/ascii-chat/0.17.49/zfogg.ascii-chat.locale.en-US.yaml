@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: zfogg.ascii-chat
+PackageVersion: 0.17.49
+PackageLocale: en-US
+Publisher: Zachary Fogg
+PublisherUrl: https://github.com/zfogg
+PublisherSupportUrl: https://github.com/zfogg/ascii-chat/issues
+PackageName: ascii-chat
+PackageUrl: https://ascii-chat.com/
+License: MIT
+LicenseUrl: https://github.com/zfogg/ascii-chat/blob/master/LICENSE.txt
+ShortDescription: Video chat in your terminal
+Description: 'ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.'
+Moniker: ascii-chat
+Tags:
+- ascii
+- chat
+- terminal
+- video
+ReleaseNotes: |-
+  Video chat in your terminal.
+  Downloads
+  Choose amd64 for x86-64 computers or arm64 for ARM64 computers. Runtime packages contain the executable, shell completions, and the ascii-chat(1) and ascii-chat(5) manuals; libasciichat packages contain development files.
+  - Linux: choose the .deb, .rpm, .tar.gz, or self-extracting .sh runtime package for your architecture. Linux executables are statically linked with musl and do not require third-party shared libraries.
+  - macOS: choose the .pkg, .tar.gz, or .sh runtime package for your architecture. Only Apple system libraries are permitted.
+  - Windows: choose the .zip runtime package for your architecture, or the amd64 .msi installer. Windows ARM64 ships as ZIP because WiX v3 cannot produce an ARM64 MSI.
+  For example, install Debian/Ubuntu with sudo dpkg -i ascii-chat-0.17.49-amd64.deb, install macOS with the matching .pkg, or extract the archive for your platform and run ascii-chat --help. Linux and macOS self-extracting installers accept --prefix=/usr/local.
+
+  Signing keys and verification
+  - OpenPGP (key ID B95124621822044A) — full fingerprint F315D1B948F33B2102FBD7B6B95124621822044A. Download the public key
+  - macOS installer (SHA-256 prefix ECA145DA7333808C) — full fingerprint ECA145DA7333808CC89F071129733A37FE4F08E9FFC35E30B6912E80D3926195. Download the certificate
+  Each .asc file is a detached OpenPGP signature for the release asset with the same name minus .asc. Download both files. Compare the full fingerprint GPG displays with the one above before importing the key.
+  curl -fLO 'https://raw.githubusercontent.com/zfogg/ascii-chat/v0.17.49/deploy/crypto/release-signing-openpgp-ed25519.asc'
+  curl -fL -O 'https://github.com/zfogg/ascii-chat/releases/download/v0.17.49/ascii-chat-0.17.49-Linux-amd64.tar.gz' -O 'https://github.com/zfogg/ascii-chat/releases/download/v0.17.49/ascii-chat-0.17.49-Linux-amd64.tar.gz.asc'
+  gpg --show-keys --fingerprint 'release-signing-openpgp-ed25519.asc'
+  gpg --import 'release-signing-openpgp-ed25519.asc'
+  gpg --verify 'ascii-chat-0.17.49-Linux-amd64.tar.gz.asc' 'ascii-chat-0.17.49-Linux-amd64.tar.gz'
+  The macOS .pkg files also carry an embedded signature. Run pkgutil --check-signature path/to/installer.pkg and compare the certificate’s SHA-256 fingerprint with the value above. macOS reports the self-signed certificate as untrusted by default. Use the matching .asc to verify the download with GPG.
+
+  Verify GitHub build provenance
+  GitHub attestations cover these ascii-chat* and libasciichat* files for the architectures listed under Downloads.
+  - Linux: .deb, .rpm, .tar.gz, and .sh downloads.
+  - macOS: .pkg, .tar.gz, and .sh downloads.
+  - Windows: .zip and .msi downloads.
+  - Signature files: accompanying .asc downloads.
+  - Extracted files: matching executables and libraries in bin/ and lib/ of the portable .tar.gz and .zip packages. Examples include ascii-chat, ascii-chat.exe, libasciichat.a, and any shipped libasciichat*.dll or libasciichat*.dylib.
+  With the GitHub CLI, run the command for the file you downloaded or extracted. Replace the example path with your file's path.
+  gh attestation verify "./ascii-chat-0.17.49-Windows-amd64.zip" --repo "zfogg/ascii-chat" --signer-workflow "zfogg/ascii-chat/.github/workflows/release.yml"
+  The full source tarball has a SHA-256 checksum in the Source Tarball section below.
+
+  Improvements breakdown: v0.17.45 -> v0.17.49
+
+  macOS Release stability and sync/atomic SDK ABI
+  - Fixed a Release-build ABI mismatch between ascii-chat and libplatform where public sync and atomic structs (mutex_t, rwlock_t, cond_t, atomic_t, atomic_ptr_t) compiled with debug telemetry fields in cached libplatform builds while ascii-chat compiled with NDEBUG, causing out-of-bounds overwrites during mutex_on_lock/mutex_on_unlock that manifested as mirror-mode crashes (SIGILL in pthread_mutex_destroy), spurious fork-detection warnings, and hangs when --log-file was set (#723, #727).
+  - Froze libplatform's sync/atomic layout into a generated <libplatform/abi_config.h> (LIBPLATFORM_DEBUG_SYNC) installed with the Development SDK so external Debug and Release consumers always agree with the installed library ABI, forwarded <ascii-chat/atomic.h> to <libplatform/atomic.h>, linked sibling libplatform in ascii-chatConfig.cmake and libasciichat.pc, and verified extracted Release SDKs with Debug consumers across CMake and pkg-config (#729, #733).
+
+  Media encoding, captions, and protocol safety
+  - Switched default audio encoding for mp4, mov, mkv, mka, ogg, and ogv recordings to libopus (d7630cd26), retaining aac for containers without standard Opus support (flv, 3gp, unknown) and pcm_s16le for avi.
+  - Validated incoming Opus batch frame lengths against remaining payload bounds before logging or decoding in server audio packet handling, and moved MCP request argument duplication onto tracked SAFE_MALLOC allocations (d0ac5cf79).
+  - Added a utf8_boundary_after helper for caption text boundaries (178e2e0a6), converted protocol/option bitmask constants to unsigned types, fixed signed bitwise shifts in logging, and cleared remaining clang-tidy and static-analyzer warnings across the codebase (808162a59, d7630cd26, b3ba4e700).
+
+  Build system, linkers, and cross-platform packaging
+  - Adopted fast linkers (wild, mold, and lld) with automatic LTO and macOS Objective-C Foundation link probing plus scripts/verify-linker-ninja.py verification so Apple Silicon releases automatically fall back to Apple ld when mold-macho cannot resolve Objective-C class-message symbols (#721, 675d7042c, #731).
+  - Consolidated musl CMake flags and unified external dependency source builds across musl, iOS, WASM, and native Linux/macOS onto shared cmake/utils/ExternalDep.cmake helpers and canonical <name>-build targets (#722).
+  - Fixed cross-build host Clang compiler forwarding for dispatch-table-host (#730), disabled IPO unconditionally in cached ctoon builds so Linux musl ld.wild never receives LLVM-IR bitcode archives (#732), mirrored Windows vcpkg FreeType via the official GitHub release archive (VER-2-13-3) to avoid GitLab HTTP 429 failures (#731), and removed outer extern "C" wrappers around C++ test includes (#726, #728).
+  - Updated pinned sequel (182c9c060) and cmake-utils (e18dee0b4) submodules.
+
+  Source Tarball
+  For package maintainers (Homebrew, AUR, etc.):
+  - ascii-chat-0.17.49-full.tar.gz
+  - SHA256: cb4c9b63a36464fa587c6ea00157d607bbb3795ed978059bb55d9332ee270489
+ReleaseNotesUrl: https://github.com/zfogg/ascii-chat/releases/tag/v0.17.49
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
