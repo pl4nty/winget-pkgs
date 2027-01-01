@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: 1nstntKaRma.TaskManagerDarkMode
+PackageVersion: '1.38'
+InstallerType: portable
+Commands:
+- taskmgrdark
+ReleaseDate: 2026-11-15
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/1nstntKaRma/Task-Manager-Win10-Dark-Mode/releases/download/v1.38/TaskManagerDark.exe
+  InstallerSha256: 5E58CFF5861BDE19A4C26FD8496558DB9A20810746F397F497A5C94444860A90
+ManifestType: installer
+ManifestVersion: 1.28.0

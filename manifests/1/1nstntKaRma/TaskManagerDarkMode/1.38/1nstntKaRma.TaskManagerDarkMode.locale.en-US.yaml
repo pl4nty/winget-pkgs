@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: 1nstntKaRma.TaskManagerDarkMode
+PackageVersion: '1.38'
+PackageLocale: en-US
+Publisher: 1nstntKaRma
+PublisherUrl: https://github.com/1nstntKaRma
+PublisherSupportUrl: https://github.com/1nstntKaRma/Task-Manager-Win10-Dark-Mode/issues
+PackageName: Task Manager Dark Mode
+PackageUrl: https://github.com/1nstntKaRma/Task-Manager-Win10-Dark-Mode
+License: MIT
+LicenseUrl: https://github.com/1nstntKaRma/Task-Manager-Win10-Dark-Mode/blob/main/LICENSE
+ShortDescription: Standalone native dark-mode replacement for Windows 10 Task Manager (taskmgr.exe) with all 7 tabs and real-time graphs.
+Tags:
+- dark-mode
+- dark-theme
+- process-manager
+- system-monitor
+- task-manager
+- taskmgr
+- windows-10
+ReleaseNotes: |-
+  Task Manager - Dark Mode v1.38
+  🛠️⚙️ Windows 10 - Task Manager Dark Mode ⚡ Full replacement.
+
+  What's New in v1.38
+  - Ctrl+Shift+Esc works again after signing out and back in. When Windows kept the session you signed out of alive (a leftover background process can do that), the elevated task started Task Manager Dark in that old session, where nothing can open, so Ctrl+Shift+Esc did nothing. The task now always starts in the session you pressed the keys in.
+  - File > Run as administrator no longer closes the window when the elevated copy cannot start; it asks through UAC instead.
+  - If the elevated start still fails, Ctrl+Shift+Esc opens Task Manager Dark without administrator rights and writes the reason to %APPDATA%\TaskManagerDark\errors.log.
+  Updating from v1.36 or earlier? v1.37 added Options > About, which shows the version you are running. See the v1.37 notes.
+
+  Update
+  1. Download TaskManagerDark-v1.38.zip and extract all files (or use the PowerShell one-liner from the README).
+  2. Double-click Activate Task Manager Dark.cmd (or run build.ps1 and choose [1] Apply Dark Mode).
+  3. Open Options > About: it should say Version 1.38.
+  4. To go back at any time, double-click Revert to Windows Task Manager.cmd.
+
+  SHA-256 Checksums
+  ───────────────────────────┬────────────────────────────────────────────────────────────────
+  File                       │SHA-256
+  ───────────────────────────┼────────────────────────────────────────────────────────────────
+  TaskManagerDark-v1.38.zip  │3fb70b68ee61fe74bc36ea2f2e589e689236af1a59a4c08abaddda2b2c5a1233
+  ───────────────────────────┼────────────────────────────────────────────────────────────────
+  TaskManagerDark.exe        │5e58cff5861bde19a4c26fd8496558db9a20810746f397f497a5c94444860a90
+  ───────────────────────────┼────────────────────────────────────────────────────────────────
+  TaskManagerDarkLauncher.exe│b9bd28a06af80ccac22322cd631476e60c00a06c7f5129ef43b854543a0dd377
+  ───────────────────────────┴────────────────────────────────────────────────────────────────
+  Built on GitHub Actions from this tag. Verify with:
+  gh attestation verify TaskManagerDark-v1.38.zip --repo 1nstntKaRma/Task-Manager-Win10-Dark-Mode
+ReleaseNotesUrl: https://github.com/1nstntKaRma/Task-Manager-Win10-Dark-Mode/releases/tag/v1.38
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
