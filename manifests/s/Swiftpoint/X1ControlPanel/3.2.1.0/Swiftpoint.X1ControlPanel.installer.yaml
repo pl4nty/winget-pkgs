@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Swiftpoint.X1ControlPanel
+PackageVersion: 3.2.1.0
+InstallerType: inno
+Scope: machine
+InstallerSwitches:
+  Silent: /VERYSILENT
+  SilentWithProgress: /SILENT
+ProductCode: Swiftpoint X1 Control Panel_is1
+ReleaseDate: 2026-11-23
+AppsAndFeaturesEntries:
+- ProductCode: Swiftpoint X1 Control Panel_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Swiftpoint X1 Control Panel'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://swiftpointdrivers.blob.core.windows.net/pro/public/windows/Setup%20Swiftpoint%20X1%20Control%20Panel%203.2.1.0-4d4c83b9.exe
+  InstallerSha256: B5B5BA27A4044CAA32740FBA6BD931FB180B86E7161AF54895D055CEA4A1DF8C
+ManifestType: installer
+ManifestVersion: 1.28.0
