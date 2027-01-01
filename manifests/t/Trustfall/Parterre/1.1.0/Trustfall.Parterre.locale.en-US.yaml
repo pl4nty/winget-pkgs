@@ -1,0 +1,58 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Trustfall.Parterre
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: Trustfall AB
+PublisherUrl: https://trustfall.se/
+PublisherSupportUrl: https://github.com/aquamoth/parterre/issues
+Author: Mattias Åslund
+PackageName: parterre
+PackageUrl: https://github.com/aquamoth/parterre
+License: GPL-3.0-only
+LicenseUrl: https://github.com/aquamoth/parterre/blob/v0.5.1/LICENSE
+Copyright: Copyright (C) 2026 Mattias Åslund
+ShortDescription: A standalone, TortoiseGit-style revision graph viewer for git repositories.
+Description: |-
+  parterre draws the branches and tags of a git repository as a compact revision graph, in the
+  style of TortoiseGit's Revision Graph, and lets you rearrange it by hand. From the graph you
+  can browse the log, compare commits, and view file diffs and blame. It uses the git command
+  line, which is installed with it.
+Moniker: parterre
+Tags:
+- git
+- gui
+- revision-graph
+- tortoisegit
+- visualization
+ReleaseNotes: |-
+  What's Changed
+  - The new-release dialog tells of each release once again (#382) by @aquamoth in #383
+  - Pull requests of Azure DevOps origins, and a tabbed Clone dialog (#102) by @aquamoth in #386
+  - Keyboard focus as desktop GUIs do it (#387) by @aquamoth in #388
+  - Glossary: builds and rings by @aquamoth in #403
+  - Clean up and simplify the whole workspace (#407) by @aquamoth in #408
+  - Nightly and canary builds, and rings that installations keep (#390) by @aquamoth in #416
+  - The plans name a reused canary run once (#417) by @aquamoth in #418
+  - Choosing canary turns crash reports on (#419) by @aquamoth in #420
+  - Canary and nightly builds are pruned (#421) by @aquamoth in #422
+  - An upgrade by the installer starts parterre again (#424) by @aquamoth in #425
+  - CLAUDE.md: no code without an issue (#426) by @aquamoth in #427
+  - Squash- and rebase-merged branches are striped (#384) by @aquamoth in #429
+  - Update now: parterre installs the update itself (#431) by @aquamoth in #432
+  - Update from a toolbar button: download, then restart to update (#433) by @aquamoth in #434
+  - Deleting a worktree with its squash-merged branch asks calmly (#435) by @aquamoth in #436
+  - A branch rebased on the forge before its squash merge is found merged (#437) by @aquamoth in #439
+  - An older check's "not merged" is asked again (#441) by @aquamoth in #442
+  - A worktree folder left behind names the program holding it (#445) by @aquamoth in #446
+  - Delete several local branches; NUL leftover worktree folders; PostHog test waits by @aquamoth in #451
+  - A failure partway through still deletes the gone worktrees' branches by @aquamoth in #452
+  - The status bar shows worktrees' size, not the commit or a last message by @aquamoth in #454
+  - Install command line tool asks for the password when the link points elsewhere by @aquamoth in #462
+  - Faster worktree deletion, with group progress by @aquamoth in #459
+  - A main worktree's size leaves out its git folder (#466) by @aquamoth in #467
+  - A worktree's size is what deleting it would free, in its tooltip too, and the repository's with the disk's free space (#160) by @aquamoth in #468
+ReleaseNotesUrl: https://github.com/aquamoth/parterre/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

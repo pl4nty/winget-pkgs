@@ -1,0 +1,47 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Trustfall.Parterre
+PackageVersion: 1.1.0
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Git.Git
+    MinimumVersion: 2.31.0
+ReleaseDate: 2026-12-20
+Installers:
+- Architecture: x64
+  InstallerType: wix
+  Scope: user
+  InstallerUrl: https://github.com/aquamoth/parterre/releases/download/v1.1.0/parterre-1.1.0-x86_64-pc-windows-msvc.msi
+  InstallerSha256: C8F227FC4EEA5C426385291214944B2A4F8D4A840022D5D78F009E84B94CB315
+  UpgradeBehavior: install
+  ProductCode: '{2E7022C1-74B8-4C3B-8D53-B158672C0502}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{2E7022C1-74B8-4C3B-8D53-B158672C0502}'
+    UpgradeCode: '{B139A92E-B931-4A5C-AFEF-2E75C53473C8}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\parterre'
+- Architecture: x64
+  InstallerType: wix
+  Scope: machine
+  InstallerUrl: https://github.com/aquamoth/parterre/releases/download/v1.1.0/parterre-1.1.0-x86_64-pc-windows-msvc.msi
+  InstallerSha256: C8F227FC4EEA5C426385291214944B2A4F8D4A840022D5D78F009E84B94CB315
+  InstallerSwitches:
+    Custom: ALLUSERS=1
+  UpgradeBehavior: install
+  ProductCode: '{2E7022C1-74B8-4C3B-8D53-B158672C0502}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{2E7022C1-74B8-4C3B-8D53-B158672C0502}'
+    UpgradeCode: '{B139A92E-B931-4A5C-AFEF-2E75C53473C8}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\parterre'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: parterre-1.1.0-x86_64-pc-windows-msvc\parterre.exe
+    PortableCommandAlias: parterre
+  InstallerUrl: https://github.com/aquamoth/parterre/releases/download/v1.1.0/parterre-1.1.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: D53A416EF2526234BDEC4DFD580A70B0EFBEBB7F739494C39162F921A60B284A
+ManifestType: installer
+ManifestVersion: 1.28.0
