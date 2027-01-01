@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Nvidia.VideoEffectsSDK.20xx-Turing
+PackageVersion: 0.7.6
+PackageLocale: en-US
+Publisher: NVIDIA Corporation
+PublisherUrl: https://www.nvidia.com/
+PrivacyUrl: https://www.nvidia.com/en-us/about-nvidia/privacy-policy/
+PackageName: NVIDIA Video Effects
+PackageUrl: https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-sdk/resources/
+License: Proprietary
+ShortDescription: Video Effects SDK for NVIDIA GeForce RTX 20 Series or NVIDIA Quadro RTX
+ReleaseNotesUrl: https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-sdk/resources/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Nvidia.VideoEffectsSDK.20xx-Turing
+PackageVersion: 0.7.6
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+ProductCode: NVIDIA Video Effects
+ReleaseDate: 2025-01-22
+AppsAndFeaturesEntries:
+- ProductCode: NVIDIA Video Effects
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\NVIDIA Corporation\NVIDIA Video Effects'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.6_turing.exe
+  InstallerSha256: D51D8789F96A82375B04BCCA6914EEE301AD5B6CC45137D7B86FC45DDB205F2D
+ManifestType: installer
+ManifestVersion: 1.28.0
