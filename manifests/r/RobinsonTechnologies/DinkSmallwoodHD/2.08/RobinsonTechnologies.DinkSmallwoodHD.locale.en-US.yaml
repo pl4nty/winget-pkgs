@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RobinsonTechnologies.DinkSmallwoodHD
+PackageVersion: '2.08'
+PackageLocale: en-US
+Publisher: Robinson Technologies
+PackageName: Dink Smallwood HD
+PackageUrl: https://www.dinknetwork.com/
+License: Proprietary
+ShortDescription: Dink Smallwood HD is an old school adventure/RPG.
+Tags:
+- adventuregame
+- dmod
+- games
+- roleplayinggame
+- rpg
+- videogame
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
