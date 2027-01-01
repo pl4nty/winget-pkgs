@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VisorCraft.Mongrel
+PackageVersion: 5.78.13
+Scope: machine
+UpgradeBehavior: install
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Mongrel'
+Installers:
+- Architecture: x64
+  InstallerType: nullsoft
+  InstallerUrl: https://www.visorcraft.com/api/downloads/mongrel/775c861a-a1b0-4ca2-8d34-1abf5929b7e7
+  InstallerSha256: 907F2591281BD1CDBB1CF86BA3FF68FBD88BFC5A03533471AC622C3CCB96B47C
+- Architecture: x64
+  InstallerType: wix
+  InstallerUrl: https://www.visorcraft.com/api/downloads/mongrel/373c2613-6f76-4d88-ae7b-5e72d2702784
+  InstallerSha256: 9E93168B6469B64A9E4B48B747AD7259C4171B3FECEADF41B9DFCD1B06EAA862
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{60001C19-BFDC-4346-8ABC-6658EB04E532}'
+  AppsAndFeaturesEntries:
+  - Publisher: mongrel
+    ProductCode: '{60001C19-BFDC-4346-8ABC-6658EB04E532}'
+    UpgradeCode: '{D8052C5E-F604-5492-B909-55D2699A7CD2}'
+- Architecture: arm64
+  InstallerType: nullsoft
+  InstallerUrl: https://www.visorcraft.com/api/downloads/mongrel/b4e6fc0f-a68d-467d-9438-109cc92db70b
+  InstallerSha256: B4FE10E9DFE35A8129437CA4A78EE5B34649741A6F275D9D20B53AF11D6D259E
+- Architecture: arm64
+  InstallerType: wix
+  InstallerUrl: https://www.visorcraft.com/api/downloads/mongrel/9698e137-edd1-4f83-bc83-2f178b96d1c1
+  InstallerSha256: 15E99A0A5DF44BFC31A69F89014D35C755A281CF970DF7AF0F3AD91E90BB4372
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+  ProductCode: '{77D9608B-6C21-48AF-9B76-B5FE6378B3D8}'
+  AppsAndFeaturesEntries:
+  - Publisher: mongrel
+    ProductCode: '{77D9608B-6C21-48AF-9B76-B5FE6378B3D8}'
+    UpgradeCode: '{D8052C5E-F604-5492-B909-55D2699A7CD2}'
+ManifestType: installer
+ManifestVersion: 1.28.0
