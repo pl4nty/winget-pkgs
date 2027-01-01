@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: z-------------.cpod.Pre-release
+PackageVersion: 1.27.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
+ProductCode: 8b6c6d03-d0dd-5ef9-89c7-baeabaffb414
+ReleaseDate: 2021-12-07
+AppsAndFeaturesEntries:
+- DisplayName: CPod 1.27.1 (only current user)
+  ProductCode: 8b6c6d03-d0dd-5ef9-89c7-baeabaffb414
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\CPod'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/z-------------/CPod/releases/download/v1.27.1/CPod-Setup-1.27.1.exe
+  InstallerSha256: 11D1409626E606EBF6097F313D6541D5B26622EBE3AAA2F1C02C31911CDAA1CD
+ManifestType: installer
+ManifestVersion: 1.28.0
