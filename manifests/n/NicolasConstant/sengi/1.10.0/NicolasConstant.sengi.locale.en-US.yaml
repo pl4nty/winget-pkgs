@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: NicolasConstant.sengi
+PackageVersion: 1.10.0
+PackageLocale: en-US
+Publisher: NicolasConstant
+PublisherUrl: https://github.com/NicolasConstant
+PublisherSupportUrl: https://github.com/NicolasConstant/sengi-electron/issues
+PackageName: Sengi
+PackageUrl: https://github.com/NicolasConstant/sengi-electron
+License: AGPL-3.0
+LicenseUrl: https://github.com/NicolasConstant/sengi-electron/blob/master/LICENSE
+ShortDescription: Mastodon & Pleroma Multi-account Desktop Client
+Description: Sengi is a Mastodon and Pleroma desktop focused client. It takes inspiration from the old Tweetdeck client, the new Tweetdeck webapp and Mastodon UI.
+ReleaseNotes: |-
+  Changelog
+
+  Added
+  - Client version publication
+
+  Support the project!
+  The easiest way to support the project is to become a Patreon.
+  But any other kind of support (code, time, etc) will help Sengi becoming better!
+ReleaseNotesUrl: https://github.com/NicolasConstant/sengi-electron/releases/tag/v1.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
