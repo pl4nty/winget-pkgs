@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: TwonotesAudioEngineering.TorpedoRemote
+PackageVersion: 5.4.32
+InstallerType: nullsoft
+ProductCode: Remote5
+ReleaseDate: 2026-04-07
+AppsAndFeaturesEntries:
+- ProductCode: Remote5
+Installers:
+- Architecture: x86
+  InstallerUrl: https://public-downloads.two-notes.com/setups/remote/Torpedo_Remote_5.4.32_x86_Setup.exe
+  InstallerSha256: C23F319F73986A5EAE62BB5C1549331672411E3F7B8204EA52DBE07055B52123
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Two notes Audio Engineering\Torpedo Remote v5'
+- Architecture: x64
+  InstallerUrl: https://public-downloads.two-notes.com/setups/remote/Torpedo_Remote_5.4.32_x64_Setup.exe
+  InstallerSha256: EDE4D29BCDD1BFD06985392E8AE4CB1C721BB3A6931803B0FE77C9A6F32D323A
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Two notes Audio Engineering\Torpedo Remote v5'
+ManifestType: installer
+ManifestVersion: 1.28.0
