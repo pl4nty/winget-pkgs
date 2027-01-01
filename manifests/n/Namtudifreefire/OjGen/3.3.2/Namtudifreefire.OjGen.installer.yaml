@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Namtudifreefire.OjGen
+PackageVersion: 3.3.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: OjGen-v3.3.2-win-x64\CLI\ojgen.exe
+  PortableCommandAlias: ojgen
+- RelativeFilePath: OjGen-v3.3.2-win-x64\GUI\OjGen.exe
+  PortableCommandAlias: ojgen-gui
+ReleaseDate: 2026-11-17
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Namtudifreefire/OjGen-New/releases/download/v3.3.2/OjGen-v3.3.2-win-x64.zip
+  InstallerSha256: 7D167B5DF615E82FD0B767A8AD2206F2740483FA12FF1A677F9EABC7D2C15DC6
+ManifestType: installer
+ManifestVersion: 1.28.0
