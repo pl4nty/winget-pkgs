@@ -1,0 +1,55 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: sdraeger.DDALAB
+PackageVersion: 2.12.0
+PackageLocale: en-US
+Publisher: Simon Dräger
+PublisherUrl: https://github.com/sdraeger
+PublisherSupportUrl: https://github.com/sdraeger/DDALAB/issues
+PrivacyUrl: https://github.com/sdraeger/DDALAB/blob/main/PRIVACY.md
+PackageName: DDALAB
+PackageUrl: https://ddalab.org/
+License: MIT
+LicenseUrl: https://github.com/sdraeger/DDALAB/blob/main/LICENSE
+ShortDescription: Delay differential analysis of EEG, iEEG and other multichannel recordings (the ddalab command line)
+Moniker: ddalab
+Tags:
+- dda
+- eeg
+- ieeg
+- neuroscience
+- time-series
+ReleaseNotes: |-
+  Install ddalab 2.12.0
+
+  Install prebuilt binaries via shell script
+  curl --proto '=https' --tlsv1.2 -LsSf https://github.com/sdraeger/DDALAB/releases/download/v2.12.0/ddalab-installer.sh | sh
+
+  Install prebuilt binaries via powershell script
+  powershell -ExecutionPolicy Bypass -c "irm https://github.com/sdraeger/DDALAB/releases/download/v2.12.0/ddalab-installer.ps1 | iex"
+
+  Install prebuilt binaries via Homebrew
+  brew install sdraeger/tap/ddalab
+
+  Download ddalab 2.12.0
+  ───────────────────────────────────────────┬───────────────────┬─────────────
+  File                                       │Platform           │Checksum
+  ───────────────────────────────────────────┼───────────────────┼─────────────
+  ddalab-aarch64-apple-darwin.tar.xz         │Apple Silicon macOS│checksum
+  ───────────────────────────────────────────┼───────────────────┼─────────────
+  ddalab-x86_64-apple-darwin.tar.xz          │Intel macOS        │checksum
+  ───────────────────────────────────────────┼───────────────────┼─────────────
+  ddalab-x86_64-pc-windows-msvc.zip          │x64 Windows        │checksum
+  ───────────────────────────────────────────┼───────────────────┼─────────────
+  ddalab-x86_64-unknown-linux-gnu.tar.xz     │x64 Linux          │checksum
+  ───────────────────────────────────────────┴───────────────────┴─────────────
+
+  Verifying GitHub Artifact Attestations
+  The artifacts in this release have attestations generated with GitHub Artifact Attestations. These can be verified by using the GitHub CLI:
+  gh attestation verify <file-path of downloaded artifact> --repo sdraeger/DDALAB
+  You can also download the attestation from GitHub and verify against that directly:
+  gh attestation verify <file-path of downloaded artifact> --bundle <file-path of downloaded attestation> --repo sdraeger/DDALAB
+ReleaseNotesUrl: https://github.com/sdraeger/DDALAB/releases/tag/v2.12.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
