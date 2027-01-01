@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ProductOS.Agent
+PackageVersion: 0.4.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: productos-agent.exe
+  PortableCommandAlias: productos-agent
+ReleaseDate: 2026-10-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/productos-technology/productos-agent/releases/download/v0.4.0/productos-agent_0.4.0_windows_amd64.zip
+  InstallerSha256: CB06195C72B982ABD33008137D12B5957ABD0C948A50902235005B98961EB768
+- Architecture: arm64
+  InstallerUrl: https://github.com/productos-technology/productos-agent/releases/download/v0.4.0/productos-agent_0.4.0_windows_arm64.zip
+  InstallerSha256: ECF1E3CC5B90BC513CAB8DFF54DAFEB0C4FDB5E7E48D58869CAF0A532ADFC8DF
+ManifestType: installer
+ManifestVersion: 1.28.0
