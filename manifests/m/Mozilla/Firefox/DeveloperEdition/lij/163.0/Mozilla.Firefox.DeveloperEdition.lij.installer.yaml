@@ -1,0 +1,48 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Mozilla.Firefox.DeveloperEdition.lij
+PackageVersion: '163.0'
+InstallerType: nullsoft
+Scope: machine
+InstallerSwitches:
+  Silent: /S /PreventRebootRequired=true
+  SilentWithProgress: /S /PreventRebootRequired=true
+  InstallLocation: /InstallDirectoryPath="<INSTALLPATH>"
+UpgradeBehavior: install
+Protocols:
+- http
+- https
+- mailto
+FileExtensions:
+- avif
+- htm
+- html
+- pdf
+- shtml
+- svg
+- webp
+- xht
+- xhtml
+ProductCode: Firefox Developer Edition
+ReleaseDate: 2026-12-21
+AppsAndFeaturesEntries:
+- ProductCode: Firefox Developer Edition
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b7/win32/lij/Firefox%20Setup%20163.0b7.exe
+  InstallerSha256: D7CB27FB989C0FA498C30400C4E0BBD109B3EF91828F2152E7438AAC97E952A3
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Firefox Developer Edition'
+- Architecture: x64
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b7/win64/lij/Firefox%20Setup%20163.0b7.exe
+  InstallerSha256: 811EBCD0D9A442434D1FBAB80E25014AD68AF04F10099E8CD739012B55E93D39
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Firefox Developer Edition'
+- Architecture: arm64
+  InstallerUrl: https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b7/win64-aarch64/lij/Firefox%20Setup%20163.0b7.exe
+  InstallerSha256: FCFA4881E5A0E56B03727B463B2103197540AC977B7535BA853F3B152A9530B2
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Firefox Developer Edition'
+ManifestType: installer
+ManifestVersion: 1.28.0
