@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: RenPy.RenPySDK
+PackageVersion: 8.6.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: renpy-8.6.2-sdk\renpy.exe
+  PortableCommandAlias: renpy
+InstallerSuccessCodes:
+- -1073741819
+ReleaseDate: 2026-11-27
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.zip
+  InstallerSha256: A740BB9C3268EBF9D78EA5F121C63EA6BCDFD7BD4FF6E5B139B8A8DBC56B6E97
+ManifestType: installer
+ManifestVersion: 1.28.0
