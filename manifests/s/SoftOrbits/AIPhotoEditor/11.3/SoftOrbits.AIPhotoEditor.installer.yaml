@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SoftOrbits.AIPhotoEditor
+PackageVersion: '11.3'
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: AI Photo Editor_is1
+ReleaseDate: 2026-12-24
+AppsAndFeaturesEntries:
+- ProductCode: AI Photo Editor_is1
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.softorbits.com/filesNew/v/11.3/PhotoEditor-Setup.exe
+  InstallerSha256: 60451A1442628A5E24C53CA85F9489EDD30A32ED259E62AC543BBC0C97C006E3
+ManifestType: installer
+ManifestVersion: 1.28.0
