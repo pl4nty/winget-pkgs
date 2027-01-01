@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: OneMira.OneMiraDesktop
+PackageVersion: 1.0.39
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: Mira
+ReleaseDate: 2026-12-28
+AppsAndFeaturesEntries:
+- DisplayName: Mira
+  Publisher: Shenzhen One Page Intelligent Technology Co., Ltd.
+  ProductCode: Mira
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Mira'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.12.28.1/OneMira-Windows-1.0.39-x64-setup.exe
+  InstallerSha256: B14FEEB8D3F67F8681F800F4AC5B29DD67EAADB7E03B69FC2328EBB0ED1401B5
+ManifestType: installer
+ManifestVersion: 1.28.0
