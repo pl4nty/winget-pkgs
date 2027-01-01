@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Storik4pro.GoodbyeDPI-UI
+PackageVersion: 1.2.15
+PackageLocale: en-US
+Publisher: Lines studio
+PublisherUrl: https://github.com/Storik4pro
+PublisherSupportUrl: https://github.com/Storik4pro/goodbyeDPI-UI/issues
+PackageName: GoodbyeDPI UI
+PackageUrl: https://github.com/Storik4pro/goodbyeDPI-UI
+License: Apache-2.0
+LicenseUrl: https://github.com/Storik4pro/goodbyeDPI-UI/blob/HEAD/LICENSE
+ShortDescription: Modern UI for Deep Packet Inspection bypass utils (Windows 10/11)
+ReleaseNotes: |-
+  Important
+  Поддержка этого приложения прекращена. Пожалуйста, перейдите на CDPIUI – новою версию GoodbyeDPI-UI – или другое GUI приложение для получения обновлений и сохранения доступа к сети Интернет, пока это возможно. Полный список нововведений можно получить на странице релиза CDPIUI. Обновление бесплатно и может бать загружено через штатный механизм обновления GoodbyeDPI-UI, однако оно не загружается автоматически и требует дополнительного подтверждения для переноса настроек (хотя, я рекомендую их не переносить и настроить Zapret 2 с нуля)
+  ❤️ Спасибо за то что использовали это приложение!
+  [RU]
+
+  Список исправлений
+  - Теперь компонент "SpoofDPI" помечен как "Недоступный для скачивания", в связи с прекращением поддержки Windows-сборок оригинальным разработчиком.
+
+  Известные проблемы
+  - Иногда иконка трея может дублироваться при запуске. Достаточно навестись на иконку-мимика, чтобы она пропала
+
+  [EN]
+
+  List of Fixes
+  - "SpoofDPI" component now marked as "Not available for download".
+
+  Known Issues
+  - The tray icon may occasionally appear twice at startup — hovering over the phantom icon will remove i
+ReleaseNotesUrl: https://github.com/Storik4pro/goodbyeDPI-UI/releases/tag/1.2.15
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
