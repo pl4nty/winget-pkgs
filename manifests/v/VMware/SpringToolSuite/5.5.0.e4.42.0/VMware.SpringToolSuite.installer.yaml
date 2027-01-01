@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VMware.SpringToolSuite
+PackageVersion: 5.5.0.e4.42.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: sts-5.5.0.RELEASE\SpringToolsForEclipse.exe
+ReleaseDate: 2026-12-08
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.spring.io/spring-tools/release/dist/5.5.0.RELEASE/e4.42/spring-tools-for-eclipse-5.5.0.RELEASE-e4.42.0-win32.win32.x86_64.zip
+  InstallerSha256: 9E963CF145BB1D642B40FEAF87FABBA4923D1E3889ABCDF779FC62B177A12941
+ManifestType: installer
+ManifestVersion: 1.28.0
