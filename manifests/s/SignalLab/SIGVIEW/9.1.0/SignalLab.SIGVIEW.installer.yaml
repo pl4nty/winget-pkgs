@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SignalLab.SIGVIEW
+PackageVersion: 9.1.0
+InstallerType: inno
+Scope: machine
+InstallerSwitches:
+  Silent: /silent
+  SilentWithProgress: /verysilent
+ProductCode: SIGVIEW (64-bit)_is1
+ReleaseDate: 2026-09-20
+AppsAndFeaturesEntries:
+- ProductCode: SIGVIEW (64-bit)_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Sigview'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://sigview.com/sigview_setup.exe
+  InstallerSha256: B82F57D2D1B6008F90CD73731DCF5A8F380B3D4AA734AD0FE3465445FAC519B2
+ManifestType: installer
+ManifestVersion: 1.28.0
