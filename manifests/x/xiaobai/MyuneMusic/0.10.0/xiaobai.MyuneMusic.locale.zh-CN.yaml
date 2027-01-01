@@ -1,0 +1,49 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: xiaobai.MyuneMusic
+PackageVersion: 0.10.0
+PackageLocale: zh-CN
+Publisher: 小白
+PublisherUrl: https://www.showby.top/
+PublisherSupportUrl: https://github.com/xiaobaimc/myune_music/issues
+Author: 小白
+PackageName: MyuneMusic
+PackageUrl: https://github.com/xiaobaimc/myune_music
+License: Apache License 2.0
+LicenseUrl: https://github.com/xiaobaimc/myune_music/blob/master/LICENSE
+ShortDescription: 一个基于 Flutter (Dart) 实现的简易本地音乐播放器。
+Tags:
+- 播放器
+- 歌单
+- 音乐
+ReleaseNotes: |-
+  > 🎉祝大家元旦快乐！这应该是今年的最后一个版本了（确信）
+  ✨ 新增功能
+  - 为非 LRC 歌词(awlrc、yrc、qrc、krc、ttml、网络歌词)添加了自由显示原文翻译和注音多选框
+  - 支持隐藏歌单指示器 #135
+  - 歌单页面支持拖拽调节歌单与内容区宽度比
+  - Linux 也支持了任务栏显示进度、控制单实例功能
+
+  🛠 修复问题
+  - 修复部分 Linux 环境全局快捷键问题
+  - 修复部分 Linux 环境无法读取系统字体的问题
+  - 修复播放栏时间不显示小时位的问题 #138
+  - 修复右键菜单偏移问题
+  - 修复歌曲播放页顶部的返回和更多按钮的外圆圈溢出的问题 #136
+
+  🚀 优化与体验提升
+  - 将全局快捷键改为统一注册 (如果之前注册过快捷键，更新后可能需要重新注册一次)
+  - 默认歌单可删除/移动 #135
+  - 支持持久化恢复上次选中歌单(记住上次选中歌单)
+  - 重绘了任务栏图标
+  - 优化逐字歌词观感
+  - 清理 Linux 依赖
+  - 优化 Rust 端体积
+  - 迁移windows_taskbar到nativeapi
+  - 迁移单实例实现到nativeapi
+  - package: 移除windows_taskbar、ffi、system_fonts
+  - package(rust): 移除 serde、windows 及其子依赖
+ReleaseNotesUrl: https://github.com/xiaobaimc/myune_music/releases/tag/v0.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
