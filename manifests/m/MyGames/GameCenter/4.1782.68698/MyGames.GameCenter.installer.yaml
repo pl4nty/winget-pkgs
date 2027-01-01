@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MyGames.GameCenter
+PackageVersion: 4.1782.68698
+InstallerType: exe
+InstallerSwitches:
+  Silent: -skipinstallprompt
+  SilentWithProgress: -skipinstallprompt
+ReleaseDate: 2026-12-07
+Installers:
+- Architecture: x86
+  InstallerUrl: https://static.gc.my.games/MyGamesLoader.exe
+  InstallerSha256: D45AA61DCCE94FC9C94767C6927D6F6325AC8873DE2A36C5F132E6F10DE265CC
+ManifestType: installer
+ManifestVersion: 1.28.0
