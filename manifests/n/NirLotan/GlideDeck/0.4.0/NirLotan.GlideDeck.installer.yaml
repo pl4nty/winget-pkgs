@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NirLotan.GlideDeck
+PackageVersion: 0.4.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{1F77255E-C32C-4416-9078-0EF45C5EA29D}'
+ReleaseDate: 2026-12-27
+AppsAndFeaturesEntries:
+- ProductCode: '{1F77255E-C32C-4416-9078-0EF45C5EA29D}'
+  UpgradeCode: '{76EF1693-B131-4607-98D1-FB5B052387C3}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\GlideDeck'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nirlotan/GlideDeck/releases/download/v0.4.0/GlideDeck-0.4.0-x64.msi
+  InstallerSha256: E02798B28D4EEA04374A787BB27D4788609D8FE20C3CB7792C72642B44BC5CC2
+ManifestType: installer
+ManifestVersion: 1.28.0
