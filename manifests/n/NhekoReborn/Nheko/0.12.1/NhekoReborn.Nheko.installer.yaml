@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: NhekoReborn.Nheko
+PackageVersion: 0.12.1
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.19044.0
+InstallerType: msix
+InstallerSwitches:
+  Silent: --accept-licenses --confirm-command install
+  SilentWithProgress: --accept-licenses --confirm-command install
+  InstallLocation: --root "<INSTALLPATH>"
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+PackageFamilyName: im.nheko.Nheko_8abynq9dymw1p
+ProductCode: '{755749ac-1338-4799-aa54-4b6c02f076a3}'
+RestrictedCapabilities:
+- runFullTrust
+ReleaseDate: 2025-08-10
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\WindowsApps\im.nheko.Nheko_0.12.1.38759_x64__8abynq9dymw1p'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Nheko-Reborn/nheko/releases/download/v0.12.1/nheko-v0.12.1.msix
+  InstallerSha256: 87691976352B345E298B441332B37612189E5C7ADD9D47A0122EAA7E401A23E2
+  SignatureSha256: 654B2F6982EB178E4C513BC58D966C90B58A9039B82F0AB53AA0DB0D32799DAE
+ManifestType: installer
+ManifestVersion: 1.28.0
