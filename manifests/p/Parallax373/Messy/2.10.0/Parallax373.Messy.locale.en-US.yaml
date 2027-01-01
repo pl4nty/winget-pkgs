@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Parallax373.Messy
+PackageVersion: 2.10.0
+PackageLocale: en-US
+Publisher: Parallax373
+PublisherUrl: https://github.com/Parallax373
+PublisherSupportUrl: https://github.com/Parallax373/messy/issues
+PrivacyUrl: https://github.com/Parallax373/messy/blob/main/PRIVACY.md
+PackageName: Messy
+PackageUrl: https://github.com/Parallax373/messy
+License: MIT
+LicenseUrl: https://github.com/Parallax373/messy/blob/main/LICENSE
+ShortDescription: Messenger in your Windows tray (unofficial, not affiliated with Meta).
+Description: Messy shows facebook.com/messages in a compact panel above the Windows tray, with an unread-only tray badge, OLED mode and one-click mute.
+Moniker: messy
+Tags:
+- chat
+- facebook
+- messenger
+- tray
+ReleaseNotes: |-
+  - Toasts: read names and previews with emoji from the chat list
+  - Merge pull request #17 from Wheatlay/notifications
+  - Merge pull request #18 from Wheatlay/quiet-start
+  - Merge pull request #19 from Wheatlay/edge-fixes
+  - Edge mode: read the dock file only when the cursor is outside the expanded window, not on every 80 ms tick
+  - Toasts: black in OLED mode
+  - Edge tab: the unread badge fits inside the 16 px tab (border-box, 9+)
+  - Edge mode: the gap between the window and the screen edge counts as the window (no expand/collapse loop at the edge); black tab in OLED mode
+  - Start without taking focus; in edge mode Messy starts hidden at the edge instead of flashing the full page
+  - Tray menu: every setting in a submenu (Window, Look, Notifications, General)
+  - Notifications submenu with a toggle for Messy toasts; hiding speed in the page mode menu in edge mode
+  - Contributing: toast files
+  - Hide speed setting (slow, normal, fast) for the edge window and toasts; no toasts for the backlog right after start
+  - Edge mode: toasts sit next to the tab, and a clicked toast keeps the window out until the cursor reaches it
+  - New-message toasts when the window is hidden (panel, free, edge), the phone stays quiet for 15 minutes after using Messy
+  Download / Pobierz: Messy-Setup-2.10.0.exe below / poniżej.
+ReleaseNotesUrl: https://github.com/Parallax373/messy/releases/tag/v2.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
