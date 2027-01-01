@@ -1,0 +1,27 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: tth05.Reverything
+PackageVersion: 1.2.3
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Custom: /MANAGED=winget
+UpgradeBehavior: install
+ProductCode: '{6B0E2F47-9C1D-4E4B-A6E8-3F2C8D9B5A71}_is1'
+ReleaseDate: 2026-11-11
+AppsAndFeaturesEntries:
+- ProductCode: '{6B0E2F47-9C1D-4E4B-A6E8-3F2C8D9B5A71}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Reverything'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/tth05/reverything/releases/download/v1.2.3/reverything-setup-1.2.3.exe
+  InstallerSha256: 2287A8BCC9A8E475EA489084EDEF2F9DB431FFF346A0863178A216475EAD9433
+ManifestType: installer
+ManifestVersion: 1.28.0
