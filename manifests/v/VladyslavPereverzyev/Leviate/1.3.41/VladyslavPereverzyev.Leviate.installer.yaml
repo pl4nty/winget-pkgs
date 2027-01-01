@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: VladyslavPereverzyev.Leviate
+PackageVersion: 1.3.41
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: 6d6898ac-d746-5c7a-bb19-85b1f8c124e2
+ReleaseDate: 2026-10-21
+AppsAndFeaturesEntries:
+- ProductCode: 6d6898ac-d746-5c7a-bb19-85b1f8c124e2
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/vladpereverzyev/leviate/releases/download/v1.3.41/leviate-1.3.41-windows-x64.exe
+  InstallerSha256: 5EA3E30D0D81F7D0BBD3D0954988AFD526E0430F9702B64560D6AF1F95B60498
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Leviate'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/vladpereverzyev/leviate/releases/download/v1.3.41/leviate-1.3.41-windows-x64.exe
+  InstallerSha256: 5EA3E30D0D81F7D0BBD3D0954988AFD526E0430F9702B64560D6AF1F95B60498
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
