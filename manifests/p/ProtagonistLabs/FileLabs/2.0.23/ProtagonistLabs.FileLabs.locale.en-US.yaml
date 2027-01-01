@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ProtagonistLabs.FileLabs
+PackageVersion: 2.0.23
+PackageLocale: en-US
+Publisher: Protagonist Labs
+PublisherUrl: https://protagonistlabs.app/
+PublisherSupportUrl: https://github.com/limburatorul/file-labs/issues
+PackageName: File Labs
+PackageUrl: https://protagonistlabs.app/filelabs/
+License: MIT
+LicenseUrl: https://github.com/limburatorul/file-labs/blob/main/LICENSE
+ShortDescription: A dual-pane file manager for Windows 11 with tabs, Quick View, and copies that list every conflict up front and show their speed.
+Tags:
+- explorer
+- file-manager
+- productivity
+ReleaseNotes: |-
+  A clean exit after a PDF preview.
+  Fixed
+  - After you previewed a PDF, File Labs ended with an error code when it closed. Nothing was lost and nothing showed on screen, but Windows recorded the exit as a crash. Seen on a PC with an AMD graphics card. It now closes cleanly.
+ReleaseNotesUrl: https://github.com/limburatorul/file-labs/releases/tag/v2.0.23
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
