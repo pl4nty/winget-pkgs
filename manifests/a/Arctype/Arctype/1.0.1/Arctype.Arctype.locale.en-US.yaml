@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Arctype.Arctype
+PackageVersion: 1.0.1
+PackageLocale: en-US
+Publisher: Arctype
+PublisherUrl: https://arctype.com/
+Author: Arctype
+PackageName: Arctype
+License: Copyright © 2021 Arctype
+ShortDescription: Arctype is a fast, beautiful database GUI for developers and teams.
+Description: Arctype is a fast, beautiful database GUI for developers and teams. With SQL autocomplete, spreadsheet-style editing, one-click visualizations, collaboration, and the best support for Postgres, MySQL, and PlanetScale - you'll finally love working with your DB.
+Moniker: arctype
+Tags:
+- mysql
+- postgres
+- sql
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
