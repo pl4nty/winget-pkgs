@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ayideyia.GUI-for-Clash
+PackageVersion: 2.0.0-dev
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: GUI.for.Clash.exe
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-386.zip
+  InstallerSha256: 3D99811551738276FB05BA9E28524EBF086AF54D8A47C5907F46EC7AA514C474
+- Architecture: x64
+  InstallerUrl: https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-amd64.zip
+  InstallerSha256: 7E91782FA13AEA4B9C9C8C6BAECF45C2516A8BF886951609FC0D84EA25DAA372
+- Architecture: arm64
+  InstallerUrl: https://github.com/GUI-for-Cores/GUI.for.Clash/releases/download/v2.0.0-dev/GUI.for.Clash-windows-arm64.zip
+  InstallerSha256: 57687E4FA1BB5D86C42B53FDC8A1FE076A5B6FC468483477142C143A538BF2AE
+ManifestType: installer
+ManifestVersion: 1.28.0
