@@ -1,0 +1,76 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ChilliCream.Nitro.CLI
+PackageVersion: 16.8.3
+PackageLocale: en-US
+Publisher: ChilliCream
+PublisherUrl: https://github.com/ChilliCream
+PublisherSupportUrl: https://github.com/ChilliCream/graphql-platform/issues
+PackageName: Nitro CLI
+PackageUrl: https://github.com/ChilliCream/graphql-platform
+License: MIT
+LicenseUrl: https://github.com/ChilliCream/graphql-platform/blob/HEAD/LICENSE
+ShortDescription: A performant, feature-rich GraphQL IDE / API Cockpit that helps developers and data scientists to explore, share, and test any GraphQL API.
+Tags:
+- chillicream-graphql-platform
+- chillicream-nitro
+- chillicreamgraphqlplatform
+- hot-chocolate
+- hotchocolate
+- requirescmd
+ReleaseNotes: |-
+  Bug fixes in 16.8.3 may change behavior that your application relies on. Read these entries before you update:
+  - Hot Chocolate
+  - Fusion
+  What's Changed
+  - Update section header in blog post by @michaelstaib in #11279
+  - Fix GraphQL HTTP client subscriptions waiting forever on a silent connection by @tobias-tengler in #11286
+  - Update System.Text.Json, Validation, and Bcl.Cryptography to 10.0.16 by @glen-84 in #11307
+  - Update ChilliCream.AnalyzerConfig.Libraries to 1.2.0 and fix CA2007 by @glen-84 in #11331
+  - Re-enable IDE0028 and use collection expressions by @glen-84 in #11332
+  - Use Assert.Single for single-item collections in tests by @glen-84 in #11334
+  - Use assertion return values instead of re-deriving them in tests by @glen-84 in #11335
+  - Replace Assert.IsAssignableFrom with Assert.IsType in tests by @glen-84 in #11336
+  - Use raw string literals instead of verbatim strings by @glen-84 in #11337
+  - Wrap doc comment paragraphs in <para> elements by @glen-84 in #11375
+  - Add a 120-character line-length rule to AGENTS.md by @glen-84 in #11378
+  - Clean up unused parameters in tests by @glen-84 in #11379
+  - Remove redundant namespace suppressions by @glen-84 in #11380
+  - Remove unnecessary warning suppressions by @glen-84 in #11382
+  - [Mocha] Fix RabbitMQ recovery tests when permission changes close connections by @michaelstaib in #11384
+  - Remove UTF-8 byte order marks from all tracked files by @glen-84 in #11387
+  - Delete orphaned test snapshots that no test reads by @glen-84 in #11388
+  - Enable CookieCrumble strict mode in CI by @glen-84 in #11394
+  - Use <c> instead of backticks for inline code in XML docs by @glen-84 in #11390
+  - [Mocha] Send Postgres outbox transactions concurrently by @PascalSenn in #11274
+  - [Mocha] Add sending of one transaction to the Postgres outbox processor by @PascalSenn in #11276
+  - [Mocha] Send a handler's outbox messages right after its transaction commits by @PascalSenn in #11277
+  - Set a 100-character target for C# lines, with 120 as the maximum by @glen-84 in #11403
+  - Run CI for release/v* branches by @glen-84 in #11413
+  - Remove the old release branch names from CI by @glen-84 in #11428
+  - Fix 16.8 releases taking the latest label from 17.0 by @glen-84 in #11437
+  - Fix older previews and RCs taking the npm preview and rc tags by @glen-84 in #11439
+  - Use xUnit's culture attributes in culture-dependent tests by @glen-84 in #11442
+  - Seal test classes and internal types without subtypes by @glen-84 in #11446
+  - [Fusion] Fix deferred lookups promoted to the parent scope running before their key is fetched by @michaelstaib in #11330
+  - [Fusion] Fix deferred requirements through aliases and parent contexts by @michaelstaib in #11339
+  - [Fusion] Test the enclosing context dependency of a promoted deferred lookup by @michaelstaib in #11343
+  - Fix four bundled assemblies shipping as Debug builds by @Nasicus in #11381
+  - [Fusion] Report list selections on non-list types instead of throwing by @michaelstaib in #11396
+  - [Mocha] Keep RabbitMQ publisher slots reserved during channel cleanup by @michaelstaib in #11392
+  - [Nitro] Fix Venti hook tests scrubbing actor names inside other words by @michaelstaib in #11407
+  - [Mocha] Make the RabbitMQ request readiness tests deterministic by @michaelstaib in #11399
+  - [Mocha] Fix RabbitMQ recovery tests reading state before it is established by @michaelstaib in #11406
+  - [Fusion] Fix the Aspire seed update test reading state before the rollback by @michaelstaib in #11408
+  - Fix Latitude and Longitude scalars depending on the server culture by @glen-84 in #11419
+  - Fix hemisphere, seconds, and limits in Latitude and Longitude scalars by @glen-84 in #11424
+  - [Fusion] Fix missing non-null errors when an interface or union lookup returns null by @Nasicus in #11432
+  - [Fusion] Fix source errors losing their reported order by @tobias-tengler in #11445
+  - [GreenDonut] Fix pooled DataLoader caches receiving results from an earlier scope by @tobias-tengler in #11416
+  - [Fusion] Fix lookups through inaccessible unions by @tobias-tengler in #11449
+  - [Fusion] Fix null lookup results on interface and union fields by @tobias-tengler in #11453
+  - [Nitro CLI] Update the bundled SQLite to 3.55.0 by @tobias-tengler in #11459
+ReleaseNotesUrl: https://github.com/ChilliCream/graphql-platform/releases/tag/16.8.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

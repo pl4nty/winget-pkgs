@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ChilliCream.Nitro.CLI
+PackageVersion: 16.8.3
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-19
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: nitro.exe
+    PortableCommandAlias: nitrocli86
+  InstallerUrl: https://github.com/ChilliCream/graphql-platform/releases/download/16.8.3/nitro-win-x86.zip
+  InstallerSha256: 5792BB07082292E72A8AAFF52D7A9E1891E380A0C601044774FE7740E611FB29
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: nitro.exe
+    PortableCommandAlias: nitrocli
+  InstallerUrl: https://github.com/ChilliCream/graphql-platform/releases/download/16.8.3/nitro-win-x64.zip
+  InstallerSha256: 6464FE9D8FFF958076F4E97EFB42654DE2FB6884F71EE5789FCDE6874962EC5E
+ManifestType: installer
+ManifestVersion: 1.28.0
