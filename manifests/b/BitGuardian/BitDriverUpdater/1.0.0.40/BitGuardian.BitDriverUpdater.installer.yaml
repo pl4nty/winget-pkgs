@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BitGuardian.BitDriverUpdater
+PackageVersion: 1.0.0.40
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{58F37DC7-B149-4FF4-B494-47116D53180E}_is1'
+ReleaseDate: 2026-03-09
+AppsAndFeaturesEntries:
+- ProductCode: '{58F37DC7-B149-4FF4-B494-47116D53180E}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Bit Driver Updater'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://webcf.bitdriverupdater.com/bitdrvupdt/instlr/build/10040/bitdurtsetup.exe
+  InstallerSha256: 99F50ECD2ABE019FF1A8E4F2F90F4E8E93820DE6C3931392640575A580BD2F63
+ManifestType: installer
+ManifestVersion: 1.28.0
