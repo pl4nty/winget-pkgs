@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DavidLago.LakeDB
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: David Lago
+PublisherUrl: https://github.com/DavLagoHern
+PublisherSupportUrl: https://github.com/DavLagoHern/LakeDB/issues
+PrivacyUrl: https://github.com/DavLagoHern/LakeDB/blob/main/docs/PRIVACY.md
+Author: David Lago
+PackageName: LakeDB
+PackageUrl: https://github.com/DavLagoHern/LakeDB
+License: Proprietary
+LicenseUrl: https://github.com/DavLagoHern/LakeDB/blob/HEAD/LICENSE
+Copyright: Copyright © 2026 David Lago
+ShortDescription: A fast, focused MySQL and MariaDB desktop client for macOS, Windows and Linux.
+Description: LakeDB is a fast, focused desktop client for MySQL and MariaDB on macOS, Windows, and Linux.
+Moniker: lakedb
+Tags:
+- database
+- mariadb
+- mysql
+- sql
+ReleaseNotes: |-
+  LakeDB 1.1.0
+  LakeDB now includes a dedicated Codex tab for asking questions about a connected database, understanding query failures and reviewing SQL improvements.
+
+  Codex in your database workspace
+  - Install the Codex CLI and sign in with ChatGPT under Preferences → Integrations. Open a Codex tab from a connection. The model and reasoning level are shared across tabs, with options supplied by Codex.
+  - Codex can inspect database metadata and run bounded reads under the connection's permissions. LakeDB checks supported read-only proposals with the query planner. If a query fails when you run it, ask Codex to revise it using the database error.
+  - Run a proposed read to see results in the grid and use them in the next message. Review proposed writes in the SQL editor. LakeDB applies the connection's permissions and confirmation settings when you run them.
+  - Conversations and generated SQL are stored locally for saved connections. Messages and database context used by Codex, including selected query results, can be sent to OpenAI. Use it only on connections whose data policy permits that processing.
+
+  Results and editing
+  - Sorting, filtering and searching a truncated grid can run on the database over the full result for supported read-only queries. LakeDB indicates when an operation only covers loaded rows.
+  - Query sessions avoid redundant checks and reduce the transfer of rows beyond the grid limit. Counts at the limit are shown as partial.
+  - JSON values in query results can enter edit mode from the preview when editable. JSON and HTML validation highlights the relevant line. The open-connection menu shows tab colors and closes when you click elsewhere.
+
+  Installation and compatibility
+  - macOS Apple Silicon: Developer ID signed and Apple-notarized DMG and ZIP.
+  - Windows x64: unsigned installer and portable executable. Windows may warn about the publisher.
+  - Linux x64: AppImage and Debian package. Every package has a SHA-256 checksum.
+  - The Codex integration is available in the direct downloads and requires a compatible Codex CLI and ChatGPT sign-in.
+  - The update keeps existing profiles and adds local storage for Codex conversations. Redshift remains experimental and uses a local grid fallback when server-side refinement is unavailable.
+  Downloads ·
+  Report a reproducible bug ·
+  Community announcements
+ReleaseNotesUrl: https://github.com/DavLagoHern/LakeDB/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
