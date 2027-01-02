@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DJ7NT.WaveLogGate
+PackageVersion: 2.2.5
+InstallerType: portable
+ProductCode: WLGate_by_DJ7NT
+ReleaseDate: 2027-01-02
+AppsAndFeaturesEntries:
+- ProductCode: WLGate_by_DJ7NT
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/wavelog/WaveLogGate/releases/download/v2.2.5/WavelogGate-windows-i386-x86.exe
+  InstallerSha256: 560A023B72757E4D55043FCCA0270EDE36C6F5A68FF6D161FD81D4AF975B02CE
+- Architecture: x64
+  InstallerUrl: https://github.com/wavelog/WaveLogGate/releases/download/v2.2.5/WavelogGate-windows-amd64-x64.exe
+  InstallerSha256: 4BBC8B65EA52E509925AC115DBBF03DF7E02FADA0FD5AB77231395DE324051F1
+- Architecture: arm64
+  InstallerUrl: https://github.com/wavelog/WaveLogGate/releases/download/v2.2.5/WavelogGate-windows-arm64.exe
+  InstallerSha256: 184D956A4C40E0FC6A75F675B74356C932BEF5DDDBFF6367AED2D3B410F2F086
+ManifestType: installer
+ManifestVersion: 1.28.0
