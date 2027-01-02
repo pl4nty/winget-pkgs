@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Builtbybel.FluentCleaner
+PackageVersion: 27.01.02
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: FluentCleaner-win-x64\FCleaner.exe
+  PortableCommandAlias: fcleaner
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.WindowsAppRuntime.2.0
+ReleaseDate: 2026-12-31
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/builtbybel/FluentCleaner/releases/download/27.01.02/FluentCleaner-win-x64.zip
+  InstallerSha256: 1770D44A3E471F6F504A72B53F5FD7F39ABBEECDE295AC0F637F015A5F4955CD
+ManifestType: installer
+ManifestVersion: 1.28.0
