@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Dcouple.Grain
+PackageVersion: 0.4.10
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Protocols:
+- grain
+ProductCode: 59a704d4-b506-5bc3-ae06-91dfbf50d134
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- ProductCode: 59a704d4-b506-5bc3-ae06-91dfbf50d134
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\grain'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://updates.rungrain.com/grain/win32/x64/Grain-0.4.10-win-x64-setup.exe
+  InstallerSha256: 8011A01B1A7BB3251B0102283E66AC7532A0E43CD9B52A4B5E0654B58E609238
+- Architecture: arm64
+  InstallerUrl: https://updates.rungrain.com/grain/win32/arm64/Grain-0.4.10-win-arm64-setup.exe
+  InstallerSha256: E7C84A7B72A4A1135028C68C6636C07C5DDBFE77B9FB382653BB798088348424
+ManifestType: installer
+ManifestVersion: 1.28.0
