@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Dell.SystemUpdate
+PackageVersion: 2.3.0.3
+InstallerType: exe
+InstallerSwitches:
+  Silent: /s
+  SilentWithProgress: /s
+UpgradeBehavior: install
+ReleaseDate: 2026-12-21
+Installers:
+- Architecture: x64
+  InstallerUrl: https://downloads.dell.com/FOLDER15366817M/1/Systems-Management_Application_CCK15_WN64_2.3.0.3_A00.EXE
+  InstallerSha256: 4CE8802973E753BE869F2AA83113F58C12713449EC47B765E59599C1435216C4
+ManifestType: installer
+ManifestVersion: 1.28.0
