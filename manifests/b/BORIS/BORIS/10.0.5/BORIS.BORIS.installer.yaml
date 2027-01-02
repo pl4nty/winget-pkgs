@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BORIS.BORIS
+PackageVersion: 10.0.5
+InstallerType: inno
+InstallerSwitches:
+  Silent: /S
+UpgradeBehavior: install
+ProductCode: BORIS_is1
+ReleaseDate: 2027-01-01
+AppsAndFeaturesEntries:
+- DisplayName: BORIS 10.0.5 (2026-12-30)
+  DisplayVersion: 10.0.5 (2026-12-30)
+  ProductCode: BORIS_is1
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/olivierfriard/BORIS/releases/download/v10.0.5/boris-10.0.5-win64-setup.exe
+  InstallerSha256: 1AEA6F303A6CE3D27AB591A6A09CA3376FFF7393DFB2A89B1362A517F3EA1145
+ManifestType: installer
+ManifestVersion: 1.28.0
