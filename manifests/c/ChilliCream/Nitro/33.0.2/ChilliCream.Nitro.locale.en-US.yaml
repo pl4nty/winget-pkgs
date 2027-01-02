@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ChilliCream.Nitro
+PackageVersion: 33.0.2
+PackageLocale: en-US
+Publisher: ChilliCream
+PackageName: Nitro
+PackageUrl: https://chillicream.com/products/nitro/
+License: Proprietary
+Copyright: Copyright © 2025 ChilliCream
+ShortDescription: Next-Level GraphQL IDE.
+Tags:
+- chillicream.nitro.app
+- graphql-ide
+- graphqlide
+- nitro-gui
+- nitrogui
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
