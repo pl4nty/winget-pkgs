@@ -1,0 +1,12 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CINCSoftware.Workstation
+PackageVersion: 26.4.2
+PackageLocale: en-US
+Publisher: CINC Project <maintainers@cinc.sh>
+PackageName: CINC Workstation
+License: Apache license
+ShortDescription: CINC Workstation installs everything you need to get started using Chef products on Windows, Mac and Linux.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
