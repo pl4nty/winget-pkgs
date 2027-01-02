@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Base14.Scout
+PackageVersion: 0.23.6
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: scout.exe
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/base-14/public-apps/releases/download/scout-v0.23.6/scout-0.23.6-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 5DB8B49C29C95D7A927114460841EF8D3A7B83719E0748C9B6F5CC5664E7A38A
+- Architecture: arm64
+  InstallerUrl: https://github.com/base-14/public-apps/releases/download/scout-v0.23.6/scout-0.23.6-aarch64-pc-windows-msvc.zip
+  InstallerSha256: D954E2FF3BFCDFF1624F03DA05A43F3877C8D5E003FE0D84D7588C4E077CEC57
+ManifestType: installer
+ManifestVersion: 1.28.0
