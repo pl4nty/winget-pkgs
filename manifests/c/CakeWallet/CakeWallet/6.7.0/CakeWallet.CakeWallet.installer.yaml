@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CakeWallet.CakeWallet
+PackageVersion: 6.7.0
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ProductCode: com.cakewallet.cakewallet_is1
+ReleaseDate: 2026-12-16
+AppsAndFeaturesEntries:
+- DisplayVersion: 6.6.0
+  ProductCode: com.cakewallet.cakewallet_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\CakeWallet'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/cake-tech/cake_wallet/releases/download/v6.7.0/Cake_Wallet_v6.6.1_Windows.exe
+  InstallerSha256: 7004A6FD6E2DA933E59D69D6F99A304C440249DCAEB80644ACA9D2E6177BABE0
+ManifestType: installer
+ManifestVersion: 1.28.0

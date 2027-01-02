@@ -1,0 +1,78 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CakeWallet.CakeWallet
+PackageVersion: 6.7.0
+PackageLocale: en-US
+Publisher: Cake Labs LLC
+PublisherUrl: https://cakewallet.com/
+PublisherSupportUrl: https://github.com/cake-tech/cake_wallet/issues
+PrivacyUrl: https://cakewallet.com/privacy/
+Author: Cake Labs LLC
+PackageName: Cake Wallet
+PackageUrl: https://github.com/cake-tech/cake_wallet
+License: MIT
+LicenseUrl: https://raw.githubusercontent.com/cake-tech/cake_wallet/refs/tags/v5.2.0/LICENSE.md
+Copyright: © 2018-2025 Cake Labs LLC
+ShortDescription: An open-source, non-custodial, and private multi-currency crypto wallet.
+Description: 'Cake Wallet is an open-source, non-custodial, and private multi-currency crypto wallet for Windows, Android, iOS, macOS, and Linux. Cake Wallet includes support for several cryptocurrencies, including: Monero (XMR), Bitcoin (BTC), Ethereum (ETH), Litecoin (LTC), Bitcoin Cash (BCH), Polygon (POL), Solana (SOL), Tron (TRX), Nano (XNO), Zano (ZANO), Decred (DCR), Wownero (WOW).'
+Moniker: cake-wallet
+Tags:
+- bitcoin
+- cryptocurrency
+- currency-exchange
+- ethereum
+- litecoin
+- monero
+- multi-currency
+- non-custodial
+- open-source
+- self-custodial
+- self-custody
+- solana
+- store
+- swap
+- wallet
+ReleaseNotes: |-
+  v6.7.0: Lower Zcash Fees, Payjoin Upgrade, Clearer WalletConnect & Nano Passphrases
+  Version 6.7.0 doubles down on privacy, security, and transparency—slashing Zcash fees, upgrading Bitcoin Payjoin under the hood, and giving you crystal-clear visibility into WalletConnect requests before you sign.
+  What’s New:
+  🛡️ Zcash Update: Sending ZEC just got much cheaper. Zcash network fees are now 5x lower, and your Zcash wallets are fully prepped for the upcoming NU8 network upgrade.
+  🕵️ Payjoin Upgrade: Private Bitcoin payments are now even more dependable. We’ve upgraded Bitcoin Payjoin to the latest version with new servers for smoother, more reliable transactions.
+  🔍 Clearer WalletConnect Requests: Know exactly what you’re signing. You can now see the tokens, amounts, and recipients of a WalletConnect request before approving it, complete with built-in warnings for risky requests.
+  🔐 Nano Passphrases: Add an extra layer of security to your Nano wallets with support for optional passphrases when creating or restoring a wallet using a BIP39 recovery phrase.
+  🛠️ Improvements & Bug Fixes: Fixed an issue where Monero and Wownero continued routing through Tor after it was turned off, improved how very small crypto amounts are displayed, made PIN screen buttons larger in small windows, and more.
+  Hashes
+  === SHA 256 ===
+  Cake_Wallet_v6.7.0-arm64-v8a.apk:
+  cf0f85fd1f4d1bd2bd288cec46b522b575a23f4cee5c87e5df263bc5eee9dede
+  Cake_Wallet_v6.7.0-armeabi-v7a.apk:
+  25e24a8cea378c33ad61a16473f2b332db2bc1ac9b2590087f5a81f5d87d3425
+  Cake_Wallet_v6.7.0-x86_64.apk:
+  135fbe8cbf40fd14701eb9525bd38218a325bc27c3f932e4ef37dea71eb90c37
+  Cake_Wallet_v6.7.0_4434.apk:
+  b4e45229c7a77a46754a111f3974757e438e0792e20f0ce4ab301449a30871a4
+  Cake_Wallet_v6.6.1_Windows.exe:
+  7004a6fd6e2da933e59d69d6f99a304c440249dcaeb80644aca9d2e6177babe0
+  Cake_Wallet_v6.6.1_Linux.flatpak:
+  d627137f420e30af41567b4566369e5fc83d52152cddd4b079ab7bcca789cef2
+  Cake_Wallet_v6.7.0_Linux.flatpak:
+  ca10b68523129b01730b8f1a271ae050a68f22111414bbf38db38da941e363a4
+  Cake_Wallet_v6.6.1_Linux.tar.xz:
+  ca5a8adf65280246c290c9fc2ca7a160c6f87c0b9f35a5d38d76f99950995c5c
+  Cake_Wallet_v6.7.0_Linux.tar.xz:
+  66be6c9a4da72ed65316ee075b85edf826a08c3f728103b713c53ca8cfd005f6
+  Cake_Wallet_v6.7.0.dmg:
+  93469390916570a13ac7dfa79655888f0f2cf90fa7ca1f71a4a084db3f71cdb3
+  Cake_Wallet_v6.7.0.ipa:
+  a931072e2668e128404daded71a4364d44002df3dedb98cb2b188fb2953d8484
+  === How to verify ===
+  Download SHA256SUMS and SHA256SUMS.asc next to the files, then:
+  gpg --locate-keys omar@cakewallet.com
+  gpg --verify SHA256SUMS.asc SHA256SUMS
+  shasum -a 256 --check --ignore-missing SHA256SUMS
+  The key should be 22F56E809E09444989AFA8E023FE05609FFB3E7C.
+  Full instructions for every platform: https://github.com/cake-tech/cake_wallet/blob/dev/docs/VERIFY.md
+ReleaseNotesUrl: https://github.com/cake-tech/cake_wallet/releases/tag/v6.7.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
