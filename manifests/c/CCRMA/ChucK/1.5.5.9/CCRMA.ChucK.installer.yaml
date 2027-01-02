@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CCRMA.ChucK
+PackageVersion: 1.5.5.9
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ProductCode: '{DF03147F-A2A4-43E3-BA40-BDC8F2BE0D28}'
+ReleaseDate: 2026-12-18
+AppsAndFeaturesEntries:
+- ProductCode: '{DF03147F-A2A4-43E3-BA40-BDC8F2BE0D28}'
+  UpgradeCode: '{5E802F26-D8BC-4DB8-97B2-11629D23724E}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ChucK'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://chuck.stanford.edu/release/files/exe/chuck-1.5.5.9.msi
+  InstallerSha256: E034A2AF5EC521B6E04C645BEEEE6AAEFF90A0B8F1BDABD6F7D9DEB73F7760AC
+ManifestType: installer
+ManifestVersion: 1.28.0
