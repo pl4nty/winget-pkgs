@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Databricks.SparkODBCDriver
+PackageVersion: 2.13.1
+PackageLocale: en-US
+Publisher: Simba Technologies Inc.
+PublisherUrl: https://www.databricks.com/
+PublisherSupportUrl: https://www.databricks.com/company/contact
+PrivacyUrl: https://www.databricks.com/legal/privacynotice
+Author: Simba Technologies Inc.
+PackageName: Simba Spark ODBC Driver
+PackageUrl: https://www.databricks.com/spark/odbc-drivers-download
+License: Proprietary
+LicenseUrl: https://www.databricks.com/jdbc-odbc-driver-license
+Copyright: Copyright © 2024 insightsoftware. All rights reserved.
+CopyrightUrl: https://www.databricks.com/jdbc-odbc-driver-license
+ShortDescription: Simba Apache Spark ODBC Connector for direct SQL and HiveQL access to Apache Hadoop/Spark distributions.
+Description: The Simba Apache Spark ODBC Connector is used for direct SQL and HiveQL access to Apache Hadoop / Spark distributions, enabling Business Intelligence (BI), analytics, and reporting on Hadoop-based data. The connector efficiently transforms an application’s SQL query into the equivalent form in HiveQL, which is a subset of SQL-92. If an application is Spark-aware, then the connector is configurable to pass the query through to the database for processing. The connector interrogates Spark to obtain schema information to present to a SQL-based application. Queries, including joins, are translated from SQL to HiveQL
+Tags:
+- databricks
+- odbc
+- spark
+ReleaseNotesUrl: https://databricks-bi-artifacts.s3.us-east-2.amazonaws.com/simbaspark-drivers/odbc/2.13.1/docs/release-notes.txt
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,38 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Databricks.SparkODBCDriver
+PackageVersion: 2.13.1
+InstallerType: zip
+NestedInstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+ReleaseDate: 2026-10-28
+Installers:
+- Architecture: x86
+  NestedInstallerFiles:
+  - RelativeFilePath: SimbaSparkODBC-2.13.1.1000-Windows-32bit\Simba Spark 2.13 32-bit.msi
+  InstallerUrl: https://databricks-bi-artifacts.s3.us-east-2.amazonaws.com/simbaspark-drivers/odbc/2.13.1/SimbaSparkODBC-2.13.1.1000-Windows-32bit.zip
+  InstallerSha256: BAA043BB2EECD7B1834C273B7D32D03C31E5A7BDA92D0A07A19EF3AA0F52D9DB
+  ProductCode: '{26CE810D-D629-4243-AA03-910F0E43742A}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 2.13.1.1000
+    ProductCode: '{26CE810D-D629-4243-AA03-910F0E43742A}'
+    UpgradeCode: '{C26AA1ED-166D-4BB7-A8E0-5F82B241AA41}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Simba Spark ODBC Driver'
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: SimbaSparkODBC-2.13.1.1000-Windows-64bit\Simba Spark 2.13 64-bit.msi
+  InstallerUrl: https://databricks-bi-artifacts.s3.us-east-2.amazonaws.com/simbaspark-drivers/odbc/2.13.1/SimbaSparkODBC-2.13.1.1000-Windows-64bit.zip
+  InstallerSha256: A4C32641740A700E06B4ED7B44FE0CECC199FEE6999057D718EAC6E0690A0A11
+  ProductCode: '{7BA66012-6172-4DFA-83BC-96704B4F5B7E}'
+  AppsAndFeaturesEntries:
+  - DisplayVersion: 2.13.1.1000
+    ProductCode: '{7BA66012-6172-4DFA-83BC-96704B4F5B7E}'
+    UpgradeCode: '{3D049973-6B9D-4FD8-8A65-B49CF8A9DA13}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Simba Spark ODBC Driver'
+ManifestType: installer
+ManifestVersion: 1.28.0
