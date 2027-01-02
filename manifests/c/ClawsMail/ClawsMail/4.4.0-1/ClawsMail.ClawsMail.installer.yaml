@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ClawsMail.ClawsMail
+PackageVersion: 4.4.0-1
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Protocols:
+- mailto
+FileExtensions:
+- eml
+ProductCode: ClawsMail
+ReleaseDate: 2026-03-15
+AppsAndFeaturesEntries:
+- ProductCode: ClawsMail
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.claws-mail.org/win32/claws-mail-4.4.0-1-32bit.exe
+  InstallerSha256: B2879304E66623E9E2D2DA1FA70515C40DAAD74D4766F368C301421CBF54AF34
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Claws Mail'
+- Architecture: x64
+  InstallerUrl: https://www.claws-mail.org/win32/claws-mail-4.4.0-1-64bit.exe
+  InstallerSha256: 0FAD3F06F7A758535F08A13D992450555D57A10726FC11C52407C3FCDDA57EF8
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Claws Mail'
+ManifestType: installer
+ManifestVersion: 1.28.0
