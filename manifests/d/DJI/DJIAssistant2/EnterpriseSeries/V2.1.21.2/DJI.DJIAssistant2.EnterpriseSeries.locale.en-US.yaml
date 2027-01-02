@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DJI.DJIAssistant2.EnterpriseSeries
+PackageVersion: V2.1.21.2
+PackageLocale: en-US
+Publisher: DJI
+PublisherUrl: https://www.dji.com/
+PublisherSupportUrl: https://www.dji.com/support
+PackageName: DJI Assistant 2 (Enterprise Series)
+PackageUrl: https://www.dji.com/downloads/softwares/assistant-dji-2-for-matrice
+License: Copyright © 2019 DJI
+Copyright: Copyright © 2019 DJI
+ShortDescription: Maintenance software for DJI products.
+Tags:
+- assistant-2
+- dji
+- enterprise-series
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

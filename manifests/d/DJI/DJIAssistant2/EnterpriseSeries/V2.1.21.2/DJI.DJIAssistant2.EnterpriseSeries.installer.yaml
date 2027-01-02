@@ -1,0 +1,22 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DJI.DJIAssistant2.EnterpriseSeries
+PackageVersion: V2.1.21.2
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+ProductCode: '{B9BC5210-B048-4E1E-A7A3-CAE2C6725C98}_is1'
+ReleaseDate: 2026-10-26
+AppsAndFeaturesEntries:
+- ProductCode: '{B9BC5210-B048-4E1E-A7A3-CAE2C6725C98}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://terra-1-g.djicdn.com/d87f8498cceb471db7596bbbccfcd62f/%E8%BD%AF%E4%BB%B6%20DJI%20Assistant/20261102-PM355%E5%AF%B9%E5%A4%96%E5%8F%91%E5%B8%83/DJI%20Assistant%202%20(Enterprise%20Series)%202.1.21.exe
+  InstallerSha256: 6115CF8D7B1F8D4B40C1C9F25F8EA3596AD89D04A665BC3DF2C9923BBF2F4656
+ManifestType: installer
+ManifestVersion: 1.28.0
