@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Burnaware.BurnAwareFree
+PackageVersion: '19.7'
+InstallerType: inno
+Scope: machine
+ProductCode: BurnAware Free_is1
+ReleaseDate: 2026-12-06
+AppsAndFeaturesEntries:
+- ProductCode: BurnAware Free_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\BurnAware Free'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.burnaware.com/downloads/burnaware_free_19.7.exe
+  InstallerSha256: 9E1380E6D7BB360CFF24641D64B46ADD2DDC574E79034CDA892163E783650A89
+ManifestType: installer
+ManifestVersion: 1.28.0
