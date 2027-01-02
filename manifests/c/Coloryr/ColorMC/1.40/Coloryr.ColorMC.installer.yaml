@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Coloryr.ColorMC
+PackageVersion: '1.40'
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /quiet
+UpgradeBehavior: install
+ProductCode: '{BA2749D2-BBA4-4ACE-8E06-C4E112C43C1A}'
+ReleaseDate: 2026-09-28
+AppsAndFeaturesEntries:
+- ProductCode: '{BA2749D2-BBA4-4ACE-8E06-C4E112C43C1A}'
+  UpgradeCode: '{BA2749D2-BBA4-4ACE-8E06-C4E100343C1A}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\ColorMC'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Coloryr/ColorMC/releases/download/version-40-20260928/colormc-windows-40-x64.msi
+  InstallerSha256: F58EB4F4D01023E87DCF680A0FC958AF67CEB73C39FE5D4BA96F8417564049F6
+ManifestType: installer
+ManifestVersion: 1.28.0
