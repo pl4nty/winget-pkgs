@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BenthicSoftware.ImpExpPro.1
+PackageVersion: 1.3.0.132
+InstallerType: inno
+Scope: machine
+UpgradeBehavior: install
+ReleaseDate: 2026-07-16
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.benthicsoftware.com/apps/impexpprosetup132_32bit.exe
+  InstallerSha256: 4720279A2A5AF29FE18D46AA11C84722820CF1476885FAAEB2EF2165DC030975
+  ProductCode: ImpExpPro32bit_is1
+  AppsAndFeaturesEntries:
+  - ProductCode: ImpExpPro32bit_is1
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Program Files\Benthic
+- Architecture: x64
+  InstallerUrl: https://www.benthicsoftware.com/apps/impexpprosetup132_64bit.exe
+  InstallerSha256: A2798D21E507551B224DE7ED4051319A92D365F35139F954C4457ED4CD7257F1
+  ProductCode: ImpExpPro64bit_is1
+  AppsAndFeaturesEntries:
+  - ProductCode: ImpExpPro64bit_is1
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Benthic'
+ManifestType: installer
+ManifestVersion: 1.28.0
