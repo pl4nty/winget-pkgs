@@ -1,0 +1,25 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Defisym.FFmpeg.LGPL
+PackageVersion: N-131239-g76128e4db0-20261231
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: ffmpeg-N-131239-g76128e4db0-win32-lgpl\bin\ffmpeg.exe
+  PortableCommandAlias: ffmpeg
+- RelativeFilePath: ffmpeg-N-131239-g76128e4db0-win32-lgpl\bin\ffplay.exe
+  PortableCommandAlias: ffplay
+- RelativeFilePath: ffmpeg-N-131239-g76128e4db0-win32-lgpl\bin\ffprobe.exe
+  PortableCommandAlias: ffprobe
+Commands:
+- ffmpeg
+- ffplay
+- ffprobe
+ReleaseDate: 2026-12-31
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/defisym/FFmpeg-Builds-Win32/releases/download/autobuild-2026-12-31-19-43/ffmpeg-N-131239-g76128e4db0-win32-lgpl.zip
+  InstallerSha256: 885F2F7C3C8BACD646075285F7C41B31A1EA22A5528AC5E215A3E75B2ACF692E
+ManifestType: installer
+ManifestVersion: 1.28.0
