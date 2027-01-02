@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Colitu.Colitu
+PackageVersion: 3.2.7
+PackageLocale: en-US
+Publisher: COLITU LIMITED
+PublisherUrl: https://colitu.com/
+PublisherSupportUrl: https://colitu.com/en/support
+PrivacyUrl: https://colitu.com/en/legal/privacy
+Author: Colitu
+PackageName: Colitu VPN
+PackageUrl: https://colitu.com/en/download/windows
+License: GPL-3.0
+LicenseUrl: https://github.com/colitu/windows/blob/main/LICENSE
+ShortDescription: Open-source VPN built for restricted and unstable networks.
+Description: |-
+  Colitu VPN is the open-source Windows client of the Colitu VPN service.
+  It picks the transport that actually works on the current network (Hysteria2 on a bundled sing-box core; VLESS Reality, VLESS XHTTP, Trojan and Shadowsocks on Xray) and falls back automatically when one is blocked.
+  Includes a kill switch built on the Windows Filtering Platform, system proxy and TUN modes, and a single window for sign-in, locations, plans and devices.
+  A Colitu account is required to connect.
+Moniker: colitu
+Tags:
+- hysteria2
+- kill-switch
+- privacy
+- proxy
+- reality
+- security
+- sing-box
+- tun
+- vless
+- vpn
+- xray
+ReleaseNotes: |-
+  A steadier connection
+  - Disconnect always works. Pressing Disconnect while the app was still connecting could be ignored; now it always cancels the attempt.
+  - No endless "Reconnecting". After a failed reconnect, or after choosing a server that is not available, the app tries again or tells you what went wrong.
+  - The kill switch stays off once you turn it off. Before, it could stay on or come back on and block your internet.
+  - If Colitu's own connection method stops unexpectedly, the app reconnects by itself.
+  - After the computer wakes from sleep, a late check no longer tears down a connection that had just been made.
+  Improvements
+  - Colitu's own connection method is better protected and remembers what works on each network. What it remembers stays on your computer.
+  - An invite code typed on the sign-up form now also counts when you sign up with Google or Telegram.
+  - The backup addresses the app uses to reach Colitu were renewed.
+  Everything from 3.2.6 is included. Optional update.
+  SHA-256: see SHA256SUMS.
+ReleaseNotesUrl: https://github.com/colitu/windows/releases/tag/v3.2.7
+Documentations:
+- DocumentLabel: Help Center
+  DocumentUrl: https://docs.colitu.com/en
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
