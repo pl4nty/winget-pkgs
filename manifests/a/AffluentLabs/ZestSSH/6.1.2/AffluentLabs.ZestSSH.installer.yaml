@@ -1,0 +1,35 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AffluentLabs.ZestSSH
+PackageVersion: 6.1.2
+InstallerType: inno
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{F47AC10B-58CC-4372-A567-0E02B2C3D479}_is1'
+ReleaseDate: 2026-12-31
+AppsAndFeaturesEntries:
+- ProductCode: '{F47AC10B-58CC-4372-A567-0E02B2C3D479}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://zestssh.com/downloads/ZestSSH-6.1.2-Setup.exe
+  InstallerSha256: 5A3EEB76565D172F28464D2848A5BA19A09A7EF67D95F5DFDDD2AB9F685F5495
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\ZestSSH'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://zestssh.com/downloads/ZestSSH-6.1.2-Setup.exe
+  InstallerSha256: 5A3EEB76565D172F28464D2848A5BA19A09A7EF67D95F5DFDDD2AB9F685F5495
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\ZestSSH'
+ManifestType: installer
+ManifestVersion: 1.28.0
