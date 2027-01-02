@@ -1,0 +1,46 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Biognosys.Spectronaut
+PackageVersion: 21.3.261216.94842
+MinimumOSVersion: 10.0.10240.16384
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: uninstallPrevious
+FileExtensions:
+- bgsfasta
+- csv
+- enzdb
+- fasta
+- gaf
+- kit
+- obo
+- psar
+- rs
+- sgd
+- sne
+- tsv
+- txt
+- xls
+- xml
+ProductCode: '{6FA5C875-0342-45EB-A1FB-04271E65D846}_is1'
+ReleaseDate: 2026-12-17
+UnsupportedOSArchitectures:
+- x86
+- arm
+- arm64
+AppsAndFeaturesEntries:
+- ProductCode: '{6FA5C875-0342-45EB-A1FB-04271E65D846}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Biognosys'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://files.biognosys.com/058_Spectronaut/Installer/SN21/Spectronaut_21.3.261216.94842_setup.exe
+  InstallerSha256: 755FC1777F95ECD5CFA013E2C445FE4696223B3D030FCCF8D8C6B8A63A1858D5
+ManifestType: installer
+ManifestVersion: 1.28.0
