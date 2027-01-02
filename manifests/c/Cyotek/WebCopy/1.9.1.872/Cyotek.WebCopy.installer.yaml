@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cyotek.WebCopy
+PackageVersion: 1.9.1.872
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{D5FAF1F8-C903-41b2-AC66-2682A02A78CB}_is1'
+AppsAndFeaturesEntries:
+- ProductCode: '{D5FAF1F8-C903-41b2-AC66-2682A02A78CB}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Cyotek\WebCopy'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.cyotek.com/downloads/get/setup-cyowcopy-1.9.1.872-x86.exe
+  InstallerSha256: 900908D17E1C8D5E1FF4C8347145E0D221B1D21FB22182CDBC0A3D2C14F5DD3C
+- Architecture: x64
+  InstallerUrl: https://www.cyotek.com/downloads/get/setup-cyowcopy-1.9.1.872-x64.exe
+  InstallerSha256: 8B5DFDCE50F95A26DEA849AACC355EFAE459CBB2360DE19FCF1A33B266F8CCE0
+ManifestType: installer
+ManifestVersion: 1.28.0
