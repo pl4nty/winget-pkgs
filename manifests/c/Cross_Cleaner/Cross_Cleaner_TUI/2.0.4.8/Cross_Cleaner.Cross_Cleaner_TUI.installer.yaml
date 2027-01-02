@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cross_Cleaner.Cross_Cleaner_TUI
+PackageVersion: 2.0.4.8
+InstallerType: portable
+Commands:
+- cross-cleaner-tui
+ReleaseDate: 2026-12-15
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/download/v2.0.4.8/Windows-Cross_Cleaner_TUI-no-updater.exe
+  InstallerSha256: 72A2C288A993FCD49C41C0C2D9B681469C05161929BEF1E9A889C5663DB81033
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/download/v2.0.4.8/Windows-Arm64-Cross_Cleaner_TUI-no-updater.exe
+  InstallerSha256: B0FDC7FF25FF56FF4203637620FFBA5FA5C00F513B21A873B7495519FB47AE40
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0

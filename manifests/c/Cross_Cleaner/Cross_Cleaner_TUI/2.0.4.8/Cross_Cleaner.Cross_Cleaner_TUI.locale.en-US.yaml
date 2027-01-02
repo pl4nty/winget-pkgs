@@ -1,0 +1,126 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Cross_Cleaner.Cross_Cleaner_TUI
+PackageVersion: 2.0.4.8
+PackageLocale: en-US
+Publisher: Neki_play
+PublisherUrl: https://github.com/Cross-Cleaner
+PublisherSupportUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/issues
+Author: Neki_play
+PackageName: Cross Cleaner
+PackageUrl: https://github.com/Cross-Cleaner/Cross-Cleaner
+License: GPL-3.0
+LicenseUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/blob/HEAD/LICENSE
+Copyright: Monolith Development
+ShortDescription: A powerful cross platform system cleanup tool
+Tags:
+- bleachbit-alternative
+- ccleaner-alternative
+- cleaner
+- cleaner-app
+- disk-cleaner
+- egui
+- garbage
+- linux
+- prefetch
+- ratatui
+- rust
+- rust-lang
+- system-cleaner
+- windows
+ReleaseNotes: |-
+  Features
+  - linux: improve Discord Phoenix logs clearing (7772d46)
+  - linux: add Discord Phoenix clearing (a7c1906)
+  - windows: add PeaZip documentation clearing (6932c9d)
+  - windows: add Counter-Strike 1.6 logs, crashes clearing (74ddf10)
+  - windows: add Project Zomboid documentation clearing (f9c3696)
+  - windows: add AutoHotKey documentation clearing (19e94ee)
+  - windows: improve Discord Phoenix logs clearing (3fd97cf)
+  - windows: add Discord Phoenix documentation, cache clearings (dc95430)
+  - windows: improve Discord Phoenix, Sunbird clearings (e1c8a8e)
+  - windows: improve ArtCraft clearings (594f9d7)
+  - windows: improve Fluxer logs clearing (0c937df)
+  - windows: add Discord Phoenix cache and logs clearings (fe4be23)
+
+  Other Changes
+  - linux: typo fix (b6338bf)
+  - Update installation options in README.md (e1b2c07)
+  - Update publish.yml (769960a)
+  - deps: bump eframe from 0.37.0 to 0.38.0 (ce8d8c5)
+  - deps: bump windows to 0.101 (6c3745f)
+  - fix path in windows database (f1acd83)
+
+  Commit history
+  32 commits, 14 of them automated
+  ────────────┬───────────────────┬─────────────────────────────────────────────────────────────────
+  Commit      │Author             │Change
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  b6338bf     │Roman Danilov      │chore(linux): typo fix
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  7772d46     │Roman Danilov      │feat(linux): improve Discord Phoenix logs clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  a7c1906     │Roman Danilov      │feat(linux): add Discord Phoenix clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  01d8dc9     │github-actions[bot]│chore(database): sort programs by name
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  6932c9d     │Roman Danilov      │feat(windows): add PeaZip documentation clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  a8dcc59     │github-actions[bot]│chore(database): sort programs by name
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  74ddf10     │Roman Danilov      │feat(windows): add Counter-Strike 1.6 logs, crashes clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  f9c3696     │Roman Danilov      │feat(windows): add Project Zomboid documentation clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  15f7524     │github-actions[bot]│chore(database): sort programs by name
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  19e94ee     │Roman Danilov      │feat(windows): add AutoHotKey documentation clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  3fd97cf     │Roman Danilov      │feat(windows): improve Discord Phoenix logs clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  dc95430     │Roman Danilov      │feat(windows): add Discord Phoenix documentation, cache clearings
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  da4e12d     │github-actions[bot]│chore(database): sort programs by name
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  e1c8a8e     │Roman Danilov      │feat(windows): improve Discord Phoenix, Sunbird clearings
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  594f9d7     │Roman Danilov      │feat(windows): improve ArtCraft clearings
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  0c937df     │Roman Danilov      │feat(windows): improve Fluxer logs clearing
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  dead4e7     │dependabot[bot]    │build(deps): bump serde from 1.0.229 to 1.0.230
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  e1b2c07     │Roman Danilov      │Update installation options in README.md
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  769960a     │Roman Danilov      │Update publish.yml
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  2b50a97     │github-actions[bot]│docs: update program catalogs
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  ce8d8c5     │Roman Danilov      │build(deps): bump eframe from 0.37.0 to 0.38.0
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  fccafd6     │dependabot[bot]    │build(deps): bump serde_json from 1.0.154 to 1.0.157
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  f8901cb     │dependabot[bot]    │build(deps): bump ureq from 3.5.2 to 3.6.0
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  4213a89     │dependabot[bot]    │build(deps): bump egui from 0.37.0 to 0.38.0
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  6c3745f     │Roman Danilov      │chore(deps): bump windows to 0.101
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  46bb54c     │github-actions[bot]│chore(database): sort programs by name
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  f1acd83     │Roman Danilov      │chore: fix path in windows database
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  fe4be23     │Roman Danilov      │feat(windows): add Discord Phoenix cache and logs clearings
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  5aff9b3     │dependabot[bot]    │build(deps): bump cookie from 0.18.2 to 0.18.3
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  567b5dc     │dependabot[bot]    │build(deps): bump clap from 4.6.9 to 4.6.10
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  2d1ffb9     │github-actions[bot]│docs: update program catalogs
+  ────────────┼───────────────────┼─────────────────────────────────────────────────────────────────
+  4fd291f     │github-actions[bot]│build: sync the nix flake with release 2.0.4.7.1
+  ────────────┴───────────────────┴─────────────────────────────────────────────────────────────────
+ReleaseNotesUrl: https://github.com/Cross-Cleaner/Cross-Cleaner/releases/tag/v2.0.4.8
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
