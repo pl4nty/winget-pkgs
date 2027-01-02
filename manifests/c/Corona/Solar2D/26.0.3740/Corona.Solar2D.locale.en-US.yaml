@@ -1,0 +1,39 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Corona.Solar2D
+PackageVersion: 26.0.3740
+PackageLocale: en-US
+Publisher: Corona
+PublisherUrl: https://github.com/coronalabs
+PublisherSupportUrl: https://github.com/coronalabs/corona/issues
+PackageName: Solar2D
+PackageUrl: https://github.com/coronalabs/corona
+License: MIT License
+LicenseUrl: https://github.com/coronalabs/corona/blob/HEAD/LICENSE.md
+ShortDescription: Solar2D is a Lua based game engine with focus on ease of iterations and usage
+Tags:
+- android
+- corona
+- corona-simulator
+- coronasdk
+- cross-platform
+- desktop
+- engine
+- game
+- game-engine
+- hacktoberfest
+- ios
+- live-coding
+- lua
+- mobile
+ReleaseNotes: |-
+  What's Changed
+  - iOS: Remote Notification Fixes by @scottrules44 in #980
+  - Android: opt-in OpenGL ES 3.0 context (core instancing + VAOs) by @kan6868 in #977
+  - Simulator: Support Xcode 27 Device Hub for iOS and tvOS builds by @super-toki in #986
+  - Audio: Return false when channel or source state queries fail by @super-toki in #988
+  - Xcode 27.3 by @Shchvova in #990
+ReleaseNotesUrl: https://github.com/coronalabs/corona/releases/tag/3740
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
