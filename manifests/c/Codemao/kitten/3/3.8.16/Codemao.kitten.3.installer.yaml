@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Codemao.kitten.3
+PackageVersion: 3.8.16
+InstallerType: nullsoft
+Scope: user
+ProductCode: Kitten
+ReleaseDate: 2025-11-07
+AppsAndFeaturesEntries:
+- Publisher: 深圳市点猫科技有限公司
+  ProductCode: Kitten
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\源码编辑器'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://kn-cdn.codemao.cn/zh/kitten-editor/win_kitten_installer_3.8.16.exe
+  InstallerSha256: CB14041A6387B08B1B5C3B3BF1E9E6EE3BCC438B7754B493C46EF8723904AA91
+ManifestType: installer
+ManifestVersion: 1.28.0
