@@ -1,0 +1,32 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BitPlatform.Sales
+PackageVersion: 325.35.5
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: SalesModule.Client.Windows
+ReleaseDate: 2026-12-30
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- DisplayName: SalesModule
+  Publisher: SalesModule.Client.Windows
+  ProductCode: SalesModule.Client.Windows
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\SalesModule.Client.Windows'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://windows-sales.bitfabric.co/SalesModule.Client.Windows-win-Setup.exe
+  InstallerSha256: 2655C0909AD4679CC09B3A19A5C9248DAA9CE17CEA438F61AE0606795F11C70B
+ManifestType: installer
+ManifestVersion: 1.28.0
