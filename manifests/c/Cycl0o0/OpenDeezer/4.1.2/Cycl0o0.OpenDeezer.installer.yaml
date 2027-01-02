@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cycl0o0.OpenDeezer
+PackageVersion: 4.1.2
+InstallerType: portable
+Commands:
+- opendeezer
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Cycl0o0/OpenDeezer/releases/download/v4.1.2/opendeezer-tui-windows-amd64.exe
+  InstallerSha256: 6C0E8700F69CEB7C391D86641D05636B32B83E98616537C80A362B906B538E7B
+ManifestType: installer
+ManifestVersion: 1.28.0
