@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CloudOpsSL.K8Studio
+PackageVersion: 4.0.4
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: 030cf994-c547-5dcc-9209-b38bd5e2e678
+ReleaseDate: 2026-11-11
+AppsAndFeaturesEntries:
+- ProductCode: 030cf994-c547-5dcc-9209-b38bd5e2e678
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://releases.k8studio.io/K8Studio-Setup-4.0.4.exe
+  InstallerSha256: E8785D562CB2075D9352BC660EA5FAC200E7083824093B061ECEAF9DB9AF65BC
+  InstallerSwitches:
+    Custom: /currentuser
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://releases.k8studio.io/K8Studio-Setup-4.0.4.exe
+  InstallerSha256: E8785D562CB2075D9352BC660EA5FAC200E7083824093B061ECEAF9DB9AF65BC
+  InstallerSwitches:
+    Custom: /allusers
+ManifestType: installer
+ManifestVersion: 1.28.0
