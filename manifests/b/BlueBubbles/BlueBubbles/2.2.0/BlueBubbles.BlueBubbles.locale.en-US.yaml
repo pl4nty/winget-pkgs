@@ -1,0 +1,170 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BlueBubbles.BlueBubbles
+PackageVersion: 2.2.0
+PackageLocale: en-US
+Publisher: BlueBubbles
+PublisherUrl: https://bluebubbles.app/
+PublisherSupportUrl: https://github.com/BlueBubblesApp/bluebubbles-app/issues
+PackageName: BlueBubbles
+PackageUrl: https://bluebubbles.app/
+License: Apache-2.0
+LicenseUrl: https://github.com/BlueBubblesApp/bluebubbles-app/blob/HEAD/LICENSE
+ShortDescription: A cross-platform app ecosystem, bringing iMessage to Android, PC (Windows, Linux, & even macOS), and Web!
+Tags:
+- android
+- bluebubbles
+- client
+- cross-platform
+- dart
+- flutter
+- imessage
+- linux
+- pc
+- web
+- windows
+ReleaseNotes: |-
+  What's New?
+  This is a big one! It brings polls, text effects, a new look for photo groups, hover actions on Desktop, better bubbles on Android, and lots of fixes. The last few hotfixes were Desktop only, so this also brings their fixes to Android. Thank you to all the contributors!
+  This update also leads the way for BlueBubbles Server v2, which will enable a ton of the new iMessage features, like creating polls, sending text effects, and reacting with any emoji. The app is ready for it, but the v2 server is not out yet. The features that need it are listed in their own section below, and won't be available until it's released.
+
+  New Features
+
+  Android & Desktop
+  - View Polls - Polls now show in conversations with their choices and votes
+  - View Text Effects & Formatting - Bold, italic, underline, strikethrough, and animated text effects now show in messages
+  - New Look for Photo Groups - Groups of photos and videos can show as a collage, stack, or grid, with a page to see them all (@DeveloperBlue)
+
+  Android Only
+  - Update Contacts from Chats - When someone shares their name and photo, a banner in the chat lets you add them to contacts or update their photo. Requires the Private API and macOS 11+
+  - Update the App from Settings - Get notified about new versions and install them from the app, with a choice of Stable or Beta updates. Not for Play Store installs
+
+  Desktop Only
+  - Hover Actions - Hover over a message for quick tapbacks, Reply, Copy, Save, Forward and more. The order can be changed in settings
+
+  Requires BlueBubbles Server v2
+  The v2 server is not out yet. These features will become available once it's released and your server is updated.
+  - Create & Vote in Polls - Also add choices to existing polls (macOS 26+)
+  - Send Text Effects & Formatting - Use bold, italic, underline, strikethrough, and animated effects in your messages (macOS 15+)
+  - React with Any Emoji - Also set any emoji as the quick tapback, or add them to notification buttons on Desktop (macOS 15+)
+  - Send Stickers - Drag stickers from the Mac's library onto a message, or use them as tapbacks (macOS 15+). Requires Pro
+  - See Stickers Where They Were Placed - Stickers on messages now show where the sender put them
+  - Create & Send Genmoji - Requires Pro, and Apple Intelligence on the Mac
+  - [Android] Play GamePigeon Games - Uses the OpenPigeon app. Requires Pro
+  - Start FaceTime Calls - Call someone from chat details
+  - See Scheduled Messages - Messages scheduled with Apple's Send Later show as scheduled until they're sent (macOS 15+)
+  - More Reliable Large Attachments - Attachments over 20 MB are uploaded in chunks, so they're less likely to fail
+  - Catch Up After Being Offline - Edits, unsends, and read receipts from while the app was offline are now synced
+  - Smarter Notification Clearing - Reading a chat on another device no longer clears notifications for newer messages
+  - Cleaner Contact Sync - Contacts renamed or deleted on an Android device are updated on the server, instead of leaving old copies behind
+
+  Improvements
+
+  Android & Desktop
+  - Pin, unpin, and reorder chats by dragging them in the chat list, instead of from a settings page. Pins also use the same grid on every skin
+  - Conversations look closer to Apple's Messages, with redesigned reply lines and spacing
+  - Send effects from the last 3 days play automatically when opening a chat, and older ones no longer do
+  - Classic tapbacks (love, like, laugh, etc.) now use Apple-style icons instead of emoji on the Material and Samsung skins
+  - Reactions are now called tapbacks throughout the app
+  - Long press or right click a message, then select part of its text to copy or share just that part (iOS skin only)
+  - Smoother scrolling and faster loading in conversations
+  - A slow attachment upload no longer holds up messages in other chats
+  - Attachments that take more than a few seconds to send show a progress bar under the message (iOS skin only)
+  - The send animation is smoother and closer to Apple's Messages
+  - New chats match the recipient's service (iMessage or SMS)
+  - Emoji and mention suggestions show up without a delay
+  - Folding, unfolding, or rotating a device, or resizing the window, keeps the current chat and any page open over it
+  - Opening Settings or Find My in the split view no longer closes the current chat
+  - Screen readers can now reach the chat list in the split view
+  - The error for a message that failed to send can be selected and copied
+  - Clearing the logs asks for confirmation first (@4o4R)
+
+  Android Only
+  - Bubbles open faster and use less memory (@turtlesoupy)
+  - Bubbles stay up to date while they're collapsed, and stay open when their chat is read
+  - Messages have some give while scrolling, like Apple's Messages (iOS skin only)
+  - The chat background stays full screen when the keyboard opens
+  - The attachment picker loads faster and shows all photos, not just the newest 24 (@usaidbinshafqat)
+  - A save button shows next to received photos and videos (iOS skin only) (@usaidbinshafqat)
+
+  Desktop Only
+  - Arrange the text field buttons by dragging them, and choose which ones go in the + menu
+  - Easier editing of notification buttons, with a live preview on Windows
+  - Voice messages show their transcript
+  - Escape now goes back on every page
+  - [Windows] Pictures copied from a message can be pasted into apps that only take images, like Paint (@Snake98bm)
+  - [Linux] Unread badge on the dock and launcher icons (@chapelsoftware)
+  - [Linux] imessage:// links now open in the app
+  - [Linux] Newer graphics drivers in the Snap
+  - [Linux] Snap updates no longer copy every attachment, so they're faster and take up less space
+
+  Bug Fixes
+
+  Android & Desktop
+  - Fixes sent messages sometimes showing twice
+  - Fixes some conversations opening blank after a fresh install
+  - Fixes messages being marked as failed while the server was still sending them
+  - Fixes received photos showing "iMessage Error (Code 35)" even though they arrived
+  - Fixes failed sends not showing a notification while settings are open over the chat
+  - Fixes new messages being marked as read while a photo or video is open in fullscreen
+  - Fixes chats with both iMessage and SMS counting the same person twice and showing as a group
+  - Fixes "Unknown group event" showing in group chats when the group photo is resent
+  - Fixes quoted replies sometimes showing the wrong message
+  - Fixes voice message times missing the seconds at whole minutes, like 1:00
+  - Fixes a large gap above the message menu that hid some of its actions (iOS skin only)
+  - Fixes the app holding on to a local server address after leaving that network
+  - Fixes the first sync's progress not reaching 100%
+  - Fixes slow database upgrades from v1.15
+  - Fixes invisible ink messages slowing down the chat
+  - Fixes the scroll speed setting being applied more than once per scroll
+  - Fixes double tapping a word while editing a message sending a tapback instead of selecting the word
+  - Fixes contact photos looking stretched (@gi-os)
+  - Fixes image previews losing their transparency
+  - Fixes attachments saved while still downloading sometimes being cut off
+  - Fixes Hide Message Content turning off after a restart
+  - Fixes the send and receive sound volume resetting after a restart (@4o4R)
+  - Fixes an open chat being marked as read over and over (@usaidbinshafqat)
+  - Fixes texts from short codes showing an unrelated contact's name (@NelsonScott)
+  - Fixes the server password showing in error messages and logs (@hippi345)
+
+  Android Only
+  - Fixes incoming messages going missing until the app was restarted
+  - Fixes some messages not showing up until the next sync (@blue-archon)
+  - Fixes a crash when a message arrives while a conversation is still loading (@blue-archon)
+  - Fixes chats missing from the chat list until a restart
+  - Fixes half of the screen staying blank after returning to the app
+  - Fixes the fireworks and celebration effects stuttering on some devices
+  - Fixes the back gesture leaving the app instead of going back a page
+  - Fixes Reset App skipping setup and showing no chats
+  - Fixes restoring a settings backup overwriting settings specific to this device, such as the server address and sync progress
+  - Fixes the Private API prompt never showing after setup (@SirTrek)
+  - Fixes notifications and shares sometimes opening the wrong chat or the chat list
+  - Fixes tapping a FaceTime notification sometimes opening the chat list or an older call (@franklinho)
+  - Fixes files and contact cards not opening from bubbles after the first bubble is closed
+  - Fixes missing video thumbnails in the photo picker
+  - Fixes .mov videos and Live Photos not saving or not showing in the gallery (@brndn-do)
+  - Fixes the message box losing focus after sending with a physical keyboard's Enter key
+  - Fixes website icons shrinking in link previews
+  - Fixes contact photos not showing for some contacts
+  - Fixes newer emoji not showing large when sent on their own
+  - Fixes videos and HEIC photos not showing a check mark when picked in the attachment picker (@usaidbinshafqat)
+
+  Desktop Only
+  - Fixes contacts deleted from the server staying in the app
+  - Fixes the message box not accepting text after resizing the window between the single and split view
+  - Fixes FaceTime notifications ringing forever (@nickwolf)
+  - Fixes videos not showing a preview in chat details
+  - Fixes reactions showing full names instead of first names
+  - Fixes contact nicknames not showing
+  - Fixes Enter adding a new line instead of sending in a new chat (@4o4R)
+  - Fixes the number pad's Enter not sending messages (@4o4R)
+  - Fixes pasting in the subject field going into the message field
+  - Fixes the arrow keys and Escape not working in the fullscreen viewer (@omeyz)
+  - Fixes mentions showing a click cursor when clicking them does nothing (@4o4R)
+  - Fixes some menus staying open after clicking the other side of the split view
+  - [Windows] Fixes window effect changes not applying to the chat list until a restart
+  - [Windows] Fixes the window turning white or freezing after sleep
+ReleaseNotesUrl: https://github.com/BlueBubblesApp/bluebubbles-app/releases/tag/v2.2.0+97
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

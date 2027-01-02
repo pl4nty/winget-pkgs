@@ -1,0 +1,34 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BlueBubbles.BlueBubbles
+PackageVersion: 2.2.0
+InstallerType: inno
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x86
+ProductCode: '{6129D070-FCBC-4167-8C1F-9A4B18263EFF}_is1'
+ReleaseDate: 2027-01-01
+AppsAndFeaturesEntries:
+- ProductCode: '{6129D070-FCBC-4167-8C1F-9A4B18263EFF}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  Scope: user
+  InstallerUrl: https://github.com/BlueBubblesApp/bluebubbles-app/releases/download/v2.2.0+97/bluebubbles_installer.exe
+  InstallerSha256: 9529856F797E022F6E059EA2962D2A934088A725BF35DA3723C30AB275FFE633
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\BlueBubbles'
+- Architecture: x86
+  Scope: machine
+  InstallerUrl: https://github.com/BlueBubblesApp/bluebubbles-app/releases/download/v2.2.0+97/bluebubbles_installer.exe
+  InstallerSha256: 9529856F797E022F6E059EA2962D2A934088A725BF35DA3723C30AB275FFE633
+  InstallerSwitches:
+    Custom: /ALLUSERS
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\BlueBubbles'
+ManifestType: installer
+ManifestVersion: 1.28.0
