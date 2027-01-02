@@ -1,0 +1,51 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Agisoft.Metashape.Professional
+PackageVersion: 2.4.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLLOCATION="<INSTALLPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- psx
+- psz
+ReleaseDate: 2026-12-31
+Installers:
+- Architecture: x86
+  InstallerUrl: https://download.agisoft.com/metashape-pro_2_4_0_x86.msi
+  InstallerSha256: 3112386153E005D8249F904CA9CBC1B24A4599BFC3FEDCA4BFC79352CCECA372
+  ProductCode: '{B7F48370-BAC1-460C-9E93-67CFACFD23E1}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Agisoft Metashape Professional
+    ProductCode: '{B7F48370-BAC1-460C-9E93-67CFACFD23E1}'
+    UpgradeCode: '{54AC166B-AAEB-4685-924A-48580FBF0D3E}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\Agisoft\Metashape Pro'
+- Architecture: x64
+  InstallerUrl: https://download.agisoft.com/metashape-pro_2_4_0_x64.msi
+  InstallerSha256: 108848E375FF831CDD26774256600A1A3FA44F32BB565EAE6A414E1578B9C5AB
+  ProductCode: '{53CDD0D7-0FF8-480B-ADD5-40946AB180C1}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Agisoft Metashape Professional
+    ProductCode: '{53CDD0D7-0FF8-480B-ADD5-40946AB180C1}'
+    UpgradeCode: '{A4D9932D-3226-4E56-A1E4-F97C72D394BC}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Agisoft\Metashape Pro'
+- Architecture: arm64
+  InstallerUrl: https://download.agisoft.com/metashape-pro_2_4_0_arm64.msi
+  InstallerSha256: 5CCABD5F9ADD1C5DAAFE91568C60DEDDF39525F671A9B163ACBF86A11B18F991
+  ProductCode: '{B7F8E7A8-F411-4DD9-8AC0-A2879AAA53B9}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Agisoft Metashape Professional
+    ProductCode: '{B7F8E7A8-F411-4DD9-8AC0-A2879AAA53B9}'
+    UpgradeCode: '{A4D9932D-3226-4E56-A1E4-F97C72D394BC}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\Agisoft\Metashape Pro'
+ManifestType: installer
+ManifestVersion: 1.28.0
