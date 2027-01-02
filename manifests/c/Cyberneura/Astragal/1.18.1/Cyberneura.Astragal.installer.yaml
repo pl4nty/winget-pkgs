@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cyberneura.Astragal
+PackageVersion: 1.18.1
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Astragal
+ReleaseDate: 2027-01-02
+AppsAndFeaturesEntries:
+- ProductCode: Astragal
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Astragal'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/cyberneura/astragal/releases/download/v1.18.1/Astragal_1.18.1_x64-setup.exe
+  InstallerSha256: BAE56240EE01BB957490F10EBBC9F1B7466C510D0736EB2E97156164DE020F68
+ManifestType: installer
+ManifestVersion: 1.28.0
