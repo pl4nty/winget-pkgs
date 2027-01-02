@@ -1,0 +1,26 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cogin.QueueExplorer
+PackageVersion: 5.1.3
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: QueueExplorerUniversal_is1
+ReleaseDate: 2026-11-26
+AppsAndFeaturesEntries:
+- DisplayName: QueueExplorer Universal version 5.1.3
+  ProductCode: QueueExplorerUniversal_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\QueueExplorer'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.cogin.com/download/mq/download.php?file=5.1.3/QueueExplorer5.1.3.exe
+  InstallerSha256: 420D1D2FF3EEF3D572270F2A86764585EB783A8A6BCFA2D7F1D9B1EF9A37F68D
+ManifestType: installer
+ManifestVersion: 1.28.0
