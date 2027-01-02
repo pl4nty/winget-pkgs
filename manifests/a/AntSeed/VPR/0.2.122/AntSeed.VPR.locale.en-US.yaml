@@ -1,0 +1,90 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AntSeed.VPR
+PackageVersion: 0.2.122
+PackageLocale: en-US
+Publisher: The Antseed Foundation
+PublisherUrl: https://antseed.com/
+PublisherSupportUrl: https://github.com/AntSeed/antseed/issues
+PackageName: AntSeed VPR
+PackageUrl: https://antseed.com/
+License: GPL-3.0
+LicenseUrl: https://github.com/AntSeed/antseed/blob/main/LICENSE
+Copyright: Copyright © 2025-2026 AntSeed
+ShortDescription: Desktop app for AntSeed, a peer-to-peer AI services network.
+Description: AntSeed VPR is the desktop app for the AntSeed peer-to-peer AI services network. Chat with AI models served by network peers, route requests to the best available seller, and manage payments and connected apps from one place.
+Moniker: antseed-vpr
+Tags:
+- ai
+- desktop
+- electron
+- p2p
+ReleaseNotes: |-
+  Download Antseed Desktop 0.2.122 for macOS, Windows or Linux from the assets below. Installed apps update themselves.
+  Bundles CLI 0.1.294.
+  Pull requests
+  - feat(scripts): tag changelog entries with their pull request and author (#2337)
+  - feat(tee-seller): pin the seller image to CLI 0.1.294 (#2338)
+  - fix(ants): show counted power and warn about dilution for pools over the power cap (#2331)
+  - feat(node): verify sealed DGX Spark workers from TPM evidence (#2320)
+  - fix(cli): load plugin native modules from the CLI install (#2318)
+  - chore(contracts): Record M006 pool power cap policy on Base mainnet (#2329)
+  - fix(node): don't mark a model healthy when a chat probe returns an error (#2206)
+  - feat(cli): add verifier notifications via gateway alerts (#2111)
+  - fix(buyer-core): close a channel when the deposit cannot cover a reserve top-up (#2310)
+  - docs: intro answers 'What is Antseed?' as a peer-to-peer inference network, setup skill first (#2307)
+  - website: no-account blog post ends on the setup skill only (#2284)
+  - website: /agents and integration guides lead with the skill.md paste line (#2218)
+  - fix(verifier): accept a receipt signed under another spelling of the audited model (#2312)
+  - fix(node): Record no tokens for an answer the channel billed nothing for (#2308)
+  - feat(contracts): Add a pool power cap policy (#2057)
+  - fix(node): keep stored channels when the seller address cannot be resolved at startup (#2272)
+  - fix(node): count requests in flight against the channel reserve (#2267)
+  - fix(node): forward only the endpoints of the service's protocol (#2271)
+  - fix(node): bring the model registry and its open weights tags up to date (#2299)
+  - feat(cli): support custom IPFS gateways for verifier evidence retrieval (#2293)
+  - feat(protocol): advertise per-service maxPromptTokens and quantization (metadata v21) (1/4) (#2025)
+  - fix(desktop): show git commits and hex checksums in chat (#2292)
+  - fix(desktop): check every pipe stage of read-only git commands (#2266)
+  - fix(api-adapter): read prompt_tokens_details.cached_tokens as part of the input (#2286)
+  - fix(desktop): hide Nano addresses in chat like other wallet addresses (#2289)
+  - fix(payments): check the API token against the matched route (#2269)
+  - fix(provider-core): name atomic JSON temp files independently of the record (#2287)
+  - fix(node): bound seller-reported speed and first-token time in adaptive routing (#2254)
+  - ci(mac-worker): Run the Mac app checks on Intel macOS runners (#2288)
+  - fix(node): clear an account-caused health failure when the account recovers (#2171)
+  - fix(desktop): keep hidden wallet addresses hidden when a reply is copied (#2228)
+  - fix(provider-openai-responses): write refreshed Codex tokens with owner-only permissions (#2262)
+  - fix(node): close the connection on a malformed handshake instead of throwing (#2263)
+  - fix(node): accept only signatures the contracts can verify on every payment path (#2270)
+  - fix(relay): answer 400 for a request URL it cannot parse (#2265)
+  - fix(node): act on a close request for a channel named in uppercase hex (#2264)
+  - chore(website): load the GTM container the team manages (#2285)
+  - chore(tee-seller): pin CLI 0.1.293 (#2277)
+  - fix(buyer-core): price each answer at its sent price and within one bound (#2275)
+  - feat(tee): expose attested seller config metadata and loopback require-tee (#2112)
+  - fix(buyer-core): cap cached tokens at the prompt size (#2268)
+  - website: no-account blog post starts free and links the setup skill (#2151)
+  - docs: Install and Quickstart open with the paste line to the setup skill (#2230)
+  - website: remove the AI VPN post, blog calls the app Antseed Desktop (#2144)
+  - fix(verifier): Accept OpenRouter's provider name for a google-vertex pin (#2105)
+  - chore(changelog): one file per PR, combined at release (#2190)
+  - feat(website): skill fetches per ad in GA4 Realtime (#2259)
+  - fix(website): deploy the skill fetch Function from the repo root (#2258)
+  - feat(website): count tagged skill fetches in GA4 (#2257)
+  - feat(website): tag the homepage skill link per ad campaign (#2256)
+  - website: track copies of the homepage skill line (copy_prompt) (#2253)
+  - fix(relay): parse IPv6 addresses in RELAY_STATIC_SELLERS (#2250)
+  - fix(web-sdk): clear the seller's payment state after a timed-out withdraw (#2251)
+  - fix(buyer-core): close only the channel that was asked for, and share parallel close requests (#1626)
+  - fix(cli): let request-close go by the channel's status on-chain (#2249)
+  - fix(buyer-core): do not sign for a failed stream the seller bills nothing for (#2247)
+  - chore(tee-seller): pin CLI 0.1.291 (#2246)
+
+  Thanks
+  - @jrbanksjr (#2228)
+  Details of each change are in CHANGELOG.md.
+ReleaseNotesUrl: https://github.com/Antseed/antseed/releases/tag/v0.2.122
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
