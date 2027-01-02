@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CyberPowerSystems.PowerPanel.Business.Management
+PackageVersion: 4.13.0
+InstallerType: exe
+InstallerSwitches:
+  Silent: -q
+  SilentWithProgress: -q -console
+UpgradeBehavior: install
+ReleaseDate: 2026-11-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl4jz3rbrsfum.cloudfront.net/software/PPB_Mgt_Windows_v4.13.0.exe
+  InstallerSha256: A7DEC4962BB50C79F61C19BEEE8C2B3ABFBF517D9D5FB27603C41AA35E5F6013
+ManifestType: installer
+ManifestVersion: 1.28.0
