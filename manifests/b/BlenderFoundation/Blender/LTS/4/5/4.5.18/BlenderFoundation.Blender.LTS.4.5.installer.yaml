@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BlenderFoundation.Blender.LTS.4.5
+PackageVersion: 4.5.18
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALL_ROOT="<INSTALLPATH>"
+UpgradeBehavior: uninstallPrevious
+FileExtensions:
+- blend
+ReleaseDate: 2026-12-15
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Blender Foundation\Blender 4.5'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.blender.org/release/Blender4.5/blender-4.5.18-windows-x64.msi
+  InstallerSha256: 9B20D91DD04C8E3F346F2E05C05D99DCE049510D0C8189DA23646EBD997757E3
+  ProductCode: '{86A55644-B7B5-439D-8F1C-B8767DAD4BD9}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{86A55644-B7B5-439D-8F1C-B8767DAD4BD9}'
+    UpgradeCode: '{B3B21981-7B3D-50AE-AFA4-D82E69AFDBEC}'
+- Architecture: arm64
+  InstallerUrl: https://download.blender.org/release/Blender4.5/blender-4.5.18-windows-arm64.msi
+  InstallerSha256: 0C6FDDA8588DA5658CF794726D355305BBD652D5BD5FB07442D70D7A8A13DE36
+  ProductCode: '{326DB764-6B93-4954-A10B-8D20117B4C7B}'
+  AppsAndFeaturesEntries:
+  - ProductCode: '{326DB764-6B93-4954-A10B-8D20117B4C7B}'
+    UpgradeCode: '{B3B21981-7B3D-50AE-AFA4-D82E69AFDBEC}'
+ManifestType: installer
+ManifestVersion: 1.28.0
