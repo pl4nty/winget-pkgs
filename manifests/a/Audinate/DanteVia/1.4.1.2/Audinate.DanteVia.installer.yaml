@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Audinate.DanteVia
+PackageVersion: 1.4.1.2
+InstallerType: burn
+Scope: machine
+InstallerSwitches:
+  Silent: /quiet
+  SilentWithProgress: /passive
+  Custom: /norestart
+InstallerSuccessCodes:
+- 3010
+ReleaseDate: 2025-09-24
+AppsAndFeaturesEntries:
+- ProductCode: '{D0C0814F-81CB-4AE1-B03B-0F7D110A0E70}'
+  UpgradeCode: '{8978AC95-A643-45E9-A3BF-00E188CC86A2}'
+  InstallerType: burn
+- DisplayName: Dante Discovery
+  ProductCode: '{BB809BBB-7F71-402D-B0C0-603008B0BB59}'
+  UpgradeCode: '{F9D7BFA6-1715-4685-9792-23BB857BAEFD}'
+  InstallerType: wix
+Installers:
+- Architecture: x64
+  InstallerUrl: https://audinate-software-updates.sgp1.cdn.digitaloceanspaces.com/DanteVia/1/1.4/DanteVia-1.4.1.2_windows.exe
+  InstallerSha256: B1CCBEC7CE683BFE4903BF99233411B97FBDFDE0F912D9449D7F55E5CDA117A4
+ManifestType: installer
+ManifestVersion: 1.28.0
