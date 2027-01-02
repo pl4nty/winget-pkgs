@@ -1,0 +1,30 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BackstaffSoftware.InstallBuilder.Enterprise
+PackageVersion: 26.11.1
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --mode unattended --unattendedmodeui none
+  SilentWithProgress: --mode unattended --unattendedmodeui minimalWithDialogs
+  Interactive: --mode win32
+  InstallLocation: --prefix <INSTALLPATH>
+UpgradeBehavior: install
+ReleaseDate: 2026-12-01
+Installers:
+- Architecture: x86
+  InstallerUrl: https://releases.installbuilder.com/installbuilder/installbuilder-enterprise-26.11.1-windows-installer.exe
+  InstallerSha256: 61DD7F9A6A81F527334B80FD3F1776D223B4D7F5C7A5207D680C350D5524C6A7
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Program Files (x86)\installbuilder-25.3.1
+- Architecture: x64
+  InstallerUrl: https://releases.installbuilder.com/installbuilder/installbuilder-enterprise-26.11.1-windows-x64-installer.exe
+  InstallerSha256: 168617699B9F08BF07521206553DA7000230FBEEC598019022A9724FEF258BF4
+  InstallationMetadata:
+    DefaultInstallLocation: C:\Program Files\installbuilder-25.3.1
+ManifestType: installer
+ManifestVersion: 1.28.0
