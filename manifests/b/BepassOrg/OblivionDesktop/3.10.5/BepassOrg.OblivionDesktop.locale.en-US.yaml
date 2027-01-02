@@ -1,0 +1,75 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: BepassOrg.OblivionDesktop
+PackageVersion: 3.10.5
+PackageLocale: en-US
+Publisher: BepassOrg
+PublisherUrl: https://github.com/bepass-org/oblivion-desktop
+PublisherSupportUrl: https://github.com/bepass-org/oblivion-desktop/issues
+PrivacyUrl: https://github.com/bepass-org/oblivion-desktop?tab=security-ov-file#
+Author: ircfspace
+PackageName: Oblivion Desktop
+PackageUrl: https://github.com/bepass-org/oblivion-desktop
+License: Oblivion Desktop License
+LicenseUrl: https://raw.githubusercontent.com/bepass-org/oblivion-desktop/main/LICENSE.md
+Copyright: Copyright © 2024 Oblivion Desktop
+CopyrightUrl: https://github.com/bepass-org/oblivion-desktop/blob/main/LICENSE.md
+ShortDescription: Unofficial Warp Client
+Description: Oblivion provides secure, optimized internet access through a user-friendly Windows/Mac/Linux app using cloudflare warp technology
+Moniker: oblivion
+Tags:
+- cloudflare
+- oblivion
+- proxy
+- psiphon
+- vpn
+- warp
+ReleaseNotes: |-
+  Pre-release 3.10.5 has been released for Windows, Linux & macOS.
+
+  Some software changes:
+  - Register MASQUE config at initialization (by @Dr-Bad)
+  - Fix wrong DNS server reference (by @Dr-Bad)
+  - Introduce support for MASQUE in configuration link (by @ircfspace)
+  - Add ChatGPT domain to default RoutingRules (by @ircfspace)
+  - Update outdated packages
+  Note
+  You can use this configuration link to connect to MASQUE with a custom endpoint:
+  oblivion://masque@162.159.198.2:443
+
+  To report issues or provide suggestions:
+  https://github.com/bepass-org/oblivion-desktop/issues
+
+  نسخه پیش‌ازانتشار ۳.۱۰.۵ برای ویندوز، لینوکس و مک منتشر شد.
+
+  برخی‌از تغییرات برنامه:
+  - ایجاد کانفیگ اولیه‌ی مسک هنگام اجرای برنامه (توسط @Dr-Bad)
+  - رفع ارجاع اشتباه به سرور DNS (توسط @Dr-Bad)
+  - اضافه‌کردن پشتیبانی از MASQUE در لینک کانفیگ (توسط @ircfspace)
+  - اضافه‌کردن دامنه ChatGPT به قوانین مسیریابی پیشفرض (توسط @ircfspace)
+  - بروزرسانی پکیج‌های قدیمی
+
+  گزارش مشکل یا ارائه پیشنهاد:
+  https://github.com/bepass-org/oblivion-desktop/issues
+
+  Download
+  ─────────┬─────────────
+  OS / Arch│Compatibility
+  ─────────┼─────────────
+           │10+
+           │
+  ─────────┼─────────────
+           │10.15+
+  ─────────┼─────────────
+           │Gnome
+           │KDE
+  ─────────┼─────────────
+           │6+
+  ─────────┴─────────────
+ReleaseNotesUrl: https://github.com/bepass-org/oblivion-desktop/releases/tag/v3.10.5
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/bepass-org/oblivion-desktop/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
