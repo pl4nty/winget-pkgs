@@ -1,0 +1,37 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CXWorld.CapFrameX.Beta
+PackageVersion: 1.9.2.1
+InstallerType: zip
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.DotNet.Runtime.9
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2026-10-07
+Installers:
+- Architecture: x64
+  NestedInstallerType: burn
+  NestedInstallerFiles:
+  - RelativeFilePath: CapFrameXBootstrapper.exe
+  Scope: machine
+  InstallerUrl: https://github.com/CXWorld/CapFrameX/releases/download/v1.9.2_beta/CapFrameX_1.9.2.1_Beta_Installer.zip
+  InstallerSha256: F840F29B525D082459927C420DCF1303BC1CE374D58BEAC0E80FF9FCE3815192
+  UpgradeBehavior: install
+  AppsAndFeaturesEntries:
+  - DisplayName: CapFrameX Capture and Analysis Tool
+    Publisher: DevTechProfile
+    ProductCode: '{41A578E7-0A16-4ABE-BB1D-294CE88F0F43}'
+    UpgradeCode: '{D124F3FF-D15F-4B43-BD0D-CD631DD931DA}'
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\CapFrameX'
+- Architecture: x64
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: CapFrameX.exe
+    PortableCommandAlias: capframex
+  InstallerUrl: https://github.com/CXWorld/CapFrameX/releases/download/v1.9.2_beta/CapFrameX_1.9.2.1_Beta_Portable.zip
+  InstallerSha256: ED241200507F362113946C9E58DF1CBD286525B7701596E135E3EBB858FAF48B
+  ArchiveBinariesDependOnPath: true
+ManifestType: installer
+ManifestVersion: 1.28.0
