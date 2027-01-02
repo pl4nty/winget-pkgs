@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: BitStream.File-INNsider
+PackageVersion: 46.12.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msi
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: INSTALLDIR="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{D651AA6F-0538-4A04-BF73-4D81907D1D2D}'
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- ProductCode: '{D651AA6F-0538-4A04-BF73-4D81907D1D2D}'
+  UpgradeCode: '{365E343F-FE93-4811-9224-9DCFDFAFA071}'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\BitStream\File-INNsider'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://bitstreamdownloads.blob.core.windows.net/file-innsider/46.12.2/File-INNsider_46.12.2_x64.msi
+  InstallerSha256: CC682B732200D8CF760C44C8EA311A9690BD8330603A5187EDE3F2677C99A0AD
+ManifestType: installer
+ManifestVersion: 1.28.0
