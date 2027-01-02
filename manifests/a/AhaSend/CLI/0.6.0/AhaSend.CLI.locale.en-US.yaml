@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AhaSend.CLI
+PackageVersion: 0.6.0
+PackageLocale: en-US
+Publisher: AhaSend
+PublisherUrl: https://ahasend.com/
+PublisherSupportUrl: https://github.com/AhaSend/ahasend-cli/issues
+PrivacyUrl: https://ahasend.com/privacy
+PackageName: AhaSend CLI
+PackageUrl: https://github.com/AhaSend/ahasend-cli
+License: Apache-2.0
+LicenseUrl: https://github.com/AhaSend/ahasend-cli/blob/v0.3.0/LICENSE
+ShortDescription: Send email and manage your AhaSend account from the command line.
+Description: |-
+  The AhaSend CLI sends email through AhaSend, the transactional email service,
+  and manages domains, webhooks, routes, sub-accounts, contacts, templates and
+  campaigns, with JSON, table, CSV and plain text output.
+Moniker: ahasend
+Tags:
+- ahasend
+- cli
+- email
+- smtp
+- transactional-email
+ReleaseNotes: |-
+  This release makes webhooks listen and routes listen delete their temporary webhook or route when they end, and stop cleanly when their terminal is closed.
+  Breaking changes
+  - webhooks listen without --webhook-id and routes listen with --recipient delete the temporary webhook or route the API created for them when they end, on Ctrl+C too. Once deleted, it cannot be listened on again by its ID; to listen again after the command ends and get the events that waited for a listener, listen on a webhook or route of your own, with --webhook-id or --route-id. The Note: line on stderr before connecting is gone. Deleting the webhook needs the webhooks:delete:all scope, and deleting the route routes:delete:all or routes:delete:{domain} for the domain of its recipient. Without that scope the webhook or route stays, and a warning on stderr names it and the command that deletes it, to run with a key that has the scope; the exit code does not change. A command that cannot delete, such as one killed with SIGKILL, also leaves it behind, and the API deletes it only once 100 events have waited for it with no listener connected, as webhooks listen describes.
+  - Closing the terminal on Linux or macOS stops webhooks listen and routes listen as Ctrl+C does, so they delete their temporary webhook or route and exit 0, where the terminal's SIGHUP used to end them at once. A command started with nohup keeps running, as before.
+
+  Installation
+  See the installation instructions.
+
+  Checking a download
+  checksums.txt has the SHA-256 of every asset. Download it next to the files, then run sha256sum --ignore-missing -c checksums.txt on Linux, or shasum -a 256 --ignore-missing -c checksums.txt on macOS.
+ReleaseNotesUrl: https://github.com/AhaSend/ahasend-cli/releases/tag/v0.6.0
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://ahasend.com/docs/cli
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
