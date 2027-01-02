@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Codice.PlasticSCM.CloudEdition
+PackageVersion: 11.0.16.10784
+PackageLocale: en-US
+Publisher: Codice Software S.L.
+PackageName: PlasticSCM Cloud Edition
+License: Proprietary
+Copyright: Copyright Codice Software S.L.
+ShortDescription: Unity Plastic SCM is source control designed for game development.
+Moniker: uvcs
+Tags:
+- plastic-scm
+- source-control
+- unity
+- uvcs
+- version-control
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
