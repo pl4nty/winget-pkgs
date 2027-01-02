@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CoherentGraphics.Cpdf
+PackageVersion: 2.9.4
+InstallerType: portable
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9.4/Windows-32bit/cpdf.exe
+  InstallerSha256: 2844B4FA264E30C5C01C2929BD0AA7FD75624DCE88D2E3DAB6A8D9DFC0BE0F09
+  Commands:
+  - cpdf86
+- Architecture: x64
+  InstallerUrl: https://github.com/coherentgraphics/cpdf-binaries/raw/refs/tags/v2.9.4/Windows-64bit/cpdf.exe
+  InstallerSha256: 43FDDDEBCA8F03CA55A4443425340459BAB74616FE1A452D8651557B254A6DAE
+  Commands:
+  - cpdf
+ManifestType: installer
+ManifestVersion: 1.28.0
