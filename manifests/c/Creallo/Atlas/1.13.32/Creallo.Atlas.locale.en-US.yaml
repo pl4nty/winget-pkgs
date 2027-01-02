@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Creallo.Atlas
+PackageVersion: 1.13.32
+PackageLocale: en-US
+Publisher: Creallo Inc.
+PublisherUrl: https://creallo.com/
+PublisherSupportUrl: https://creallo.com/
+PackageName: Creallo Atlas
+PackageUrl: https://creallo.com/
+License: Proprietary
+LicenseUrl: https://creallo.com/
+Copyright: Copyright (c) Creallo Inc.
+ShortDescription: Open any 3D file and see dimensions, inspection results, and manufacturing cost in one view. No CAD required.
+Description: |-
+  Creallo Atlas opens STEP, STL and 10 other 3D formats without a CAD licence.
+
+  Measure distances, diameters, wall thickness and clearances. Inspect meshes for
+  holes, non-manifold edges and thin walls that will fail in production, and repair
+  the light ones in place. Ask Creallo for an indicative manufacturing cost for the
+  part on screen.
+
+  Your design files stay on your computer while you view, measure and inspect them.
+  A file is uploaded only when you press Share to create a link.
+Moniker: creallo-atlas
+Tags:
+- 3d
+- 3d-printing
+- 3d-viewer
+- cad
+- cnc
+- iges
+- manufacturing
+- mesh
+- step
+- stl
+- viewer
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
