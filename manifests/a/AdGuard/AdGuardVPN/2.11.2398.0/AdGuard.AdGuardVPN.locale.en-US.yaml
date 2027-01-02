@@ -1,0 +1,36 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AdGuard.AdGuardVPN
+PackageVersion: 2.11.2398.0
+PackageLocale: en-US
+Publisher: Adguard Software Limited
+PublisherUrl: https://adguard.com/
+PublisherSupportUrl: https://adguard.com/en/support.html
+PrivacyUrl: https://adguard.com/en/privacy.html
+Author: Adguard Software Limited
+PackageName: AdGuard VPN
+PackageUrl: https://adguard-vpn.com/en/welcome.html
+License: Proprietary
+LicenseUrl: https://adguard-vpn.com/en/eula.html
+Copyright: © AdGuard VPN, 2020-2022
+CopyrightUrl: https://adguard-vpn.com/en/eula.html
+ShortDescription: |
+  Topnotch VPN by AdGuard. Your ultimate solution for the safe Internet without restrictions. Must-have when you need uncompromising online privacy protection.
+Moniker: adguardvpn
+Tags:
+- adblock
+- adguard
+- privacy
+- protection
+- security
+- vpn
+ReleaseNotes: |-
+  > Disclaimer: AdGuard VPN for Windows is not an open-source project. We use Github as an open bug tracker for users to see what developers are working on.
+  We continue to improve the stability of the app. In this release we have updated the VPN client and worked on the performance of the app to make it more steady.
+  AdGuard VPN for Windows direct download link:
+  Release channel
+  Beta channel
+ReleaseNotesUrl: https://github.com/AdguardTeam/AdGuardVPNForWindows/releases/tag/v2.11.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
