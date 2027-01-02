@@ -1,0 +1,42 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: CodeManMike.TheTubeDesktop
+PackageVersion: 1.0.3
+PackageLocale: en-US
+Publisher: Michael Brian Du Preez
+PublisherUrl: https://github.com/CodeManMike
+PublisherSupportUrl: https://github.com/CodeManMike/the-tube-desktop/issues
+PrivacyUrl: https://github.com/CodeManMike/the-tube-desktop#privacy
+Author: Michael Brian Du Preez
+PackageName: The Tube Desktop
+PackageUrl: https://github.com/CodeManMike/the-tube-desktop
+License: PolyForm Noncommercial 1.0.0
+LicenseUrl: https://github.com/CodeManMike/the-tube-desktop/blob/main/LICENSE.md
+Copyright: Copyright (c) 2026 Michael Brian Du Preez
+ShortDescription: YouTube as a Windows app, with a queue that stays put, picture-in-picture, SponsorBlock, tray and hotkeys.
+Description: |-
+  The Tube Desktop (TTD) runs the real YouTube website in its own window, so your account, subscriptions and YouTube Premium work as normal, and Movies, 4K and HDR play.
+  It adds a queue that carries on while you browse, an always-on-top picture-in-picture window, SponsorBlock, Return YouTube Dislike counts, Hide Shorts, hide watched videos, channel blocking, pinned quality, themes, a tray icon, global media hotkeys and Start with Windows. Every feature is a plugin you can switch off.
+Moniker: ttd
+Tags:
+- desktop-app
+- picture-in-picture
+- sponsorblock
+- video
+- youtube
+- youtube-client
+ReleaseNotes: |-
+  I built the queue so I could line up a few videos, go looking for something else, and still get back to what I was watching. In 1.0.3 you can do that from Home, search, or a watch page.
+  What's new
+  - Queue drawer. Open Queue on the right to see what’s playing and what’s up next. Add videos from their cards or add the current video from the player menu. Reorder, remove, or shuffle tracks while the mini-player keeps playing.
+  - Follow a recommendation and come back. The queue remembers where you left off for up to two detours. Before a third, it asks whether you want to clear the saved queue or keep it and go back. You can also right-click the player to make a Mix from the current video and return to your previous queue afterward.
+  - Playback follows the queue. The player, mini-player, PiP, tray, and hotkeys use the same order. A video leaves the queue when it finishes or when you move on after five minutes of actual playback. If you skip ahead sooner, the video goes to the end of the queue.
+  - Keep your preferences when upgrading. Keep is selected by default in setup. Uninstall also offers to remove app preferences and defaults to keeping them. The queue, history, and YouTube sign-in are preserved with either preference choice.
+
+  Install
+  Download TheTubeDesktop-Setup-1.0.3.exe below and run it to install or upgrade in place. Windows may show a SmartScreen warning because the installer lacks a Windows code-signing certificate. If The Tube Desktop is useful to you and you’d like to help fund code signing, you can support it on Ko-fi.
+  Michael
+ReleaseNotesUrl: https://github.com/CodeManMike/the-tube-desktop/releases/tag/v1.0.3
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
