@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AbramIndustries.VibeTyper
+PackageVersion: 1.7.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: Vibe Typer
+ReleaseDate: 2027-01-01
+AppsAndFeaturesEntries:
+- ProductCode: Vibe Typer
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Vibe Typer'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://cdn.vibetyper.com/releases/VibeTyper-1.7.0-win-x64.exe
+  InstallerSha256: 8AA74FD21B755E63A0E3E55901C433C98129C1844D0958DFC53EA4B7EC9F1BEF
+ManifestType: installer
+ManifestVersion: 1.28.0
