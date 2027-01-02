@@ -1,0 +1,21 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DWANGO.OpenToonz.Nightly
+PackageVersion: 2027.01.02
+InstallerType: inno
+Scope: machine
+ProductCode: '{DF519282-600D-4E03-9190-6046329B1CB4}_is1'
+ReleaseDate: 2027-01-02
+AppsAndFeaturesEntries:
+- DisplayVersion: 1.8.0
+  ProductCode: '{DF519282-600D-4E03-9190-6046329B1CB4}_is1'
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\OpenToonz'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/opentoonz/opentoonz_nightlies/releases/download/nightly_f83a693f091a3e39ccf510ada03a1e487f42d251/OpenToonzSetup.exe
+  InstallerSha256: E610495440AF69816138BEDDA406B5E662F999803D7B753BFC74CEEBF76232CD
+ManifestType: installer
+ManifestVersion: 1.28.0
