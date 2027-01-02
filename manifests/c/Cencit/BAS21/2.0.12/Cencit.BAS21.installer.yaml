@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Cencit.BAS21
+PackageVersion: 2.0.12
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  InstallLocation: BIN_DIR_REF="<INSTALLPATH>"
+UpgradeBehavior: install
+ProductCode: '{6AE849A3-809E-4832-8AFC-B4E2F80C3F24}'
+ReleaseDate: 2026-12-30
+AppsAndFeaturesEntries:
+- ProductCode: '{6AE849A3-809E-4832-8AFC-B4E2F80C3F24}'
+  UpgradeCode: '{BCC68BE9-E3C4-4468-B750-2F1B8C0BD47F}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\BAS21v2'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.bas21.no/bas21/BAS21-2.0.12-x64.msi
+  InstallerSha256: E03612BBD4212FCF2D23043ED88E42494A1F319153D03B15419595569274A50B
+ManifestType: installer
+ManifestVersion: 1.28.0
