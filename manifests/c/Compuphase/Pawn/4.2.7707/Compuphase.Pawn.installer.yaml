@@ -1,0 +1,24 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Compuphase.Pawn
+PackageVersion: 4.2.7707
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: Pawn
+ReleaseDate: 2026-10-03
+AppsAndFeaturesEntries:
+- ProductCode: Pawn
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles(x86)%\Pawn'
+Installers:
+- Architecture: x86
+  InstallerUrl: https://www.compuphase.com/pawn/pawn-4.2.7707.exe
+  InstallerSha256: 914EAFE14D022209DB425A65474D12D38BD3544054EC7A2494AEAE960D92F76E
+ManifestType: installer
+ManifestVersion: 1.28.0
