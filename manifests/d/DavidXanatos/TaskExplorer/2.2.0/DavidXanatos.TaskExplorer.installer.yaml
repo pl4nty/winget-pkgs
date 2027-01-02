@@ -1,0 +1,28 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DavidXanatos.TaskExplorer
+PackageVersion: 2.2.0
+InstallerType: inno
+ProductCode: TaskExplorer_is1
+ReleaseDate: 2027-01-02
+AppsAndFeaturesEntries:
+- ProductCode: TaskExplorer_is1
+ElevationRequirement: elevatesSelf
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\TaskExplorer'
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.2.0/TaskExplorer-v2.2.0.exe
+  InstallerSha256: B4C29175D8B89B0A1CAE6152643E1CEF645B463DB3778E42E1D6735317EEEE00
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.2.0/TaskExplorer-v2.2.0.exe
+  InstallerSha256: B4C29175D8B89B0A1CAE6152643E1CEF645B463DB3778E42E1D6735317EEEE00
+  InstallerSwitches:
+    Custom: /ALLUSERS
+ManifestType: installer
+ManifestVersion: 1.28.0

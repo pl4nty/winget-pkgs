@@ -1,0 +1,29 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DavidXanatos.TaskExplorer
+PackageVersion: 2.2.0
+PackageLocale: en-US
+Publisher: DavidXanatos (xanasoft.com)
+PublisherUrl: https://github.com/DavidXanatos
+PublisherSupportUrl: https://github.com/DavidXanatos/TaskExplorer/issues
+PackageName: TaskExplorer
+PackageUrl: https://github.com/DavidXanatos/TaskExplorer
+License: GPL-3.0
+LicenseUrl: https://github.com/DavidXanatos/TaskExplorer/blob/HEAD/LICENSE
+Copyright: (c) 2019-2025 DavidXanatos (xanasoft.com)
+ShortDescription: TaskExplorer installer
+ReleaseNotes: |-
+  TaskExplorer 2.2 brings a major expansion of its Linux capabilities, with a particular focus on advanced process management, system inspection and performance analysis. This release also introduces new features for Windows and further unifies the user experience across both platforms.
+  On Linux, TaskExplorer now offers significantly more control over individual processes and threads. The new Limits and Signals tabs allow you to inspect and modify resource limits and examine how a process handles signals. You can send any supported signal, adjust nice levels and I/O priorities, and change scheduling policies, including real-time scheduling. Additional columns provide information about proportional memory usage (PSS), attached debuggers, thread wait channels and file locks. The stack viewer now also displays the kernel portion of a thread's call stack.
+  Two particularly interesting additions are the new built-in system call tracer and sampling profiler. The former provides a live, strace-like view of a process's system calls, complete with statistics, while the latter helps identify performance bottlenecks by showing where a process spends most of its CPU time, including the relevant callers and callees. Both features work without requiring external tools such as strace or perf.
+  The system overview has also been substantially expanded. New views provide access to D-Bus, the systemd journal, Polkit permissions, PCI and USB devices, loaded eBPF programs and maps, and nftables firewall rules. You can browse and modify kernel parameters and compare their current values with the persistent sysctl configuration. Improved namespace support allows you to inspect mount tables and firewall rules across different namespaces, identify processes using a particular mount and open a shell directly inside a containerised process's namespaces.
+  Both Windows and Linux now feature a dedicated overview of scheduled tasks and autostart entries. On Windows, this covers Task Scheduler, registry Run and RunOnce keys and Startup folders, while Linux users can inspect systemd timers, cron jobs and XDG autostart entries through a consistent interface.
+  This release also introduces support for embedding application metadata and icons directly into Linux ELF binaries using the appinfo.json and appinfo.png sections, providing functionality similar to Windows version resources. TaskExplorer itself already makes use of this feature.
+  Finally, version 2.2 includes numerous usability improvements and bug fixes, including more flexible panel sizing, improved disk and mount point identification on Linux, corrected thread state reporting, more reliable remote stack inspection and proper application icons for packaged Windows apps.
+ReleaseNotesUrl: https://github.com/DavidXanatos/TaskExplorer/releases/tag/v2.2.0
+Documentations:
+- DocumentLabel: Wiki
+  DocumentUrl: https://github.com/DavidXanatos/TaskExplorer/wiki
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
