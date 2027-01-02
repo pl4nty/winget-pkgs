@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DNAGenics.DNAKitStudio
+PackageVersion: '3.0'
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: DnaKitStudio.exe
+FileExtensions:
+- csv
+- txt
+ReleaseDate: 2026-07-08
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dgadmixstorage.blob.core.windows.net/downloads/DnaKitStudio-PublicRelease-3.0.0.0.zip
+  InstallerSha256: DE7A772D41C240737997D0D16C823ACD7200C231C5DC10367219905DA0B9991E
+ManifestType: installer
+ManifestVersion: 1.28.0
