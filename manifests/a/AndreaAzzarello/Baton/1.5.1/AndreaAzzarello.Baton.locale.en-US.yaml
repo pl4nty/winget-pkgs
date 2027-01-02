@@ -1,0 +1,53 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AndreaAzzarello.Baton
+PackageVersion: 1.5.1
+PackageLocale: en-US
+Publisher: Andrea Azzarello
+PublisherUrl: https://github.com/AndreaAzzarello
+PublisherSupportUrl: https://github.com/AndreaAzzarello/baton/issues
+PrivacyUrl: https://github.com/AndreaAzzarello/baton/blob/main/PRIVACY.md
+Author: Andrea Azzarello
+PackageName: Baton
+PackageUrl: https://github.com/AndreaAzzarello/baton
+License: MIT
+LicenseUrl: https://github.com/AndreaAzzarello/baton/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Andrea Azzarello
+ShortDescription: A fast segmented download manager for Windows, with browser extensions for Chromium and Firefox.
+Description: |-
+  Baton downloads files in several parallel segments, resumes interrupted downloads, organizes them in queues and
+  categories with schedules and limits, and saves videos (HLS/DASH) with their languages and subtitles. A grabber finds
+  the files of a site or saves an offline copy. The browser extension sends downloads, links and videos to the app.
+  English and Italian interface.
+Moniker: baton
+Tags:
+- browser-extension
+- dash
+- download-manager
+- downloader
+- grabber
+- hls
+- segmented-download
+- wpf
+ReleaseNotes: |-
+  Baton 1.5.1 — ripresa automatica e dati al sicuro
+  Corretto, importante
+  - Due casi potevano salvare un file corrotto come «Completato» (c'erano anche nella 1.5.0): un file che cambiava sul server prima che Baton ne avesse scritto un byte, e un file .part cancellato o accorciato da altri programmi. Se un download messo in pausa, interrotto o fallito e poi ripreso con una versione precedente ti sembra danneggiato, riscaricalo: il file può aprirsi lo stesso. Se il sito pubblica un hash, confrontalo.
+  - Se al posto del file rispondeva una pagina web (link scaduto), la pagina poteva essere salvata come file completato: ora Baton si ferma e conserva i dati.
+  Ripresa automatica
+  - I download che si fermavano con «!» ripartono da soli: rete caduta, server che non risponde, errore 408, 429 o 5xx. Tornano in attesa e riprovano dopo 30 s, 1, 2, 4, 8 minuti e poi ogni 10, fino a 10 tentativi senza nuovi dati (un Retry-After più lungo vince). L'ora del prossimo tentativo è nel tooltip. Non ripartono da soli i moduli (POST) e i download con dati già scaricati da un server senza ripresa. Se la coda ha i suoi «tentativi in caso di errore», comandano quelli.
+  - Una connessione rifiutata (403, 404, 410) non ferma le altre; per un link rifiutato usa Aggiorna indirizzo.
+  Il parziale non si perde
+  - Lo scartano solo Avvia e Riprova chiesti da te nell'app, non le code, i tentativi automatici, un nuovo indirizzo, l'API, l'MCP o batonctl. Il doppio clic su una riga in errore apre solo la finestra di avanzamento.
+  - Eccezione, il server senza ripresa: una coda riparte per forza dal primo byte; API, MCP e batonctl rifiutano la ripresa e batonctl resume all dice quanti ne ha saltati (campo nuovo skipped con --json).
+  - Una pausa non viene più annullata da un tentativo automatico, e «Pausa tutto» ferma anche i tentativi in attesa.
+  Limiti noti: un modulo (POST) può ancora essere reinviato dai tentativi interni a una corsa e da quelli di coda; una ripresa manuale può aspettare dietro una coda piena; una coda con «tentativi in caso di errore» a 1 ritenta meno di una con 0, che usa i 10 tentativi automatici.
+  File e verifica
+  - Scegli Baton-Setup-1.5.1.exe (installer) oppure uno zip portabile; Baton-lite-net10.exe è il file che scarica l'aggiornamento automatico della variante leggera.
+  - I file sono firmati con la chiave di rilascio di Baton (ECDSA, chiave b80f666050fcbc7d; .sha256 e .sig accanto); non hanno firma Authenticode. Verifica: tools\verify-release.ps1 -Exe <file> -Version 1.5.1 e SHA256SUMS.txt.
+  - Compilazione riproducibile: Baton.exe, Baton-lite-net10.exe e batonctl.exe si ricostruiscono dal tag con gli stessi byte.
+  English. Baton 1.5.1. Fixed: two cases could save a corrupt file as "Completed" (also in 1.5.0): a file that changed on the server before Baton had written a byte, and a .part file removed or shortened by another program. If a download you paused, or that was interrupted or failed, and then resumed with an earlier version looks damaged, download it again (it may still open); compare the hash if the site publishes one. An expired link's web page could also be saved as the completed file. Downloads that stopped on a passing failure (network, timeout, 408/429/5xx) now retry by themselves with growing waits, except forms (POST) and downloads with data from a server that cannot resume. Partial data is discarded only by your own Start or Retry in the app, except that a queue restarts from the first byte when the server cannot resume (API, MCP and batonctl refuse there). Known limits: a form (POST) can still be sent again by in-run and queue retries. Files are signed with Baton's release key (.sha256/.sig next to each file), not with Authenticode.
+ReleaseNotesUrl: https://github.com/AndreaAzzarello/baton/releases/tag/v1.5.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
