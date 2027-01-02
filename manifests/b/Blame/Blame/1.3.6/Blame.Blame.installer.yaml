@@ -1,0 +1,33 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Blame.Blame
+PackageVersion: 1.3.6
+InstallerType: nullsoft
+InstallerSwitches:
+  Upgrade: --updated
+UpgradeBehavior: install
+Protocols:
+- blame
+ProductCode: 073ed748-ed4d-5201-9f01-b11846990cf5
+ReleaseDate: 2026-12-07
+AppsAndFeaturesEntries:
+- ProductCode: 073ed748-ed4d-5201-9f01-b11846990cf5
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/rchrp/Blame/releases/download/v1.3.6/blame-win-x64.exe
+  InstallerSha256: 74CDEBD7F3A14F95F43F2AF71336541198D7FBAA17A5232EEEFA44D28FD3700E
+  InstallerSwitches:
+    Custom: /currentuser
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\Blame'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/rchrp/Blame/releases/download/v1.3.6/blame-win-x64.exe
+  InstallerSha256: 74CDEBD7F3A14F95F43F2AF71336541198D7FBAA17A5232EEEFA44D28FD3700E
+  InstallerSwitches:
+    Custom: /allusers
+  ElevationRequirement: elevatesSelf
+ManifestType: installer
+ManifestVersion: 1.28.0
