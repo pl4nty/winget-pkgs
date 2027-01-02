@@ -1,0 +1,16 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ChemAxon.instantjchem
+PackageVersion: 25.4.4
+InstallerType: exe
+InstallerSwitches:
+  Silent: -q
+  SilentWithProgress: -q
+ReleaseDate: 2026-11-30
+Installers:
+- Architecture: x64
+  InstallerUrl: https://dl.chemaxon.com/instant-jchem/25.4.4/instantjchem-25.4.4-windows-x64.exe
+  InstallerSha256: E1F3AE08C59D4EAF86796B50FE76C15D7177F99354635B465FF4B779232763DA
+ManifestType: installer
+ManifestVersion: 1.28.0
