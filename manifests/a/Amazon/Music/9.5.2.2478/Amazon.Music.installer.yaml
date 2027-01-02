@@ -1,0 +1,15 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Amazon.Music
+PackageVersion: 9.5.2.2478
+MinimumOSVersion: 10.0.0.0
+InstallerType: exe
+Scope: user
+ReleaseDate: 2023-09-27
+Installers:
+- Architecture: x86
+  InstallerUrl: https://d2j9xt6n9dg5d3.cloudfront.net/win/24780926_1c962c14fdc55b2e347aeb3c3ffc5ee6/AmazonMusicInstaller.exe
+  InstallerSha256: AEDF1F32F37F5A0B0BE79AE29AEBF12F3DD8E9918F9FDAEBEE107FDF397343A7
+ManifestType: installer
+ManifestVersion: 1.28.0
