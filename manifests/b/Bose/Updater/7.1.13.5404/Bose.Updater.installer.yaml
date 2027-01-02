@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Bose.Updater
+PackageVersion: 7.1.13.5404
+InstallerType: exe
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2026-08-24
+InstallationMetadata:
+  DefaultInstallLocation: ProgramFiles(x86)\Bose Updater
+Installers:
+- Architecture: x86
+  InstallerUrl: https://downloads.bose.com/ced/boseupdater/windows/BoseUpdaterInstaller_7.1.13.5404.exe
+  InstallerSha256: 771F2425BE4E917EB71A6B320A43CF20E35F1E44EB41EACB538FE441CCC6E3F5
+ManifestType: installer
+ManifestVersion: 1.28.0
