@@ -1,0 +1,18 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: CyberSecurityBA.DinoJoe
+PackageVersion: 1.2.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: DinoJoe.exe
+  PortableCommandAlias: dinojoe
+ReleaseDate: 2026-10-28
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/freedole/dino-joe/releases/download/v1.2.0/DinoJoe-v1.2.0.zip
+  InstallerSha256: BE3771F8FC0CA13D79692AC4EBD27BF7F4DD34914684B2BDB579070FF2940FD1
+ManifestType: installer
+ManifestVersion: 1.28.0
