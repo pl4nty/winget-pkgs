@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DavidSalvador.ShuttleSCP
+PackageVersion: 0.33.0
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{0D767BC0-39E9-4695-99F8-34417E237D4F}_is1'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{0D767BC0-39E9-4695-99F8-34417E237D4F}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\ShuttleSCP'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dsalvado/shuttlescp/releases/download/v0.33.0/ShuttleSCP-0.33.0-windows-x64-setup.exe
+  InstallerSha256: FFF2397521F57288DEBA8C6B4C33CF6598A7DA7952B0E30E363F754BE77EE2E2
+ManifestType: installer
+ManifestVersion: 1.28.0
