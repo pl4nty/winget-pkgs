@@ -1,0 +1,43 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Aegisulf.LycanZip
+PackageVersion: 1.5.2
+MinimumOSVersion: 10.0.17763.0
+InstallerType: exe # Velopack
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: --silent
+  SilentWithProgress: --silent
+  InstallLocation: --installto "<INSTALLPATH>"
+  Log: --log "<LOGPATH>"
+UpgradeBehavior: install
+FileExtensions:
+- 7z
+- bz2
+- cab
+- gz
+- rar
+- tar
+- tbz2
+- tgz
+- txz
+- xz
+- zip
+- zst
+ProductCode: Aegisulf.LycanZip
+ReleaseDate: 2027-01-01
+AppsAndFeaturesEntries:
+- ProductCode: Aegisulf.LycanZip
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Aegisulf.LycanZip'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Aegisulf/LycanZip/releases/download/v1.5.2/LycanZip-1.5.2-Setup.exe
+  InstallerSha256: 0FD3BC857135B4209D2D2862F6545D6B68B8106890C1F575A84C86F70BFB7213
+ManifestType: installer
+ManifestVersion: 1.28.0

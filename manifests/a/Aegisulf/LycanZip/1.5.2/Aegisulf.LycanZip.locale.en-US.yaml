@@ -1,0 +1,71 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Aegisulf.LycanZip
+PackageVersion: 1.5.2
+PackageLocale: en-US
+Publisher: Aegisulf
+PublisherUrl: https://github.com/Aegisulf/LycanZip
+PublisherSupportUrl: https://github.com/Aegisulf/LycanZip/issues
+PackageName: LycanZip
+PackageUrl: https://github.com/Aegisulf/LycanZip
+License: MIT
+LicenseUrl: https://github.com/Aegisulf/LycanZip/blob/main/LICENSE
+Copyright: Copyright (c) LycanZip contributors
+ShortDescription: An open-source, ad-free, lightweight archive manager for Windows.
+Description: |-
+  LycanZip creates and extracts zip, 7z, tar and tar.gz/xz/bz2/zst archives and opens rar and many older formats.
+  Features: automatic filename-encoding detection (Big5, GBK, Shift-JIS, EUC-KR, Cyrillic and more), smart extraction,
+  split volumes, AES-256 encryption, PAR2 recovery data, a modern Windows 11 interface, and File Explorer context menu integration.
+  Compression is provided by 7-Zip (LGPL, with the unRAR restriction).
+Moniker: lycanzip
+Tags:
+- 7z
+- archive
+- compression
+- extract
+- open-source
+- rar
+- tar
+- unzip
+- zip
+ReleaseNotes: |-
+  Folders open in LycanZip from File Explorer, ZIP files with very long passwords can be opened, and the 7-Zip engine is updated to 26.07.
+  Note
+  7-Zip 26.07 fixes bugs and vulnerabilities in the code that reads archives. Updating is recommended.
+  Files
+  ───────────────────────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  File                               │For
+  ───────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LycanZip-1.5.2-Setup.exe           │The installer: per user, no administrator rights, can update itself (off until you switch it on). Recommended on Windows 10.
+  ───────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LycanZip-1.5.2-win-x64.zip         │Unpack and run; settings in your user profile.
+  ───────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LycanZip-1.5.2-win-x64-portable.zip│Unpack and run; settings next to the program (a USB stick).
+  ───────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  par2cmdline-turbo-1.5.0.tar.xz     │The source code of the bundled par2.exe (GPL-2.0-or-later). Not needed to use LycanZip.
+  ───────────────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  On Windows 11 the Microsoft Store version is recommended: it is signed, updated by Windows, and its entries are in the new Windows 11 right-click menu with nothing to set up. The installer and zip versions can use that menu too, after trusting LycanZip's own certificate once.
+  These files are not code-signed, so Windows SmartScreen may warn the first time ("More info" > "Run anyway"). Check your download against its SHA-256:
+  0fd3bc857135b4209d2d2862f6545d6b68b8106890c1f575a84c86f70bfb7213  LycanZip-1.5.2-Setup.exe
+  6c684df8efb17fde43e4eed463fd62085c851f66a624bf4d26030d5f5427049f  LycanZip-1.5.2-win-x64.zip
+  3d002b9e9fc47cb097cfa2ed9ae3f9a148213a53c3712c7bc362b56eec52b0d3  LycanZip-1.5.2-win-x64-portable.zip
+  035584144d3ac3b08fb5d7d4b844f60cf97404b6469f6aed7d9b9430a25bef0e  par2cmdline-turbo-1.5.0.tar.xz
+  Windows 10 (1809 or newer) or Windows 11, 64-bit. Nothing else has to be installed first.
+
+  What is new in 1.5.2
+  - File name encoding menu: Big5-UAO (Unicode-At-On) can be chosen for old Taiwanese archives whose names have Japanese kana, Simplified Chinese or rare characters that are shown as blanks or boxes. It is not detected automatically. The command line has --encoding big5-uao.
+  - Up (also Backspace and Alt+Up) at the top of an archive goes to the folder the archive is in, also when it was opened from File Explorer.
+  - Opening an archive no longer plays a sound.
+  - File Explorer context menu: a folder has "Open" in its LycanZip menu, and the empty area of a folder window or the desktop has "Open in LycanZip". Both show that folder in LycanZip, in a window of its own. They can be switched off in Settings > File Explorer. The command line has LycanZip.exe --browse <folder>.
+  - A comic book archive that was opened in the reading mode (or any archive opened with Shift or "Image preview") has "Show file list" in the toolbar and the menu of the preview: it closes the preview and shows the files of the archive. "Open" in the context menu always shows the file list; a double-click still opens the reading mode.
+  - Toolbar: with one of the Add, Preview, View and More menus open, one click on another of them switches to it. Before, the first click only closed the open menu.
+  - ZIP files with an AES password longer than 99 characters (7-Zip 26.07 can make them) can be opened. For a new ZIP the limit stays 99, so that other programs can open it, and the New archive page now says so while you type.
+  - 7-Zip engine updated from 26.06 to 26.07, which fixes bugs and vulnerabilities, among them in damaged WIM and ISO files.
+  - Built with Visual Studio 2026 (MSVC 14.52). The Microsoft Store package now carries the Visual C++ runtime files itself, like the installer and the zip packages.
+  - Fixed: the small window of the context menu actions is now as high as its content. With several archives at once, the options and the Done button could be outside the window.
+  - Fixed: when many archives were opened at once and the first window took long to appear, the question how many to open was left out and all of them were opened.
+  - Fixed: "Extract here" lost its accent color while the mouse was over it or its arrow, and a selected item in the icon and list views lost its colored frame while the mouse was over it.
+ReleaseNotesUrl: https://github.com/Aegisulf/LycanZip/releases/tag/v1.5.2
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
