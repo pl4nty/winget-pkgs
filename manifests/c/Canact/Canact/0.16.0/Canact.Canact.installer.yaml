@@ -1,0 +1,23 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Canact.Canact
+PackageVersion: 0.16.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: canact.exe
+  PortableCommandAlias: canact
+Commands:
+- canact
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+ReleaseDate: 2027-01-01
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/canact/canact/releases/download/v0.16.0/canact-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 22ACB1F6A7C2C7FB103A4B137BBA4A78878B7DB96C52E00E3DD04380CCBB0E0C
+ManifestType: installer
+ManifestVersion: 1.28.0

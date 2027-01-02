@@ -1,0 +1,57 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Canact.Canact
+PackageVersion: 0.16.0
+PackageLocale: en-US
+Publisher: canact
+PublisherUrl: https://github.com/canact
+PublisherSupportUrl: https://github.com/canact/canact/issues
+Author: canact
+PackageName: canact
+PackageUrl: https://github.com/canact/canact
+License: Apache-2.0
+LicenseUrl: https://github.com/canact/canact/blob/HEAD/LICENSE
+Copyright: Copyright (c) canact contributors
+ShortDescription: Probe an LLM and return host policy
+Description: |-
+  canact probes an LLM against this host's tools and returns a capability
+  card: how many tools to send, which edit format to pick, whether to enable
+  XML fallback, and whether to wrap JSON in a repair layer.
+Moniker: canact
+Tags:
+- agents
+- cli
+- llm
+- probe
+- rust
+ReleaseNotes: |-
+  canact 0.16.0
+
+  Highlights
+  Tool calling is scored from three identical draws, so one successful call no longer hides a later miss.
+  The default text table includes tool restraint, between vision and XML tool calling.
+
+  Bug fixes
+  - One tool_calling sample stayed Strong when a later identical draw was text only. The probe sends the same prompt three times. The stored score is the lowest draw that finished. Details start with how many of the three draws passed. A transport error, a safety stop, or a truncated reply before any draw finishes is still that error (#554).
+  - A malformed tool_calling finish was ignored, so two valid calls stayed Strong. A finish with no tool call counts as 0.0. An imprecise tool name replaces control characters with ? before the table prints the line (#555).
+  - An XML tool call on tool restraint scored Strong. A real tool call is Weak. A format card, including {'path':'param'} and a card with a trailing comma, stays Strong. A later real call after a format card still counts. The XML probe treats that path and param card as an echo (#550, #553).
+  - with_tools did not change the restraint offer. The caller tool list is the offer for tool selection, parallel tool scale, and tool restraint. The built-in offer remains read_file (#550).
+  - The default table omitted tool restraint. The quiet table is the policy list minus an explicit omit, so tool restraint prints between vision and XML tool calling (#550).
+  - Parallel tool scale named read_file when another tool was offered. A response with no calls names the offered tool. Calls whose names are not in the offer score 0 (#553).
+  - Ending one streamed tool call dropped a sibling's later arguments. ToolCallEnd has no call index. One open call still ends, so the same index can be reused. Another open call keeps later argument deltas (#557).
+
+  Dependencies
+  - The OpenAI adapter uses wiremux and wiremux-auth 0.12.12. Catalog errors drop a URL userinfo. gemini-3-pro and the named flash and carbon models no longer send thinkingLevel xhigh (#556).
+  - The keyring stack uses zbus 5.19.3. That release closes a deadlock in zbus services (RUSTSEC-2026-0752) (#557).
+
+  Upgrading
+  Install the command-line tool with:
+  cargo install canact --locked --features cli
+  Homebrew is brew upgrade canact after the tap formula updates, or brew install canact/tap/canact.
+  Cached rows for tool calling, tool restraint, parallel tool scale, and XML tool calling from an older grader are probed again. CORE_DIMENSION_NAMES now includes tool_restraint between vision and xml_tool_calling. No new fields were added to the public request or response structs.
+
+  Full changelog
+ReleaseNotesUrl: https://github.com/canact/canact/releases/tag/v0.16.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
