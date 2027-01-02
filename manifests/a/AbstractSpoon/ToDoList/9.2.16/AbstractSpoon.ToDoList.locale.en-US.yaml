@@ -1,0 +1,17 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: AbstractSpoon.ToDoList
+PackageVersion: 9.2.16
+PackageLocale: en-US
+Publisher: AbstractSpoon Software
+PublisherUrl: https://www.abstractspoon.com/
+PublisherSupportUrl: https://www.abstractspoon.com/phpBB/
+PackageName: ToDoList
+PackageUrl: https://www.abstractspoon.com/
+License: Eclipse-1.0
+LicenseUrl: https://www.abstractspoon.com/wiki/doku.php?id=free-open-source-software
+ShortDescription: A flexible, effective and FREE way to manage your busy life!
+ReleaseNotesUrl: https://abstractspoon.com/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
