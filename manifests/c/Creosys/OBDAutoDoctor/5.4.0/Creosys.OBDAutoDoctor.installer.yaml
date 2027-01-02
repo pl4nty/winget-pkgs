@@ -1,0 +1,31 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Creosys.OBDAutoDoctor
+PackageVersion: 5.4.0
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+ProductCode: '{18AF283C-D77C-43B3-8C1F-B78CB3818820}_is1'
+ReleaseDate: 2026-08-20
+AppsAndFeaturesEntries:
+- ProductCode: '{18AF283C-D77C-43B3-8C1F-B78CB3818820}_is1'
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://cdn2.obdautodoctor.com/release/obd-auto-doctor_5.4.0.exe
+  InstallerSha256: 4C7C15CC70D313B3E5D01F71691D6378347D3661CDA27F1C93C983F439E2ABEA
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+  InstallationMetadata:
+    DefaultInstallLocation: '%LocalAppData%\Programs\OBD Auto Doctor'
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://cdn2.obdautodoctor.com/release/obd-auto-doctor_5.4.0.exe
+  InstallerSha256: 4C7C15CC70D313B3E5D01F71691D6378347D3661CDA27F1C93C983F439E2ABEA
+  InstallerSwitches:
+    Custom: /ALLUSERS /NORESTART
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\OBD Auto Doctor'
+ManifestType: installer
+ManifestVersion: 1.28.0

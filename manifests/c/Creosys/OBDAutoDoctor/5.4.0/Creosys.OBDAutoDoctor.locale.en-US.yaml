@@ -1,0 +1,20 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Creosys.OBDAutoDoctor
+PackageVersion: 5.4.0
+PackageLocale: en-US
+Publisher: Creosys
+PublisherUrl: https://www.obdautodoctor.com/
+PublisherSupportUrl: https://www.obdautodoctor.com/faq
+Author: Creosys
+PackageName: OBD Auto Doctor
+PackageUrl: https://www.obdautodoctor.com/
+License: Proprietary
+LicenseUrl: https://www.obdautodoctor.com/terms
+Copyright: Copyright 2010-2021 Creosys Ltd.
+CopyrightUrl: https://www.obdautodoctor.com/terms
+ShortDescription: OBD Auto Doctor provides car diagnostics for everyone by using an Onboard Diagnostics (OBD2) adapter (need to be bought separately) connected to any car (made since 1996).
+ReleaseNotesUrl: https://www.obdautodoctor.com/release-notes/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
