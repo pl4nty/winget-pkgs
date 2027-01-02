@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Briard.Briard
+PackageVersion: 6.26123019.a61724a
+InstallerType: exe
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /S
+  SilentWithProgress: /S
+ExpectedReturnCodes:
+- InstallerReturnCode: 87
+  ReturnResponse: invalidParameter
+- InstallerReturnCode: 1223
+  ReturnResponse: cancelledByUser
+- InstallerReturnCode: 1618
+  ReturnResponse: installInProgress
+- InstallerReturnCode: 3010
+  ReturnResponse: rebootRequiredToFinish
+UpgradeBehavior: install
+Commands:
+- briard
+ProductCode: Briard
+ReleaseDate: 2026-12-30
+RequireExplicitUpgrade: true
+AppsAndFeaturesEntries:
+- ProductCode: Briard
+ElevationRequirement: elevationRequired
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramData%\briard'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://get.briard.io/briard-setup.exe
+  InstallerSha256: 3DFAB94822212D52EA9339F640C9DE484BB9DAC7B1075E59E10F001DD77BCA56
+ManifestType: installer
+ManifestVersion: 1.28.0
